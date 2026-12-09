@@ -87,8 +87,8 @@ function makeFigures(s,i,t){
   const dep=[["SEED / OBJECTIVITY","Dimensionless couplings, O6"],["TIME-MATTERS / MASS CONFUSION","Clock definitions and scale tests"],["NICEIL / BABE","State atlas and reaction histories"],["GERG","Observation window / selection"],["MATTER","Provenance and independent evidence"],["HALF-LIFE-3 / FATE-OF-CARBON","Chronometry and material provenance"]];
   dep.forEach((v,k)=>{let x=48+(k%2)*700,y=161+Math.floor(k/2)*111;body+=rect(x,y,404,88)+tx(x+16,y+29,v[0],16,teal,700)+tx(x+16,y+58,v[1],17,txt);let left=k%2===0;body+=arrow(left?x+404:x,left?y+44:y+44,left?490:710,left?330:330,blue)});
   body+=rect(490,258,220,146,"#102d34","#397d78")+tx(600,294,"ASAP",32,teal,700,"middle")+tx(600,326,"Response + inference",17,txt,600,"middle")+tx(600,350,"CMAT",19,gold,700,"middle")+tx(600,375,"Falsification gates",16,muted,400,"middle");
-  body+=rect(48,502,1104,72)+tx(70,532,"NO DUPLICATE ENGINES",17,teal,700)+tx(70,556,"Use versioned interfaces, pin commits at integration time, track shared source lineage; no submodules installed.",17,muted);
-  a["10-architecture.svg"]=make("10","ASAP within the clickbytes research ecosystem","Proposed responsibilities and interfaces, not an implemented integration graph.",body,640);
+  body+=rect(48,502,1104,72)+tx(70,532,"NO DUPLICATE ENGINES",17,teal,700)+tx(70,556,"16 pinned submodules; versioned interfaces and independent evidence checks still required.",17,muted);
+  a["10-architecture.svg"]=make("10","ASAP within the clickbytes research ecosystem","Pinned sibling references; proposed responsibilities, not an implemented integration graph.",body,640);
   return a;
 }
 const load=name=>JSON.parse(fs.readFileSync(path.join(root,'results',name+'.json'),'utf8'));

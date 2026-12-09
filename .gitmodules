@@ -1,0 +1,79 @@
+[submodule "related/NICEIL"]
+	path = related/NICEIL
+	url = https://github.com/clickbytes/NICEIL.git
+	update = checkout
+
+[submodule "related/BABE"]
+	path = related/BABE
+	url = https://github.com/clickbytes/BABE.git
+	update = checkout
+
+[submodule "related/SEED"]
+	path = related/SEED
+	url = https://github.com/clickbytes/SEED.git
+	update = checkout
+
+[submodule "related/SPECIAL-THEORY-OF-OBJECTIVITY"]
+	path = related/SPECIAL-THEORY-OF-OBJECTIVITY
+	url = https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git
+	update = checkout
+
+[submodule "related/MATTER"]
+	path = related/MATTER
+	url = https://github.com/clickbytes/MATTER.git
+	update = checkout
+
+[submodule "related/time-matters"]
+	path = related/time-matters
+	url = https://github.com/clickbytes/time-matters.git
+	update = checkout
+
+[submodule "related/mass-confusion"]
+	path = related/mass-confusion
+	url = https://github.com/clickbytes/mass-confusion.git
+	update = checkout
+
+[submodule "related/GERG"]
+	path = related/GERG
+	url = https://github.com/clickbytes/GERG.git
+	update = checkout
+
+[submodule "related/half-life-3"]
+	path = related/half-life-3
+	url = https://github.com/clickbytes/half-life-3.git
+	update = checkout
+
+[submodule "related/fate-of-carbon"]
+	path = related/fate-of-carbon
+	url = https://github.com/clickbytes/fate-of-carbon.git
+	update = checkout
+
+[submodule "related/FORMULA-OF-LIFE"]
+	path = related/FORMULA-OF-LIFE
+	url = https://github.com/clickbytes/FORMULA-OF-LIFE.git
+	update = checkout
+
+[submodule "related/dessert"]
+	path = related/dessert
+	url = https://github.com/clickbytes/dessert.git
+	update = checkout
+
+[submodule "related/time-will-tell"]
+	path = related/time-will-tell
+	url = https://github.com/clickbytes/time-will-tell.git
+	update = checkout
+
+[submodule "related/NOVA"]
+	path = related/NOVA
+	url = https://github.com/clickbytes/NOVA.git
+	update = checkout
+
+[submodule "related/quasars"]
+	path = related/quasars
+	url = https://github.com/clickbytes/quasars.git
+	update = checkout
+
+[submodule "related/time-matters-paradox-studies"]
+	path = related/time-matters-paradox-studies
+	url = https://github.com/clickbytes/time-matters-paradox-studies.git
+	update = checkout

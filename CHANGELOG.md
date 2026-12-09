@@ -25,3 +25,7 @@
 - Ten reproducible SVGs and standalone local HTML with interactive controls; 19 math/static and 14 DOM-stub checks, initial horizon-resolution issue fixed.
 - Re-executed 75 research-model assertions with exact JSON agreement; targeted source recheck. No new scientific finding or real-data validation; no full visual/browser/deployment verification.
 - Repaired claim ledger formatting while retaining all statements. No new formal release, installed submodules or owner-selected license.
+
+## 2026-12-09 — pinned research references (infrastructure only)
+- Added 16 real Git submodules at explicit upstream commits; registry covers all documented siblings plus NOVA, quasars and time-matters-paradox-studies.
+- Added `.gitmodules`, pin manifest, checkout and verification instructions, and updated architecture figure. No upstream repository changed, no API integration or new empirical claim.

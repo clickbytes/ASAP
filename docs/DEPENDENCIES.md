@@ -1,6 +1,6 @@
 # clickbytes laboratory audit — 2026-12-09
 
-Public repositories were enumerated in the previous conversation; here the most relevant records were re-read through the GitHub connector, and the blob IDs below identify the inspected documents (not commit hashes or independent replications). Links point to the current branch; the stored blob ID identifies the reviewed version. No sibling repository is modified. No Git submodule is installed in this bootstrap; pin exact commits and review licenses when an actual integration needs code/data.
+Public repositories were enumerated in the previous conversation; here the most relevant records were re-read through the GitHub connector, and the blob IDs below identify the inspected documents (not commit hashes or independent replications). Links point to the current branch; the stored blob ID identifies the reviewed version. No sibling repository is modified. The original audit preceded submodule registration. Current direct commit pins are documented in [SUBMODULES.md](SUBMODULES.md); historical reviewed blob IDs below remain unchanged. Review licenses before code/data reuse.
 
 | Project and source | Reviewed blob SHA | Role / boundary |
 |---|---|---|
@@ -31,4 +31,8 @@ The inverse branch shares time-matters' relational-clock question and Objectivit
 
 ![Architecture](figures/10-architecture.svg)
 
-ASAP owns the cross-layer response/age/geometry inverse and the explicit negative controls. CMAT is a working internal module label, not a new repository. The master synthesis maps all current branches; [observation protocol](OBSERVATION-PROTOCOL.md) defines proposed data contracts. Pin actual sibling commit refs and verify licenses before adding submodules; none have been installed. Do not duplicate NICEIL's nuclear database, BABE's forward simulator, MATTER's relational engine or time-matters' foundational programme.
+ASAP owns the cross-layer response/age/geometry inverse and the explicit negative controls. CMAT is a working internal module label, not a new repository. The master synthesis maps all current branches; [observation protocol](OBSERVATION-PROTOCOL.md) defines proposed data contracts. All 16 direct reference submodules have now been pinned (see [SUBMODULES.md](SUBMODULES.md)). Pinning does not implement the interfaces or verify license compatibility. Do not duplicate NICEIL's nuclear database, BABE's forward simulator, MATTER's relational engine or time-matters' foundational programme.
+
+## Additional direct references
+
+NOVA, quasars and time-matters-paradox-studies were discovered in upstream `.gitmodules`; they are pinned separately to avoid expanding repeated nested trees. Dessert and time-will-tell are explicit supporting/historical references rather than required solvers. [Full registry and nested checkout policy](SUBMODULES.md). No sibling repository is modified.

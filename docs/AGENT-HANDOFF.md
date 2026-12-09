@@ -6,7 +6,7 @@ Read README, AGENTS, HYPOTHESIS, MASTER-RESEARCH, NEGATIVE-RESULTS, ROADMAP, OBS
 
 Q-0003 / B1: identify and pin a suitable current official atomic mass and state/decay evaluation. Record exact release, retrieval URL, license, checksum and column definitions. Verify measured versus extrapolated status. Build a minimal state/channel parser and reproduce three dated anchors where compatible with the evaluation, plus a small independent set of known Q and separation energies. Declare tolerance and covariance conventions before reading validation answers; distinguish discrepancies between dates and state definitions from errors. Report numerator/denominator and uncertainty. If a required data license or format is unresolved, record blocker and stop short of copying the data.
 
-Use NICEIL's schemas and BABE's earlier findings, but do not assume an approximate model has eV-scale accuracy. Verify actual repository refs and pin specific commits before integrating. MATTER tracks evidence ancestry. Avoid copying code or data merely to make the architecture look complete. Record task, question, prediction, result and decision separately. Use the existing lightweight framework until the owner authorizes a full research-boilerplate migration.
+Use NICEIL's schemas and BABE's earlier findings, but do not assume an approximate model has eV-scale accuracy. Use the direct [pinned submodule registry](SUBMODULES.md), verify the relevant upstream API and license before integrating, and preserve parent-specific nested pins. MATTER tracks evidence ancestry. Avoid copying code or data merely to make the architecture look complete. Record task, question, prediction, result and decision separately. Use the existing lightweight framework until the owner authorizes a full research-boilerplate migration.
 
 ## Parallel planning, not immediate scientific claims
 
@@ -19,3 +19,5 @@ H2b: review O6's actual matching assumptions and derive independent physical res
 ## Output contract
 
 For each iteration: date and question; precommitted prediction with null/alternative; code/data refs and reading levels; reproducible numerical output; uncertainty, denominators and missing data; decision including negative results; scope of exclusion and next experiment. Update master and status without rewriting historical protocols. Regenerate figures only when their inputs change; verify the saved results. No result should be called empirically validated without independent observations. Do not claim a new theory, actual center, size or universal age-clock from these models. Report genuine blockers. No invented percentages of scientific completion.
+
+Initialize direct references with `git submodule update --init --checkout` only if needed. Avoid blanket recursive checkout; do not modify upstream working trees. Run `node tools/check-submodules.mjs` to verify the registry and gitlinks.

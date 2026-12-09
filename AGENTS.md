@@ -11,3 +11,7 @@ Before pushing: execute the analysis tests where possible, record actual command
 ## Consolidated programme
 
 Read [master](docs/MASTER-RESEARCH.md), [negative results](docs/NEGATIVE-RESULTS.md), [observation protocol](docs/OBSERVATION-PROTOCOL.md) and [handoff](docs/AGENT-HANDOFF.md) as the current navigation. H0–H5 are distinct: do not infer a center from an age dipole alone, a physical boundary from a horizon, or an intrinsic clock from a changing mean population age. Run `node tools/check.mjs` for saved numeric results and generated SVGs; update the state manifest and record actual checks. The demo is an illustrative, local HTML tool and must remain prominently labeled synthetic/conditional. No external empirical result may be inferred from it.
+
+## Sibling references
+
+Use [SUBMODULES.md](docs/SUBMODULES.md) and `research/submodules.json`; the 16 gitlinks are pinned read-only research references. Initialize direct submodules without recursion by default. Do not move pins automatically or edit/push upstreams. Verify license and API compatibility before reuse; parent-specific nested pins are authoritative for that parent. Keep pin registry and Git index synchronized (`node tools/check-submodules.mjs`).

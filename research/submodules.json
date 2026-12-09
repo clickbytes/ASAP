@@ -1,0 +1,169 @@
+{
+  "schema": "asap-submodules/1",
+  "snapshot_date": "2026-12-09",
+  "scope": "All 13 sibling projects identified in ASAP's master/dependency documents plus three additional projects discovered in their .gitmodules; direct read-only reference checkout, not runtime integration.",
+  "modules": [
+    {
+      "name": "NICEIL",
+      "repository": "clickbytes/NICEIL",
+      "path": "related/NICEIL",
+      "url": "https://github.com/clickbytes/NICEIL.git",
+      "commit": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Nuclear states, separation energies and stability atlas."
+    },
+    {
+      "name": "BABE",
+      "repository": "clickbytes/BABE",
+      "path": "related/BABE",
+      "url": "https://github.com/clickbytes/BABE.git",
+      "commit": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Formation, reaction and reset histories; conservation-constrained populations."
+    },
+    {
+      "name": "SEED",
+      "repository": "clickbytes/SEED",
+      "path": "related/SEED",
+      "url": "https://github.com/clickbytes/SEED.git",
+      "commit": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "source_ref": "refs/heads/master",
+      "role": "core",
+      "purpose": "Dimensionless parameter basis and independent prediction methodology."
+    },
+    {
+      "name": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "repository": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "path": "related/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+      "commit": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "O6 scale-ratio candidate and invariant clock comparisons; not confirmation."
+    },
+    {
+      "name": "MATTER",
+      "repository": "clickbytes/MATTER",
+      "path": "related/MATTER",
+      "url": "https://github.com/clickbytes/MATTER.git",
+      "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Provenance, state/context representation and evidence lineage."
+    },
+    {
+      "name": "time-matters",
+      "repository": "clickbytes/time-matters",
+      "path": "related/time-matters",
+      "url": "https://github.com/clickbytes/time-matters.git",
+      "commit": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Proper time, relational clocks and distinction between physical effects and conventions."
+    },
+    {
+      "name": "mass-confusion",
+      "repository": "clickbytes/mass-confusion",
+      "path": "related/mass-confusion",
+      "url": "https://github.com/clickbytes/mass-confusion.git",
+      "commit": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Composition-dependent scale hypotheses and neutron-lifetime controls."
+    },
+    {
+      "name": "GERG",
+      "repository": "clickbytes/GERG",
+      "path": "related/GERG",
+      "url": "https://github.com/clickbytes/GERG.git",
+      "commit": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+      "source_ref": "refs/heads/main",
+      "role": "core",
+      "purpose": "Observational windows, selection and reconstruction methodology for CMAT."
+    },
+    {
+      "name": "half-life-3",
+      "repository": "clickbytes/half-life-3",
+      "path": "related/half-life-3",
+      "url": "https://github.com/clickbytes/half-life-3.git",
+      "commit": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+      "source_ref": "refs/heads/main",
+      "role": "support",
+      "purpose": "Radiocarbon and cross-chronometer calibration controls."
+    },
+    {
+      "name": "fate-of-carbon",
+      "repository": "clickbytes/fate-of-carbon",
+      "path": "related/fate-of-carbon",
+      "url": "https://github.com/clickbytes/fate-of-carbon.git",
+      "commit": "112cec555a2523753485e613dda26c601eee5651",
+      "source_ref": "refs/heads/main",
+      "role": "support",
+      "purpose": "Material provenance and carbon history; downstream use of validated bounds."
+    },
+    {
+      "name": "FORMULA-OF-LIFE",
+      "repository": "clickbytes/FORMULA-OF-LIFE",
+      "path": "related/FORMULA-OF-LIFE",
+      "url": "https://github.com/clickbytes/FORMULA-OF-LIFE.git",
+      "commit": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+      "source_ref": "refs/heads/main",
+      "role": "support",
+      "purpose": "Population balance and renewal analogies; not a nuclear or cosmological prediction."
+    },
+    {
+      "name": "dessert",
+      "repository": "clickbytes/dessert",
+      "path": "related/dessert",
+      "url": "https://github.com/clickbytes/dessert.git",
+      "commit": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "source_ref": "refs/heads/main",
+      "role": "support",
+      "purpose": "High-energy threshold/matching context for SEED; no temporal drift inferred."
+    },
+    {
+      "name": "time-will-tell",
+      "repository": "clickbytes/time-will-tell",
+      "path": "related/time-will-tell",
+      "url": "https://github.com/clickbytes/time-will-tell.git",
+      "commit": "20898983deef264bc65042683a1efd1ddfb96b86",
+      "source_ref": "refs/heads/main",
+      "role": "reference",
+      "purpose": "Historical alternative project; ASAP remains the owner-selected destination."
+    },
+    {
+      "name": "NOVA",
+      "repository": "clickbytes/NOVA",
+      "path": "related/NOVA",
+      "url": "https://github.com/clickbytes/NOVA.git",
+      "commit": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+      "source_ref": "refs/heads/main",
+      "role": "transitive-reference",
+      "purpose": "MATTER's underlying relational machine; ASAP does not implement a separate VM."
+    },
+    {
+      "name": "quasars",
+      "repository": "clickbytes/quasars",
+      "path": "related/quasars",
+      "url": "https://github.com/clickbytes/quasars.git",
+      "commit": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+      "source_ref": "refs/heads/main",
+      "role": "transitive-reference",
+      "purpose": "Astrophysical context referenced by time-matters and Objectivity; not a calibrated alpha-absorption dataset."
+    },
+    {
+      "name": "time-matters-paradox-studies",
+      "repository": "clickbytes/time-matters-paradox-studies",
+      "path": "related/time-matters-paradox-studies",
+      "url": "https://github.com/clickbytes/time-matters-paradox-studies.git",
+      "commit": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+      "source_ref": "refs/heads/main",
+      "role": "transitive-reference",
+      "purpose": "Timing-reference and paradox controls referenced by time-matters."
+    }
+  ],
+  "nested_policy": "Initialize only direct submodules by default. Some upstream repositories refer to each other at different historical commits; recursive checkout may duplicate repos. Direct pins are independently captured branch heads, not a harmonized dependency graph. Nested pins remain upstream-owned.",
+  "license_policy": "A public repository reference is not permission to copy/relicense its content or data. Review each pinned repository's license and third-party data terms before reuse."
+}

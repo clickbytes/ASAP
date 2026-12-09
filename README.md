@@ -56,7 +56,7 @@ The CMAT working module (Cosmic Matter Age Tomography) uses a specified radial r
 
 ![Proposed responsibilities of sibling repositories](docs/figures/10-architecture.svg)
 
-NICEIL and BABE supply nuclear state and history models; SEED and Objectivity supply a candidate dimensionless parameter basis; time-matters and mass-confusion distinguish clock conventions and physical ratios; GERG models observational selection; MATTER tracks provenance; half-life-3 and fate-of-carbon supply downstream chronometry context. These are **proposed interfaces, not integrated submodules**. [Audited project records and blob identifiers](docs/DEPENDENCIES.md).
+NICEIL and BABE supply nuclear state and history models; SEED and Objectivity supply a candidate dimensionless parameter basis; time-matters and mass-confusion distinguish clock conventions and physical ratios; GERG models observational selection; MATTER tracks provenance; half-life-3 and fate-of-carbon supply downstream chronometry context. ASAP now contains **16 real, commit-pinned Git submodules** under `related/`: 13 documented sibling projects plus NOVA, quasars and time-matters-paradox-studies. Interfaces remain proposed; no runtime integration or joint upstream validation is claimed. [Pinned submodule registry and checkout instructions](docs/SUBMODULES.md) · [Audited project records and blob identifiers](docs/DEPENDENCIES.md).
 
 ## 6 · Research record and reproducibility
 
@@ -69,6 +69,7 @@ NICEIL and BABE supply nuclear state and history models; SEED and Objectivity su
 | [Roadmap](docs/ROADMAP.md) | Branches, next tasks, prerequisites and stop criteria |
 | [Agent handoff](docs/AGENT-HANDOFF.md) | Context and executable next-work specification |
 | [Glossary](docs/GLOSSARY.md) | State, age, time, horizons, model vocabulary |
+| [Submodules](docs/SUBMODULES.md) / [pin manifest](research/submodules.json) | Reproducible sibling checkout and dependency policy |
 | [Claims](claims/README.md) / [sources](sources/README.md) | Evidence ledger and reading levels |
 | [Figures](docs/figures/README.md) / [demo](docs/DEMO.md) | Visual catalogue, generator, limitations |
 | [State manifest](research/state.json) / [changelog](CHANGELOG.md) | Machine-readable status and history |
@@ -90,6 +91,7 @@ node analysis/inverse.mjs
 node analysis/tomography.mjs
 node tools/render-figures.mjs --check
 node tools/check.mjs
+node tools/check-submodules.mjs
 ```
 
 [Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: ingest a pinned evaluated mass/decay dataset and design an independent multi-clock mock catalogue; do not jump directly to a cosmological claim.

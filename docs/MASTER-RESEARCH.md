@@ -211,7 +211,7 @@ There is currently no physical center or edge measured by ASAP. Finding a symmet
 - FORMULA-OF-LIFE: population balance analogy; dessert: possible high-energy matching context. Neither supplies validation of H2.
 - TIME WILL TELL: previously inspected draft, not the destination; ASAP is the owner-selected repo.
 
-Use [DEPENDENCIES](DEPENDENCIES.md) for audited blob identifiers. Interfaces are proposed, no pinned submodules or external datasets installed. A shared forward network can provide expected data for all branches, but each must retain distinct calibration and held-out observables.
+Use [DEPENDENCIES](DEPENDENCIES.md) for audited blob identifiers. The 16 direct references are pinned as Git submodules; see [SUBMODULES](SUBMODULES.md) for precise commits and nested dependency policy. Interfaces remain proposed; external datasets are not ingested. A shared forward network can provide expected data for all branches, but each must retain distinct calibration and held-out observables.
 
 ## 12. What observations could distinguish the hypotheses?
 
@@ -230,3 +230,7 @@ I-0001 formulated the competing hypotheses; I-0002 produced the restricted negat
 The next high-value task is [Q-0003](ROADMAP.md): pin an evaluated mass and state/decay dataset, validate present thresholds, then build response/covariance and a joint multi-clock mock-catalog benchmark. Do not treat successful synthetic inversion as a measurement. See [negative results](NEGATIVE-RESULTS.md), [roadmap](ROADMAP.md), [agent handoff](AGENT-HANDOFF.md), [source registry](../sources/README.md) and [analysis guide](../analysis/README.md).
 
 **Research question after consolidation:** can independent, physically calibrated material records constrain time, state-dependent stability and geometry without reusing the cosmological model as the evidence that is supposed to test it?
+
+### Infrastructure addendum (after I-0005)
+
+NOVA, quasars and time-matters-paradox-studies are additional direct references discovered through MATTER, Objectivity and time-matters upstream declarations. The reference graph is not a scientific evidence graph or an implemented runtime dependency graph. Preserve parent-specific nested pins and the earlier source audit; no scientific status changes merely because a repository was pinned.

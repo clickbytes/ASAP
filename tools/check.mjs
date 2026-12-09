@@ -8,6 +8,7 @@ import {models} from '../analysis/demo-models.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const run=p=>execFileSync(process.execPath,[path.join(root,p)],{cwd:root,encoding:'utf8'});
+execFileSync(process.execPath,[path.join(root,'tools/check-submodules.mjs')],{cwd:root,stdio:'inherit'});
 let total=0;
 for(const name of ['screen','inverse','tomography']){
  const actual=JSON.parse(run('analysis/'+name+'.mjs')), expected=JSON.parse(read('results/'+name+'.json'));
@@ -24,6 +25,6 @@ assert.ok(Math.abs(models.meanAge(.5,20)-i.stationary_population.finite_start[3]
 assert.equal(models.inverse(1,1,1,1),null);
 assert.ok(Math.abs(models.hz(67.4,.315,.000092,100000).horizon-t.geometry.horizon_Gly)<1e-8);
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(ids.length,new Set(ids).size);
-function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d.name==='.git'?[]:d.isDirectory()?files(path.join(dir,d.name)):[path.join(dir,d.name)])}
+function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>(d.name==='.git'||(dir===root&&d.name==='related'))?[]:d.isDirectory()?files(path.join(dir,d.name)):[path.join(dir,d.name)])}
 let count=0;for(const p of files(root).filter(p=>p.endsWith('.md'))){for(const m of fs.readFileSync(p,'utf8').matchAll(/\]\(([^)\s]+)\)/g)){const link=m[1];if(/^(?:[a-z]+:|#)/i.test(link))continue;const local=link.split('#')[0];if(!local)continue;assert.ok(fs.existsSync(path.resolve(path.dirname(p),decodeURIComponent(local))),'missing link '+link+' in '+p);count++}}
 console.log('Research assertions: '+total+'; embedded demo snapshot and model controls verified; '+count+' relative Markdown links resolved.');

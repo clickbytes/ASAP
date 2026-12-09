@@ -73,8 +73,8 @@
     "regular relativistic geometry solver",
     "source systematic full-text review",
     "independent replication",
-    "no integrated submodules",
-    "no formal release or owner-selected license"
+    "no formal release or owner-selected license",
+    "pinned submodules are not yet API-integrated; upstream licenses, nested pins and independent scientific reproduction require review"
   ],
   "links": {
     "master": "docs/MASTER-RESEARCH.md",
@@ -90,5 +90,14 @@
     "relative_markdown_links_resolved": 103,
     "table_delimiter_errors_fixed": 2,
     "scope": "static repository structure and deterministic SVG generation, not visual or empirical validation"
+  },
+  "submodules": {
+    "count": 16,
+    "manifest": "research/submodules.json",
+    "path_prefix": "related/",
+    "pin_date": "2026-12-09",
+    "scope": "actual direct gitlinks; no upstream code copied or modified",
+    "runtime_integration": false,
+    "recursive_checkout_recommended": false
   }
 }
