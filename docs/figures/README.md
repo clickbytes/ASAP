@@ -16,3 +16,7 @@ Ten original SVGs generated from saved I-0002–I-0004 JSON results and conceptu
 | [10](10-architecture.svg) | Proposed sibling roles and interfaces |
 
 From repository root, run `node tools/render-figures.mjs` to regenerate the SVGs and `node tools/render-figures.mjs --check` to compare byte-for-byte. The construction checked basic tag nesting, metadata and absence of invalid numeric strings. Full visual QA in a browser/graphics renderer is still outstanding. Do not read diagram radii or sketches as measured physical positions.
+
+## Primary postulate (static concept figure)
+
+[11 — Redshift-conditioned matter evolution](11-redshift-matter.svg): primary P0 workflow. This is a standalone SVG, not an output of the ten-figure generator, and does not plot new numerical results. See [P0](../REDSHIFT-MATTER-EVOLUTION.md).

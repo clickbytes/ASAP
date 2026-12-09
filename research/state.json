@@ -19,10 +19,13 @@
     "pages_deployed_verified": false
   },
   "visuals": {
-    "svg": 10,
+    "svg": 11,
     "generator": "tools/render-figures.mjs",
     "visual_render_verified": false,
-    "byte_regeneration_verified": true
+    "byte_regeneration_verified": true,
+    "generated_svg": 10,
+    "static_concept_svg": 1,
+    "byte_regeneration_verified_scope": "10 original generated SVGs; figure 11 is static conceptual artwork"
   },
   "branches": [
     {
