@@ -21,7 +21,8 @@
   "visuals": {
     "svg": 10,
     "generator": "tools/render-figures.mjs",
-    "visual_render_verified": false
+    "visual_render_verified": false,
+    "byte_regeneration_verified": true
   },
   "branches": [
     {
@@ -82,5 +83,12 @@
     "negative": "docs/NEGATIVE-RESULTS.md",
     "observation_protocol": "docs/OBSERVATION-PROTOCOL.md",
     "demo": "docs/index.html"
+  },
+  "consistency_audit": {
+    "remote_files": 49,
+    "markdown_files": 27,
+    "relative_markdown_links_resolved": 103,
+    "table_delimiter_errors_fixed": 2,
+    "scope": "static repository structure and deterministic SVG generation, not visual or empirical validation"
   }
 }
