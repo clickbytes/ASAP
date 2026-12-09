@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "checks_passed": 19,
+  "scope": "pure model and static HTML validation; no real browser runtime or screenshot test",
+  "source_result_blobs": [
+    "373a1b9aad680c3fe39ef23b532d3b471faf8949",
+    "d6078052af9c3fb26fd3127c3db5334dacabfdd7",
+    "fbc3f82dcd201672b3ef6e86b2a1d60f65b46631"
+  ],
+  "modules": [
+    "alpha",
+    "renewal",
+    "two-clock inverse",
+    "radial tomography",
+    "flat reference geometry"
+  ]
+}
