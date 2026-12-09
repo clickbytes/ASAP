@@ -14,3 +14,7 @@
 | C-0010 | reported / imported | NICEIL single-particle separation classification disagreement 342/7485 between FRDM2012 and HFB-24 (S20), not evidence of time dependence. |
 
 See the [source registry](../sources/README.md) and [hypothesis](../HYPOTHESIS.md). Numerical computations added in I-0002 will have separate records.
+
+| C-0011 | computed / conditional | 0/3 selected channels cross zero under frozen alpha-only late-time linear screen; I-0002, screen.json; derivative uncertainty not evaluated. |
+| C-0012 | derived / standard | Unknown formation rate or unknown hazard prevents absolute age identification from abundance alone. |
+| C-0013 | computed / synthetic | Two distinct known clock responses recover two synthetic unknowns; equal responses are rank deficient. |

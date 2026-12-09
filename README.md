@@ -15,7 +15,10 @@ The ordinary evolution of elemental abundances is established astrophysics; it i
 - [Evidence and reading levels](sources/README.md)
 - [Claim ledger](claims/README.md)
 - [Iteration I-0001: formulation and literature audit](iterations/I-0001.md)
+- [Iteration I-0002: numerical screen](iterations/I-0002.md)
+- [Reproducible calculation](analysis/README.md) · [machine-readable results](results/screen.json)
+- [Reverse-time protocol](protocols/P-0002.md)
 - [Frozen exploratory protocol](protocols/P-0001.md)
 - [Agent instructions](AGENTS.md)
 
-I-0002 will report the restricted quantitative screen and its tests. The opening protocol and this iteration are committed separately. No finding of varying constants is claimed.
+I-0002 completed the restricted screen: **0/3** conditional thresholds crossed at 8 Gyr, 28 computational assertions passed. The clock-only linear envelope is 2.5248e-8. These are toy-model results, not full physical exclusions. The owner's reversed hypothesis will be treated separately in I-0003. No finding of varying constants is claimed.
