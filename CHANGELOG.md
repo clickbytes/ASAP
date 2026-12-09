@@ -9,3 +9,8 @@
 ## 2026-12-09 — I-0002
 - 28 arithmetic and control assertions passed. No conditional crossing in the three-channel screen.
 - Added population-age counterexamples, corrected EC parent/daughter convention and froze reverse-direction protocol P-0002.
+
+## 2026-12-09 — I-0003
+- Added reversed hypothesis as separately scoped inference, standard GR dynamics, potential local memory feedback and relational time.
+- 24 inverse-model assertions passed; counterexamples refute universal mean-age identity and unspecified age-only inversion.
+- Added source audit and open roadmap; no empirical discovery, no full dataset, no new gravitational action adopted.

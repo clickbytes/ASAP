@@ -13,8 +13,14 @@
 | C-0009 | reported / imported | BABE liquid-drop RMS 3.313 MeV on 2484 experimental binding energies (S20), limiting absolute threshold predictions. |
 | C-0010 | reported / imported | NICEIL single-particle separation classification disagreement 342/7485 between FRDM2012 and HFB-24 (S20), not evidence of time dependence. |
 
-See the [source registry](../sources/README.md) and [hypothesis](../HYPOTHESIS.md). Numerical computations added in I-0002 will have separate records.
-
 | C-0011 | computed / conditional | 0/3 selected channels cross zero under frozen alpha-only late-time linear screen; I-0002, screen.json; derivative uncertainty not evaluated. |
 | C-0012 | derived / standard | Unknown formation rate or unknown hazard prevents absolute age identification from abundance alone. |
 | C-0013 | computed / synthetic | Two distinct known clock responses recover two synthetic unknowns; equal responses are rank deficient. |
+
+| C-0014 | derived / refuted universal claim | Mean age of a renewing material population is not universally equal to cosmic age: stationary and birth/reset counterexamples, I-0003. |
+| C-0015 | computed / synthetic | Different FLRW expansion histories admit the same tracer age with different formation epochs; I-0003. |
+| C-0016 | derived / standard | Coeval differential ages constrain H(z); unknown formation epoch derivative biases the naive estimator; S24, I-0003. |
+| C-0017 | open / conjecture | A physically readable local memory operator might generate additional feedback beyond standard stress-energy; no candidate operator or evidence yet. |
+| C-0018 | reported / known precedent | Internal matter-clock descriptions have precedents in Page-Wootters and Brown-Kuchar (S25/S26); they do not prove the conjecture. |
+
+The universal mean-age identity is refuted by explicit counterexamples; no such conclusion applies to all relational clock theories. See [sources](../sources/README.md) and [hypothesis](../HYPOTHESIS.md).

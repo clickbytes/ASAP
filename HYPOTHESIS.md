@@ -33,3 +33,11 @@ At fixed local conditions, a single specified metastable state exhibits a reprod
 - Require out-of-sample predictive performance; compare fixed-constant H0 against the candidate with the same nuisance structure. Multiple comparisons and shared source lineage must be accounted for. A flexible arbitrary function of time is not a viable candidate.
 
 No universal amplitude floor is asserted; arbitrarily small deviations cannot be ruled out by finite precision. No current evidence in this project warrants claiming H2 or H3.
+
+## H4: reversed direction (owner proposal, 2026-12-09)
+
+- H4a (known): calibrated matter records constrain elapsed time and, with formation/geometry assumptions, cosmic age. The universal claim that cosmic age equals mean matter age or is uniquely recoverable from tracer ages alone is refuted by I-0003 counterexamples.
+- H4b (standard + open extension): stress-energy and geometry jointly determine FLRW expansion history in GR; an extra dependence on a physically encoded local material history would be a separate conjecture requiring a covariant source, conservation and independently falsifiable dimensionless predictions.
+- H4c (open foundational question): a matter subsystem or distributed record may supply an internal relational clock. This is not new physics if merely a monotone reparameterization; established precedents exist. A global matter clock must be readable, monotone over its claimed domain, calibrated, and distinguish histories without assuming the time it claims to derive.
+
+The full formulation, transport derivation, counterexamples and scope are in [INVERSE-TIME](docs/INVERSE-TIME.md). No empirical confirmation. Reject a universal clock if it saturates, resets, is absent in part of its declared domain or yields identical readings for different histories without extra assumptions. Reject a proposed physical feedback if it is only a coordinate/unit choice, violates conservation or fails registered independent measurements. This addition records the owner's reverse question; it does not assert a particular new law.

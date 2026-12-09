@@ -43,3 +43,17 @@ Light: neutron/proton mass splitting, D, He-4, Li-7, Be-8 threshold, C-12 Hoyle 
 ## Open work and ownership
 
 Q-0001 (formulation) resolved for initial scope; Q-0002 restricted screen in progress; Q-0003 full data ingestion and verified response covariance; Q-0004 O6 matching; Q-0005 observation likelihood and nonlinear trajectories; Q-0006 experimental H3 identifiability; Q-0007 systematics and independent replication. Q-0003 is the next data-driven task after the pilot. Author choice remains required for formal name, scope changes, and later scientific claims.
+
+## Reverse branch, added after I-0002
+
+| Gate | Deliverable | Decision criterion |
+|---|---|---|
+| R0 | I-0003 analytic and synthetic inverse counterexamples | Complete: unconditional tracer-age identity rejected; no new observation |
+| R1 | Age-structured transport with reaction reset rules and conservation | Verify moment identities, single-rate survival, steady state, finite horizon and coordinate conversion |
+| R2 | Multiple independently calibrated clocks with distinct response rows | Rank/condition number, uncertainty, formation-time degeneracy and held-out prediction |
+| R3 | Mock galaxy chronometers using GERG-like observation operators | Recover injected H(z) with formation selection, covariance and known null controls |
+| R4 | Joint likelihood for expansion, reaction history and candidate scalar drift | Compare fixed-coupling and varying-coupling hypotheses, using genuinely independent calibration |
+| R5 | Define local physical memory operator if viable | Explicit action, dimensions, stress-energy conservation, causal transport, stability, GR correspondence and falsifier; stop if only relabeling |
+| R6 | Relational-time analysis | Compare predictions conditional on clocks; audit Page–Wootters and Brown–Kuchar full texts; distinguish conceptual equivalence from empirical new result |
+
+Q-0008: can a synthetic multi-clock catalog recover cosmic intervals and coupling drift without using the same clock to define the reference age? Q-0009: can a local accessible memory observable have a distinct gravitational response at fixed ordinary state, consistent with known constraints? Q-0010: what clock domains fail due to saturation, birth/reset, or indistinguishability? No stage claims a global time emerges from nuclei.

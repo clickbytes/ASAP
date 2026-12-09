@@ -22,3 +22,7 @@ Public repositories were enumerated in the previous conversation; here the most 
 ## Proposed interfaces
 
 SEED/OBJECTIVITY supply theta basis and candidate trajectories (no forced dependency on speculative physics); NICEIL supplies channel and state schema plus mass model; BABE supplies conservation-constrained reaction network; MATTER supplies provenance and context; GERG supplies observation likelihood; half-life-3 and fate-of-carbon use only validated bounds downstream. ASAP owns response kernels, epoch inference and falsification. No duplicate nuclear database or generic relational VM should be created here.
+
+## Reverse-direction integration
+
+The inverse branch shares time-matters' relational-clock question and Objectivity's separation of physical differential ratios from units. BABE contributes formation/reset histories and NICEIL state-specific responses; the same observed isotope population must not be simultaneously used to calibrate its age and independently test that age. GERG's observational-window methods are important for coeval galaxy selection and formation-age biases. ASAP must not duplicate time-matters' foundational programme; it owns tests of matter records as cosmological clocks and the link to nuclear stability. No repository other than ASAP was changed.

@@ -27,3 +27,17 @@ Accessed 2026-12-09. Reading levels refer to what was inspected in this session:
 | S21 | [Flambaum, Wiringa (2009)](https://doi.org/10.1103/PhysRevC.79.034302) | abstract | Model-dependent quark-mass response for Th/Sm; no adoption of enhancement values without full model audit |
 
 The literature is already extensive: varying constants, light-nucleus response, nucleosynthesis sensitivity, low-Q beta clocks, environmental decay, and cosmography are not new ideas. The proposed atlas integration is an engineering/research question; priority or scientific novelty is **unknown**. A full systematic search, updated 2026 mass-evaluation verification, full-text reading, covariance audit and independent replication are outstanding.
+
+## Reverse-direction sources (additional)
+
+| ID | Source | Read | Supported use |
+|---|---|---|---|
+| S22 | [Planck 2018 VI](https://arxiv.org/abs/1807.06209) | abstract | Illustrative base-Lambda-CDM H0=67.4 +/-0.5, Omega_m=.315 +/- .007; cosmology dependent |
+| S23 | [Uncertain times: the redshift–time relation from cosmology and stars (2021)](https://doi.org/10.1093/mnras/stab1521) | excerpt | Age 13.797 +/-0.023 Gyr conditional on Planck base-Lambda-CDM, model dependency of redshift-time relation |
+| S24 | [Jimenez and Loeb (2002)](https://arxiv.org/abs/astro-ph/0106145) | abstract | Differential galaxy age measures dz/dt under population assumptions |
+| S25 | [Page and Wootters (1983)](https://doi.org/10.1103/PhysRevD.27.2885) | abstract | Relational dynamics with internal clocks in a stationary description |
+| S26 | [Brown and Kuchar (1995)](https://doi.org/10.1103/PhysRevD.51.5600) | abstract | Dust proper time as dynamical canonical reference; not atomic mean-age identity |
+| S27 | [From Nuclei to the Cosmos (2018)](https://doi.org/10.1146/annurev-nucl-101917-021141) | excerpt | Heavy-element stellar chronometry and production ratio uncertainties |
+| S28 | [Impact of decay-chain feeding on nuclear cosmochronology (2026)](https://doi.org/10.1093/mnras/stag1940) | excerpt | Abundance ratio age formula and decay-chain corrections; no claim of complete review |
+
+I-0002 input values S05–S11 were rechecked against publisher abstracts or, for Ho-163, the Nature Physics abstract and Q-value discussion on 2026-12-09. S13 is a compatibility note, not a fitted datum; its exact bibliographic metadata and ensemble overlap need verification before quantitative use. S14–S21 remain preliminary registry entries, not independently reproduced full-text analyses. This source audit is limited; all open work remains marked.

@@ -1,0 +1,96 @@
+{
+  "tests_passed": 24,
+  "schema": "asap-inverse/1",
+  "scope": "analytic and synthetic controls, not fit to cosmological data",
+  "H0": 67.4,
+  "Hubble_time_Gyr": 14.507302992296575,
+  "models": [
+    {
+      "name": "flat matter-only",
+      "Om": 1,
+      "w": -1,
+      "H0": 67.4,
+      "cosmic_age_Gyr": 9.671535322153025,
+      "identical_tracer_age_Gyr": 4.6,
+      "formation_epoch_Gyr": 5.071535322153025,
+      "analytic_age_Gyr": 9.671535328197717,
+      "coarse_age_Gyr": 9.671535304018839
+    },
+    {
+      "name": "flat matter+Lambda",
+      "Om": 0.315,
+      "w": -1,
+      "H0": 67.4,
+      "cosmic_age_Gyr": 13.796234644173362,
+      "identical_tracer_age_Gyr": 4.6,
+      "formation_epoch_Gyr": 9.196234644173362,
+      "analytic_age_Gyr": 13.796234644007173,
+      "coarse_age_Gyr": 13.796234644672094
+    },
+    {
+      "name": "flat matter+constant-w dark energy",
+      "Om": 0.315,
+      "w": -0.5,
+      "H0": 67.4,
+      "cosmic_age_Gyr": 12.389487844851399,
+      "identical_tracer_age_Gyr": 4.6,
+      "formation_epoch_Gyr": 7.789487844851399,
+      "analytic_age_Gyr": null,
+      "coarse_age_Gyr": 12.389487836033684
+    }
+  ],
+  "cohort": {
+    "S": 0.631283645506926,
+    "age_Gyr": 4.6,
+    "rate_per_Gyr": 0.1,
+    "recovered_age_Gyr": 4.6,
+    "alternative_age_Gyr": 9.2,
+    "alternative_rate_per_Gyr": 0.05,
+    "alternative_survival": 0.631283645506926
+  },
+  "stationary_population": {
+    "rate_per_Gyr": 0.5,
+    "stationary_mean_Gyr": 2,
+    "finite_start": [
+      {
+        "elapsed_Gyr": 1,
+        "mean_age_Gyr": 0.4585059174632018
+      },
+      {
+        "elapsed_Gyr": 5,
+        "mean_age_Gyr": 1.55287255083074
+      },
+      {
+        "elapsed_Gyr": 10,
+        "mean_age_Gyr": 1.9321634509369576
+      },
+      {
+        "elapsed_Gyr": 20,
+        "mean_age_Gyr": 1.9990919601798063
+      },
+      {
+        "elapsed_Gyr": 50,
+        "mean_age_Gyr": 1.9999999993056028
+      }
+    ]
+  },
+  "newborn_reset": {
+    "old": 8,
+    "after": 0.8
+  },
+  "chronometer_bias": {
+    "true_H_per_Gyr": 0.1,
+    "z": 1,
+    "formation_derivative_Gyr_per_redshift": 0.5,
+    "inferred_H_per_Gyr": 0.09090909090909091,
+    "coeval_H_per_Gyr": 0.1
+  },
+  "ratio_age": {
+    "lambda_A": 0.2,
+    "lambda_B": 0.05,
+    "T": 8,
+    "R0": 2,
+    "R": 0.602388423824404,
+    "age_if_R0_doubled": 12.620981203732967
+  }
+}
