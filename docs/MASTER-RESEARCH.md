@@ -89,7 +89,7 @@ For the illustrative Coulomb-only response, K_beta− = −2a_C Z/A^(1/3) and K_
 
 Use the dated Lange et al. optical-clock constraint b = (1.0 ± 1.1) × 10⁻¹⁸ yr⁻¹ for fractional α drift. Under the frozen linear model, the adopted 1.96σ interval corresponds to an absolute envelope 2.5248 × 10⁻⁸ at 8 Gyr lookback. The conditional Oklo reconstruction does not further restrict that interval in this calculation. The clock interval is extrapolated, not an independent measurement at 8 Gyr. Quasar, BBN, meteoritic and equivalence-principle constraints probe different functions of physical parameters and are not combined into a joint fit here.
 
-| Channel | Dated measured Q | Signed toy threshold Δα/α | Max |ΔQ| under envelope | Verdict |
+| Channel | Dated measured Q | Signed toy threshold Δα/α | Max absolute ΔQ under envelope | Verdict |
 |---|---:|---:|---:|---|
 | In-115 → Sn-115* | 147 ± 10 eV | +10.49556 ppm | 0.35362 eV | no crossing |
 | Re-187 → Os-187 | 2470.9 ± 1.3 eV | +135.53755 ppm | 0.46028 eV | no crossing |
