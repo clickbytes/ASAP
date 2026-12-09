@@ -14,3 +14,8 @@
 - Added reversed hypothesis as separately scoped inference, standard GR dynamics, potential local memory feedback and relational time.
 - 24 inverse-model assertions passed; counterexamples refute universal mean-age identity and unspecified age-only inversion.
 - Added source audit and open roadmap; no empirical discovery, no full dataset, no new gravitational action adopted.
+
+## 2026-12-09 — I-0004
+- Registered radial age tomography and distinct global-size question; 23 assertions passed.
+- Conditional quadratic inversion and degeneracy, FLRW horizon, simultaneous expansion and synthetic noise controls.
+- No physical center or edge detected; no new model adopted.

@@ -41,3 +41,16 @@ The literature is already extensive: varying constants, light-nucleus response, 
 | S28 | [Impact of decay-chain feeding on nuclear cosmochronology (2026)](https://doi.org/10.1093/mnras/stag1940) | excerpt | Abundance ratio age formula and decay-chain corrections; no claim of complete review |
 
 I-0002 input values S05–S11 were rechecked against publisher abstracts or, for Ho-163, the Nature Physics abstract and Q-value discussion on 2026-12-09. S13 is a compatibility note, not a fitted datum; its exact bibliographic metadata and ensemble overlap need verification before quantitative use. S14–S21 remain preliminary registry entries, not independently reproduced full-text analyses. This source audit is limited; all open work remains marked.
+
+## Geometry sources (I-0004)
+
+| ID | Source | Read | Supported use |
+|---|---|---|---|
+| S29 | [NASA, Big Bang Q&A (2017)](https://www.nasa.gov/universe/nasas-james-webb-space-telescope-and-the-big-bang-a-short-qa-with-nobel-laureate-dr-john-mather/) | excerpt | Standard expansion without identifiable spatial center |
+| S30 | [BEHOMO, Lambda LTB N-body simulations (2022)](https://doi.org/10.1051/0004-6361/202243539) | excerpt §2.3 | Bang-time function and decaying modes; not evidence for actual center |
+| S31 | [Bull, Clifton, Ferreira (2012)](https://doi.org/10.1103/PhysRevD.85.024002) | abstract | Combined CMB, kSZ, SNe and H0 constrain simple LTB void alternatives including variable bang-time |
+| S32 | [Cosmic chronometers and curvature (2023)](https://academic.oup.com/mnras/article/523/3/3406/7188316) | excerpt | Differential-age technique and stellar-population assumptions |
+| S33 | [Planck 2015 XVIII geometry and topology](https://doi.org/10.1051/0004-6361/201525829) | excerpt | Model-specific topology limits, not universal size determination |
+| S34 | [Planck 2018 VI](https://doi.org/10.1051/0004-6361/201833910) | abstract | Curvature constraints conditional on models/data; same study as S22, not independent evidence |
+
+Read 2026-12-09. No full LTB likelihood or topology data analyzed.

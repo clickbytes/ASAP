@@ -15,3 +15,11 @@ node analysis/inverse.mjs > /tmp/asap-inverse.json
 ```
 
 24 assertions executed in the connector's JavaScript runtime. Reproduce [inverse.json](../results/inverse.json); tests cover analytic FLRW age, numerical refinement, calibrated age recovery, renewal, formation bias, production ratio and rate-age nonidentifiability. No real cosmological fit. Synthetic control values are explicitly recorded. The rounded Planck H0 and matter density are inputs, not new estimates. 
+
+## Radial tomography
+
+```sh
+node analysis/tomography.mjs > /tmp/asap-tomography.json
+``
+
+23 assertions executed in connector JavaScript runtime. See [results](../results/tomography.json). Fixed seed 20261209, synthetic 2000 draws. No external data or actual LTB fit; Node invocation supplied for independent reproduction.

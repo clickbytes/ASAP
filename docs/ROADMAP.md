@@ -57,3 +57,7 @@ Q-0001 (formulation) resolved for initial scope; Q-0002 restricted screen in pro
 | R6 | Relational-time analysis | Compare predictions conditional on clocks; audit Page–Wootters and Brown–Kuchar full texts; distinguish conceptual equivalence from empirical new result |
 
 Q-0008: can a synthetic multi-clock catalog recover cosmic intervals and coupling drift without using the same clock to define the reference age? Q-0009: can a local accessible memory observable have a distinct gravitational response at fixed ordinary state, consistent with known constraints? Q-0010: what clock domains fail due to saturation, birth/reset, or indistinguishability? No stage claims a global time emerges from nuclei.
+
+## Geometry branch (I-0004)
+
+G0 synthetic radial inversion and degeneracy controls: complete. G1 specify regular radial LTB/alternative and FLRW null with joint light-cone observation equations. G2 mock catalog with redshift, stellar mass, metallicity, formation delays, isotope-rate responses and sky mask; quantify spurious center under null. G3 compare clock-derived dipole/curvature and independent CMB/kSZ/BAO/SNe/chronometer observations; register held-out sky and redshift bins. G4 only after model passes, infer bounded profile and center uncertainty; report rank and prior dependence. G5 topology/boundary inference as a separate task, reject if no independent observable. No total size or center measurement at present.

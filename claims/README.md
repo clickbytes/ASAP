@@ -24,3 +24,8 @@
 | C-0018 | reported / known precedent | Internal matter-clock descriptions have precedents in Page-Wootters and Brown-Kuchar (S25/S26); they do not prove the conjecture. |
 
 The universal mean-age identity is refuted by explicit counterexamples; no such conclusion applies to all relational clock theories. See [sources](../sources/README.md) and [hypothesis](../HYPOTHESIS.md).
+
+| C-0019 | derived / standard | Homogeneous FLRW has no preferred spatial center; age and observer-centered horizon do not determine global extent. S29,S33,S34. |
+| C-0020 | computed / synthetic | Known quadratic residual recovers injected 5 Gly center; alternative 10 Gly center produces same observations with isotropic formation nuisance. I-0004. |
+| C-0021 | derived / counterexample | Simultaneous ballistic expansion can have uniform tracer age; relative velocity law does not identify a launch origin. I-0004. |
+| C-0022 | open | Matched independent age clocks may constrain a physically specified radial cosmology jointly with geometry data. I-0004, S30–S32. |
