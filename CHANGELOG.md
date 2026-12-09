@@ -19,3 +19,9 @@
 - Registered radial age tomography and distinct global-size question; 23 assertions passed.
 - Conditional quadratic inversion and degeneracy, FLRW horizon, simultaneous expansion and synthetic noise controls.
 - No physical center or edge detected; no new model adopted.
+
+## 2026-12-09 — I-0005 (consolidation)
+- Complete master narrative from nuclear stability through inverse time, CMAT and global extent; all H0–H5 branches, negative results, observation protocol, glossary, agent handoff and machine status.
+- Ten reproducible SVGs and standalone local HTML with interactive controls; 19 math/static and 14 DOM-stub checks, initial horizon-resolution issue fixed.
+- Re-executed 75 research-model assertions with exact JSON agreement; targeted source recheck. No new scientific finding or real-data validation; no full visual/browser/deployment verification.
+- Repaired claim ledger formatting while retaining all statements. No new formal release, installed submodules or owner-selected license.

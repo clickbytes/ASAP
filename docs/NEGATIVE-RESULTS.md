@@ -1,0 +1,22 @@
+# Negative results and scope of exclusions
+
+The laboratory preserves failures and counterexamples rather than replacing them with a more flexible theory after each result. A negative computational result is conditional on the assumptions and data; a logical counterexample rejects an unconditional implication; neither is an observational exclusion of all alternatives.
+
+| ID | Claim tested | Evidence | What fails | What remains open |
+|---|---|---|---|---|
+| N01 | Aging in different environments implies cosmic drift | Re/Dy empirical ionization controls; H0/H1 | Conflation of local state and laws | Matched-state drift with independent field response |
+| N02 | Frozen alpha-only linear drift crosses three selected Q thresholds at 8 Gyr | I-0002, 0/3; 28 assertions | Threshold crossing in selected surrogate and stated interval | Real derivatives, other channels, nonlinear/correlated trajectories, rate shifts without crossings |
+| N03 | Smooth mass-parabola optimum shifts by whole proton counts in same envelope | I-0002, 0/235 rounded shifts | Large continuous-valley displacement in that approximation | Shells, pairing, true thresholds; no all-nuclide claim |
+| N04 | One population abundance uniquely determines age | I-0002/I-0003, same survival at two rates/durations | Uncalibrated age inversion | Independent rates, formation priors, multiple clocks |
+| N05 | All chronometers identify time and coupling drift | I-0002, equal response rows | Rank-deficient inverse | Distinct calibrated sensitivities with sufficient rank |
+| N06 | Apparent ensemble aging implies intrinsic nuclear aging | I-0002, mixtures of constant hazards | Single-state inference from pooled hazard | Matched pure-state H3 experiment |
+| N07 | Cosmic age equals mean matter age universally | I-0003, renewal saturation and newborn reset | Monotone global clock from mean age | Calibrated tracer-specific records, relational clocks |
+| N08 | Equal tracer age uniquely fixes cosmic age | I-0003, 3 example FLRW histories | Age-only geometry inference | Independently known formation and expansion history |
+| N09 | A launch origin necessarily produces age gradient | I-0004, simultaneous ballistic launch | Logical implication from origin alone | Specific delayed formation/front/profile models |
+| N10 | An age dipole yields center distance directly | I-0004, D=5 vs 10 Gly with formation nuisance | Unique inverse without independent curvature and formation constraints | Joint calibrated clock/geometry inversion |
+| N11 | Radial curvature in observed age proves physical radial age gradient | I-0004 homogeneous uncorrected lookback | Conflation of past light cone and spatial slice | Joint light-cone model and directional residuals |
+| N12 | A local age map determines global spatial extent | I-0004, arbitrary exterior truncation of same toy field | Unconditional local-to-global inference | Independent boundary/topology or global dynamical assumptions |
+
+Also imported (not new ASAP results): BABE I-0014 liquid-drop RMS 3.313 MeV limits absolute low-Q prediction; NICEIL I005 disagreements between mass-model separation masks limit confidence in extrapolated boundaries; BABE previously refuted its simple center-outward expansion variants. These results remain in their originating projects; ASAP does not reverse them.
+
+All empirical-looking numerical inputs are dated and identified in the [sources](../sources/README.md). No all-isotope scan, definitive new clock, discovery of varying constants, physical center or finite global size has been achieved.

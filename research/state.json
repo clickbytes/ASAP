@@ -1,0 +1,86 @@
+{
+  "schema": "asap-research-state/1",
+  "date": "2026-12-09",
+  "status": "exploratory research programme; no empirical discovery",
+  "name": "Age-dependent Stability of Atomic Populations",
+  "working_name": true,
+  "latest_iteration": "I-0005",
+  "scientific_model_assertions": {
+    "screen": 28,
+    "inverse": 24,
+    "tomography": 23,
+    "total": 75,
+    "reexecution": "exact saved JSON match in JavaScript isolate"
+  },
+  "demonstrator": {
+    "pure_model_static": 19,
+    "dom_stub": 14,
+    "browser_engine_tested": false,
+    "pages_deployed_verified": false
+  },
+  "visuals": {
+    "svg": 10,
+    "generator": "tools/render-figures.mjs",
+    "visual_render_verified": false
+  },
+  "branches": [
+    {
+      "id": "H0",
+      "state": "standard null"
+    },
+    {
+      "id": "H1",
+      "state": "known environmental control"
+    },
+    {
+      "id": "H2a",
+      "state": "conditional negative for three thresholds"
+    },
+    {
+      "id": "H2b-H2d",
+      "state": "open"
+    },
+    {
+      "id": "H3",
+      "state": "open; mixture confounder"
+    },
+    {
+      "id": "H4a",
+      "state": "calibrated inference known; universal mean-age claim rejected"
+    },
+    {
+      "id": "H4b-H4c",
+      "state": "standard GR/known precedents; new feedback or foundational claims open"
+    },
+    {
+      "id": "H5a",
+      "state": "known reference chronometry/horizon"
+    },
+    {
+      "id": "H5b",
+      "state": "conditional synthetic inversion; unconditional age-only center rejected"
+    },
+    {
+      "id": "H5c",
+      "state": "global extent unidentifiable without extra model/observations"
+    }
+  ],
+  "next": "Q-0003 / B1: pinned nuclear mass and decay dataset, validate present state/channel anchors",
+  "blockers": [
+    "full nuclear atlas and response covariance",
+    "independent real observations and full likelihood",
+    "regular relativistic geometry solver",
+    "source systematic full-text review",
+    "independent replication",
+    "no integrated submodules",
+    "no formal release or owner-selected license"
+  ],
+  "links": {
+    "master": "docs/MASTER-RESEARCH.md",
+    "hypotheses": "HYPOTHESIS.md",
+    "roadmap": "docs/ROADMAP.md",
+    "negative": "docs/NEGATIVE-RESULTS.md",
+    "observation_protocol": "docs/OBSERVATION-PROTOCOL.md",
+    "demo": "docs/index.html"
+  }
+}

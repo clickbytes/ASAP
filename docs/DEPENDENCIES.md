@@ -26,3 +26,9 @@ SEED/OBJECTIVITY supply theta basis and candidate trajectories (no forced depend
 ## Reverse-direction integration
 
 The inverse branch shares time-matters' relational-clock question and Objectivity's separation of physical differential ratios from units. BABE contributes formation/reset histories and NICEIL state-specific responses; the same observed isotope population must not be simultaneously used to calibrate its age and independently test that age. GERG's observational-window methods are important for coeval galaxy selection and formation-age biases. ASAP must not duplicate time-matters' foundational programme; it owns tests of matter records as cosmological clocks and the link to nuclear stability. No repository other than ASAP was changed.
+
+## Consolidated division of work
+
+![Architecture](figures/10-architecture.svg)
+
+ASAP owns the cross-layer response/age/geometry inverse and the explicit negative controls. CMAT is a working internal module label, not a new repository. The master synthesis maps all current branches; [observation protocol](OBSERVATION-PROTOCOL.md) defines proposed data contracts. Pin actual sibling commit refs and verify licenses before adding submodules; none have been installed. Do not duplicate NICEIL's nuclear database, BABE's forward simulator, MATTER's relational engine or time-matters' foundational programme.

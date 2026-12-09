@@ -1,5 +1,4 @@
 # Claim ledger
-
 | ID | Type/status | Statement / evidence |
 |---|---|---|
 | C-0001 | reported / known | Bare Re-187 exhibits a radically different lifetime from neutral Re-187 (S05); environmental effect, not cosmic drift. |
@@ -12,20 +11,17 @@
 | C-0008 | open / conjecture | Preparation-age-dependent single-state hazard beyond standard dynamics may exist; distinct from cosmic drift. |
 | C-0009 | reported / imported | BABE liquid-drop RMS 3.313 MeV on 2484 experimental binding energies (S20), limiting absolute threshold predictions. |
 | C-0010 | reported / imported | NICEIL single-particle separation classification disagreement 342/7485 between FRDM2012 and HFB-24 (S20), not evidence of time dependence. |
-
 | C-0011 | computed / conditional | 0/3 selected channels cross zero under frozen alpha-only late-time linear screen; I-0002, screen.json; derivative uncertainty not evaluated. |
 | C-0012 | derived / standard | Unknown formation rate or unknown hazard prevents absolute age identification from abundance alone. |
 | C-0013 | computed / synthetic | Two distinct known clock responses recover two synthetic unknowns; equal responses are rank deficient. |
-
 | C-0014 | derived / refuted universal claim | Mean age of a renewing material population is not universally equal to cosmic age: stationary and birth/reset counterexamples, I-0003. |
 | C-0015 | computed / synthetic | Different FLRW expansion histories admit the same tracer age with different formation epochs; I-0003. |
 | C-0016 | derived / standard | Coeval differential ages constrain H(z); unknown formation epoch derivative biases the naive estimator; S24, I-0003. |
 | C-0017 | open / conjecture | A physically readable local memory operator might generate additional feedback beyond standard stress-energy; no candidate operator or evidence yet. |
 | C-0018 | reported / known precedent | Internal matter-clock descriptions have precedents in Page-Wootters and Brown-Kuchar (S25/S26); they do not prove the conjecture. |
-
-The universal mean-age identity is refuted by explicit counterexamples; no such conclusion applies to all relational clock theories. See [sources](../sources/README.md) and [hypothesis](../HYPOTHESIS.md).
-
 | C-0019 | derived / standard | Homogeneous FLRW has no preferred spatial center; age and observer-centered horizon do not determine global extent. S29,S33,S34. |
 | C-0020 | computed / synthetic | Known quadratic residual recovers injected 5 Gly center; alternative 10 Gly center produces same observations with isotropic formation nuisance. I-0004. |
 | C-0021 | derived / counterexample | Simultaneous ballistic expansion can have uniform tracer age; relative velocity law does not identify a launch origin. I-0004. |
 | C-0022 | open | Matched independent age clocks may constrain a physically specified radial cosmology jointly with geometry data. I-0004, S30–S32. |
+
+The full ledger above retains all C-0001–C-0022 statements. Blank lines and mid-table commentary were removed to restore one valid Markdown table; no claim was promoted. See [negative-result scopes](../docs/NEGATIVE-RESULTS.md), [source registry](../sources/README.md), [hypotheses](../HYPOTHESIS.md) and [master synthesis](../docs/MASTER-RESEARCH.md). No new empirical claim in I-0005.

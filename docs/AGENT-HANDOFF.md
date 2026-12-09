@@ -1,0 +1,21 @@
+# Handoff to a subsequent research agent
+
+Read README, AGENTS, HYPOTHESIS, MASTER-RESEARCH, NEGATIVE-RESULTS, ROADMAP, OBSERVATION-PROTOCOL and claims/sources. Read the corresponding detailed formulation before implementing its branch. All current results are exploratory, mostly known mathematical mechanisms and synthetic controls. Do not relabel them as discoveries. The owner selected ASAP, not TIME WILL TELL. Keep all source evidence and Git history.
+
+## One next high-value task
+
+Q-0003 / B1: identify and pin a suitable current official atomic mass and state/decay evaluation. Record exact release, retrieval URL, license, checksum and column definitions. Verify measured versus extrapolated status. Build a minimal state/channel parser and reproduce three dated anchors where compatible with the evaluation, plus a small independent set of known Q and separation energies. Declare tolerance and covariance conventions before reading validation answers; distinguish discrepancies between dates and state definitions from errors. Report numerator/denominator and uncertainty. If a required data license or format is unresolved, record blocker and stop short of copying the data.
+
+Use NICEIL's schemas and BABE's earlier findings, but do not assume an approximate model has eV-scale accuracy. Verify actual repository refs and pin specific commits before integrating. MATTER tracks evidence ancestry. Avoid copying code or data merely to make the architecture look complete. Record task, question, prediction, result and decision separately. Use the existing lightweight framework until the owner authorizes a full research-boilerplate migration.
+
+## Parallel planning, not immediate scientific claims
+
+B2: implement a synthetic multi-clock benchmark with fixed-rate H0 and finite perturbation alternatives, formation/charge nuisance, independent clocks and held-out test. Seal expected coverage and false-positive criteria in a protocol commit. Include rank deficiency, production-ratio uncertainty and pooled-state artifacts.
+
+B3: design joint age/distance light-cone likelihood and a regular inhomogeneous solver only after model assumptions are specified. The current Euclidean quadratic CMAT toy is not a relativistic solution. Do not infer a real cosmic center or size from a synthetic residual. Use GERG methods and independent geometric observations; retain the degenerate alternative model as a regression test.
+
+H2b: review O6's actual matching assumptions and derive independent physical response/covariance for dimensionless ratios. Do not treat a running coupling as temporal drift. H4b/H4c: define an operationally readable local memory variable or demonstrate why no extra observable follows. Stop if the effect is only relabeling time.
+
+## Output contract
+
+For each iteration: date and question; precommitted prediction with null/alternative; code/data refs and reading levels; reproducible numerical output; uncertainty, denominators and missing data; decision including negative results; scope of exclusion and next experiment. Update master and status without rewriting historical protocols. Regenerate figures only when their inputs change; verify the saved results. No result should be called empirically validated without independent observations. Do not claim a new theory, actual center, size or universal age-clock from these models. Report genuine blockers. No invented percentages of scientific completion.

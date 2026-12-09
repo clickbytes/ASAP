@@ -1,0 +1,18 @@
+# Visual catalogue
+
+Ten original SVGs generated from saved I-0002–I-0004 JSON results and conceptual diagrams. Colors are semantic: teal for controls/conditional results, blue for model/input, gold for open/conditional questions, red for rejected unconditional implications. Every graphic is a research presentation, not observational evidence.
+
+| Figure | What it shows |
+|---|---|
+| [01](01-overview.svg) | Full research arc |
+| [02](02-hypothesis-map.svg) | Hypotheses, null, open candidates and negative results |
+| [03](03-three-clocks.svg) | Three time quantities and stability definitions |
+| [04](04-stability-screen.svg) | Log-scale threshold comparison and restricted bound |
+| [05](05-environment-and-clocks.svg) | Empirical charge-state control versus synthetic inverse algebra |
+| [06](06-inverse-time.svg) | Different cosmological ages and population renewal saturation |
+| [07](07-geometry.svg) | No-center FLRW versus a conditional radial profile |
+| [08](08-tomography.svg) | Synthetic conditional inversion, uncertainty and degeneracy |
+| [09](09-size.svg) | Age×c, Hubble radius, horizon and observable diameter |
+| [10](10-architecture.svg) | Proposed sibling roles and interfaces |
+
+From repository root, run `node tools/render-figures.mjs` to regenerate the SVGs and `node tools/render-figures.mjs --check` to compare byte-for-byte. The construction checked basic tag nesting, metadata and absence of invalid numeric strings. Full visual QA in a browser/graphics renderer is still outstanding. Do not read diagram radii or sketches as measured physical positions.
