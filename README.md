@@ -6,6 +6,14 @@
 
 > What if the stability of matter depends on the cosmic epoch? What if the relationship can be reversed, so that material history supplies a cosmic clock? Could several independent material clocks reconstruct geometry, and under additional assumptions test a preferred center or global extent?
 
+## Primary postulate (P0)
+
+> Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.
+
+![Primary redshift-conditioned reconstruction workflow](docs/figures/11-redshift-matter.svg)
+
+The established foundation is cosmic chemical evolution; the new ASAP research target is predictive integration and independent validation, not a claim that redshift alone determines individual atoms or that nuclear laws vary. [Full postulate and benchmark B0](docs/REDSHIFT-MATTER-EVOLUTION.md).
+
 The programme studies the **forward problem** (physical laws and environment → nuclear states and populations), the **inverse problem** (material records → clock inference), and the **geometry problem** (independent clocks + expansion and distance observations → constraints on cosmological models). It does not assume that the strongest version of any question is true.
 
 **Read the [complete master research document](docs/MASTER-RESEARCH.md)** for the entire development of the idea, all branches, equations, numerical results, counterexamples, dependencies and next experiments. **[Interactive demonstrator](docs/index.html)** — download or clone and open locally in a browser; [instructions](docs/DEMO.md). GitHub Pages deployment has not been enabled or verified.
@@ -94,4 +102,4 @@ node tools/check.mjs
 node tools/check-submodules.mjs
 ```
 
-[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: ingest a pinned evaluated mass/decay dataset and design an independent multi-clock mock catalogue; do not jump directly to a cosmological claim.
+[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: define the redshift-conditioned population benchmark B0, ingest a pinned evaluated mass/decay dataset for the state-resolved extension, and design an independent multi-clock mock catalogue; do not jump directly to a cosmological claim.

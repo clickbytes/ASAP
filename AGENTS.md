@@ -15,3 +15,7 @@ Read [master](docs/MASTER-RESEARCH.md), [negative results](docs/NEGATIVE-RESULTS
 ## Sibling references
 
 Use [SUBMODULES.md](docs/SUBMODULES.md) and `research/submodules.json`; the 16 gitlinks are pinned read-only research references. Initialize direct submodules without recursion by default. Do not move pins automatically or edit/push upstreams. Verify license and API compatibility before reuse; parent-specific nested pins are authoritative for that parent. Keep pin registry and Git index synchronized (`node tools/check-submodules.mjs`).
+
+## Primary research postulate P0
+
+Read [redshift-conditioned matter evolution](docs/REDSHIFT-MATTER-EVOLUTION.md). Treat redshift as a model-dependent emission-epoch prior and predict population distributions conditional on environment, formation and observations. B0 compares fair held-out baselines using standard physics. Do not conflate element enrichment with individual atom age or changing nuclear laws.

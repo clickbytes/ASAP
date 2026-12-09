@@ -4,6 +4,14 @@
 
 ![Overview](figures/01-overview.svg)
 
+## Principal postulate P0 — current research priority
+
+> Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.
+
+![Redshift-conditioned matter evolution](figures/11-redshift-matter.svg)
+
+The target is a conditional probability distribution of populations and histories at the emission epoch, not a unique reconstruction from redshift alone. Existing chemical evolution and mass–metallicity relations supply established motivation; the unified model and predictive improvement must be tested. H0–H5 remain unchanged; H2 is an optional alternative to standard nuclear physics. See [P0 and benchmark B0](REDSHIFT-MATTER-EVOLUTION.md).
+
 ## 0. Abstract and executive verdict
 
 The initial question is whether the intrinsic stability of a nuclear state could depend on the age of the Universe. It motivates a conditional atlas of nuclear states, energetics and decay channels as a function of dimensionless physical parameters and local conditions. Reversing the arrow leads to the question whether the history of matter provides an internal clock, or even a physical source of temporal evolution. A further reversal asks whether independent material clocks can be used to reconstruct spatial geometry and test models with a preferred radial center, and, under additional assumptions, global size.

@@ -49,3 +49,7 @@ Construct a null FLRW mock survey on its light cone, with sky mask, selection, r
 - H5: require common coherent residual across independent calibrated populations and geometry probes, rule out formation and selection nuisances; establish boundary/topology separately before global extent. Test CMB and kSZ constraints, regularity, early-time behavior and shell crossings for any LTB alternative.
 
 A candidate that only changes coordinate conventions, fits with arbitrary functions or requires the same dataset to both define and confirm its reference has failed the identifiability gate. A negative result is an acceptable deliverable. No significance level or effect threshold for future empirical analysis is sealed here; preregister it before the relevant result.
+
+## Primary P0 benchmark B0
+
+The owner prioritizes redshift-conditioned prediction of matter populations. Before the more speculative joint tests, compare redshift-only, environment-only, unconditional and joint models with independently held-out abundance or spectral targets, keeping calibration and nuisance models comparable. See [P0/B0](REDSHIFT-MATTER-EVOLUTION.md). A redshift prior is not an independent measurement of nuclear state; prevent target leakage and report prediction uncertainty.

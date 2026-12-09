@@ -65,3 +65,7 @@ G0 synthetic radial inversion and degeneracy controls: complete. G1 specify regu
 ## Consolidation and prioritization (I-0005)
 
 The full chain is now recorded in [MASTER-RESEARCH](MASTER-RESEARCH.md), with [negative-result scopes](NEGATIVE-RESULTS.md), [observation protocol](OBSERVATION-PROTOCOL.md), and [handoff](AGENT-HANDOFF.md). Completion means documentation and existing model demonstrations, not full scientific validation. No percent of the open research is asserted. Prioritize Q-0003/B1 (pin evaluated state/mass and decay data, validate anchor conventions) before B2 (multi-clock identifiability with formation/charge nuisance) and B3 (realistic mock geometry). H2b and H4b require model matching and physical operators before claimed predictions. G1–G5 remain open beyond synthetic G0. Stop at failed identifiability gates; a negative result is productive. No actual global size or center measurement.
+
+## Primary observational priority P0 / B0 (owner decision)
+
+Define a redshift-conditioned chemical/nuclear population benchmark using standard fixed-coupling physics first. Compare unconditional, redshift-only, environment-only and joint predictions against independent held-out abundance data. Treat redshift as an epoch prior and quantify scatter, formation and selection nuisances. Begin with observable elemental abundance targets; Q-0003/B1 remains the prerequisite for state-resolved nuclear predictions. H2–H5 are complementary candidate tests, not required assumptions. [P0 detailed formulation and test plan](REDSHIFT-MATTER-EVOLUTION.md).

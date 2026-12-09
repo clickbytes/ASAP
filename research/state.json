@@ -66,7 +66,7 @@
       "state": "global extent unidentifiable without extra model/observations"
     }
   ],
-  "next": "Q-0003 / B1: pinned nuclear mass and decay dataset, validate present state/channel anchors",
+  "next": "B0: redshift-conditioned population prediction benchmark design and Q-0003/B1: pinned nuclear mass and decay dataset for state-resolved extension",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -99,5 +99,12 @@
     "scope": "actual direct gitlinks; no upstream code copied or modified",
     "runtime_integration": false,
     "recursive_checkout_recommended": false
+  },
+  "primary_postulate": {
+    "id": "P0",
+    "statement": "Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.",
+    "status": "established epoch/enrichment motivation; integrated predictive model unvalidated",
+    "document": "docs/REDSHIFT-MATTER-EVOLUTION.md",
+    "benchmark": "B0"
   }
 }

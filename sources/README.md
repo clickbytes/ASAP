@@ -58,3 +58,12 @@ Read 2026-12-09. No full LTB likelihood or topology data analyzed.
 ## I-0005 targeted source recheck (2026-12-09)
 
 Primary publisher abstracts verified again: [S05 Bosch et al. 1996](https://doi.org/10.1103/PhysRevLett.77.5190), [S06 Klepper 1997](https://doi.org/10.1016/S0375-9474(97)00537-X), [S07 Zheltonozhsky et al. 2018](https://doi.org/10.1209/0295-5075/121/12001), [S08 Filianin et al. 2021](https://doi.org/10.1103/PhysRevLett.127.072502), [S10 Lange et al. 2021](https://doi.org/10.1103/PhysRevLett.126.011102), [S11 Oklo reappraisal](https://doi.org/10.1103/PhysRevC.92.014319), [S31 Bull et al. 2012](https://doi.org/10.1103/PhysRevD.85.024002). [S09 Schweiger et al. 2024](https://doi.org/10.1038/s41567-024-02461-9) rechecked at abstract plus Q-determination passage. These support the dated anchors, ionization control, conditional Oklo bound, and scope of constraints on simple LTB dark-energy alternatives. No claim that dated anchors are the newest evaluations. The other registry entries retain their earlier recorded reading level; they were not comprehensively rechecked in this consolidation, and exact bibliographic metadata, newer literature, source dependencies and full text remain outstanding. Do not promote preliminary S13–S21 or S28 references into fitted independent data without verification. The master synthesis is a description of the existing programme, not an exhaustive external review.
+
+## P0 targeted prior-art references (2026-12-09)
+
+| ID | Source | Read | Supported use |
+|---|---|---|---|
+| S35 | [Madau and Dickinson (2014), Cosmic Star-Formation History](https://doi.org/10.1146/annurev-astro-081811-125615) | abstract | Cosmic evolution of star formation and heavy-element production |
+| S36 | [The mass-metallicity relation as a ruler for galaxy evolution: Insights from the James Webb Space Telescope (2025)](https://doi.org/10.1051/0004-6361/202451742) | abstract and introduction excerpt | Redshift-, mass- and SFR-dependent enrichment, scatter and baryon-cycle nuisance; JWST samples at z approximately 3–10 |
+
+These support established population-level motivation, not a new deterministic redshift-to-atom mapping. No data reanalysis or complete literature review performed for P0.

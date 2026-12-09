@@ -2,6 +2,14 @@
 
 Status: proposed, not adopted as a law; no empirical detection. Scope chosen for the initial exploratory study 2026-12-09.
 
+## P0 — Primary postulate: redshift-conditioned matter evolution (owner priority, 2026-12-09)
+
+> Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.
+
+**Status:** the statistical relation between redshift, chemical enrichment and stellar populations is established prior art; the unified, state-resolved predictive reconstruction proposed by ASAP is unvalidated. Redshift alone is a temporal prior, not a unique identifier of a region's chemical history, the preparation age of individual atoms, nuclear stability, or its present state. Separate cosmological redshift from peculiar motion and gravitational effects; account for spectral and model uncertainty. Any variation of nuclear physics remains the separate H2 candidate, not an assumption of P0. Standard fixed-coupling nucleosynthesis and chemical evolution are the primary baseline.
+
+Success requires calibrated predictive distributions and held-out spectroscopic/abundance observations. Compare redshift-only, environment-only and joint models; do not claim information that the data cannot resolve. See [the primary postulate and test plan](docs/REDSHIFT-MATTER-EVOLUTION.md).
+
 ## Null H0
 
 Given the same physical nuclear state, electronic configuration and local environmental variables, dimensionless nuclear observables and intrinsic decay laws are invariant with cosmic epoch. Cosmic history changes the production, destruction, transport, selection and environmental exposure of nuclei. General relativity relates proper and coordinate times. None of these requires evolving couplings.

@@ -21,3 +21,7 @@ H2b: review O6's actual matching assumptions and derive independent physical res
 For each iteration: date and question; precommitted prediction with null/alternative; code/data refs and reading levels; reproducible numerical output; uncertainty, denominators and missing data; decision including negative results; scope of exclusion and next experiment. Update master and status without rewriting historical protocols. Regenerate figures only when their inputs change; verify the saved results. No result should be called empirically validated without independent observations. Do not claim a new theory, actual center, size or universal age-clock from these models. Report genuine blockers. No invented percentages of scientific completion.
 
 Initialize direct references with `git submodule update --init --checkout` only if needed. Avoid blanket recursive checkout; do not modify upstream working trees. Run `node tools/check-submodules.mjs` to verify the registry and gitlinks.
+
+## Priority clarification (owner, 2026-12-09)
+
+P0 is the central research postulate: redshift-conditioned probabilistic reconstruction of matter evolution. Read [P0/B0](REDSHIFT-MATTER-EVOLUTION.md) first. Design B0 with standard physics and observable abundance targets; Q-0003/B1 remains essential for nuclear detail. No deterministic decoder, cosmic drift, center or present-day extrapolation is assumed.

@@ -29,3 +29,7 @@
 ## 2026-12-09 — pinned research references (infrastructure only)
 - Added 16 real Git submodules at explicit upstream commits; registry covers all documented siblings plus NOVA, quasars and time-matters-paradox-studies.
 - Added `.gitmodules`, pin manifest, checkout and verification instructions, and updated architecture figure. No upstream repository changed, no API integration or new empirical claim.
+
+## 2026-12-09 — primary postulate P0 (owner priority)
+- Elevated redshift-conditioned probabilistic matter evolution to the main observational goal; added benchmark B0, baseline comparisons, falsification conditions and prior-art sources S35–S36.
+- Preserved H0–H5 and all existing results. No new calculation or empirical validation; no submodule changes.
