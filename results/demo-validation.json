@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "checks_passed": 19,
-  "scope": "pure model and static HTML validation; no real browser runtime or screenshot test",
+  "scope": "pure model and static HTML validation; no real browser runtime or screenshot test; browser script executed against a minimal DOM stub, not a browser engine",
   "source_result_blobs": [
     "373a1b9aad680c3fe39ef23b532d3b471faf8949",
     "d6078052af9c3fb26fd3127c3db5334dacabfdd7",
@@ -13,5 +13,7 @@
     "two-clock inverse",
     "radial tomography",
     "flat reference geometry"
-  ]
+  ],
+  "dom_stub_checks": 14,
+  "fixed_initial_failure": "5000-step horizon integration failed exact displayed 92.27 Gly expectation; increased to 20000 steps and compare to reference within 0.02 Gly, consistent with rounded display"
 }
