@@ -1,0 +1,16 @@
+# Claim ledger
+
+| ID | Type/status | Statement / evidence |
+|---|---|---|
+| C-0001 | reported / known | Bare Re-187 exhibits a radically different lifetime from neutral Re-187 (S05); environmental effect, not cosmic drift. |
+| C-0002 | reported / known | Bare Dy-163 undergoes bound-state beta decay while neutral Dy-163 is stable against that beta channel (S06). |
+| C-0003 | reported / known | Varying dimensionless couplings and BBN nuclear response have prior literature (S01–S04, S18, S21). |
+| C-0004 | reported / known | Atomic clocks, conditional Oklo reconstruction, quasar spectra and meteoritic chronometry constrain different functionals of possible evolution (S10–S14). |
+| C-0005 | derived / standard | A common rescaling of every relevant energy and frequency cannot be detected from their dimensionless ratios; H2 needs differential response. |
+| C-0006 | assumption / model | Linear, homogeneous, alpha-only late-time drift, frozen nuclear Coulomb derivative, fixed other parameters; P-0001. Not a realistic full nuclear model. |
+| C-0007 | open / conjecture | A scalar-mediated change in v/Lambda_QCD or other ratios may shift at least one channel at fixed local conditions; no supporting detection. |
+| C-0008 | open / conjecture | Preparation-age-dependent single-state hazard beyond standard dynamics may exist; distinct from cosmic drift. |
+| C-0009 | reported / imported | BABE liquid-drop RMS 3.313 MeV on 2484 experimental binding energies (S20), limiting absolute threshold predictions. |
+| C-0010 | reported / imported | NICEIL single-particle separation classification disagreement 342/7485 between FRDM2012 and HFB-24 (S20), not evidence of time dependence. |
+
+See the [source registry](../sources/README.md) and [hypothesis](../HYPOTHESIS.md). Numerical computations added in I-0002 will have separate records.

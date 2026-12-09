@@ -1,0 +1,35 @@
+# ASAP: statement of the hypothesis
+
+Status: proposed, not adopted as a law; no empirical detection. Scope chosen for the initial exploratory study 2026-12-09.
+
+## Null H0
+
+Given the same physical nuclear state, electronic configuration and local environmental variables, dimensionless nuclear observables and intrinsic decay laws are invariant with cosmic epoch. Cosmic history changes the production, destruction, transport, selection and environmental exposure of nuclei. General relativity relates proper and coordinate times. None of these requires evolving couplings.
+
+## H1: environmental dependence (known)
+
+Charge state, electron density, temperature, pressure, neutron flux and other local conditions can alter reaction rates and some decay channels. Bound-state beta decay of bare Re-187 and Dy-163 is a positive control. H1 is not a departure from the null at fixed complete local state.
+
+## H2: cosmic-epoch dependence (candidate)
+
+There exists a dynamical, locally meaningful field phi, with a cosmic background evolution, which changes at least one measurable dimensionless coupling or mass ratio. Consequently at least one specified nuclear reaction threshold, dimensionless transition frequency ratio, or decay-rate ratio changes between cosmic epochs at fixed state and environment. Define the observables and response before fitting. A finite, specified trajectory and coupling vector is required; unrestricted functions of time cannot be falsified.
+
+H2a: alpha-only, spatially homogeneous late-time linear drift, restricted screening model.
+H2b: ratio v/Lambda_QCD changes, motivated by Objectivity O6, with a declared Yukawa and QCD matching model.
+H2c: correlated multi-coupling scalar trajectory (possibly density dependent, oscillatory or transient).
+H2d: early thermal-phase or phase-transition scenario; must distinguish ordinary thermal effects from changing vacuum parameters.
+
+## H3: preparation-age dependence (separate candidate)
+
+At fixed local conditions, a single specified metastable state exhibits a reproducible dependence of hazard on proper time since preparation beyond the standard predicted survival law (including non-exponential quantum short/long-time regimes). Do not use the age of a mixed population as the age of one nucleus. H3 is not H2; a common cosmological drift acts on old and newly prepared identical nuclei simultaneously.
+
+## Falsification rules
+
+- Reject any claim based on rescaling every mass, clock or length by the same factor with no changed dimensionless observable.
+- Reject a parameterization if its predicted observables conflict with registered independent data within the specified model and confidence criterion. A null result constrains the region; it does not prove all time dependence impossible.
+- A claim of cosmic threshold crossing requires a channel-specific Q uncertainty interval excluding zero on both sides at the two epochs, with the sign reversed, consistent with clock, BBN, quasar, meteorite, Oklo and equivalence-principle constraints where applicable.
+- A claim of rate drift requires a matched-state rate ratio, control of charge/temperature/transport/production and a quantified response model; do not infer rates from abundance alone.
+- H3 requires matched fresh/aged ensembles measured in the same epoch with independently characterized state composition, daughter ingrowth, detector stability and environment. A standard mixture of rates is a competing null.
+- Require out-of-sample predictive performance; compare fixed-constant H0 against the candidate with the same nuisance structure. Multiple comparisons and shared source lineage must be accounted for. A flexible arbitrary function of time is not a viable candidate.
+
+No universal amplitude floor is asserted; arbitrarily small deviations cannot be ruled out by finite precision. No current evidence in this project warrants claiming H2 or H3.

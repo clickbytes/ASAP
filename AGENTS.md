@@ -1,0 +1,9 @@
+# Working in ASAP
+
+Read README, HYPOTHESIS, ROADMAP, sources and the last iteration before changing anything. Use English in repository records. Do not silently adopt new hypotheses or change status to make results look positive.
+
+This is a lightweight record-oriented bootstrap inspired by clickbytes/research-boilerplate, not a copy of its generated build/release tooling. Do not claim compatibility with that tooling or tag a release before migration. Preserve the initial protocol and history. New predictions must be committed separately before their results; label prior knowledge and exploratory screens. Record one immutable statement per claim, evidence with reading level, status, units, uncertainty, source lineage, and a falsifier. Update status via a dated note; do not delete failed hypotheses. New IDs are unique. Link all computations and data provenance. Separate observations, derived statements, model-dependent calculations, and open conjectures.
+
+Rules: distinguish epoch t_U, proper time tau, preparation age a, and local history; only dimensionless variations are observable; distinguish energetic permission, actual decay width, and population abundance; missing data is not stability. Separate neutral atomic and bare nuclear masses, charge states, excitation energies and selection rules. Never tune on the held-out validation set. Correlated observations count once unless covariance is modeled. Do not export third-party datasets without verified license. Use synthetic data for controls and label it.
+
+Before pushing: execute the analysis tests where possible, record actual commands and runtime, report failures and missing data, verify the remote commit. No fabricated preregistration, measurements, or claims of independent validation. No changes to sibling projects without explicit authorization.

@@ -1,0 +1,45 @@
+# Research graph and decision gates
+
+The end product is not a speculative animated periodic table. It is a versioned **conditional stability atlas** with a present-day reference, physical sensitivities, cosmic histories, observation operators and uncertainty. All changes must be falsifiable and compared to H0.
+
+```mermaid
+flowchart TD
+  N[H0: fixed couplings + environment] --> A[AME and NUBASE state/channel atlas]
+  B[NICEIL and BABE baseline] --> A
+  A --> R[Response matrix + covariance]
+  S[SEED basis] --> R
+  O[Objectivity O6 candidate] --> P[Scalar trajectory with EFT assumptions]
+  R --> F[Forward reaction and hazard networks]
+  P --> F
+  N --> F
+  F --> L[Observation likelihood]
+  G[GERG selection and calibration] --> L
+  M[MATTER evidence ancestry] --> L
+  L --> T{Held-out tests distinguish H2 from H0?}
+  T -->|No| X[Publish exclusion or non-identifiability]
+  T -->|Yes| V[Independent replication and new sealed prediction]
+```
+
+| Stage | Question and executable deliverable | Acceptance / stop |
+|---|---|---|
+| 0 | Formulate null and competing hypotheses; identify prior art | No conflation of age, epoch, environment |
+| 1 | Import a pinned AME release, NUBASE and ENSDF levels; hash original bytes; reconcile units and duplicates; flag extrapolated masses | Roundtrip known Q anchors and separation energies against official tables within quoted rounding/covariance; unknown is not stable |
+| 2 | Generate channel graph: beta-, beta+, EC, alpha, n/p/2n/2p, cluster/fission candidates and isomers | Independent formula checks; charge/baryon conservation; energy conventions; report coverage/denominator |
+| 3 | Rank near-threshold candidates by measured Q and uncertainty, not by half-life alone | Publish all selection criteria, top ranks with uncertainties and multiple-testing denominator; no claims from extrapolated masses |
+| 4 | Derive sensitivity vectors using chiral EFT/light nuclei, EDF/HFB finite differences for heavier nuclei, atomic structure for electronic effects | Cross-model comparison with correlation-aware discrepancy, validate known electromagnetic response (Th clock) where possible |
+| 5 | Test alpha-only linear drift | Reject crossing in the tested region when conservative propagated intervals do not reach zero; no extrapolation to BBN |
+| 6 | Test O6-inspired X_v mode with fixed-Yukawa and alternative matching | Include nucleon mass split, pion/quark masses, G_F and electromagnetic/atomic terms; independent clock and EEP constraints |
+| 7 | Compare trajectories: linear, log(a_scale), scalar thaw/freeze, decaying/oscillatory, localized pulse and density dependence | Limit free parameters and require field consistency; identifiability singular values; avoid prior-driven claims |
+| 8 | Joint observation likelihood: optical and nuclear clocks, Oklo, Re-Os, quasar absorption, BBN, CMB, EEP | Fit each correct observation operator, covariance and nuisance model; deduplicate source roots; no double counting of ensemble and member |
+| 9 | Propagate into BBN (D/H, He-4, Li-7), stellar burning and r/s processes | Recover reference network first; demonstrate convergence and conservation; compare independent abundance datasets; Li tension alone cannot establish new physics |
+| 10 | H3 matched-age experiment design and simulated mixture null | Randomized fresh/aged cohorts, identical charge and state, daughter correction, time reference, detector stability; likelihood ratio against mixture and known nonexponential quantum effects |
+| 11 | Out-of-sample test and negative-result review | Seal one or more observables, then compare without retuning. Assess look-elsewhere, model dependence, nuisance and power |
+| 12 | Atlas, reproducible code, provenance, independent replication | Publish uncertainty bands, missing channels, known controls, falsified regions; no claims of complete physics or validated future extrapolation |
+
+## Candidate queue (not ranked by measured universal sensitivity)
+
+Light: neutron/proton mass splitting, D, He-4, Li-7, Be-8 threshold, C-12 Hoyle state, O-16. Heavy/chronometry: In-115 excited beta, Re-187 beta, Ho-163 EC, Dy-163 bound-state beta, Sm-149 capture resonance, Th-229 clock, U/Th radiometric clocks, Ta-180m, and uncertain superheavy shell closures. Include stable controls and matched environments. Th-229 is a transition frequency, not a decay stability proof. Carbon/oxygen yield changes require stellar evolution and correlated nuclear-response models. Unknown future phases and proton decay are not asserted.
+
+## Open work and ownership
+
+Q-0001 (formulation) resolved for initial scope; Q-0002 restricted screen in progress; Q-0003 full data ingestion and verified response covariance; Q-0004 O6 matching; Q-0005 observation likelihood and nonlinear trajectories; Q-0006 experimental H3 identifiability; Q-0007 systematics and independent replication. Q-0003 is the next data-driven task after the pilot. Author choice remains required for formal name, scope changes, and later scientific claims.
