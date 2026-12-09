@@ -69,7 +69,7 @@
       "state": "global extent unidentifiable without extra model/observations"
     }
   ],
-  "next": "B0: redshift-conditioned population prediction benchmark design and Q-0003/B1: pinned nuclear mass and decay dataset for state-resolved extension",
+  "next": "B0: choose abundance target/data and freeze redshift/environment feature-group benchmark and selection criteria; Q-0003/B1 remains prerequisite for nuclear state detail",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -85,7 +85,8 @@
     "roadmap": "docs/ROADMAP.md",
     "negative": "docs/NEGATIVE-RESULTS.md",
     "observation_protocol": "docs/OBSERVATION-PROTOCOL.md",
-    "demo": "docs/index.html"
+    "demo": "docs/index.html",
+    "parameter_catalog": "docs/MATTER-EVOLUTION-PARAMETERS.md"
   },
   "consistency_audit": {
     "remote_files": 49,
@@ -108,6 +109,15 @@
     "statement": "Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.",
     "status": "established epoch/enrichment motivation; integrated predictive model unvalidated",
     "document": "docs/REDSHIFT-MATTER-EVOLUTION.md",
-    "benchmark": "B0"
+    "benchmark": "B0",
+    "parameter_extension": {
+      "id": "P0-M",
+      "document": "docs/MATTER-EVOLUTION-PARAMETERS.md",
+      "manifest": "research/parameter-catalog.json",
+      "layers": 12,
+      "candidate_quantity_families": 57,
+      "initial_candidate_groups": 8,
+      "status": "proposed; no measured ranking or fitted predictive model"
+    }
   }
 }

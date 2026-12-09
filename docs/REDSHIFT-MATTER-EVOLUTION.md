@@ -26,6 +26,10 @@ where h denotes plausible formation and processing histories. Infer h only where
 
 If reconstructing a later state, the target instead is p(Y_future | data, C, M) obtained by propagating the allowed histories under the model, with growing uncertainty; a past-light-cone observation is not a measurement of the region today.
 
+## Multidimensional extension P0-M
+
+Beyond redshift, investigate formation/reset histories, thermodynamics, nuclear and electronic states, gravity, kinematics, composition, stellar processing, transport and measurement conditions. The [parameter catalogue](MATTER-EVOLUTION-PARAMETERS.md) records 12 layers and 57 candidate quantity families, their dependencies and eight initial candidate groups for B0. Separate measured variables, latent histories, model constants, derived quantities, nuisance variables and held-out targets. The research goal is a minimal, domain-specific predictive set, not a claim that all parameters are independent or observable.
+
 ## Operational pipeline
 
 ```mermaid

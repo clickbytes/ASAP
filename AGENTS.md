@@ -19,3 +19,7 @@ Use [SUBMODULES.md](docs/SUBMODULES.md) and `research/submodules.json`; the 16 g
 ## Primary research postulate P0
 
 Read [redshift-conditioned matter evolution](docs/REDSHIFT-MATTER-EVOLUTION.md). Treat redshift as a model-dependent emission-epoch prior and predict population distributions conditional on environment, formation and observations. B0 compares fair held-out baselines using standard physics. Do not conflate element enrichment with individual atom age or changing nuclear laws.
+
+## P0-M variable registry
+
+Use [the multidimensional parameter catalogue](docs/MATTER-EVOLUTION-PARAMETERS.md) and `research/parameter-catalog.json`. Separate quantities by inferential role, retain units, provenance and covariance, never expose target-derived inputs to validation, and do not claim a minimal predictive parameter set before preregistered held-out testing. Keep variable additions justified by physical relevance and measurable predictive gain. No source or submodule changes without review.

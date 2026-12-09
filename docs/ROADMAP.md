@@ -69,3 +69,7 @@ The full chain is now recorded in [MASTER-RESEARCH](MASTER-RESEARCH.md), with [n
 ## Primary observational priority P0 / B0 (owner decision)
 
 Define a redshift-conditioned chemical/nuclear population benchmark using standard fixed-coupling physics first. Compare unconditional, redshift-only, environment-only and joint predictions against independent held-out abundance data. Treat redshift as an epoch prior and quantify scatter, formation and selection nuisances. Begin with observable elemental abundance targets; Q-0003/B1 remains the prerequisite for state-resolved nuclear predictions. H2–H5 are complementary candidate tests, not required assumptions. [P0 detailed formulation and test plan](REDSHIFT-MATTER-EVOLUTION.md).
+
+## P0-M: parameter sufficiency within B0
+
+Use the [candidate catalogue](MATTER-EVOLUTION-PARAMETERS.md) and its [JSON registry](../research/parameter-catalog.json). First freeze target, available data and fair baselines; then test grouped additions/removals and interactions, calibrated predictive performance, parameter redundancy, cost and generalization. Choose any minimal subset only against preregistered tolerance on validation data, then evaluate on an untouched test set. No measured feature ranking or universal minimal parameter count exists. Q-0003/B1 precedes state-resolved nuclear detail.

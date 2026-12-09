@@ -14,6 +14,8 @@
 
 The established foundation is cosmic chemical evolution; the new ASAP research target is predictive integration and independent validation, not a claim that redshift alone determines individual atoms or that nuclear laws vary. [Full postulate and benchmark B0](docs/REDSHIFT-MATTER-EVOLUTION.md).
 
+**P0-M — Multidimensional reconstruction:** redshift is the emission-epoch prior; the candidate catalogue spans 12 physical, historical and observational layers (57 quantity families). The next benchmark compares eight initial feature groups and searches for a minimal, domain-specific predictive set with calibrated uncertainty, not a predetermined universal parameter count. [Multidimensional parameter catalogue and selection plan](docs/MATTER-EVOLUTION-PARAMETERS.md).
+
 The programme studies the **forward problem** (physical laws and environment → nuclear states and populations), the **inverse problem** (material records → clock inference), and the **geometry problem** (independent clocks + expansion and distance observations → constraints on cosmological models). It does not assume that the strongest version of any question is true.
 
 **Read the [complete master research document](docs/MASTER-RESEARCH.md)** for the entire development of the idea, all branches, equations, numerical results, counterexamples, dependencies and next experiments. **[Interactive demonstrator](docs/index.html)** — download or clone and open locally in a browser; [instructions](docs/DEMO.md). GitHub Pages deployment has not been enabled or verified.

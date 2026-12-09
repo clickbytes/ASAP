@@ -25,3 +25,7 @@ Initialize direct references with `git submodule update --init --checkout` only 
 ## Priority clarification (owner, 2026-12-09)
 
 P0 is the central research postulate: redshift-conditioned probabilistic reconstruction of matter evolution. Read [P0/B0](REDSHIFT-MATTER-EVOLUTION.md) first. Design B0 with standard physics and observable abundance targets; Q-0003/B1 remains essential for nuclear detail. No deterministic decoder, cosmic drift, center or present-day extrapolation is assumed.
+
+## P0-M next task: parameter sufficiency
+
+Read [MATTER-EVOLUTION-PARAMETERS](MATTER-EVOLUTION-PARAMETERS.md) and `research/parameter-catalog.json`. Design B0 with a feasible abundance target, known data provenance and a frozen baseline/held-out protocol. Evaluate candidate groups and redundancy before introducing speculative fundamental drift. Do not infer individual nuclear age or a unique region history from redshift. No numeric ranking or minimum count has been established.

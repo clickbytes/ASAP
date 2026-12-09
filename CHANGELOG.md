@@ -33,3 +33,8 @@
 ## 2026-12-09 — primary postulate P0 (owner priority)
 - Elevated redshift-conditioned probabilistic matter evolution to the main observational goal; added benchmark B0, baseline comparisons, falsification conditions and prior-art sources S35–S36.
 - Preserved H0–H5 and all existing results. No new calculation or empirical validation; no submodule changes.
+
+## 2026-12-09 — P0-M multidimensional parameter catalogue
+- Recorded 12 layers, 57 candidate quantity families, eight initial feature groups and a history-aware, domain-specific minimum-set benchmark.
+- Added machine-readable registry and linked it to P0, B0, master synthesis, roadmap and agent instructions. Explicitly distinguish linked/derived parameters, latent histories, targets and observational nuisance.
+- Research design only: no empirical feature ranking, data ingestion, model fit or new physical claim. Existing H0–H5, scientific results and submodule pins preserved.

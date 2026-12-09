@@ -1,0 +1,571 @@
+{
+  "schema": "asap-parameter-catalog/1",
+  "date": "2026-12-09",
+  "status": "proposed research design; not an empirically validated feature ranking",
+  "primary_postulate": "P0",
+  "benchmark": "B0",
+  "scope": "Candidate quantities and vector families, not independent degrees of freedom or all observable at cosmological distances.",
+  "groups": [
+    {
+      "id": "cosmology",
+      "label": "Cosmological",
+      "parameters": [
+        {
+          "id": "z_obs",
+          "name": "Observed redshift",
+          "units": "dimensionless",
+          "role": "observation",
+          "note": "spectroscopic likelihood; not automatically purely cosmological"
+        },
+        {
+          "id": "z_cos",
+          "name": "Cosmological redshift",
+          "units": "dimensionless",
+          "role": "latent/derived",
+          "note": "separate peculiar motion and gravitational redshift within a declared geometry"
+        },
+        {
+          "id": "t_emit",
+          "name": "Cosmic emission epoch",
+          "units": "Gyr",
+          "role": "derived",
+          "note": "from z_cos and cosmological model; not independent of them"
+        },
+        {
+          "id": "expansion",
+          "name": "Expansion history H(z), H0 and density parameters",
+          "units": "model-dependent",
+          "role": "model",
+          "note": "derive time and distance consistently"
+        },
+        {
+          "id": "curvature",
+          "name": "Spatial curvature / topology",
+          "units": "model-dependent",
+          "role": "model",
+          "note": "global geometry is not uniquely inferred from local chemistry"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "label": "Temporal and historical",
+      "parameters": [
+        {
+          "id": "formation_epoch",
+          "name": "Nuclear, atomic, molecular or stellar formation epoch",
+          "units": "Gyr",
+          "role": "latent",
+          "note": "declare the relevant formation event; distinguish all levels"
+        },
+        {
+          "id": "prep_age",
+          "name": "Elapsed proper preparation age",
+          "units": "yr or Gyr",
+          "role": "latent/derived",
+          "note": "requires a formation/reset event and a worldline"
+        },
+        {
+          "id": "last_reset",
+          "name": "Time since last relevant reaction, excitation or charge-state change",
+          "units": "yr or Gyr",
+          "role": "latent",
+          "note": "state-dependent clock reset, not necessarily nuclear formation"
+        },
+        {
+          "id": "stellar_generations",
+          "name": "Stellar processing generations or recycling history",
+          "units": "count/distribution",
+          "role": "latent",
+          "note": "a population distribution, not an observable label on every nucleus"
+        },
+        {
+          "id": "history",
+          "name": "Time histories and cumulative exposures",
+          "units": "trajectory/distribution",
+          "role": "latent/model",
+          "note": "include only identifiable summaries or declared physical priors"
+        }
+      ]
+    },
+    {
+      "id": "thermodynamics",
+      "label": "Thermodynamic",
+      "parameters": [
+        {
+          "id": "temperature",
+          "name": "Temperature and thermal history",
+          "units": "K",
+          "role": "state/latent",
+          "note": "gas, stellar interiors and other phases are distinct"
+        },
+        {
+          "id": "pressure",
+          "name": "Pressure and pressure history",
+          "units": "Pa",
+          "role": "state/derived",
+          "note": "equation-of-state dependence; not generally independent of density and temperature"
+        },
+        {
+          "id": "density",
+          "name": "Mass, number and electron density",
+          "units": "kg/m^3 or m^-3",
+          "role": "state/latent",
+          "note": "specify phase and density convention"
+        },
+        {
+          "id": "entropy",
+          "name": "Entropy or specific entropy",
+          "units": "J/K or J/(kg K)",
+          "role": "state/derived",
+          "note": "requires defined system and thermodynamic model"
+        },
+        {
+          "id": "cooling",
+          "name": "Heating and cooling rates / thermal timescale",
+          "units": "declared energy/time or yr",
+          "role": "model/latent",
+          "note": "condition on radiation, composition, gas phase and history"
+        }
+      ]
+    },
+    {
+      "id": "nuclear",
+      "label": "Nuclear",
+      "parameters": [
+        {
+          "id": "nuclide",
+          "name": "Proton and neutron number Z,N (A=Z+N)",
+          "units": "count",
+          "role": "state/index",
+          "note": "identity, not elapsed age"
+        },
+        {
+          "id": "nuclear_state",
+          "name": "Excitation, spin, parity and isomer",
+          "units": "MeV and quantum numbers",
+          "role": "state/index",
+          "note": "state-specific response"
+        },
+        {
+          "id": "binding",
+          "name": "Binding and separation energies",
+          "units": "MeV",
+          "role": "model/derived",
+          "note": "evaluated mass data or validated response"
+        },
+        {
+          "id": "channel_q",
+          "name": "Reaction and decay-channel Q values",
+          "units": "eV or MeV",
+          "role": "model/derived",
+          "note": "atomic/nuclear mass and electronic conventions"
+        },
+        {
+          "id": "decay",
+          "name": "Partial decay rates and half-lives",
+          "units": "s^-1 or s",
+          "role": "model",
+          "note": "state and environment; constant-rate half-life is derived from the rate"
+        },
+        {
+          "id": "cross_sections",
+          "name": "Reaction cross sections / thermally averaged rates",
+          "units": "m^2 or declared rate units",
+          "role": "model",
+          "note": "energy, temperature, density and reaction network"
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic",
+      "label": "Electromagnetic and atomic",
+      "parameters": [
+        {
+          "id": "charge",
+          "name": "Ionization and electronic-state populations",
+          "units": "charge/fraction",
+          "role": "state/latent",
+          "note": "requires atomic excitation and ionization model"
+        },
+        {
+          "id": "magnetic",
+          "name": "Magnetic field and field history",
+          "units": "T",
+          "role": "state/latent",
+          "note": "include only where physically relevant"
+        },
+        {
+          "id": "electric",
+          "name": "Electric field and field history",
+          "units": "V/m",
+          "role": "state/latent",
+          "note": "not generally recoverable from distant spectra"
+        },
+        {
+          "id": "radiation",
+          "name": "Radiation intensity, spectral shape and exposure",
+          "units": "declared spectral units",
+          "role": "state/latent",
+          "note": "affects heating, excitation, ionization and chemistry"
+        }
+      ]
+    },
+    {
+      "id": "gravity",
+      "label": "Gravitational",
+      "parameters": [
+        {
+          "id": "mass_distribution",
+          "name": "Mass distribution and gravitational source terms",
+          "units": "kg or solar mass; profile",
+          "role": "state/latent",
+          "note": "gas, stars, dark matter and compact objects"
+        },
+        {
+          "id": "potential",
+          "name": "Gravitational potential or relativistic metric variables",
+          "units": "model-dependent",
+          "role": "derived/model",
+          "note": "declare frame and gauge; use observable differences"
+        },
+        {
+          "id": "tides",
+          "name": "Tidal field / curvature",
+          "units": "model-dependent",
+          "role": "derived/model",
+          "note": "from specified geometry or mass model; local dynamical effect"
+        }
+      ]
+    },
+    {
+      "id": "kinematics",
+      "label": "Kinematic",
+      "parameters": [
+        {
+          "id": "velocity",
+          "name": "Peculiar and bulk velocity, direction",
+          "units": "km/s",
+          "role": "state/latent",
+          "note": "radial velocity may be measured; transverse velocity often not"
+        },
+        {
+          "id": "rotation",
+          "name": "Rotation and velocity field",
+          "units": "km/s or rad/s",
+          "role": "state/latent",
+          "note": "projection and geometry"
+        },
+        {
+          "id": "turbulence",
+          "name": "Velocity dispersion, turbulence and mixing",
+          "units": "km/s or model-dependent",
+          "role": "state/latent",
+          "note": "separate instrumental and thermal line broadening"
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "label": "Chemical",
+      "parameters": [
+        {
+          "id": "metallicity",
+          "name": "Gas or stellar metallicity",
+          "units": "mass fraction or logarithmic ratio",
+          "role": "state/target",
+          "note": "specify calibration and phase; not input if it is the prediction target"
+        },
+        {
+          "id": "elemental",
+          "name": "Elemental abundance vector / ratios",
+          "units": "number or mass fraction",
+          "role": "state/target",
+          "note": "specify denominator, gas/dust phase, and target masking"
+        },
+        {
+          "id": "isotopic",
+          "name": "Isotopic abundance vector / ratios",
+          "units": "number or mass fraction",
+          "role": "state/target",
+          "note": "production-ratio and detection uncertainty; often unobserved"
+        },
+        {
+          "id": "molecular",
+          "name": "Molecular species and chemical state distribution",
+          "units": "fraction or column density",
+          "role": "state/target",
+          "note": "chemistry, excitation, opacity and selection"
+        }
+      ]
+    },
+    {
+      "id": "astrophysics",
+      "label": "Astrophysical",
+      "parameters": [
+        {
+          "id": "stellar_mass",
+          "name": "Stellar population mass",
+          "units": "solar mass",
+          "role": "state/inferred",
+          "note": "stellar-population assumptions and covariance with SFH"
+        },
+        {
+          "id": "stellar_mass_distribution",
+          "name": "Initial mass function and stellar mass distribution",
+          "units": "distribution",
+          "role": "model/latent",
+          "note": "affects yields, return fraction and lifetimes"
+        },
+        {
+          "id": "sfh",
+          "name": "Star-formation rate and history",
+          "units": "solar mass/yr; trajectory",
+          "role": "state/inferred",
+          "note": "instantaneous rate is not the full history"
+        },
+        {
+          "id": "gas_mass",
+          "name": "Gas mass by phase",
+          "units": "solar mass",
+          "role": "state/inferred",
+          "note": "fuel and dilution; tracer conversion uncertainty"
+        },
+        {
+          "id": "stellar_events",
+          "name": "Supernova, stellar wind and compact-object merger history",
+          "units": "events/time; distribution",
+          "role": "latent/model",
+          "note": "yield and delay-time models; avoid treating event counts as measured"
+        },
+        {
+          "id": "stellar_yields",
+          "name": "Stellar and explosive nucleosynthesis yields",
+          "units": "mass per event or fraction",
+          "role": "model",
+          "note": "depend on mass, initial composition and channel"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "label": "Environmental and transport",
+      "parameters": [
+        {
+          "id": "inflow",
+          "name": "Matter inflow / accretion and incoming composition",
+          "units": "solar mass/yr; composition",
+          "role": "latent/model",
+          "note": "dilution and supply"
+        },
+        {
+          "id": "outflow",
+          "name": "Matter outflow, loss and ejected composition",
+          "units": "solar mass/yr; composition",
+          "role": "latent/model",
+          "note": "feedback and selective metal loss"
+        },
+        {
+          "id": "mixing",
+          "name": "Mixing, diffusion and transport history",
+          "units": "model-dependent",
+          "role": "latent/model",
+          "note": "spatial resolution and unresolved subgrid processes"
+        },
+        {
+          "id": "cosmic_rays",
+          "name": "Cosmic-ray spectrum and exposure",
+          "units": "declared spectral units",
+          "role": "state/latent",
+          "note": "spallation, ionization and heating where relevant"
+        },
+        {
+          "id": "dust",
+          "name": "Dust abundance, depletion and extinction",
+          "units": "mass fraction or optical depth",
+          "role": "state/nuisance",
+          "note": "separate total, gas-phase and dust-phase abundance"
+        },
+        {
+          "id": "local_context",
+          "name": "Environment type and neighboring sources",
+          "units": "categorical/spatial",
+          "role": "state/latent",
+          "note": "e.g. ionizing sources, local density and population selection"
+        }
+      ]
+    },
+    {
+      "id": "fundamental",
+      "label": "Fundamental physics",
+      "parameters": [
+        {
+          "id": "alpha",
+          "name": "Fine-structure constant alpha",
+          "units": "dimensionless",
+          "role": "model",
+          "note": "fixed in H0; possible H2 trajectory only as independent candidate"
+        },
+        {
+          "id": "mass_ratios",
+          "name": "Dimensionless particle and quark mass ratios",
+          "units": "dimensionless",
+          "role": "model",
+          "note": "choose independent basis and matching assumptions"
+        },
+        {
+          "id": "electroweak_qcd",
+          "name": "Electroweak-to-QCD scale ratio v/Lambda_QCD",
+          "units": "dimensionless",
+          "role": "model",
+          "note": "O6/H2 candidate, not an observed cosmic drift"
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "label": "Observational and inference",
+      "parameters": [
+        {
+          "id": "spectra",
+          "name": "Spectral fluxes, line profiles, ratios and continuum",
+          "units": "declared spectral/flux units",
+          "role": "observation",
+          "note": "include radiative-transfer and calibration likelihood"
+        },
+        {
+          "id": "resolution",
+          "name": "Spectral and spatial resolution / PSF",
+          "units": "resolving power, angle or length",
+          "role": "nuisance",
+          "note": "instrument model and unresolved mixing"
+        },
+        {
+          "id": "absorption",
+          "name": "Absorption and optical depth along the line of sight",
+          "units": "dimensionless/model-dependent",
+          "role": "nuisance/state",
+          "note": "separate foreground, dust and source transfer"
+        },
+        {
+          "id": "measurement_error",
+          "name": "Noise, uncertainty and covariance",
+          "units": "observable-dependent",
+          "role": "nuisance",
+          "note": "include shared calibration and systematic errors"
+        },
+        {
+          "id": "doppler",
+          "name": "Doppler shift and line-of-sight broadening",
+          "units": "redshift or km/s",
+          "role": "observation/derived",
+          "note": "not independent of z_obs and velocity; avoid double counting"
+        },
+        {
+          "id": "selection",
+          "name": "Selection function, sky coverage and detection limits",
+          "units": "probability/model-dependent",
+          "role": "nuisance",
+          "note": "model missingness, sample truncation and survey bias"
+        },
+        {
+          "id": "provenance",
+          "name": "Dataset, calibration and source lineage",
+          "units": "identifier/graph",
+          "role": "metadata",
+          "note": "not a physical predictor; deduplicate correlated evidence"
+        }
+      ]
+    }
+  ],
+  "initial_candidate_groups": [
+    {
+      "order": 1,
+      "label": "Redshift",
+      "ids": [
+        "z_obs",
+        "z_cos",
+        "t_emit"
+      ],
+      "purpose": "Emission-epoch likelihood; treat linked quantities jointly."
+    },
+    {
+      "order": 2,
+      "label": "Stellar population mass",
+      "ids": [
+        "stellar_mass"
+      ],
+      "purpose": "Context for chemical production; control population selection."
+    },
+    {
+      "order": 3,
+      "label": "Star-formation history",
+      "ids": [
+        "sfh"
+      ],
+      "purpose": "Production history, delays and prior enrichment."
+    },
+    {
+      "order": 4,
+      "label": "Gas mass",
+      "ids": [
+        "gas_mass"
+      ],
+      "purpose": "Fuel, dilution and phase-dependent retention."
+    },
+    {
+      "order": 5,
+      "label": "Elemental composition",
+      "ids": [
+        "elemental",
+        "metallicity"
+      ],
+      "purpose": "Initial or independently available composition only; never the held-out target or a leaked proxy."
+    },
+    {
+      "order": 6,
+      "label": "Isotopic ratios",
+      "ids": [
+        "isotopic"
+      ],
+      "purpose": "Potential history constraints only where independently observed; missing ratios are not zero."
+    },
+    {
+      "order": 7,
+      "label": "Temperature and density",
+      "ids": [
+        "temperature",
+        "density"
+      ],
+      "purpose": "Phase, excitation, reaction and atomic-state context."
+    },
+    {
+      "order": 8,
+      "label": "Matter transport",
+      "ids": [
+        "inflow",
+        "outflow",
+        "mixing"
+      ],
+      "purpose": "Supply, dilution, removal and mixing; may require latent priors."
+    }
+  ],
+  "selection": {
+    "goal": "Find a target-, epoch-, and survey-specific minimal sufficient predictive set under calibrated uncertainty and physical constraints.",
+    "baselines": [
+      "population",
+      "redshift-only",
+      "environment-only",
+      "redshift+environment"
+    ],
+    "method": "Pre-register held-out split and margins; compare grouped additions, removals and joint effects; evaluate proper predictive scores, coverage, cost and stability across surveys; report non-identifiability.",
+    "guardrails": [
+      "no target leakage",
+      "no double counting of deterministic derivatives or shared observations",
+      "fixed nuclear physics baseline H0",
+      "optional H2 alternative only with independent constraints",
+      "do not substitute an unmeasured variable with a zero",
+      "no claim of universal minimal set"
+    ]
+  }
+}

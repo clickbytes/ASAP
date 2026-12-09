@@ -53,3 +53,7 @@ A candidate that only changes coordinate conventions, fits with arbitrary functi
 ## Primary P0 benchmark B0
 
 The owner prioritizes redshift-conditioned prediction of matter populations. Before the more speculative joint tests, compare redshift-only, environment-only, unconditional and joint models with independently held-out abundance or spectral targets, keeping calibration and nuisance models comparable. See [P0/B0](REDSHIFT-MATTER-EVOLUTION.md). A redshift prior is not an independent measurement of nuclear state; prevent target leakage and report prediction uncertainty.
+
+### P0-M parameter-selection controls
+
+Use [the parameter registry and selection protocol](MATTER-EVOLUTION-PARAMETERS.md). Distinguish observed, inferred, latent, derived, model, nuisance and target quantities. Require independent target labels, selection on a separate validation split or nested cross-validation, and untouched final testing. Derived redshift/time/distance quantities and shared spectral diagnostics must not be counted as independent evidence. Missing variables are not zero. Groupwise feature importance is target- and domain-specific; pre-register score degradation, coverage criteria and search budget before selection.

@@ -12,6 +12,10 @@
 
 The target is a conditional probability distribution of populations and histories at the emission epoch, not a unique reconstruction from redshift alone. Existing chemical evolution and mass–metallicity relations supply established motivation; the unified model and predictive improvement must be tested. H0–H5 remain unchanged; H2 is an optional alternative to standard nuclear physics. See [P0 and benchmark B0](REDSHIFT-MATTER-EVOLUTION.md).
 
+## P0-M — parameter and history extension
+
+A redshift-conditioned model must distinguish instantaneous state from the distribution of possible formation, reaction, thermal, stellar and transport histories. The 12-layer, 57-quantity-family [candidate catalogue and minimum-set benchmark](MATTER-EVOLUTION-PARAMETERS.md) expands P0 with explicit variable roles, units, dependencies and controls against target leakage. Eight initial groups are redshift, stellar mass, star-formation history, gas mass, independently available elemental composition, independently available isotope ratios, temperature/density, and transport. The order is a working proposal, not measured importance. B0 seeks a minimal, domain-specific predictive feature set under physical consistency and calibrated uncertainty; it does not assert a universal number of parameters. H0 remains the first model.
+
 ## 0. Abstract and executive verdict
 
 The initial question is whether the intrinsic stability of a nuclear state could depend on the age of the Universe. It motivates a conditional atlas of nuclear states, energetics and decay channels as a function of dimensionless physical parameters and local conditions. Reversing the arrow leads to the question whether the history of matter provides an internal clock, or even a physical source of temporal evolution. A further reversal asks whether independent material clocks can be used to reconstruct spatial geometry and test models with a preferred radial center, and, under additional assumptions, global size.
