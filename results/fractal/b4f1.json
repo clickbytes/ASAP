@@ -1,0 +1,475 @@
+{
+  "schema": "asap-b4f1/1",
+  "scope": "synthetic ideal-correction 3D scalar field pilot, not a cosmological fit or detection",
+  "protocol": "protocols/P-0004.md",
+  "config": {
+    "seed": 20261210,
+    "trials": 400,
+    "noise": 0.001,
+    "scales": [
+      0.7,
+      1.4
+    ],
+    "centers": [
+      3,
+      5
+    ],
+    "b": [
+      0.012,
+      0.018
+    ],
+    "base": [
+      12.5,
+      12.1
+    ],
+    "maxD": 10,
+    "minSNR": 5,
+    "maxSymmetry": 0.2,
+    "coherence": 1.5,
+    "minPerScale": 3,
+    "H0": 67.4,
+    "Om": 0.315,
+    "Or": 0.000092,
+    "dz": 0.0005,
+    "zmax": 2
+  },
+  "patches": [
+    {
+      "x": [
+        -2,
+        -2,
+        -2
+      ],
+      "part": "holdout"
+    },
+    {
+      "x": [
+        -2,
+        -2,
+        2
+      ],
+      "part": "discovery"
+    },
+    {
+      "x": [
+        -2,
+        2,
+        -2
+      ],
+      "part": "discovery"
+    },
+    {
+      "x": [
+        -2,
+        2,
+        2
+      ],
+      "part": "holdout"
+    },
+    {
+      "x": [
+        2,
+        -2,
+        -2
+      ],
+      "part": "discovery"
+    },
+    {
+      "x": [
+        2,
+        -2,
+        2
+      ],
+      "part": "holdout"
+    },
+    {
+      "x": [
+        2,
+        2,
+        -2
+      ],
+      "part": "holdout"
+    },
+    {
+      "x": [
+        2,
+        2,
+        2
+      ],
+      "part": "discovery"
+    }
+  ],
+  "scenarios": {
+    "N0": {
+      "n": 400,
+      "naive": {
+        "count": 371,
+        "rate": 0.9275,
+        "wilson95": [
+          0.8978175067464532,
+          0.9490494815977232
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 7.6858805580291385
+    },
+    "N1": {
+      "n": 400,
+      "naive": {
+        "count": 298,
+        "rate": 0.745,
+        "wilson95": [
+          0.7000956766555838,
+          0.785243299120611
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 7.187657290924917
+    },
+    "N2": {
+      "n": 400,
+      "naive": {
+        "count": 398,
+        "rate": 0.995,
+        "wilson95": [
+          0.9819550815637568,
+          0.9986277470452896
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 4.056018969921066
+    },
+    "N3": {
+      "n": 400,
+      "naive": {
+        "count": 294,
+        "rate": 0.735,
+        "wilson95": [
+          0.6896629392432349,
+          0.7758662824196457
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 7.69562463202434
+    },
+    "F-shared": {
+      "n": 400,
+      "naive": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "discovery": {
+        "count": 77,
+        "rate": 0.1925,
+        "wilson95": [
+          0.156861025193276,
+          0.2339890358223164
+        ]
+      },
+      "guarded": {
+        "count": 76,
+        "rate": 0.19,
+        "wilson95": [
+          0.15457385084236502,
+          0.2313237716448988
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": 3.7450958500308325,
+        "p90": 4.57522602974556
+      },
+      "minimum_observed_age_Gyr": 5.828122337991055
+    },
+    "F-independent": {
+      "n": 400,
+      "naive": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "discovery": {
+        "count": 77,
+        "rate": 0.1925,
+        "wilson95": [
+          0.156861025193276,
+          0.2339890358223164
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 6.850591592833672
+    },
+    "R1": {
+      "n": 400,
+      "naive": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "discovery": {
+        "count": 77,
+        "rate": 0.1925,
+        "wilson95": [
+          0.156861025193276,
+          0.2339890358223164
+        ]
+      },
+      "guarded": {
+        "count": 76,
+        "rate": 0.19,
+        "wilson95": [
+          0.15457385084236502,
+          0.2313237716448988
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": 0.2644765193516241,
+        "p90": 0.3660697610949277
+      },
+      "accepted_distance_error_Gly": {
+        "median": 0.25309104328107646,
+        "p90": 0.3409173972049875
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": 3.7450958500308325,
+        "p90": 4.57522602974556
+      },
+      "minimum_observed_age_Gyr": 5.828122337991055
+    },
+    "R2": {
+      "n": 400,
+      "naive": {
+        "count": 399,
+        "rate": 0.9975,
+        "wilson95": [
+          0.9859767149241766,
+          0.9995585522131983
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_distance_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 7.110712919787416
+    },
+    "Rweak": {
+      "n": 400,
+      "naive": {
+        "count": 367,
+        "rate": 0.9175,
+        "wilson95": [
+          0.8864031104605777,
+          0.9406541237702847
+        ]
+      },
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_distance_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "minimum_observed_age_Gyr": 7.50345076108034
+    },
+    "N0-uncorrected": {
+      "n": 400,
+      "naive": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "discovery": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "guarded": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": 0.015463132323055996,
+        "p90": 0.026099821570900444
+      },
+      "minimum_observed_age_Gyr": 7.6858805580291385
+    }
+  },
+  "software_assertions": 55,
+  "performance_gates": {
+    "R1_at_least_80pct": false,
+    "null_each_at_most_5pct": true,
+    "F_independent_at_most_5pct": true,
+    "shared_formation_identical": true
+  },
+  "all_targeted_gates_pass": false,
+  "paired_controls": [
+    "R1/F-shared",
+    "N0/N0-uncorrected"
+  ],
+  "notes": "Same seed by trial index across scenario classes; shared formation and R1 exactly identical. Discovery center frozen before validation; no real data, selection mask, correlated measurement errors or calibrated center intervals."
+}
