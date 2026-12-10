@@ -23,6 +23,8 @@ flowchart TD
 
 The [SDSS contextual bandit replay](BANDIT-TENSOR.md) tests whether adding apparent galaxy size changes which band to acquire, and how closely each acquisition strategy reconstructs the measured selection distortion.
 
+The [reinforcement learning research tree](RL-RESEARCH-TREE.md) links galaxy photometry, resolved nebulae, environment and sky coverage to specific observing decisions, rewards and validation units.
+
 ## Branches and evidence
 
 | Branch | Questions and present evidence |

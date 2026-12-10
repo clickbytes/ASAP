@@ -86,6 +86,7 @@
   "links": {
     "research_tree": "docs/RESEARCH-TREE.md",
     "contextual_bandit_tensor": "docs/BANDIT-TENSOR.md",
+    "reinforcement_learning_tree": "docs/RL-RESEARCH-TREE.md",
     "information_distortion_review": "docs/INFORMATION-DISTORTION.md",
     "master": "docs/MASTER-RESEARCH.md",
     "hypotheses": "HYPOTHESIS.md",
