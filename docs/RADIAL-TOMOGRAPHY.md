@@ -36,3 +36,7 @@ Stop any proposed physical model if it has no regular dynamics, conflicts with i
 ## General radial profile inverse (I-0006)
 
 See [P0-F/H6](FRACTAL-FIELD.md) for a conditional Euclidean gradient/transverse-Hessian estimator of a radial center for unknown differentiable profiles. The 2,800 synthetic radial trials validate arithmetic, not symmetry of the universe. The new [guard](../analysis/fractal/radial_guard.py) shows both spurious centers in ellipsoids and nonradial fields with identical local radial derivatives. Require multi-patch/shared-center and independent-field consistency, calibrated covariance and null mocks; not a new estimate of our location. This complements rather than replaces the quadratic and formation-history degeneracies in I-0004.
+
+## B4-F method comparison and common-formation degeneracy
+
+[Two synthetic benchmarks](B4F-CENTER-BENCHMARK.md) move beyond one-point derivatives. The multiscale two-field guard fails the registered sensitivity target; the pooled quadratic method passes the restricted toy gate but cannot distinguish paired geometry-like age fields from shared formation-history fields. CMAT must distinguish a fitted profile center from a physical geometry center; independent geometry-sensitive observations, correlated uncertainties and model-specific light cones remain necessary. No actual location or extent is measured.

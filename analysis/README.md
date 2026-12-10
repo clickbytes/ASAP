@@ -38,3 +38,7 @@ The checker compares all three analysis outputs against the saved JSON, checks f
 ## Fractal-field module (optional Python)
 
 I-0006 imports the original Python scan and exact summary, reproduces all five content hashes, and adds a separate synthetic radial guard. See [reproduction instructions](fractal/README.md) and [manifest](../results/fractal/reproduction.json). Run `python analysis/fractal/verify.py --out output/fractal` after installing its pinned NumPy requirement; run `python analysis/fractal/radial_guard.py` for symmetry counterexamples. These optional Python checks are separate from the existing 75 Node assertions.
+
+## B4-F1 and B4-F2
+
+Run `node analysis/fractal/b4f1.mjs` and `node analysis/fractal/b4f2.mjs` (no npm dependencies). Both saved programs were re-executed from GitHub in a JavaScript isolate and returned exactly the stored JSON. 55+26 software assertions; one prespecified scientific-method performance gate failed in F1, recorded separately from software correctness. `node tools/render-b4f.mjs --check` checks the new result figure. [Benchmark report](../docs/B4F-CENTER-BENCHMARK.md). The optional original Python fractal scan remains separate. The central Node checker now includes B4-F scripts; no full Node/CI run verified for this update. The concurrent B0 import records a pre-existing cross-platform figure check issue.

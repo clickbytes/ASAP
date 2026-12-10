@@ -27,3 +27,7 @@ Use [the multidimensional parameter catalogue](docs/MATTER-EVOLUTION-PARAMETERS.
 ## P0-F / H6 multiscale discipline
 
 Read [FRACTAL-FIELD](docs/FRACTAL-FIELD.md). Retain the original 57-family registry and nine linked descriptor families separately. Distinguish k variables, n spatial dimensions, enclosed-mass D_M and tracer D_q. The original bounded scan is historical, not preregistered; preserve its source and summary byte-for-byte. Require null and nonradial controls, multi-patch consistency, correct light cone, provenance and independent observations before a geometry claim. Use `analysis/fractal/verify.py` and `radial_guard.py` for this optional module. No inferred new law, center or exterior from scale identities.
+
+## B4-F frozen mock results
+
+P-0004/P-0005 pre-result protocols and I-0007/I-0008 records are historical; never retune their thresholds after seeing results. Reproduce `node analysis/fractal/b4f1.mjs` and `node analysis/fractal/b4f2.mjs`. Software assertions passing does not erase the failed sensitivity gate or identical shared formation observations. B4-F3 needs an independent geometry-sensitive physical forward model and realistic nuisance; B0 remains primary. No submodule changes without review.

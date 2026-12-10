@@ -37,7 +37,7 @@ The programme studies the **forward problem** (physical laws and environment →
 | Inverse clock | Equal tracer ages admit different cosmic ages; renewing populations can reach stationary mean ages |
 | Geometry | Conditional synthetic center inversion works, but an alternative center with formation nuisance produces identical ages |
 | Size | Reference particle-horizon radius 46.13 Gly; total spatial extent unknown |
-| Computations | 75/75 research-model assertions re-executed from repository scripts with exact JSON agreement; 19 demo math/static checks and 14 DOM-stub checks; no empirical validation |
+| Computations | 75 earlier model assertions and 81 new B4-F software assertions (exact saved JSON re-execution); 19 demo math/static checks and 14 DOM-stub checks. F1 failed its scientific-method sensitivity gate; no empirical center validation. |
 | Missing | Full evaluated-mass atlas, response covariance, astrophysical likelihood, regular LTB/alternative forward solver, independent observations and replication |
 
 ## 1 · The hypothesis tree
@@ -102,6 +102,9 @@ NICEIL and BABE supply nuclear state and history models; SEED and Objectivity su
 | [I-0003](iterations/I-0003.md) | Does matter age uniquely define cosmic age? | No without clock and formation assumptions |
 | [I-0004](iterations/I-0004.md) | Does a radial age map identify center or global extent? | Only conditional center recovery; extent unidentifiable without extra physics |
 | [I-0005](iterations/I-0005.md) | Is the complete programme internally documented and reproducible? | Consolidation, graphics, demonstrator and audit; no new scientific finding |
+| [I-0006](iterations/I-0006.md) | Can multiscale descriptors and radial derivatives extend P0/CMAT? | Bounded scan reproduced; local center inference insufficient |
+| [I-0007](iterations/I-0007.md) | Can a local multiscale derivative guard recover a common radial scalar? | Failed sensitivity gate; lookback and shared formation confounders |
+| [I-0008](iterations/I-0008.md) | Does a pooled restricted quadratic profile recover the injected signal? | Targeted toy gates passed; physical geometry still nonidentifiable |
 
 Run with Node.js 20+ (no npm packages):
 

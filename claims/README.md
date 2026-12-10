@@ -32,3 +32,10 @@ The full ledger above retains all C-0001–C-0022 statements. Blank lines and mi
 - C-0024 (derived, conditional): spherical Newtonian mass scaling gives g proportional to r^(D-n+1), constant magnitude at D=n-1; not evidence of accelerated expansion. [Formulation](../docs/FRACTAL-FIELD.md).
 - C-0025 (computed, synthetic): radial gradient/Hessian center inverse passed 2,800 synthetic exact-profile cases; nonradial false-center and one-point degeneracy demonstrated by 32 new guard assertions. [I-0006](../iterations/I-0006.md).
 - C-0026 (open): multiscale descriptors may improve P0 held-out predictions or constrain a specified geometry jointly with independent clocks/observations. B4-F not yet executed.
+
+## I-0007/I-0008 — synthetic center benchmark
+
+- C-0027 (computed, negative method result): P-0004 local derivative guard detects 76/400 R1 cases, below registered 80%; corrected N0–N3 0/400 each. [I-0007](../iterations/I-0007.md).
+- C-0028 (computed, conditional): P-0005 pooled quadratic estimator accepts 400/400 R1 and rejects all 400 cases in each corrected N0–N3 and F-independent, under its known noise and restricted profile; R2 not detected. [I-0008](../iterations/I-0008.md).
+- C-0029 (derived/computed counterexample): paired common-formation and radial residual models have identical two-field observations and identical decisions, proving these observations do not identify their underlying interpretation. [Benchmark](../docs/B4F-CENTER-BENCHMARK.md).
+- C-0030 (computed, synthetic): uncorrected homogeneous reference lookback is accepted 400/400 by P-0004, with median candidate distance .01546 Gly from observer; P-0005 rejects the same class on fresh seeds under quadratic adequacy. No empirical center claim.

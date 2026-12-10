@@ -57,3 +57,7 @@ The owner prioritizes redshift-conditioned prediction of matter populations. Bef
 ### P0-M parameter-selection controls
 
 Use [the parameter registry and selection protocol](MATTER-EVOLUTION-PARAMETERS.md). Distinguish observed, inferred, latent, derived, model, nuisance and target quantities. Require independent target labels, selection on a separate validation split or nested cross-validation, and untouched final testing. Derived redshift/time/distance quantities and shared spectral diagnostics must not be counted as independent evidence. Missing variables are not zero. Groupwise feature importance is target- and domain-specific; pre-register score degradation, coverage criteria and search budget before selection.
+
+## B4-F center benchmark implications
+
+[Restricted synthetic pilots](B4F-CENTER-BENCHMARK.md) reveal exact shared formation degeneracy across two age-like tracers. Require an independently calibrated geometry-sensitive observable, physical forward light cones under each candidate, shared formation/calibration nuisance and covariance; compare to no-center null. Do not treat different field labels or disjoint patches as sufficient causal independence. B4-F3 proposed, not executed; no astrophysical data analyzed in B4-F.

@@ -33,3 +33,7 @@ Read [MATTER-EVOLUTION-PARAMETERS](MATTER-EVOLUTION-PARAMETERS.md) and `research
 ## P0-F / B4-F handoff
 
 Read [FRACTAL-FIELD](FRACTAL-FIELD.md), [I-0006](../iterations/I-0006.md) and [analysis instructions](../analysis/fractal/README.md). Original results are reproduced, but conditional. Preserve the 57-family baseline and linked extension registry. Do not interpret 49 rays as independent laws, use tracer D_q as total mass dimension, equate H and omega_g, infer a center from local derivatives, or fit geometry after imposing the null's light cone. Next write the mock protocol with falsifiers and held-out partitions; no observational H6 claim until independent validation. No submodule changes.
+
+## B4-F1/F2 results and next task
+
+Read [benchmark report](B4F-CENTER-BENCHMARK.md), P-0004/P-0005 and I-0007/I-0008. Preserve failed derivative sensitivity gate and exact shared-formation equivalence. The pooled method is a restricted quadratic profile fit, not a universal center reconstruction. Design B4-F3 around an independent geometry-sensitive observable with proper forward model, not another shared age-like field. Register new thresholds/seeds before execution; report realistic covariance, sky mask, selection, coverage and false positives. Do not tune old tests or equate profile center with geometry. Keep P0/B0 as main observational programme, including the concurrent B0 pilot.
