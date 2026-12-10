@@ -1,0 +1,60 @@
+{
+  "schema": "asap-fractal-reproduction/1",
+  "date": "2026-12-10",
+  "scope": "Restricted 12-variable monomial scan and exact-radial synthetic inverse; no data fit.",
+  "original_archive": {
+    "name": "ASAP_fractal_scan.zip",
+    "sha256": "ca7f40362f41c1bce3e32f2c749b1db6b96b2a7d0104aa9ae2f7b39f71870ab5",
+    "stored_in_git": false
+  },
+  "original_source": {
+    "path": "analysis/fractal/scan.py",
+    "sha256": "ab5abc35b0268ffda4dcf8627e6c9aa99f24511d8b4afc5799bade03cf54aa9d",
+    "git_blob": "7254c19cafa466c6d8ba74303fc62a936430f039"
+  },
+  "reexecution": {
+    "command": "python scan.py --out /mnt/data/fractal_recheck --permutations",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "elapsed_seconds": 6.508,
+    "comparison": "All five outputs byte-identical after decompressing GZIP files; GZIP headers may differ."
+  },
+  "artifacts": [
+    {
+      "file": "dimensionless_products.tsv.gz",
+      "rows": 40290,
+      "hash_basis": "decompressed",
+      "sha256": "3833d4cb47798cd91b371c05a3b115f4832a904d419939ab5db88327f7c844e1",
+      "in_git": false
+    },
+    {
+      "file": "ordered_permutations.tsv.gz",
+      "rows": 773520,
+      "hash_basis": "decompressed",
+      "sha256": "0439afc7d5c85a0eb36c559e3b52a2425e5c407541f8dce7fbb20e6719d0d5c2",
+      "in_git": false
+    },
+    {
+      "file": "radial_inverse.tsv",
+      "rows": 2800,
+      "hash_basis": "bytes",
+      "sha256": "3fdcc8fc3e6ff819a29fb5df63288b4972f629d5ac761c6f60155f1ffb0ca269",
+      "in_git": false
+    },
+    {
+      "file": "subset_summary.tsv",
+      "rows": 9724,
+      "hash_basis": "bytes",
+      "sha256": "d417c897a358fdd42ef6cf138d2296338ee43c7180e89bb127d030051d096475",
+      "in_git": false
+    },
+    {
+      "file": "summary.json",
+      "hash_basis": "bytes",
+      "sha256": "600e820a88c57fe128533bd7a209e2d426eb40558edafae1ab397cc008ed3b74",
+      "git_blob": "7ac98fd6b03ef7ae11ddc6b4a56eed8d1542c69d",
+      "in_git": true,
+      "path": "results/fractal/summary.json"
+    }
+  ]
+}
