@@ -1,0 +1,336 @@
+{
+  "schema": "asap-b4f2/1",
+  "scope": "synthetic pooled quadratic fit, not a cosmological fit",
+  "protocol": "protocols/P-0005.md",
+  "config": {
+    "seed": 20271210,
+    "trials": 400,
+    "noise": 0.001,
+    "scales": [
+      0.7,
+      1.4
+    ],
+    "centers": [
+      3,
+      5
+    ],
+    "b": [
+      0.012,
+      0.018
+    ],
+    "base": [
+      12.5,
+      12.1
+    ],
+    "maxD": 10,
+    "minSNR": 5,
+    "maxSymmetry": 0.2,
+    "coherence": 1.5,
+    "minPerScale": 3,
+    "H0": 67.4,
+    "Om": 0.315,
+    "Or": 0.000092,
+    "dz": 0.0005,
+    "zmax": 2
+  },
+  "measurements_per_field": 152,
+  "scenarios": {
+    "N0": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 0.99145928274543,
+      "median_chiB_if_discovered": null
+    },
+    "N1": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 4343.851741676031,
+      "median_chiB_if_discovered": null
+    },
+    "N2": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 1610.961114828663,
+      "median_chiB_if_discovered": null
+    },
+    "N3": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 5510.640896480217,
+      "median_chiB_if_discovered": null
+    },
+    "F-shared": {
+      "n": 400,
+      "discovery": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "guarded": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": 4.034947019537144,
+        "p90": 4.8038562603768975
+      },
+      "median_chiA": 0.9914592827450714,
+      "median_chiB_if_discovered": 1.0382773638970697
+    },
+    "F-independent": {
+      "n": 400,
+      "discovery": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 0.9914592827450714,
+      "median_chiB_if_discovered": 0.9997991235100903
+    },
+    "R1": {
+      "n": 400,
+      "discovery": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "guarded": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": 0.0038968976958024797,
+        "p90": 0.008690150215408882
+      },
+      "accepted_distance_error_Gly": {
+        "median": 0.0030460682061315136,
+        "p90": 0.008322023606078055
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": 4.034947019537144,
+        "p90": 4.8038562603768975
+      },
+      "median_chiA": 0.9914592827450714,
+      "median_chiB_if_discovered": 1.0382773638970697
+    },
+    "R2": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_distance_error_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 165.51331890046103,
+      "median_chiB_if_discovered": null
+    },
+    "Rweak": {
+      "n": 400,
+      "discovery": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "guarded": {
+        "count": 400,
+        "rate": 1,
+        "wilson95": [
+          0.9904877056657034,
+          0.9999999999999999
+        ]
+      },
+      "accepted_center_error_Gly": {
+        "median": 0.0390519408283689,
+        "p90": 0.08513761427824049
+      },
+      "accepted_distance_error_Gly": {
+        "median": 0.030615007577931452,
+        "p90": 0.08379036786345165
+      },
+      "accepted_candidate_distance_Gly": {
+        "median": 4.017219169323505,
+        "p90": 4.827211115075174
+      },
+      "median_chiA": 0.9914592827452131,
+      "median_chiB_if_discovered": 1.0381832396346469
+    },
+    "N0-uncorrected": {
+      "n": 400,
+      "discovery": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "guarded": {
+        "count": 0,
+        "rate": 0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.009512294334296508
+        ]
+      },
+      "accepted_center_error_Gly": null,
+      "accepted_distance_error_Gly": null,
+      "accepted_candidate_distance_Gly": {
+        "median": null,
+        "p90": null
+      },
+      "median_chiA": 10890.08377102522,
+      "median_chiB_if_discovered": null
+    }
+  },
+  "software_assertions": 26,
+  "performance_gates": {
+    "R1_at_least_80pct": true,
+    "null_each_at_most_5pct": true,
+    "F_independent_at_most_5pct": true,
+    "shared_formation_identical": true
+  },
+  "all_targeted_gates_pass": true,
+  "notes": "Fresh seeds relative to B4-F1; paired classes share observations; quadratic family is deliberately restricted. Held-out B fits intercept and curvature but cannot move C. Independent measurement noise and ideal lookback are optimistic. No empirical geometry or calibrated center intervals."
+}
