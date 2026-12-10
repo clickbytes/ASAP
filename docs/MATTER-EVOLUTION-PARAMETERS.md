@@ -221,3 +221,7 @@ If redshift provides no reproducible incremental prediction after environment an
 
 Prepare B0 data and prediction protocol, including target, survey, available/latent variables, preregistered loss/coverage criteria and feature-group search budget. Q-0003/B1 remains the data and response prerequisite for nuclear detail. No catalogue values have been measured or ranked in this update; no new model has been fitted.
 
+
+## P0-F linked extension (2026-12-10)
+
+The 57 baseline families remain unchanged. [Fractal-field registry](../research/fractal-parameters.json) defines nine linked, mostly derived/latent, scale-aware descriptor families: mass scaling D_M, tracer D_q, field slope, three dimensionless groups, expansion shear, scalar derivatives and radial consistency. Do not treat them as independent measurements or expand the finite scan to all baseline variables by implication. [FRACTAL-FIELD](FRACTAL-FIELD.md) specifies their scope and tests.

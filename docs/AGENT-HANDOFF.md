@@ -29,3 +29,7 @@ P0 is the central research postulate: redshift-conditioned probabilistic reconst
 ## P0-M next task: parameter sufficiency
 
 Read [MATTER-EVOLUTION-PARAMETERS](MATTER-EVOLUTION-PARAMETERS.md) and `research/parameter-catalog.json`. Design B0 with a feasible abundance target, known data provenance and a frozen baseline/held-out protocol. Evaluate candidate groups and redundancy before introducing speculative fundamental drift. Do not infer individual nuclear age or a unique region history from redshift. No numeric ranking or minimum count has been established.
+
+## P0-F / B4-F handoff
+
+Read [FRACTAL-FIELD](FRACTAL-FIELD.md), [I-0006](../iterations/I-0006.md) and [analysis instructions](../analysis/fractal/README.md). Original results are reproduced, but conditional. Preserve the 57-family baseline and linked extension registry. Do not interpret 49 rays as independent laws, use tracer D_q as total mass dimension, equate H and omega_g, infer a center from local derivatives, or fit geometry after imposing the null's light cone. Next write the mock protocol with falsifiers and held-out partitions; no observational H6 claim until independent validation. No submodule changes.

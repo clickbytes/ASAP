@@ -25,3 +25,10 @@
 | C-0022 | open | Matched independent age clocks may constrain a physically specified radial cosmology jointly with geometry data. I-0004, S30–S32. |
 
 The full ledger above retains all C-0001–C-0022 statements. Blank lines and mid-table commentary were removed to restore one valid Markdown table; no claim was promoted. See [negative-result scopes](../docs/NEGATIVE-RESULTS.md), [source registry](../sources/README.md), [hypotheses](../HYPOTHESIS.md) and [master synthesis](../docs/MASTER-RESEARCH.md). No new empirical claim in I-0005.
+
+## I-0006 — fractal-field records
+
+- C-0023 (computed, conditional): every dimensionless monomial in the bounded scan reduces to powers of three independent groups in the declared six-primitive toy. 40,290 dimensionless products; 2,382 identities. Evidence: [exact reproduced summary](../results/fractal/summary.json). No new physical law.
+- C-0024 (derived, conditional): spherical Newtonian mass scaling gives g proportional to r^(D-n+1), constant magnitude at D=n-1; not evidence of accelerated expansion. [Formulation](../docs/FRACTAL-FIELD.md).
+- C-0025 (computed, synthetic): radial gradient/Hessian center inverse passed 2,800 synthetic exact-profile cases; nonradial false-center and one-point degeneracy demonstrated by 32 new guard assertions. [I-0006](../iterations/I-0006.md).
+- C-0026 (open): multiscale descriptors may improve P0 held-out predictions or constrain a specified geometry jointly with independent clocks/observations. B4-F not yet executed.

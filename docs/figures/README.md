@@ -20,3 +20,7 @@ From repository root, run `node tools/render-figures.mjs` to regenerate the SVGs
 ## Primary postulate (static concept figure)
 
 [11 — Redshift-conditioned matter evolution](11-redshift-matter.svg): primary P0 workflow. This is a standalone SVG, not an output of the ten-figure generator, and does not plot new numerical results. See [P0](../REDSHIFT-MATTER-EVOLUTION.md).
+
+## P0-F concept figure
+
+[12 — Multiscale field and center inference](12-fractal-field.svg): normalized spherical toy slopes and conditional inverse diagnostics. Static concept artwork, not one of the ten generated SVGs, and not an observed sky map.

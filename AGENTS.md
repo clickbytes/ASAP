@@ -23,3 +23,7 @@ Read [redshift-conditioned matter evolution](docs/REDSHIFT-MATTER-EVOLUTION.md).
 ## P0-M variable registry
 
 Use [the multidimensional parameter catalogue](docs/MATTER-EVOLUTION-PARAMETERS.md) and `research/parameter-catalog.json`. Separate quantities by inferential role, retain units, provenance and covariance, never expose target-derived inputs to validation, and do not claim a minimal predictive parameter set before preregistered held-out testing. Keep variable additions justified by physical relevance and measurable predictive gain. No source or submodule changes without review.
+
+## P0-F / H6 multiscale discipline
+
+Read [FRACTAL-FIELD](docs/FRACTAL-FIELD.md). Retain the original 57-family registry and nine linked descriptor families separately. Distinguish k variables, n spatial dimensions, enclosed-mass D_M and tracer D_q. The original bounded scan is historical, not preregistered; preserve its source and summary byte-for-byte. Require null and nonradial controls, multi-patch consistency, correct light cone, provenance and independent observations before a geometry claim. Use `analysis/fractal/verify.py` and `radial_guard.py` for this optional module. No inferred new law, center or exterior from scale identities.

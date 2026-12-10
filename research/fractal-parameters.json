@@ -1,0 +1,116 @@
+{
+  "schema": "asap-fractal-parameters/1",
+  "date": "2026-12-10",
+  "scope": "P0-F extension to the existing 57-family P0-M catalogue; linked multiscale quantities, not independent fundamental dimensions",
+  "baseline": "research/parameter-catalog.json",
+  "features": [
+    {
+      "id": "mass_scaling",
+      "symbol": "D_M(r,t)",
+      "definition": "d ln M(<r,t)/d ln r; declared mass estimator, origin, window and epoch",
+      "role": "derived/latent",
+      "base_ids": [
+        "mass_distribution",
+        "density"
+      ],
+      "caution": "not tracer D_2 or spatial dimension n"
+    },
+    {
+      "id": "tracer_multifractal",
+      "symbol": "D_q(r,z)",
+      "definition": "generalized moments of declared biased tracer measure across scales",
+      "role": "observation-derived",
+      "base_ids": [
+        "local_context",
+        "selection",
+        "measurement_error"
+      ],
+      "caution": "model mask, bias, redshift-space distortion; not total matter without inference"
+    },
+    {
+      "id": "field_slope",
+      "symbol": "d ln |g| / d ln r",
+      "definition": "field magnitude scale derivative, with covariance",
+      "role": "derived/model",
+      "base_ids": [
+        "mass_distribution",
+        "potential",
+        "tides"
+      ],
+      "caution": "D_M-n+1 is spherical Newtonian identity, not independent evidence"
+    },
+    {
+      "id": "compactness",
+      "symbol": "Pi_C",
+      "definition": "G_n M / (c^2 r^(n-2)) in declared toy geometry",
+      "role": "derived/model",
+      "base_ids": [
+        "mass_distribution",
+        "potential"
+      ],
+      "caution": "not an observed varying constant"
+    },
+    {
+      "id": "expansion_scale",
+      "symbol": "Pi_U",
+      "definition": "H r / c",
+      "role": "derived",
+      "base_ids": [
+        "expansion",
+        "z_cos"
+      ],
+      "caution": "physical/comoving scale must be declared; not independent of H and r"
+    },
+    {
+      "id": "expansion_age",
+      "symbol": "Pi_A",
+      "definition": "H T with T cosmic age",
+      "role": "derived",
+      "base_ids": [
+        "expansion",
+        "t_emit"
+      ],
+      "caution": "not nuclear age; model-dependent"
+    },
+    {
+      "id": "expansion_shear",
+      "symbol": "(H_parallel-H_perp)/H_ref",
+      "definition": "dimensionless expansion anisotropy in a declared geometry",
+      "role": "model/observation-derived",
+      "base_ids": [
+        "expansion",
+        "velocity",
+        "rotation",
+        "tides"
+      ],
+      "caution": "requires independent longitudinal/transverse measurements; undefined if reference rate zero"
+    },
+    {
+      "id": "scalar_derivatives",
+      "symbol": "grad S, Hess S",
+      "definition": "spatial derivatives of calibrated scalar residual on defined common-epoch geometry and smoothing scale",
+      "role": "derived/latent",
+      "base_ids": [
+        "history",
+        "density",
+        "potential",
+        "tides",
+        "measurement_error"
+      ],
+      "caution": "do not directly differentiate redshift-space ages as simultaneous spatial positions"
+    },
+    {
+      "id": "radial_consistency",
+      "symbol": "PKP-lambda_t P; PKu; cross-patch C",
+      "definition": "local Hessian radial consistency residuals and shared-center test",
+      "role": "diagnostic",
+      "base_ids": [
+        "measurement_error",
+        "curvature",
+        "provenance"
+      ],
+      "caution": "necessary local conditions not sufficient; near-zero gradient/curvature means nonidentifiable"
+    }
+  ],
+  "policy": "No count increase claimed for independent parameters; P0-M catalogue stays at 57 baseline families. Test incremental predictive gain, then independent geometry evidence. H0/n=3 first."
+}

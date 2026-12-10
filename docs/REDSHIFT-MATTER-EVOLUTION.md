@@ -64,3 +64,7 @@ SEED and Objectivity are optional, separately falsifiable H2 response branches. 
 The scientifically defensible middle ground: redshift narrows the possible histories, but a region's actual development depends on more than cosmic age. The broad idea is already used in astrophysics; ASAP's proposed unified integration, uncertainty model and predictive performance remain to be tested. No new code, fit, dataset ingestion or scientific validation was performed for this priority change.
 
 See [HYPOTHESIS](../HYPOTHESIS.md), [MASTER-RESEARCH](MASTER-RESEARCH.md), [ROADMAP](ROADMAP.md), [observation protocol](OBSERVATION-PROTOCOL.md), [source registry](../sources/README.md), and [pinned submodules](SUBMODULES.md).
+
+## Multiscale P0-F extension
+
+[Fractal field and multiscale matter](FRACTAL-FIELD.md) adds nine linked descriptor families to B0's candidate search, without assuming independent parameters or a new law. Redshift, environment and structure formation remain the baseline. Test held-out composition improvement first; a residual age/field correlation may motivate B2/B3/B4-F geometry analysis only after null and selection controls. Spatial fractality is not automatically a cosmic clock or evidence of changing stability.

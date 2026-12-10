@@ -16,6 +16,10 @@ The established foundation is cosmic chemical evolution; the new ASAP research t
 
 **P0-M — Multidimensional reconstruction:** redshift is the emission-epoch prior; the candidate catalogue spans 12 physical, historical and observational layers (57 quantity families). The next benchmark compares eight initial feature groups and searches for a minimal, domain-specific predictive set with calibrated uncertainty, not a predetermined universal parameter count. [Multidimensional parameter catalogue and selection plan](docs/MATTER-EVOLUTION-PARAMETERS.md).
 
+**P0-F — Multiscale fields and fractal matter:** the exploratory [fractal-field branch](docs/FRACTAL-FIELD.md) extends P0-M and CMAT with scale-dependent mass descriptors, dimensionless field groups and symmetry diagnostics. A bounded 12-variable scan (18,946,048 monomials over mathematical n=3..6) reduces to three independent dimensionless groups within its toy model. All original outputs were reproduced exactly by content; 2,800 synthetic radial cases and 32 further guard assertions do not constitute an astronomical center measurement. [Reproduce the scan](analysis/fractal/README.md).
+
+![Multiscale field and center inference](docs/figures/12-fractal-field.svg)
+
 The programme studies the **forward problem** (physical laws and environment → nuclear states and populations), the **inverse problem** (material records → clock inference), and the **geometry problem** (independent clocks + expansion and distance observations → constraints on cosmological models). It does not assume that the strongest version of any question is true.
 
 **Read the [complete master research document](docs/MASTER-RESEARCH.md)** for the entire development of the idea, all branches, equations, numerical results, counterexamples, dependencies and next experiments. **[Interactive demonstrator](docs/index.html)** — download or clone and open locally in a browser; [instructions](docs/DEMO.md). GitHub Pages deployment has not been enabled or verified.
@@ -104,4 +108,4 @@ node tools/check.mjs
 node tools/check-submodules.mjs
 ```
 
-[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: define the redshift-conditioned population benchmark B0, ingest a pinned evaluated mass/decay dataset for the state-resolved extension, and design an independent multi-clock mock catalogue; do not jump directly to a cosmological claim.
+[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: define the redshift-conditioned population benchmark B0, ingest a pinned evaluated mass/decay dataset for the state-resolved extension, and design an independent multi-clock mock catalogue; design B4-F's multiscale no-center mock and false-center controls; do not jump directly to a cosmological claim.

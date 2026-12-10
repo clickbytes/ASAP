@@ -20,3 +20,7 @@ The laboratory preserves failures and counterexamples rather than replacing them
 Also imported (not new ASAP results): BABE I-0014 liquid-drop RMS 3.313 MeV limits absolute low-Q prediction; NICEIL I005 disagreements between mass-model separation masks limit confidence in extrapolated boundaries; BABE previously refuted its simple center-outward expansion variants. These results remain in their originating projects; ASAP does not reverse them.
 
 All empirical-looking numerical inputs are dated and identified in the [sources](../sources/README.md). No all-isotope scan, definitive new clock, discovery of varying constants, physical center or finite global size has been achieved.
+
+## I-0006 additional negative controls
+
+N13: counting commutative monomials or cancellation roots as distinct laws/evidence fails because all dimensionless products in this model reduce to three groups. N14: constant inward field magnitude does not imply accelerated expansion. N15: local gradient/Hessian center inference is insufficient: nonspherical fields yield false centers, and a cubic perturbation can be indistinguishable from the radial scalar at a single point to second order. The 32 guard assertions illustrate these explicit counterexamples. [P0-F](FRACTAL-FIELD.md) retains the need for independent multi-patch null tests; no exclusion of all inhomogeneous cosmologies follows.

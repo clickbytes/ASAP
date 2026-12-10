@@ -1,10 +1,10 @@
 {
   "schema": "asap-research-state/1",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0005",
+  "latest_iteration": "I-0006",
   "scientific_model_assertions": {
     "screen": 28,
     "inverse": 24,
@@ -19,13 +19,13 @@
     "pages_deployed_verified": false
   },
   "visuals": {
-    "svg": 11,
+    "svg": 12,
     "generator": "tools/render-figures.mjs",
     "visual_render_verified": false,
     "byte_regeneration_verified": true,
     "generated_svg": 10,
-    "static_concept_svg": 1,
-    "byte_regeneration_verified_scope": "10 original generated SVGs; figure 11 is static conceptual artwork"
+    "static_concept_svg": 2,
+    "byte_regeneration_verified_scope": "10 original generated SVGs; figures 11 and 12 are static concept graphics"
   },
   "branches": [
     {
@@ -67,9 +67,13 @@
     {
       "id": "H5c",
       "state": "global extent unidentifiable without extra model/observations"
+    },
+    {
+      "id": "H6a-H6c",
+      "state": "conditional spherical scaling verified; observational incremental value and exterior dynamics open"
     }
   ],
-  "next": "B0: choose abundance target/data and freeze redshift/environment feature-group benchmark and selection criteria; Q-0003/B1 remains prerequisite for nuclear state detail",
+  "next": "B0: choose abundance target/data and freeze redshift/environment benchmark; B4-F: design multiscale null and false-center mock protocol, then assess independent gain. B1 remains prerequisite for nuclear detail.",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -86,7 +90,8 @@
     "negative": "docs/NEGATIVE-RESULTS.md",
     "observation_protocol": "docs/OBSERVATION-PROTOCOL.md",
     "demo": "docs/index.html",
-    "parameter_catalog": "docs/MATTER-EVOLUTION-PARAMETERS.md"
+    "parameter_catalog": "docs/MATTER-EVOLUTION-PARAMETERS.md",
+    "fractal": "docs/FRACTAL-FIELD.md"
   },
   "consistency_audit": {
     "remote_files": 49,
@@ -118,6 +123,26 @@
       "candidate_quantity_families": 57,
       "initial_candidate_groups": 8,
       "status": "proposed; no measured ranking or fitted predictive model"
+    },
+    "fractal_extension": {
+      "id": "P0-F",
+      "document": "docs/FRACTAL-FIELD.md",
+      "benchmark": "B4-F (proposed)",
+      "status": "reproduced bounded analytic/synthetic scan; no empirical fit",
+      "baseline_parameter_families": 57,
+      "linked_descriptors": 9
     }
+  },
+  "fractal": {
+    "monomials_tested": 18946048,
+    "ordered_tuples": 773520,
+    "dimensionless_products": 40290,
+    "algebraic_identities": 2382,
+    "dimensionless_basis_rank": 3,
+    "radial_cases": 2800,
+    "guard_assertions": 32,
+    "archive_reexecution": "all five content hashes exactly reproduced; original source and summary Git blob hashes verified",
+    "empirical_validation": false,
+    "generated_tables_committed": false
   }
 }

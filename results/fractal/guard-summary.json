@@ -1,0 +1,30 @@
+{
+  "scope": "Exploratory analytic-derivative controls, not observational inference",
+  "command": "python analysis/fractal/radial_guard.py",
+  "runtime": "Python 3.13.5, NumPy 2.3.5 (local container)",
+  "assertions": 32,
+  "dimensions": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "result": "All passed; ellipsoid yields spurious center and radial-consistency residuals in all n; nonradial cubic matches local radial derivatives exactly but fails at displaced point in all n",
+  "n3": {
+    "ellipsoid_center": [
+      0.3717948717948718,
+      -0.5128205128205128,
+      -2.653846153846154
+    ],
+    "ellipsoid_tangent_anisotropy": 0.2170788392884698,
+    "ellipsoid_mixed_curvature": 0.11030661464951959,
+    "displaced_center": [
+      0.33149171270718225,
+      -0.008287292817679592,
+      0.9944751381215466
+    ],
+    "displaced_tangent_anisotropy": 0.16528925619834708,
+    "displaced_mixed_curvature": 0.3326382115288944
+  },
+  "notes": "Summary only; run guard to emit all four n cases. No preregistration claim; created and executed during integration."
+}

@@ -38,3 +38,7 @@
 - Recorded 12 layers, 57 candidate quantity families, eight initial feature groups and a history-aware, domain-specific minimum-set benchmark.
 - Added machine-readable registry and linked it to P0, B0, master synthesis, roadmap and agent instructions. Explicitly distinguish linked/derived parameters, latent histories, targets and observational nuisance.
 - Research design only: no empirical feature ranking, data ingestion, model fit or new physical claim. Existing H0–H5, scientific results and submodule pins preserved.
+
+## 2026-12-10 — I-0006 / P0-F
+- Imported original fractal-field scan and summary with exact Git blob identity, regenerated all five output contents, added checksum verifier and optional NumPy requirement.
+- Integrated multiscale descriptors with P0-M and CMAT, H6 candidate branches, B4-F roadmap, prior-art sources and conceptual SVG; added 32 exploratory radial guard assertions. No empirical finding, no actual center, no new physical law. Bulk generated tables remain reproducible rather than committed. All 16 submodule pins unchanged.

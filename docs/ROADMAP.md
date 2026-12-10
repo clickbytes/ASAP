@@ -73,3 +73,7 @@ Define a redshift-conditioned chemical/nuclear population benchmark using standa
 ## P0-M: parameter sufficiency within B0
 
 Use the [candidate catalogue](MATTER-EVOLUTION-PARAMETERS.md) and its [JSON registry](../research/parameter-catalog.json). First freeze target, available data and fair baselines; then test grouped additions/removals and interactions, calibrated predictive performance, parameter redundancy, cost and generalization. Choose any minimal subset only against preregistered tolerance on validation data, then evaluate on an untouched test set. No measured feature ranking or universal minimal parameter count exists. Q-0003/B1 precedes state-resolved nuclear detail.
+
+## B4-F — multiscale fields and CMAT (after I-0006)
+
+F0 imported/reproduced bounded scan and added synthetic symmetry guard (complete). F1 define mass versus tracer dimensions and window/covariance; design independent redshift/environment/structure prediction under B0. F2 freeze mock null and alternatives, selection, derivative estimator, held-out patches and false-center criteria before running. F3 test conditional gain and center identifiability on realistic light-cone mocks, then independently calibrated data only if validated. F4 require regular covariant dynamics, boundary conditions and independent geometry tests for an exterior-field alternative; stop if no observable distinction or physical consistency. No observed center, universal D, full empirical fit or new coupling. [P0-F](FRACTAL-FIELD.md) · [registry](../research/fractal-parameters.json).

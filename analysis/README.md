@@ -34,3 +34,7 @@ node tools/render-figures.mjs --check
 ```
 
 The checker compares all three analysis outputs against the saved JSON, checks figure regeneration, verifies the demo model snapshot and its pure functions, and checks relative Markdown file links. See [demo validation](../results/demo-validation.json) for the separately executed 19 pure/static and 14 DOM-stub checks, including a fixed horizon integration issue. No real browser layout or deployment test. See [I-0005](../iterations/I-0005.md).
+
+## Fractal-field module (optional Python)
+
+I-0006 imports the original Python scan and exact summary, reproduces all five content hashes, and adds a separate synthetic radial guard. See [reproduction instructions](fractal/README.md) and [manifest](../results/fractal/reproduction.json). Run `python analysis/fractal/verify.py --out output/fractal` after installing its pinned NumPy requirement; run `python analysis/fractal/radial_guard.py` for symmetry counterexamples. These optional Python checks are separate from the existing 75 Node assertions.

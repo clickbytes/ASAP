@@ -67,3 +67,15 @@ Primary publisher abstracts verified again: [S05 Bosch et al. 1996](https://doi.
 | S36 | [The mass-metallicity relation as a ruler for galaxy evolution: Insights from the James Webb Space Telescope (2025)](https://doi.org/10.1051/0004-6361/202451742) | abstract and introduction excerpt | Redshift-, mass- and SFR-dependent enrichment, scatter and baryon-cycle nuisance; JWST samples at z approximately 3–10 |
 
 These support established population-level motivation, not a new deterministic redshift-to-atom mapping. No data reanalysis or complete literature review performed for P0.
+
+## Fractal field / I-0006 targeted literature check (2026-12-10)
+
+| ID | Source | Read | Supported use |
+|---|---|---|---|
+| S37 | [High-redshift long gamma-ray bursts Hubble diagram as a test of basic cosmological relations (2020)](https://academic.oup.com/mnras/article/496/2/1530/5850785) | section 2.3.2 excerpt | Describes the alternative field-fractal model and D=2 gravitational-redshift hypothesis; not proof of it |
+| S38 | [Ntelis et al., Exploring cosmic homogeneity with BOSS DR12 (2017)](https://doi.org/10.1088/1475-7516/2017/06/019) | publisher abstract | Tracer D2 approaches 3 on large scales; estimator-specific homogeneity scale 63.3 +/-0.7 h^-1 Mpc, sample z=0.43–0.7 |
+| S39 | [Investigating cosmic homogeneity using multifractal analysis of SDSS-IV eBOSS DR16 quasars (2024)](https://doi.org/10.1093/mnras/stae1041) | abstract excerpt | Generalized tracer dimensions D_q and scale dependence; not mass D_M about a center |
+| S40 | [Buchert, On average properties of inhomogeneous fluids in GR I (1999 preprint)](https://arxiv.org/abs/gr-qc/9906015) | abstract | Backreaction and averaged curvature in dust cosmologies; prior art, not a validation of an exterior field |
+| S41 | [DES Supernova Program: slow supernovae show cosmological time dilation (2024)](https://doi.org/10.1093/mnras/stae2008) | publisher abstract | 1,504 Type Ia supernovae, z roughly 0.1–1.2; light-curve duration consistent with 1+z scaling |
+
+No new dataset was downloaded or reanalyzed; no full-text systematic review or evidence of priority. These are targeted checks of the archive's anchors. Real alternatives must match independent geometry, structure and time observations.
