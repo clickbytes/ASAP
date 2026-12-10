@@ -10,13 +10,14 @@ const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const run=p=>execFileSync(process.execPath,[path.join(root,p)],{cwd:root,encoding:'utf8'});
 execFileSync(process.execPath,[path.join(root,'tools/check-submodules.mjs')],{cwd:root,stdio:'inherit'});
 let total=0;
-for(const name of ['screen','inverse','tomography']){
+for(const name of ['screen','inverse','tomography','fractal/b4f1','fractal/b4f2']){
  const actual=JSON.parse(run('analysis/'+name+'.mjs')), expected=JSON.parse(read('results/'+name+'.json'));
  // Compare numeric results with relative tolerance across JS engines; preserve nulls and exact structure.
  const check=(a,b)=>{if(typeof a==='number'&&typeof b==='number'){assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(a),Math.abs(b)),name+' numeric mismatch: '+a+' vs '+b);return}if(a!==null&&b!==null&&typeof a==='object'&&typeof b==='object'){assert.deepEqual(Object.keys(a),Object.keys(b));for(const k of Object.keys(a))check(a[k],b[k]);return}assert.deepEqual(a,b)};
- check(actual,expected);total+=actual.tests_passed;console.log(name+': '+actual.tests_passed+' assertions, stored result matched');
+ check(actual,expected);const count=actual.tests_passed??actual.software_assertions;total+=count;console.log(name+': '+count+' assertions, stored result matched');
 }
 execFileSync(process.execPath,[path.join(root,'tools/render-figures.mjs'),'--check'],{cwd:root,stdio:'inherit'});
+execFileSync(process.execPath,[path.join(root,'tools/render-b4f.mjs'),'--check'],{cwd:root,stdio:'inherit'});
 const html=read('docs/index.html'),snapshot=JSON.parse(html.match(/const data=(.*?);\n/)[1]);
 const s=JSON.parse(read('results/screen.json')),i=JSON.parse(read('results/inverse.json')),t=JSON.parse(read('results/tomography.json'));
 assert.deepEqual(snapshot.screen.channels,s.channels);assert.deepEqual(snapshot.screen.interval,s.clock.delta_alpha.map(v=>v*1e6));

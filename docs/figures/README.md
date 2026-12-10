@@ -24,3 +24,7 @@ From repository root, run `node tools/render-figures.mjs` to regenerate the SVGs
 ## P0-F concept figure
 
 [12 — Multiscale field and center inference](12-fractal-field.svg): normalized spherical toy slopes and conditional inverse diagnostics. Static concept artwork, not one of the ten generated SVGs, and not an observed sky map.
+
+## B4-F benchmark figure (generated)
+
+[13 — Synthetic center candidate acceptance](13-center-benchmark.svg) compares recorded outcomes, not empirical center detection. Regenerate `node tools/render-b4f.mjs` or check with `node tools/render-b4f.mjs --check`. Data from both saved B4-F JSON files. No browser rendering audit.

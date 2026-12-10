@@ -4,7 +4,7 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0006",
+  "latest_iteration": "I-0008",
   "scientific_model_assertions": {
     "screen": 28,
     "inverse": 24,
@@ -19,13 +19,13 @@
     "pages_deployed_verified": false
   },
   "visuals": {
-    "svg": 12,
+    "svg": 13,
     "generator": "tools/render-figures.mjs",
     "visual_render_verified": false,
     "byte_regeneration_verified": true,
-    "generated_svg": 10,
+    "generated_svg": 11,
     "static_concept_svg": 2,
-    "byte_regeneration_verified_scope": "10 original generated SVGs; figures 11 and 12 are static concept graphics"
+    "byte_regeneration_verified_scope": "10 original generated SVGs previously checked in JS isolate; parallel B0 import records cross-platform issue with figure 06; figure 13 generated from B4-F saved results; figures 11 and 12 static"
   },
   "branches": [
     {
@@ -70,10 +70,10 @@
     },
     {
       "id": "H6a-H6c",
-      "state": "conditional spherical scaling verified; observational incremental value and exterior dynamics open"
+      "state": "conditional scaling and restricted synthetic profile fit; shared formation nonidentifiability, physical dynamics and empirical gain open"
     }
   ],
-  "next": "B0: choose abundance target/data and freeze redshift/environment benchmark; B4-F: design multiscale null and false-center mock protocol, then assess independent gain. B1 remains prerequisite for nuclear detail.",
+  "next": "B0 primary abundance benchmark: review archived SDSS/GAMA pilot and independent transfer; B4-F3 independent geometry-sensitive joint mock with correlated nuisance and physical light cone; B1 prerequisite for state-resolved nuclear detail",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -91,7 +91,8 @@
     "observation_protocol": "docs/OBSERVATION-PROTOCOL.md",
     "demo": "docs/index.html",
     "parameter_catalog": "docs/MATTER-EVOLUTION-PARAMETERS.md",
-    "fractal": "docs/FRACTAL-FIELD.md"
+    "fractal": "docs/FRACTAL-FIELD.md",
+    "b4f": "docs/B4F-CENTER-BENCHMARK.md"
   },
   "consistency_audit": {
     "remote_files": 49,
@@ -144,8 +145,8 @@
     "fractal_extension": {
       "id": "P0-F",
       "document": "docs/FRACTAL-FIELD.md",
-      "benchmark": "B4-F (proposed)",
-      "status": "reproduced bounded analytic/synthetic scan; no empirical fit",
+      "benchmark": "B4-F1/F2 synthetic pilots complete; B4-F3 proposed",
+      "status": "bounded scan and synthetic center diagnostics reproduced; physical geometry nonidentifiable under shared formation",
       "baseline_parameter_families": 57,
       "linked_descriptors": 9
     }
@@ -160,6 +161,34 @@
     "guard_assertions": 32,
     "archive_reexecution": "all five content hashes exactly reproduced; original source and summary Git blob hashes verified",
     "empirical_validation": false,
-    "generated_tables_committed": false
+    "generated_tables_committed": false,
+    "b4f": {
+      "protocols": [
+        "P-0004",
+        "P-0005"
+      ],
+      "iterations": [
+        "I-0007",
+        "I-0008"
+      ],
+      "scenario_trial_evaluations": 8000,
+      "paired_controls": true,
+      "software_assertions": 81,
+      "local_derivative": {
+        "R1_accepted": 76,
+        "total": 400,
+        "performance_gate_passed": false
+      },
+      "pooled_quadratic": {
+        "R1_accepted": 400,
+        "total": 400,
+        "targeted_toy_gates_passed": true,
+        "R2_accepted": 0
+      },
+      "shared_formation": "exact paired observational equivalence; both methods fail to identify geometry from the two fields",
+      "uncorrected_lookback_F1_accepted": 400,
+      "empirical_validation": false,
+      "reexecution": "both stored scripts rerun in JavaScript isolate with exact JSON agreement"
+    }
   }
 }

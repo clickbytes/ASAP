@@ -42,3 +42,7 @@
 ## 2026-12-10 — I-0006 / P0-F
 - Imported original fractal-field scan and summary with exact Git blob identity, regenerated all five output contents, added checksum verifier and optional NumPy requirement.
 - Integrated multiscale descriptors with P0-M and CMAT, H6 candidate branches, B4-F roadmap, prior-art sources and conceptual SVG; added 32 exploratory radial guard assertions. No empirical finding, no actual center, no new physical law. Bulk generated tables remain reproducible rather than committed. All 16 submodule pins unchanged.
+
+## 2026-12-10 — I-0007 and I-0008 / B4-F synthetic center diagnostics
+- Two separate pre-result protocols and reproducible scripts/results; 8,000 scenario-trial evaluations (paired controls), 81 software assertions. Local derivative guard failed sensitivity; pooled quadratic profile passed targeted toy gates, not general radial inference.
+- Both methods preserve exact shared-formation nonidentifiability. Added result figure, report, next independent-geometry gate and status. No actual astronomical data or new physical claim in B4-F, all submodules unchanged. Concurrent B0 pilot import preserved.
