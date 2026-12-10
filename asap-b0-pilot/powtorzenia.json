@@ -1,0 +1,52 @@
+{
+  "plan_sha256": "353e0df4a72d7f8405c6d4151add70fbaf9774100da496b037646b169c866a1c",
+  "source_sha256": "f4975013b6aeb2035ab2b91e987409941ef66ba62c94efb11f2a9062da02c3cd",
+  "sql_rows": 13954,
+  "qualified_pairs": 219,
+  "weight": 0.18491487976708554,
+  "low": {
+    "n": 88,
+    "cells": 51,
+    "actions": 0,
+    "relative_mse": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "rmse_base": 0.03164114268711505,
+    "rmse_adaptive": 0.03164114268711505,
+    "passed": false
+  },
+  "high": {
+    "n": 131,
+    "cells": 66,
+    "actions": 0,
+    "relative_mse": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "rmse_base": 0.03388525969728564,
+    "rmse_adaptive": 0.03388525969728564,
+    "passed": false
+  },
+  "all": {
+    "n": 219,
+    "cells": 86,
+    "actions": 0,
+    "relative_mse": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "rmse_base": 0.03300185868369148,
+    "rmse_adaptive": 0.03300185868369148,
+    "passed": false
+  }
+}

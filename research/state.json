@@ -115,6 +115,23 @@
     "status": "established epoch/enrichment motivation; integrated predictive model unvalidated",
     "document": "docs/REDSHIFT-MATTER-EVOLUTION.md",
     "benchmark": "B0",
+    "archived_pilot": {
+      "report": "asap-b0-pilot/RAPORT.md",
+      "results": "asap-b0-pilot/wyniki.json",
+      "knowledge_graph": "graf-wiedzy.graphml",
+      "source_commit": "https://github.com/clickbytes/clickbytes/commit/66c71be9f287de9868aa92f9efc5159d65dedc73",
+      "scope": "Retrospective SDSS/GAMA oxygen proxy and a separate exploratory replay of lake-water observations.",
+      "lake_replay": "asap-b0-pilot/permutacje-jezioro.json",
+      "import_checks": {
+        "source_files_with_matching_git_blobs": 52,
+        "replay_command": "python asap-b0-pilot/permutacje_jezioro.py --input <archived workbook> --out <temporary result>",
+        "replay_result": "100 distinct orders, output byte-identical to the archived JSON",
+        "replay_check_elapsed_seconds": 0.63,
+        "suite_command": "node tools/check.mjs",
+        "suite_result": "75 numerical assertions and 16 submodule pins passed. The Windows checkout stopped at the pre-existing SVG byte comparison before and after import. A clean LF checkout under Linux differed only at 06-inverse-time.svg. Regenerating figures in a temporary copy allowed the full suite to pass, including 214 relative Markdown links.",
+        "windows_suite_elapsed_seconds": 1.72
+      }
+    },
     "parameter_extension": {
       "id": "P0-M",
       "document": "docs/MATTER-EVOLUTION-PARAMETERS.md",

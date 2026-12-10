@@ -1,0 +1,7 @@
+# Czy można przenieść kalibrację między polami nieba?
+
+Eksperyment eksploracyjny po wynikach SDSS i transferu do GAMA. Znany był łączny rozrzut i przesunięcie 143 par z dwóch teleskopów. Przy zapisie tego planu wartości ponownego przetworzenia widm SDSS przez GAMA nie były otwierane.
+
+A oznacza etykietę O3N2 z astroML/SDSS, B oznacza tę samą ekspozycję SDSS z katalogu linii GAMA, a C inne widmo tej galaktyki z AAOmega w GAMA. Wymagać identycznych identyfikatorów widma albo zgodnej trójki płyta, MJD, światłowód oraz odległości do 3 sekund łuku i |Δz| < 0,001. Dla B obowiązują ta sama granica S/N, klasyfikacja BPT i dziedzina O3N2 jak w transferze. Jedna para na galaktykę. Dla trójek użyć obu zgodności między C i SDSS. Pokazać osobno przesunięcia B−A, C−B i C−A. Średnie tych różnic są addytywne.
+
+W G09 (RA od 125 do 145 stopni) dopasować wyłącznie medianę B−A. Dodać tę jedną liczbę do A i ocenić względem B w G12 (165–195 stopni) oraz G15 (205–230 stopni). Próg dla prostego wyrównania wynosi co najmniej 100 par testowych, zmniejszenie RMSE o ponad 10%, dodatnią dolną granicę sparowanego 95% przedziału poprawy i |mediana w G09| > 0,01 dex. Przedział z 2000 losowań płyt SDSS. W trójkach próg opisowego rozłożenia różnicy wynosi 50 wspólnych identyfikacji. Sprawdzić wkłady log([N II]/Hα) i log([O III]/Hβ), które wprost sumują się do zmiany wskaźnika. Sam eksperyment mierzy zgodność procedur i nie wyznacza prawdziwej zawartości tlenu.

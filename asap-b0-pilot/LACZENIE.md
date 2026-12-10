@@ -1,0 +1,5 @@
+# Łączenie dwóch pomiarów i prawo do zakończenia
+
+Eksploracja po wynikach wymiany dopasowania prostego na złożone. Oba pola testowe i ich zbiorcze wyniki zostały już obejrzane. Hipotezę o łączeniu należy w przyszłości sprawdzić w nietkniętym katalogu.
+
+Dla taniego pomiaru b, nowego c i etykiety A mieszać b+w(c−b). Jedną wspólną wagę w przedziale [0,1] oszacować w G09, minimalizując błąd kwadratowy. Przy braku użytecznego c stosować b. Do nauki rankingu uzyskać sparowane zyski poza płytą uczącą wagę i obie poprawki medianowe, w pięciu grupach płyt wyznaczonych ich posortowanym indeksem modulo 5. Na takich etykietach dopasować to samo płytkie drzewo co poprzednio. W G12/G15 użyć wyłącznie wagi i poprawek z G09. Limit 25%, z możliwością zakończenia, jeśli oczekiwana korzyść ≤0. Reguła EW Hβ i losowa mają dostać dokładnie tyle samo zakupów co drzewo. Pokazać oba zakresy z. Kryterium kontynuacji to >1% poprawy MSE nad brakiem zakupów, dolna granica 95% >0, na obu zakresach. Przewaga nad najprostszą regułą wymaga dodatkowego porównania. Zachować również niewygodne wyniki dla pełnego zastąpienia pomiaru. Koszty są umowne i liczą odczyty z katalogu.

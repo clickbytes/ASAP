@@ -8,6 +8,8 @@
 
 ## Primary postulate (P0)
 
+The [SDSS/GAMA B0 pilot report](asap-b0-pilot/RAPORT.md) records the oxygen-abundance proxy benchmark and the limits of its transfer between surveys. The report also includes a separate exploratory [replay of 100 lake-water observation orders](asap-b0-pilot/permutacje-jezioro.json). The [interactive knowledge graph](graf-wiedzy.html) opens locally and is also available as [GraphML](graf-wiedzy.graphml). The original report and graph are in Polish.
+
 > Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.
 
 ![Primary redshift-conditioned reconstruction workflow](docs/figures/11-redshift-matter.svg)

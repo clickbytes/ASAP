@@ -1,0 +1,82 @@
+{
+  "costs": {
+    "(1, 1, 1)": {
+      "cost_units": 6078,
+      "selected": 6078,
+      "fixed_band": "u",
+      "fixed_selected": 6078,
+      "relative_mse": {
+        "estimate": 0.009869339050154524,
+        "ci95": [
+          0.005455868527651947,
+          0.014188884034140686
+        ]
+      }
+    },
+    "(2, 1, 1)": {
+      "cost_units": 6078,
+      "selected": 5341,
+      "fixed_band": "i",
+      "fixed_selected": 6078,
+      "relative_mse": {
+        "estimate": 0.007883376891858473,
+        "ci95": [
+          0.00400339522989693,
+          0.011912330063422785
+        ]
+      }
+    },
+    "(4, 1, 1)": {
+      "cost_units": 6076,
+      "selected": 5803,
+      "fixed_band": "i",
+      "fixed_selected": 6076,
+      "relative_mse": {
+        "estimate": 0.006765891120816159,
+        "ci95": [
+          0.0030563346190777304,
+          0.01070197159550532
+        ]
+      }
+    },
+    "(1, 1, 2)": {
+      "cost_units": 6078,
+      "selected": 5741,
+      "fixed_band": "u",
+      "fixed_selected": 6078,
+      "relative_mse": {
+        "estimate": 0.008568009362114104,
+        "ci95": [
+          0.004560123398230731,
+          0.012513619780567115
+        ]
+      }
+    }
+  },
+  "interval_score": {
+    "base": {
+      "halfwidth": 0.06955008869195112,
+      "score": 0.1917696100808304
+    },
+    "adaptive": {
+      "halfwidth": 0.06912809223167038,
+      "score": 0.19002606493597987
+    }
+  },
+  "direct_Te": {
+    "catalogued": 309,
+    "finite_coordinates_and_y": 308,
+    "data_sha256": "08604d2006eb61cc4790cd9febfab6ecc4c9fd8fe74bd0d8229847790e7a7283",
+    "all_matched": {
+      "n": 1,
+      "median_difference": 0.03284435013932807,
+      "rms": 0.03284435013932807
+    },
+    "test_matched": {
+      "n": 0,
+      "median_difference": null,
+      "rms": null
+    },
+    "coverage_threshold": 100
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "csv_sha256": "6aee55ff050ba967896e73ea8e0d7e8ab770e1763ac9340132f8657367e50eb7",
+  "cutflow": {
+    "unique_sql": 7407,
+    "photometry": 7356,
+    "star_forming_in_calibration": 6101,
+    "after_overlap_exclusion": 5958
+  },
+  "strategy": {
+    "best_band": 1,
+    "rule": "blue",
+    "rule_band": 2,
+    "radius": 0.06832010193682692,
+    "base_radius": 0.06896571755634007,
+    "band_radius": 0.06848488428795463
+  },
+  "transfer_protocol_sha256": "c6837a4011d3a7c4c0b51fa2749a89f307d5d067ab2911ceda280a7e17a1c9b4",
+  "sdss_test": {
+    "n": 24315,
+    "plates": 388,
+    "purchases": 6078,
+    "band_counts": {
+      "none": 18237,
+      "u": 2800,
+      "i": 1955,
+      "z": 1323
+    },
+    "rmse": {
+      "adaptive": 0.04351153640169192,
+      "fixed_random": 0.0437834498556444,
+      "simple": 0.043630536429050445,
+      "action_permutation": 0.04380142089008142,
+      "no_purchase": 0.0439093494381038
+    },
+    "relative_mse_vs_fixed": {
+      "estimate": 0.01238226347912974,
+      "ci95": [
+        0.007748680478285872,
+        0.016995465548511852
+      ]
+    },
+    "relative_mse_vs_simple": {
+      "estimate": 0.005447457394777033,
+      "ci95": [
+        0.000431454507404333,
+        0.010082619572791444
+      ]
+    },
+    "relative_mse_vs_permuted": {
+      "estimate": 0.013192505294360113,
+      "ci95": [
+        0.008822901758947885,
+        0.017435873859764358
+      ]
+    },
+    "coverage": 0.8938926588525602,
+    "interval_width": 0.13664020387365383,
+    "subgroups": {
+      "bought": {
+        "n": 6078,
+        "coverage": 0.8631128660743665,
+        "rmse": 0.04843614403909479,
+        "purchase_fraction": 1.0
+      },
+      "skipped": {
+        "n": 18237,
+        "coverage": 0.9041509020123923,
+        "rmse": 0.04174138489049892,
+        "purchase_fraction": 0.0
+      },
+      "lower_z": {
+        "n": 12157,
+        "coverage": 0.8745578678950399,
+        "rmse": 0.04616089580736395,
+        "purchase_fraction": 0.2732582051492967
+      },
+      "upper_z": {
+        "n": 12158,
+        "coverage": 0.9132258595163678,
+        "rmse": 0.04069027941565294,
+        "purchase_fraction": 0.2266820200690903
+      },
+      "blue": {
+        "n": 12157,
+        "coverage": 0.8735707822653616,
+        "rmse": 0.045935008037978904,
+        "purchase_fraction": 0.24808752159249814
+      },
+      "red": {
+        "n": 12158,
+        "coverage": 0.9142128639578878,
+        "rmse": 0.04094509086729152,
+        "purchase_fraction": 0.25185063332784996
+      }
+    },
+    "base_vs_imaging": {
+      "estimate": 0.25872510886501465,
+      "ci95": [
+        0.24611214565390532,
+        0.27109070990022105
+      ]
+    },
+    "base_bias": -0.00020231169362004106,
+    "base_coverage": 0.8948385770100761,
+    "no_z_rmse": 0.05099966904069683
+  },
+  "gama_bright": {
+    "n": 625,
+    "plates": 169,
+    "purchases": 156,
+    "band_counts": {
+      "none": 469,
+      "u": 31,
+      "i": 60,
+      "z": 65
+    },
+    "rmse": {
+      "adaptive": 0.06651244308777021,
+      "fixed_random": 0.06746218958587806,
+      "simple": 0.06791459579654106,
+      "action_permutation": 0.06731293025731597,
+      "no_purchase": 0.06751499064563318
+    },
+    "relative_mse_vs_fixed": {
+      "estimate": 0.027958213073295046,
+      "ci95": [
+        -0.0006906070553304444,
+        0.056992723230300656
+      ]
+    },
+    "relative_mse_vs_simple": {
+      "estimate": 0.0408653955553957,
+      "ci95": [
+        0.008387397763911059,
+        0.07258987731355102
+      ]
+    },
+    "relative_mse_vs_permuted": {
+      "estimate": 0.023642633267445423,
+      "ci95": [
+        -0.002935307763234262,
+        0.05007408097836271
+      ]
+    },
+    "coverage": 0.672,
+    "interval_width": 0.13664020387365383,
+    "subgroups": {
+      "bought": {
+        "n": 156,
+        "coverage": 0.6410256410256411,
+        "rmse": 0.07037624110393467,
+        "purchase_fraction": 1.0
+      },
+      "skipped": {
+        "n": 469,
+        "coverage": 0.6823027718550106,
+        "rmse": 0.06517651103081838,
+        "purchase_fraction": 0.0
+      },
+      "lower_z": {
+        "n": 312,
+        "coverage": 0.6538461538461539,
+        "rmse": 0.06874852569894992,
+        "purchase_fraction": 0.32371794871794873
+      },
+      "upper_z": {
+        "n": 313,
+        "coverage": 0.6900958466453674,
+        "rmse": 0.06420604873510852,
+        "purchase_fraction": 0.1757188498402556
+      },
+      "blue": {
+        "n": 312,
+        "coverage": 0.6346153846153846,
+        "rmse": 0.06692628828804485,
+        "purchase_fraction": 0.3814102564102564
+      },
+      "red": {
+        "n": 313,
+        "coverage": 0.7092651757188498,
+        "rmse": 0.06609734138552398,
+        "purchase_fraction": 0.1182108626198083
+      }
+    },
+    "base_vs_imaging": {
+      "estimate": 0.13575085617011728,
+      "ci95": [
+        0.06990912476007985,
+        0.19558086353556367
+      ]
+    },
+    "base_bias": 0.03808174053913059,
+    "base_coverage": 0.6768,
+    "no_z_rmse": 0.07262409488785009
+  },
+  "gama_faint": {
+    "n": 5333,
+    "plates": 186,
+    "purchases": 1333,
+    "band_counts": {
+      "none": 4000,
+      "u": 199,
+      "i": 996,
+      "z": 138
+    },
+    "rmse": {
+      "adaptive": 0.13083994639323585,
+      "fixed_random": 0.1309939652880131,
+      "simple": 0.13067834025455338,
+      "action_permutation": 0.13009330827012786,
+      "no_purchase": 0.1314540050474824
+    },
+    "relative_mse_vs_fixed": {
+      "estimate": 0.0023501593981095636,
+      "ci95": [
+        -0.002100198858537927,
+        0.006669827318381199
+      ]
+    },
+    "relative_mse_vs_simple": {
+      "estimate": -0.0024748717376645857,
+      "ci95": [
+        -0.005571516432745488,
+        0.0005320085588666356
+      ]
+    },
+    "relative_mse_vs_permuted": {
+      "estimate": -0.011511440592694822,
+      "ci95": [
+        -0.015441517335729238,
+        -0.0075740073255775265
+      ]
+    },
+    "coverage": 0.240577536096006,
+    "interval_width": 0.13664020387365383,
+    "subgroups": {
+      "bought": {
+        "n": 1333,
+        "coverage": 0.24681170292573143,
+        "rmse": 0.1211009684628348,
+        "purchase_fraction": 1.0
+      },
+      "skipped": {
+        "n": 4000,
+        "coverage": 0.2385,
+        "rmse": 0.13392822494947362,
+        "purchase_fraction": 0.0
+      },
+      "lower_z": {
+        "n": 2666,
+        "coverage": 0.2651912978244561,
+        "rmse": 0.12603231649657917,
+        "purchase_fraction": 0.32408102025506375
+      },
+      "upper_z": {
+        "n": 2667,
+        "coverage": 0.21597300337457817,
+        "rmse": 0.13547536785599676,
+        "purchase_fraction": 0.17585301837270342
+      },
+      "blue": {
+        "n": 2665,
+        "coverage": 0.23151969981238274,
+        "rmse": 0.12631785746542906,
+        "purchase_fraction": 0.4318949343339587
+      },
+      "red": {
+        "n": 2668,
+        "coverage": 0.24962518740629686,
+        "rmse": 0.13520604436099548,
+        "purchase_fraction": 0.068215892053973
+      }
+    },
+    "base_vs_imaging": {
+      "estimate": -0.06486548627902788,
+      "ci95": [
+        -0.0766406507849431,
+        -0.05212326641330473
+      ]
+    },
+    "base_bias": 0.11258466314183233,
+    "base_coverage": 0.23982748921807612,
+    "no_z_rmse": 0.12738739212399788
+  },
+  "overlap_n": 143,
+  "overlap_diagnostic": {
+    "n": 143,
+    "median_gama_minus_sdss": -0.03071819136443743,
+    "rmse_between_surveys": 0.045622022477968704,
+    "central_68pct": [
+      -0.06091054116256558,
+      -0.010000411527875954
+    ],
+    "median_dz": 3.2681956005101154e-05
+  }
+}
