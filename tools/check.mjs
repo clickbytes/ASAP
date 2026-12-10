@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import {models} from '../analysis/demo-models.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 const run=p=>execFileSync(process.execPath,[path.join(root,p)],{cwd:root,encoding:'utf8'});
 execFileSync(process.execPath,[path.join(root,'tools/check-submodules.mjs')],{cwd:root,stdio:'inherit'});
 let total=0;

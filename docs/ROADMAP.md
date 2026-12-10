@@ -1,5 +1,7 @@
 # Research graph and decision gates
 
+For budgeted observations of ionized gas, the [completed archival replay](../iterations/I-0010.md) establishes the r-image allocation rule as a comparator. The next operational test should use real field footprints, overheads and a new spectroscopic survey, with elapsed observing time to a fixed precision as its endpoint. The [RL tree](RL-RESEARCH-TREE.md) describes the alternatives and their evaluation gates.
+
 The end product is not a speculative animated periodic table. It is a versioned **conditional stability atlas** with a present-day reference, physical sensitivities, cosmic histories, observation operators and uncertainty. All changes must be falsifiable and compared to H0.
 
 ```mermaid

@@ -1,0 +1,1169 @@
+{
+  "physical": {
+    "hosts": {
+      "IC5332": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.13380265200181873,
+          "Hb_over_Ha": 0.000711434556865953,
+          "NII_over_Ha": 0.008524702421184416
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.02863376752838921,
+          "balmer": 0.00015224699516931393,
+          "nitrogen": 0.001824286318133465
+        },
+        "first_order_independent_flux_se_dex": 7.955399873075126e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 613,
+            "log_ratio_mixing": 0.008524702421184416
+          },
+          "Ha_Hb": {
+            "n": 613,
+            "log_ratio_mixing": -0.000711434556865953
+          },
+          "OIII_Hb": {
+            "n": 613,
+            "log_ratio_mixing": 0.13309121744495284
+          },
+          "SII6716_6730": {
+            "n": 613,
+            "log_ratio_mixing": 0.0006103035922205291
+          },
+          "SIII9068_SII": {
+            "n": 350,
+            "log_ratio_mixing": 0.012426159751255161
+          }
+        }
+      },
+      "NGC0628": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.08744701459681159,
+          "Hb_over_Ha": 0.002965522532508702,
+          "NII_over_Ha": 0.00457426196775268
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01871366112371768,
+          "balmer": 0.0006346218219568622,
+          "nitrogen": 0.0009788920610990734
+        },
+        "first_order_independent_flux_se_dex": 2.8686155072836753e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 2385,
+            "log_ratio_mixing": 0.00457426196775268
+          },
+          "Ha_Hb": {
+            "n": 2385,
+            "log_ratio_mixing": -0.002965522532508702
+          },
+          "OIII_Hb": {
+            "n": 2385,
+            "log_ratio_mixing": 0.08448149206430311
+          },
+          "SII6716_6730": {
+            "n": 2385,
+            "log_ratio_mixing": 0.0008834397763549662
+          },
+          "SIII9068_SII": {
+            "n": 1251,
+            "log_ratio_mixing": 0.04458918516572907
+          }
+        }
+      },
+      "NGC1087": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.05810720577896289,
+          "Hb_over_Ha": 0.0015785297201839077,
+          "NII_over_Ha": 0.004041206284470689
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.012434942036698059,
+          "balmer": 0.00033780536011935626,
+          "nitrogen": 0.0008648181448767273
+        },
+        "first_order_independent_flux_se_dex": 8.526954386649352e-06,
+        "ratios": {
+          "NII_Ha": {
+            "n": 924,
+            "log_ratio_mixing": 0.004041206284470689
+          },
+          "Ha_Hb": {
+            "n": 924,
+            "log_ratio_mixing": -0.0015785297201839077
+          },
+          "OIII_Hb": {
+            "n": 924,
+            "log_ratio_mixing": 0.05652867605877909
+          },
+          "SII6716_6730": {
+            "n": 924,
+            "log_ratio_mixing": 0.0010321903125434795
+          },
+          "SIII9068_SII": {
+            "n": 888,
+            "log_ratio_mixing": 0.006043024285794063
+          }
+        }
+      },
+      "NGC1300": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.07321125152143981,
+          "Hb_over_Ha": 0.003863145373099064,
+          "NII_over_Ha": 0.0031553556884094114
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01566720782558812,
+          "balmer": 0.0008267131098431996,
+          "nitrogen": 0.000675246117319614
+        },
+        "first_order_independent_flux_se_dex": 4.036235082290199e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1112,
+            "log_ratio_mixing": 0.0031553556884094114
+          },
+          "Ha_Hb": {
+            "n": 1112,
+            "log_ratio_mixing": -0.003863145373099064
+          },
+          "OIII_Hb": {
+            "n": 1112,
+            "log_ratio_mixing": 0.06934810614834042
+          },
+          "SII6716_6730": {
+            "n": 1112,
+            "log_ratio_mixing": -0.00031688002682994654
+          },
+          "SIII9068_SII": {
+            "n": 968,
+            "log_ratio_mixing": 0.015868236397941438
+          }
+        }
+      },
+      "NGC1365": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.16629990368908998,
+          "Hb_over_Ha": 0.022538570533379598,
+          "NII_over_Ha": 0.004948139794169026
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.035588179389465256,
+          "balmer": 0.004823254094143234,
+          "nitrogen": 0.0010589019159521716
+        },
+        "first_order_independent_flux_se_dex": 1.9022082601636026e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 855,
+            "log_ratio_mixing": 0.004948139794169026
+          },
+          "Ha_Hb": {
+            "n": 855,
+            "log_ratio_mixing": -0.02253857053337971
+          },
+          "OIII_Hb": {
+            "n": 855,
+            "log_ratio_mixing": 0.1437613331557105
+          },
+          "SII6716_6730": {
+            "n": 855,
+            "log_ratio_mixing": 0.005929798379788895
+          },
+          "SIII9068_SII": {
+            "n": 837,
+            "log_ratio_mixing": -0.00246316667090829
+          }
+        }
+      },
+      "NGC1385": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.025723314938167596,
+          "Hb_over_Ha": 0.002912059831124081,
+          "NII_over_Ha": 0.002851830121386345
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.0055047893967678655,
+          "balmer": 0.0006231808038605533,
+          "nitrogen": 0.0006102916459766779
+        },
+        "first_order_independent_flux_se_dex": 4.717564670053e-06,
+        "ratios": {
+          "NII_Ha": {
+            "n": 980,
+            "log_ratio_mixing": 0.002851830121386345
+          },
+          "Ha_Hb": {
+            "n": 980,
+            "log_ratio_mixing": -0.00291205983112397
+          },
+          "OIII_Hb": {
+            "n": 980,
+            "log_ratio_mixing": 0.022811255107043404
+          },
+          "SII6716_6730": {
+            "n": 980,
+            "log_ratio_mixing": 0.0007096052956185872
+          },
+          "SIII9068_SII": {
+            "n": 944,
+            "log_ratio_mixing": 0.005034955074195935
+          }
+        }
+      },
+      "NGC1433": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.09430800036071951,
+          "Hb_over_Ha": 0.002143608516067763,
+          "NII_over_Ha": 0.004641220426202297
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.020181912077193977,
+          "balmer": 0.0004587322224385013,
+          "nitrogen": 0.0009932211712072915
+        },
+        "first_order_independent_flux_se_dex": 5.2908352789510064e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1217,
+            "log_ratio_mixing": 0.004641220426202297
+          },
+          "Ha_Hb": {
+            "n": 1217,
+            "log_ratio_mixing": -0.002143608516067763
+          },
+          "OIII_Hb": {
+            "n": 1217,
+            "log_ratio_mixing": 0.09216439184465175
+          },
+          "SII6716_6730": {
+            "n": 1217,
+            "log_ratio_mixing": 9.323516894305106e-05
+          },
+          "SIII9068_SII": {
+            "n": 633,
+            "log_ratio_mixing": 0.024471700449684386
+          }
+        }
+      },
+      "NGC1512": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.04500236025551829,
+          "Hb_over_Ha": 0.0023293197036348134,
+          "NII_over_Ha": 0.003024341694586763
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.009630505094680915,
+          "balmer": 0.0004984744165778501,
+          "nitrogen": 0.0006472091226415673
+        },
+        "first_order_independent_flux_se_dex": 3.3376498145831585e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 481,
+            "log_ratio_mixing": 0.003024341694586763
+          },
+          "Ha_Hb": {
+            "n": 481,
+            "log_ratio_mixing": -0.0023293197036348134
+          },
+          "OIII_Hb": {
+            "n": 481,
+            "log_ratio_mixing": 0.04267304055188326
+          },
+          "SII6716_6730": {
+            "n": 481,
+            "log_ratio_mixing": 0.001204199316765242
+          },
+          "SIII9068_SII": {
+            "n": 328,
+            "log_ratio_mixing": 0.019761662818517878
+          }
+        }
+      },
+      "NGC1566": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.08134970065295377,
+          "Hb_over_Ha": 0.004901953447014495,
+          "NII_over_Ha": 0.001961424344020024
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.017408835939732106,
+          "balmer": 0.001049018037661102,
+          "nitrogen": 0.00041974480962028515
+        },
+        "first_order_independent_flux_se_dex": 1.0454388884565028e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1651,
+            "log_ratio_mixing": 0.001961424344020135
+          },
+          "Ha_Hb": {
+            "n": 1651,
+            "log_ratio_mixing": -0.004901953447014495
+          },
+          "OIII_Hb": {
+            "n": 1651,
+            "log_ratio_mixing": 0.07644774720593916
+          },
+          "SII6716_6730": {
+            "n": 1651,
+            "log_ratio_mixing": 0.003632304149645743
+          },
+          "SIII9068_SII": {
+            "n": 1568,
+            "log_ratio_mixing": 0.016132547626547367
+          }
+        }
+      },
+      "NGC1672": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.108991202241016,
+          "Hb_over_Ha": 0.007200207367831557,
+          "NII_over_Ha": 0.0032142068321274198
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.023324117279577422,
+          "balmer": 0.0015408443767159531,
+          "nitrogen": 0.0006878402620752678
+        },
+        "first_order_independent_flux_se_dex": 1.4293432746031716e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1093,
+            "log_ratio_mixing": 0.0032142068321274198
+          },
+          "Ha_Hb": {
+            "n": 1093,
+            "log_ratio_mixing": -0.007200207367831557
+          },
+          "OIII_Hb": {
+            "n": 1093,
+            "log_ratio_mixing": 0.10179099487318433
+          },
+          "SII6716_6730": {
+            "n": 1093,
+            "log_ratio_mixing": 0.002934798368124117
+          },
+          "SIII9068_SII": {
+            "n": 965,
+            "log_ratio_mixing": 0.014652955888490915
+          }
+        }
+      },
+      "NGC2835": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.0889001936962871,
+          "Hb_over_Ha": 0.0013187087181695256,
+          "NII_over_Ha": 0.012644590524912624
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01902464145100544,
+          "balmer": 0.0002822036656882785,
+          "nitrogen": 0.0027059423723313015
+        },
+        "first_order_independent_flux_se_dex": 1.666356049482008e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 890,
+            "log_ratio_mixing": 0.012644590524912624
+          },
+          "Ha_Hb": {
+            "n": 890,
+            "log_ratio_mixing": -0.0013187087181696366
+          },
+          "OIII_Hb": {
+            "n": 890,
+            "log_ratio_mixing": 0.08758148497811742
+          },
+          "SII6716_6730": {
+            "n": 890,
+            "log_ratio_mixing": 0.0007000549361228514
+          },
+          "SIII9068_SII": {
+            "n": 762,
+            "log_ratio_mixing": -0.00031233249325202106
+          }
+        }
+      },
+      "NGC3351": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.06899118782223712,
+          "Hb_over_Ha": 0.004093480376680336,
+          "NII_over_Ha": 0.007771074707364378
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.014764114193958743,
+          "balmer": 0.000876004800609592,
+          "nitrogen": 0.001663009987375977
+        },
+        "first_order_independent_flux_se_dex": 4.788209307078679e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 766,
+            "log_ratio_mixing": 0.007771074707364378
+          },
+          "Ha_Hb": {
+            "n": 766,
+            "log_ratio_mixing": -0.004093480376680336
+          },
+          "OIII_Hb": {
+            "n": 766,
+            "log_ratio_mixing": 0.06489770744555678
+          },
+          "SII6716_6730": {
+            "n": 766,
+            "log_ratio_mixing": -0.00040929605952964854
+          },
+          "SIII9068_SII": {
+            "n": 387,
+            "log_ratio_mixing": 0.02705412074146829
+          }
+        }
+      },
+      "NGC3627": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.04708437626898121,
+          "Hb_over_Ha": 0.009442503838883454,
+          "NII_over_Ha": 0.004052525937324802
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01007605652156198,
+          "balmer": 0.002020695821521059,
+          "nitrogen": 0.0008672405505875077
+        },
+        "first_order_independent_flux_se_dex": 1.767350858708649e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1013,
+            "log_ratio_mixing": 0.004052525937324802
+          },
+          "Ha_Hb": {
+            "n": 1013,
+            "log_ratio_mixing": -0.009442503838883565
+          },
+          "OIII_Hb": {
+            "n": 1013,
+            "log_ratio_mixing": 0.03764187243009742
+          },
+          "SII6716_6730": {
+            "n": 1013,
+            "log_ratio_mixing": 0.0005023040392428402
+          },
+          "SIII9068_SII": {
+            "n": 803,
+            "log_ratio_mixing": 0.06693208722131094
+          }
+        }
+      },
+      "NGC4254": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.10059902901642426,
+          "Hb_over_Ha": 0.0035801863429719694,
+          "NII_over_Ha": 0.00411522875111614
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.02152819220951479,
+          "balmer": 0.0007661598773960014,
+          "nitrogen": 0.0008806589527388539
+        },
+        "first_order_independent_flux_se_dex": 1.2608749977548467e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 2604,
+            "log_ratio_mixing": 0.00411522875111614
+          },
+          "Ha_Hb": {
+            "n": 2604,
+            "log_ratio_mixing": -0.0035801863429718583
+          },
+          "OIII_Hb": {
+            "n": 2604,
+            "log_ratio_mixing": 0.09701884267345262
+          },
+          "SII6716_6730": {
+            "n": 2604,
+            "log_ratio_mixing": 0.0010554257457056626
+          },
+          "SIII9068_SII": {
+            "n": 2479,
+            "log_ratio_mixing": 0.028493136381400164
+          }
+        }
+      },
+      "NGC4303": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.06312546630358606,
+          "Hb_over_Ha": 0.0029452144011548054,
+          "NII_over_Ha": 0.0022536571695401797
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.013508849788967417,
+          "balmer": 0.0006302758818471283,
+          "nitrogen": 0.00048228263428159844
+        },
+        "first_order_independent_flux_se_dex": 9.00303056437978e-06,
+        "ratios": {
+          "NII_Ha": {
+            "n": 2204,
+            "log_ratio_mixing": 0.0022536571695401797
+          },
+          "Ha_Hb": {
+            "n": 2204,
+            "log_ratio_mixing": -0.0029452144011548054
+          },
+          "OIII_Hb": {
+            "n": 2204,
+            "log_ratio_mixing": 0.06018025190243115
+          },
+          "SII6716_6730": {
+            "n": 2204,
+            "log_ratio_mixing": 0.0008635798739821121
+          },
+          "SIII9068_SII": {
+            "n": 2090,
+            "log_ratio_mixing": 0.01712484993219454
+          }
+        }
+      },
+      "NGC4321": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.05703690826308416,
+          "Hb_over_Ha": 0.0035723067744152237,
+          "NII_over_Ha": 0.008617141344447798
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01220589836830001,
+          "balmer": 0.0007644736497248579,
+          "nitrogen": 0.0018440682477118288
+        },
+        "first_order_independent_flux_se_dex": 2.38896697945607e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1402,
+            "log_ratio_mixing": 0.008617141344447798
+          },
+          "Ha_Hb": {
+            "n": 1402,
+            "log_ratio_mixing": -0.0035723067744151127
+          },
+          "OIII_Hb": {
+            "n": 1402,
+            "log_ratio_mixing": 0.05346460148866883
+          },
+          "SII6716_6730": {
+            "n": 1402,
+            "log_ratio_mixing": 0.0012343892729653194
+          },
+          "SIII9068_SII": {
+            "n": 1297,
+            "log_ratio_mixing": 0.048607273036834986
+          }
+        }
+      },
+      "NGC4535": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.08645522608578982,
+          "Hb_over_Ha": 0.003925416962579309,
+          "NII_over_Ha": 0.00785698305678656
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.01850141838235902,
+          "balmer": 0.0008400392299919721,
+          "nitrogen": 0.0016813943741523236
+        },
+        "first_order_independent_flux_se_dex": 4.0265382965431524e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1379,
+            "log_ratio_mixing": 0.00785698305678656
+          },
+          "Ha_Hb": {
+            "n": 1379,
+            "log_ratio_mixing": -0.003925416962579309
+          },
+          "OIII_Hb": {
+            "n": 1379,
+            "log_ratio_mixing": 0.08252980912321062
+          },
+          "SII6716_6730": {
+            "n": 1379,
+            "log_ratio_mixing": -0.0017788237512695593
+          },
+          "SIII9068_SII": {
+            "n": 864,
+            "log_ratio_mixing": 0.04705232733047959
+          }
+        }
+      },
+      "NGC5068": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.10230643714717058,
+          "Hb_over_Ha": 0.0010236116357315028,
+          "NII_over_Ha": 0.017953853270979758
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.021893577549494503,
+          "balmer": 0.0002190528900465416,
+          "nitrogen": 0.0038421245999896683
+        },
+        "first_order_independent_flux_se_dex": 1.1868163317574834e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 1552,
+            "log_ratio_mixing": 0.017953853270979758
+          },
+          "Ha_Hb": {
+            "n": 1552,
+            "log_ratio_mixing": -0.0010236116357315028
+          },
+          "OIII_Hb": {
+            "n": 1552,
+            "log_ratio_mixing": 0.10128282551143906
+          },
+          "SII6716_6730": {
+            "n": 1552,
+            "log_ratio_mixing": 0.0018914494021213257
+          },
+          "SIII9068_SII": {
+            "n": 1153,
+            "log_ratio_mixing": -0.004043943115796034
+          }
+        }
+      },
+      "NGC7496": {
+        "jensen_log10": {
+          "OIII_over_Ha": 0.13168612927170975,
+          "Hb_over_Ha": 0.0014645033598752466,
+          "NII_over_Ha": 0.008021327840528003
+        },
+        "signed_terms_dex": {
+          "oxygen": -0.028180831664145888,
+          "balmer": 0.00031340371901330275,
+          "nitrogen": 0.0017165641578729925
+        },
+        "first_order_independent_flux_se_dex": 2.2894399387388058e-05,
+        "ratios": {
+          "NII_Ha": {
+            "n": 544,
+            "log_ratio_mixing": 0.008021327840528003
+          },
+          "Ha_Hb": {
+            "n": 544,
+            "log_ratio_mixing": -0.0014645033598751356
+          },
+          "OIII_Hb": {
+            "n": 544,
+            "log_ratio_mixing": 0.13022162591183467
+          },
+          "SII6716_6730": {
+            "n": 544,
+            "log_ratio_mixing": 0.0007157387522236658
+          },
+          "SIII9068_SII": {
+            "n": 470,
+            "log_ratio_mixing": 0.015485648701727306
+          }
+        }
+      }
+    },
+    "term_medians_dex": {
+      "oxygen": {
+        "n_hosts": 19,
+        "median": -0.01850141838235902,
+        "min": -0.035588179389465256,
+        "max": -0.0055047893967678655,
+        "ci95": [
+          -0.02152819220951479,
+          -0.013508849788967417
+        ]
+      },
+      "balmer": {
+        "n_hosts": 19,
+        "median": 0.0006346218219568622,
+        "min": 0.00015224699516931393,
+        "max": 0.004823254094143234,
+        "ci95": [
+          0.0004587322224385013,
+          0.0008400392299919721
+        ]
+      },
+      "nitrogen": {
+        "n_hosts": 19,
+        "median": 0.0009788920610990734,
+        "min": 0.00041974480962028515,
+        "max": 0.0038421245999896683,
+        "ci95": [
+          0.0006878402620752678,
+          0.0016813943741523236
+        ]
+      }
+    },
+    "conditional_noise_dex": {
+      "n_hosts": 19,
+      "median": 1.9022082601636026e-05,
+      "min": 4.717564670053e-06,
+      "max": 7.955399873075126e-05,
+      "ci95": [
+        1.2608749977548467e-05,
+        3.3376498145831585e-05
+      ]
+    },
+    "ratio_summary_log10": {
+      "NII_Ha": {
+        "n_hosts": 19,
+        "median": 0.00457426196775268,
+        "min": 0.001961424344020135,
+        "max": 0.017953853270979758,
+        "ci95": [
+          0.0032142068321274198,
+          0.00785698305678656
+        ]
+      },
+      "Ha_Hb": {
+        "n_hosts": 19,
+        "median": -0.002965522532508702,
+        "min": -0.02253857053337971,
+        "max": -0.000711434556865953,
+        "ci95": [
+          -0.003925416962579309,
+          -0.002143608516067763
+        ]
+      },
+      "OIII_Hb": {
+        "n_hosts": 19,
+        "median": 0.08252980912321062,
+        "min": 0.022811255107043404,
+        "max": 0.1437613331557105,
+        "ci95": [
+          0.06018025190243115,
+          0.09701884267345262
+        ]
+      },
+      "SII6716_6730": {
+        "n_hosts": 19,
+        "median": 0.0008635798739821121,
+        "min": -0.0017788237512695593,
+        "max": 0.005929798379788895,
+        "ci95": [
+          0.0006103035922205291,
+          0.001204199316765242
+        ]
+      },
+      "SIII9068_SII": {
+        "n_hosts": 19,
+        "median": 0.016132547626547367,
+        "min": -0.004043943115796034,
+        "max": 0.06693208722131094,
+        "ci95": [
+          0.012426159751255161,
+          0.02705412074146829
+        ]
+      }
+    },
+    "synthetic_two_region_controls_dex": {
+      "vary_oxygen": -0.01336844481708809,
+      "vary_nitrogen": 0.013368444817088102
+    }
+  },
+  "estimator_transfer": {
+    "PHANGS": {
+      "rows": {
+        "IC5332": {
+          "accepted_Ha_fraction": 0.9461055060588355,
+          "distance_from_source_Ha_fraction": 0.017597402181042443,
+          "excess_adjusted_mae": 0.0026904927641183216,
+          "fallback_50": 0
+        },
+        "NGC0628": {
+          "accepted_Ha_fraction": 0.9791110915096326,
+          "distance_from_source_Ha_fraction": 0.05060298763183957,
+          "excess_adjusted_mae": 0.0011629298989847745,
+          "fallback_50": 0
+        },
+        "NGC1087": {
+          "accepted_Ha_fraction": 0.996578236844791,
+          "distance_from_source_Ha_fraction": 0.06807013296699793,
+          "excess_adjusted_mae": 0.0023442401070557497,
+          "fallback_50": 0
+        },
+        "NGC1300": {
+          "accepted_Ha_fraction": 0.9027144167177992,
+          "distance_from_source_Ha_fraction": 0.02579368715999386,
+          "excess_adjusted_mae": 0.006411274307050999,
+          "fallback_50": 0
+        },
+        "NGC1365": {
+          "accepted_Ha_fraction": 0.7954156061809786,
+          "distance_from_source_Ha_fraction": 0.13309249769681442,
+          "excess_adjusted_mae": -0.0005198699443322114,
+          "fallback_50": 0
+        },
+        "NGC1385": {
+          "accepted_Ha_fraction": 0.9985064250536457,
+          "distance_from_source_Ha_fraction": 0.0699983211758527,
+          "excess_adjusted_mae": 0.006712201390019254,
+          "fallback_50": 0
+        },
+        "NGC1433": {
+          "accepted_Ha_fraction": 0.8121093475739312,
+          "distance_from_source_Ha_fraction": 0.11639875630386187,
+          "excess_adjusted_mae": 0.006965977837973244,
+          "fallback_50": 0
+        },
+        "NGC1512": {
+          "accepted_Ha_fraction": 0.9392280566717957,
+          "distance_from_source_Ha_fraction": 0.010719952794002618,
+          "excess_adjusted_mae": 0.007909330484193344,
+          "fallback_50": 0
+        },
+        "NGC1566": {
+          "accepted_Ha_fraction": 0.9782702637626189,
+          "distance_from_source_Ha_fraction": 0.04976215988482591,
+          "excess_adjusted_mae": 0.0018334250113512685,
+          "fallback_50": 0
+        },
+        "NGC1672": {
+          "accepted_Ha_fraction": 0.9128486847499362,
+          "distance_from_source_Ha_fraction": 0.015659419127856844,
+          "excess_adjusted_mae": 0.0023786936765316556,
+          "fallback_50": 0
+        },
+        "NGC2835": {
+          "accepted_Ha_fraction": 0.9654760526932173,
+          "distance_from_source_Ha_fraction": 0.03696794881542431,
+          "excess_adjusted_mae": 0.004830983127866396,
+          "fallback_50": 0
+        },
+        "NGC3351": {
+          "accepted_Ha_fraction": 0.925503076564737,
+          "distance_from_source_Ha_fraction": 0.0030050273130560745,
+          "excess_adjusted_mae": 0.0299002058958849,
+          "fallback_50": 1
+        },
+        "NGC3627": {
+          "accepted_Ha_fraction": 0.9575553754894913,
+          "distance_from_source_Ha_fraction": 0.02904727161169829,
+          "excess_adjusted_mae": 0.02196604337082399,
+          "fallback_50": 21
+        },
+        "NGC4254": {
+          "accepted_Ha_fraction": 0.9857778551529457,
+          "distance_from_source_Ha_fraction": 0.05726975127515266,
+          "excess_adjusted_mae": 0.0037382761518918767,
+          "fallback_50": 0
+        },
+        "NGC4303": {
+          "accepted_Ha_fraction": 0.9354800975025099,
+          "distance_from_source_Ha_fraction": 0.006971993624716899,
+          "excess_adjusted_mae": 0.007504863972174221,
+          "fallback_50": 0
+        },
+        "NGC4321": {
+          "accepted_Ha_fraction": 0.966810166591117,
+          "distance_from_source_Ha_fraction": 0.038302062713323926,
+          "excess_adjusted_mae": 0.015926501108983214,
+          "fallback_50": 1
+        },
+        "NGC4535": {
+          "accepted_Ha_fraction": 0.9726704594071449,
+          "distance_from_source_Ha_fraction": 0.04416235552935188,
+          "excess_adjusted_mae": 0.015508678827989337,
+          "fallback_50": 1
+        },
+        "NGC5068": {
+          "accepted_Ha_fraction": 0.9760630326285826,
+          "distance_from_source_Ha_fraction": 0.047554928750789593,
+          "excess_adjusted_mae": 0.006145481288539267,
+          "fallback_50": 0
+        },
+        "NGC7496": {
+          "accepted_Ha_fraction": 0.6954302225243594,
+          "distance_from_source_Ha_fraction": 0.23307788135343366,
+          "excess_adjusted_mae": 0.0064212446345443,
+          "fallback_50": 0
+        }
+      },
+      "accepted_Ha_fraction": {
+        "n_hosts": 19,
+        "median": 0.9575553754894913,
+        "min": 0.6954302225243594,
+        "max": 0.9985064250536457,
+        "ci95": [
+          0.925503076564737,
+          0.9760630326285826
+        ]
+      },
+      "rank_correlation": -0.4140350877192982,
+      "fallback_50": 24
+    },
+    "MaNGA": {
+      "rows": {
+        "10493-12705": {
+          "accepted_Ha_fraction": 0.6024025770944802,
+          "distance_from_source_Ha_fraction": 0.32610552678331284,
+          "excess_adjusted_mae": 0.011115033786395187,
+          "fallback_50": 1
+        },
+        "10503-12702": {
+          "accepted_Ha_fraction": 0.916248938333976,
+          "distance_from_source_Ha_fraction": 0.012259165543817008,
+          "excess_adjusted_mae": 0.0011757564430484968,
+          "fallback_50": 0
+        },
+        "10503-12703": {
+          "accepted_Ha_fraction": 0.45577094351471137,
+          "distance_from_source_Ha_fraction": 0.47273716036308167,
+          "excess_adjusted_mae": 0.004759664565441025,
+          "fallback_50": 0
+        },
+        "10506-12701": {
+          "accepted_Ha_fraction": 0.673205034792979,
+          "distance_from_source_Ha_fraction": 0.25530306908481404,
+          "excess_adjusted_mae": 0.008721197097588328,
+          "fallback_50": 0
+        },
+        "10516-3704": {
+          "accepted_Ha_fraction": 0.12970509292947535,
+          "distance_from_source_Ha_fraction": 0.7988030109483177,
+          "excess_adjusted_mae": 0.027213012728397934,
+          "fallback_50": 7
+        },
+        "10845-12704": {
+          "accepted_Ha_fraction": 0.7934436279214947,
+          "distance_from_source_Ha_fraction": 0.13506447595629834,
+          "excess_adjusted_mae": 7.15237366609861e-05,
+          "fallback_50": 0
+        },
+        "11004-12703": {
+          "accepted_Ha_fraction": 0.14908331820326073,
+          "distance_from_source_Ha_fraction": 0.7794247856745323,
+          "excess_adjusted_mae": 0.00818549700474922,
+          "fallback_50": 18
+        },
+        "11017-12703": {
+          "accepted_Ha_fraction": 0.9604313164662169,
+          "distance_from_source_Ha_fraction": 0.0319232125884239,
+          "excess_adjusted_mae": 0.0008904210483251795,
+          "fallback_50": 0
+        },
+        "11745-12703": {
+          "accepted_Ha_fraction": 0.44792203135773495,
+          "distance_from_source_Ha_fraction": 0.4805860725200581,
+          "excess_adjusted_mae": 0.004192887743983409,
+          "fallback_50": 0
+        },
+        "11758-6103": {
+          "accepted_Ha_fraction": 0.9562920415390092,
+          "distance_from_source_Ha_fraction": 0.027783937661216118,
+          "excess_adjusted_mae": 0.0051264841456105876,
+          "fallback_50": 0
+        },
+        "11830-12703": {
+          "accepted_Ha_fraction": 0.8656648371319219,
+          "distance_from_source_Ha_fraction": 0.06284326674587115,
+          "excess_adjusted_mae": 0.0033537225882335608,
+          "fallback_50": 0
+        },
+        "11982-3704": {
+          "accepted_Ha_fraction": 0.3795512291214428,
+          "distance_from_source_Ha_fraction": 0.5489568747563502,
+          "excess_adjusted_mae": 0.008550851869381097,
+          "fallback_50": 0
+        },
+        "8152-3703": {
+          "accepted_Ha_fraction": 0.23118316311478368,
+          "distance_from_source_Ha_fraction": 0.6973249407630093,
+          "excess_adjusted_mae": 0.17474304643470437,
+          "fallback_50": 11
+        },
+        "8156-9102": {
+          "accepted_Ha_fraction": 0.8808364191960805,
+          "distance_from_source_Ha_fraction": 0.04767168468171257,
+          "excess_adjusted_mae": 0.010315798951656699,
+          "fallback_50": 0
+        },
+        "8241-6102": {
+          "accepted_Ha_fraction": 0.23438096116696167,
+          "distance_from_source_Ha_fraction": 0.6941271427108313,
+          "excess_adjusted_mae": 0.03771740583564215,
+          "fallback_50": 2
+        },
+        "8250-12702": {
+          "accepted_Ha_fraction": 0.9061508247200146,
+          "distance_from_source_Ha_fraction": 0.02235727915777841,
+          "excess_adjusted_mae": 0.0033311989351400653,
+          "fallback_50": 0
+        },
+        "8250-6103": {
+          "accepted_Ha_fraction": 0.3381251629871688,
+          "distance_from_source_Ha_fraction": 0.5903829408906243,
+          "excess_adjusted_mae": 0.011343294720579914,
+          "fallback_50": 0
+        },
+        "8259-12703": {
+          "accepted_Ha_fraction": 0.8666925271357204,
+          "distance_from_source_Ha_fraction": 0.06181557674207261,
+          "excess_adjusted_mae": 0.008903498907642981,
+          "fallback_50": 0
+        },
+        "8313-9102": {
+          "accepted_Ha_fraction": 0.6003441522136977,
+          "distance_from_source_Ha_fraction": 0.3281639516640953,
+          "excess_adjusted_mae": 0.001957328675954377,
+          "fallback_50": 0
+        },
+        "8439-12702": {
+          "accepted_Ha_fraction": 0.22176107160906436,
+          "distance_from_source_Ha_fraction": 0.7067470322687287,
+          "excess_adjusted_mae": 0.006678890131460526,
+          "fallback_50": 0
+        },
+        "8456-12705": {
+          "accepted_Ha_fraction": 0.8639477657855017,
+          "distance_from_source_Ha_fraction": 0.06456033809229134,
+          "excess_adjusted_mae": 0.008991117194546604,
+          "fallback_50": 0
+        },
+        "8465-3701": {
+          "accepted_Ha_fraction": 0.9749696765218613,
+          "distance_from_source_Ha_fraction": 0.04646157264406825,
+          "excess_adjusted_mae": 0.016883797839187132,
+          "fallback_50": 0
+        },
+        "8588-12701": {
+          "accepted_Ha_fraction": 0.15787255520809287,
+          "distance_from_source_Ha_fraction": 0.7706355486697002,
+          "excess_adjusted_mae": 0.018673267992832504,
+          "fallback_50": 2
+        },
+        "8604-12701": {
+          "accepted_Ha_fraction": 0.1364969548333732,
+          "distance_from_source_Ha_fraction": 0.7920111490444198,
+          "excess_adjusted_mae": 0.009456382194203014,
+          "fallback_50": 0
+        },
+        "8711-3704": {
+          "accepted_Ha_fraction": 0.9369902217040028,
+          "distance_from_source_Ha_fraction": 0.008482117826209778,
+          "excess_adjusted_mae": 0.012227950110352086,
+          "fallback_50": 0
+        },
+        "8713-12701": {
+          "accepted_Ha_fraction": 0.6558038514544307,
+          "distance_from_source_Ha_fraction": 0.2727042524233624,
+          "excess_adjusted_mae": 0.0008715601334225182,
+          "fallback_50": 0
+        },
+        "8934-12703": {
+          "accepted_Ha_fraction": 0.830432657650471,
+          "distance_from_source_Ha_fraction": 0.098075446227322,
+          "excess_adjusted_mae": 0.017167038597221698,
+          "fallback_50": 0
+        },
+        "8948-12701": {
+          "accepted_Ha_fraction": 0.931010036479506,
+          "distance_from_source_Ha_fraction": 0.0025019326017129417,
+          "excess_adjusted_mae": 0.0028808446873731875,
+          "fallback_50": 0
+        },
+        "8980-9102": {
+          "accepted_Ha_fraction": 0.8899910537576294,
+          "distance_from_source_Ha_fraction": 0.0385170501201636,
+          "excess_adjusted_mae": 0.006314855775066197,
+          "fallback_50": 0
+        },
+        "8988-12704": {
+          "accepted_Ha_fraction": 0.48629706304708903,
+          "distance_from_source_Ha_fraction": 0.442211040830704,
+          "excess_adjusted_mae": 0.004291572167113596,
+          "fallback_50": 0
+        },
+        "8998-12701": {
+          "accepted_Ha_fraction": 0.28166258021056945,
+          "distance_from_source_Ha_fraction": 0.6468455236672236,
+          "excess_adjusted_mae": 0.019052656245431596,
+          "fallback_50": 1
+        },
+        "8998-12703": {
+          "accepted_Ha_fraction": 0.20378688616389237,
+          "distance_from_source_Ha_fraction": 0.7247212177139006,
+          "excess_adjusted_mae": 0.007928660589201556,
+          "fallback_50": 21
+        },
+        "8998-9102": {
+          "accepted_Ha_fraction": 0.7465438080622278,
+          "distance_from_source_Ha_fraction": 0.18196429581556528,
+          "excess_adjusted_mae": 0.009300878593682133,
+          "fallback_50": 0
+        },
+        "9040-12704": {
+          "accepted_Ha_fraction": 0.2743754039391261,
+          "distance_from_source_Ha_fraction": 0.654132699938667,
+          "excess_adjusted_mae": 0.008493660017158122,
+          "fallback_50": 7
+        },
+        "9050-3702": {
+          "accepted_Ha_fraction": 0.8936438147904766,
+          "distance_from_source_Ha_fraction": 0.034864289087316425,
+          "excess_adjusted_mae": 0.008526536109493199,
+          "fallback_50": 0
+        },
+        "9491-3702": {
+          "accepted_Ha_fraction": 0.955569610057895,
+          "distance_from_source_Ha_fraction": 0.027061506180101946,
+          "excess_adjusted_mae": 0.010658726216486425,
+          "fallback_50": 0
+        },
+        "9492-12703": {
+          "accepted_Ha_fraction": 0.8865738805901409,
+          "distance_from_source_Ha_fraction": 0.04193422328765217,
+          "excess_adjusted_mae": 0.0039750782298087605,
+          "fallback_50": 0
+        },
+        "9493-3704": {
+          "accepted_Ha_fraction": 0.9895552330889419,
+          "distance_from_source_Ha_fraction": 0.061047129211148854,
+          "excess_adjusted_mae": 0.004796382590506196,
+          "fallback_50": 0
+        },
+        "9503-3702": {
+          "accepted_Ha_fraction": 0.8527114610242036,
+          "distance_from_source_Ha_fraction": 0.07579664285358945,
+          "excess_adjusted_mae": 0.017156557062946807,
+          "fallback_50": 0
+        },
+        "9506-12704": {
+          "accepted_Ha_fraction": 0.8556525227040546,
+          "distance_from_source_Ha_fraction": 0.07285558117373847,
+          "excess_adjusted_mae": -0.00047678260517883654,
+          "fallback_50": 0
+        },
+        "9869-12705": {
+          "accepted_Ha_fraction": 0.8277417344891146,
+          "distance_from_source_Ha_fraction": 0.10076636938867845,
+          "excess_adjusted_mae": 0.009104612057597562,
+          "fallback_50": 0
+        },
+        "9893-12701": {
+          "accepted_Ha_fraction": 0.5287614819943691,
+          "distance_from_source_Ha_fraction": 0.3997466218834239,
+          "excess_adjusted_mae": 0.0030331858869264215,
+          "fallback_50": 0
+        }
+      },
+      "accepted_Ha_fraction": {
+        "n_hosts": 42,
+        "median": 0.7699937179918612,
+        "min": 0.12970509292947535,
+        "max": 0.9895552330889419,
+        "ci95": [
+          0.5075292725207291,
+          0.8653201464606111
+        ]
+      },
+      "rank_correlation": 0.32955190017016456,
+      "fallback_50": 70
+    }
+  }
+}

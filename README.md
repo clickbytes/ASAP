@@ -10,6 +10,8 @@
 
 The [research tree](docs/RESEARCH-TREE.md) connects the hypotheses to the empirical and synthetic benchmarks. It gives a reproducible calculation of how sample selection changes the SDSS oxygen contrast.
 
+The [reinforcement-learning tree](docs/RL-RESEARCH-TREE.md) connects gas-cloud observations, survey design and field scheduling. In the [nebular study](iterations/I-0010.md) the median effect of mixing light was −0.01598 dex in 19 PHANGS galaxies. On 102 MaNGA galaxies, an independent r-band image reduced the error of selecting half the fields by 43.1% against a field-area rule. [Data and reproduction](results/nebulae/README.md) · [Calculation workbook](results/nebulae/nebular-research.xlsx)
+
 ASAP uses *information distortion* (*dystorsja informacji*) to ask how observing, selecting or processing a sample changes what we infer from it. The [project-wide terminology review](docs/INFORMATION-DISTORTION.md) works through paired exposures, population selection, sky coverage and line spacing, with the control needed for each interpretation.
 
 The [SDSS population and sky analysis](iterations/I-0009.md) compares 143,414 galaxies over four redshift shells and remeasures the [O III] doublet in 160 spectra. The oxygen trend reverses when comparable populations are selected. The nearby dipole has an uncertain amplitude on held-out plates at higher redshift. [Data and offline replay](results/sdss-sky/sdss-replay.zip) · [Calculation workbook](results/sdss-sky/sdss-summary.xlsx).
@@ -112,6 +114,7 @@ NICEIL and BABE supply nuclear state and history models; SEED and Objectivity su
 | [I-0007](iterations/I-0007.md) | Can a local multiscale derivative guard recover a common radial scalar? | Failed sensitivity gate; lookback and shared formation confounders |
 | [I-0008](iterations/I-0008.md) | Does a pooled restricted quadratic profile recover the injected signal? | Targeted toy gates passed; physical geometry still nonidentifiable |
 | [I-0009](iterations/I-0009.md) | How does population selection affect the SDSS oxygen trend, and does the sky direction repeat? | Selection reverses the trend. The held-out axis interval includes zero. The doublet offset needs an independent wavelength calibration. |
+| [I-0010](iterations/I-0010.md) | How does blending ionized gas change an abundance proxy, and which spectroscopic fields should be observed? | Three surveys reproduce the sign. Independent pre-imaging improves allocation. The tested adaptive Hα rule loses to imaging alone. |
 
 Run with Node.js 20+ (no npm packages):
 

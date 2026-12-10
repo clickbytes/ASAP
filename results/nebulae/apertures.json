@@ -1,0 +1,2746 @@
+{
+  "hosts": {
+    "10216-3701": {
+      "0.5Re": {
+        "fitted": 30,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 114,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 252,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 642,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "10492-6103": {
+      "0.5Re": {
+        "fitted": 57,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 228,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 514,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1245,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "10493-12705": {
+      "0.5Re": {
+        "fitted": 158,
+        "selected": 150,
+        "status": "measured",
+        "Y_all_fitted": 8.382327602244073,
+        "Y_pooled_selected": 8.383128482722203,
+        "Y_resolved_selected": 8.383855967426019,
+        "D_selected": -0.0007274847038170367,
+        "add_fitted_gas_dex": -0.0008008804781294288,
+        "total_contrast_dex": -0.0015283651819455457,
+        "selected_fraction_Ha": 0.9741660861697364
+      },
+      "1Re": {
+        "fitted": 634,
+        "selected": 351,
+        "status": "measured",
+        "Y_all_fitted": 8.332006050183303,
+        "Y_pooled_selected": 8.33400232807328,
+        "Y_resolved_selected": 8.337821850373663,
+        "D_selected": -0.003819522300382629,
+        "add_fitted_gas_dex": -0.0019962778899778044,
+        "total_contrast_dex": -0.005815800190360321,
+        "selected_fraction_Ha": 0.7886478689254789
+      },
+      "1.5Re": {
+        "fitted": 1392,
+        "selected": 480,
+        "status": "measured",
+        "Y_all_fitted": 8.30876569014789,
+        "Y_pooled_selected": 8.309456210732453,
+        "Y_resolved_selected": 8.3114153056688,
+        "D_selected": -0.0019590949363478957,
+        "add_fitted_gas_dex": -0.0006905205845626483,
+        "total_contrast_dex": -0.0026496155209105865,
+        "selected_fraction_Ha": 0.6558908262380554
+      },
+      "footprint": {
+        "fitted": 2071,
+        "selected": 504,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "10496-3703": {
+      "0.5Re": {
+        "fitted": 3,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 25,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 79,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 621,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "10503-12702": {
+      "0.5Re": {
+        "fitted": 209,
+        "selected": 171,
+        "status": "measured",
+        "Y_all_fitted": 8.518759627534822,
+        "Y_pooled_selected": 8.521388329781958,
+        "Y_resolved_selected": 8.522975725683773,
+        "D_selected": -0.001587395901814757,
+        "add_fitted_gas_dex": -0.0026287022471365162,
+        "total_contrast_dex": -0.00421609814895163,
+        "selected_fraction_Ha": 0.8162638745909245
+      },
+      "1Re": {
+        "fitted": 825,
+        "selected": 787,
+        "status": "measured",
+        "Y_all_fitted": 8.490166416371435,
+        "Y_pooled_selected": 8.489040856588263,
+        "Y_resolved_selected": 8.499127700354453,
+        "D_selected": -0.010086843766189875,
+        "add_fitted_gas_dex": 0.001125559783172747,
+        "total_contrast_dex": -0.008961283983017765,
+        "selected_fraction_Ha": 0.9533327954059738
+      },
+      "1.5Re": {
+        "fitted": 1411,
+        "selected": 1330,
+        "status": "measured",
+        "Y_all_fitted": 8.467079483094185,
+        "Y_pooled_selected": 8.466104708340618,
+        "Y_resolved_selected": 8.47931877884876,
+        "D_selected": -0.013214070508142783,
+        "add_fitted_gas_dex": 0.0009747747535673312,
+        "total_contrast_dex": -0.012239295754575608,
+        "selected_fraction_Ha": 0.9597797403174047
+      },
+      "footprint": {
+        "fitted": 2538,
+        "selected": 1407,
+        "status": "measured",
+        "Y_all_fitted": 8.459828917121996,
+        "Y_pooled_selected": 8.463162588973864,
+        "Y_resolved_selected": 8.47737333148174,
+        "D_selected": -0.014210742507877067,
+        "add_fitted_gas_dex": -0.0033336718518679476,
+        "total_contrast_dex": -0.017544414359743854,
+        "selected_fraction_Ha": 0.9194975476896821
+      }
+    },
+    "10503-12703": {
+      "0.5Re": {
+        "fitted": 167,
+        "selected": 21,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 665,
+        "selected": 267,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 1215,
+        "selected": 367,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2537,
+        "selected": 369,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "10506-12701": {
+      "0.5Re": {
+        "fitted": 53,
+        "selected": 53,
+        "status": "measured",
+        "Y_all_fitted": 8.481425761535599,
+        "Y_pooled_selected": 8.481425761535599,
+        "Y_resolved_selected": 8.482258606243846,
+        "D_selected": -0.0008328447082479726,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0008328447082472934,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 213,
+        "selected": 177,
+        "status": "measured",
+        "Y_all_fitted": 8.476190615820915,
+        "Y_pooled_selected": 8.474590518413022,
+        "Y_resolved_selected": 8.474887740068878,
+        "D_selected": -0.0002972216558561065,
+        "add_fitted_gas_dex": 0.0016000974078931307,
+        "total_contrast_dex": 0.0013028757520370249,
+        "selected_fraction_Ha": 0.9195125675898461
+      },
+      "1.5Re": {
+        "fitted": 471,
+        "selected": 223,
+        "status": "measured",
+        "Y_all_fitted": 8.467966531947118,
+        "Y_pooled_selected": 8.47094879787765,
+        "Y_resolved_selected": 8.471440427760186,
+        "D_selected": -0.000491629882535929,
+        "add_fitted_gas_dex": -0.0029822659305320798,
+        "total_contrast_dex": -0.0034738958130677844,
+        "selected_fraction_Ha": 0.7357324321056685
+      },
+      "footprint": {
+        "fitted": 1098,
+        "selected": 223,
+        "status": "measured",
+        "Y_all_fitted": 8.469354786693845,
+        "Y_pooled_selected": 8.47094879787765,
+        "Y_resolved_selected": 8.471440427760186,
+        "D_selected": -0.000491629882535929,
+        "add_fitted_gas_dex": -0.0015940111838048665,
+        "total_contrast_dex": -0.002085641066340571,
+        "selected_fraction_Ha": 0.6568599967659146
+      }
+    },
+    "10516-3704": {
+      "0.5Re": {
+        "fitted": 65,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 261,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 581,
+        "selected": 36,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 719,
+        "selected": 53,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "10838-3703": {
+      "0.5Re": {
+        "fitted": 53,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 213,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 458,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 706,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "10845-12704": {
+      "0.5Re": {
+        "fitted": 107,
+        "selected": 73,
+        "status": "measured",
+        "Y_all_fitted": 8.566413377778115,
+        "Y_pooled_selected": 8.56430967726446,
+        "Y_resolved_selected": 8.566936062008104,
+        "D_selected": -0.0026263847436436114,
+        "add_fitted_gas_dex": 0.0021037005136559372,
+        "total_contrast_dex": -0.0005226842299883572,
+        "selected_fraction_Ha": 0.7653911600602105
+      },
+      "1Re": {
+        "fitted": 433,
+        "selected": 333,
+        "status": "measured",
+        "Y_all_fitted": 8.540955914627224,
+        "Y_pooled_selected": 8.53727157818101,
+        "Y_resolved_selected": 8.541599148559131,
+        "D_selected": -0.004327570378121584,
+        "add_fitted_gas_dex": 0.0036843364462146866,
+        "total_contrast_dex": -0.0006432339319069058,
+        "selected_fraction_Ha": 0.8309847866888063
+      },
+      "1.5Re": {
+        "fitted": 975,
+        "selected": 798,
+        "status": "measured",
+        "Y_all_fitted": 8.501435889221941,
+        "Y_pooled_selected": 8.497514909151118,
+        "Y_resolved_selected": 8.506650830699988,
+        "D_selected": -0.009135921548868487,
+        "add_fitted_gas_dex": 0.003920980070823532,
+        "total_contrast_dex": -0.005214941478046242,
+        "selected_fraction_Ha": 0.8834311789370235
+      },
+      "footprint": {
+        "fitted": 2456,
+        "selected": 899,
+        "status": "measured",
+        "Y_all_fitted": 8.484837581321102,
+        "Y_pooled_selected": 8.490958683104994,
+        "Y_resolved_selected": 8.501790432970335,
+        "D_selected": -0.010831749865340629,
+        "add_fitted_gas_dex": -0.0061211017838918025,
+        "total_contrast_dex": -0.01695285164923277,
+        "selected_fraction_Ha": 0.7843511942447885
+      }
+    },
+    "11004-12703": {
+      "0.5Re": {
+        "fitted": 158,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 624,
+        "selected": 56,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 1401,
+        "selected": 123,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2647,
+        "selected": 145,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "11017-12703": {
+      "0.5Re": {
+        "fitted": 294,
+        "selected": 290,
+        "status": "measured",
+        "Y_all_fitted": 8.565365921612546,
+        "Y_pooled_selected": 8.565246816302222,
+        "Y_resolved_selected": 8.56709088023741,
+        "D_selected": -0.001844063935187764,
+        "add_fitted_gas_dex": 0.00011910531032377492,
+        "total_contrast_dex": -0.0017249586248642146,
+        "selected_fraction_Ha": 0.989233026441115
+      },
+      "1Re": {
+        "fitted": 1180,
+        "selected": 1122,
+        "status": "measured",
+        "Y_all_fitted": 8.526081779033625,
+        "Y_pooled_selected": 8.526369886983801,
+        "Y_resolved_selected": 8.533334592340516,
+        "D_selected": -0.006964705356714493,
+        "add_fitted_gas_dex": -0.0002881079501761974,
+        "total_contrast_dex": -0.007252813306891426,
+        "selected_fraction_Ha": 0.9842013211383879
+      },
+      "1.5Re": {
+        "fitted": 2453,
+        "selected": 2083,
+        "status": "measured",
+        "Y_all_fitted": 8.47327240963797,
+        "Y_pooled_selected": 8.473680271396576,
+        "Y_resolved_selected": 8.49049954830387,
+        "D_selected": -0.016819276907294827,
+        "add_fitted_gas_dex": -0.00040786175860674234,
+        "total_contrast_dex": -0.0172271386659002,
+        "selected_fraction_Ha": 0.9675476055175978
+      },
+      "footprint": {
+        "fitted": 2730,
+        "selected": 2200,
+        "status": "measured",
+        "Y_all_fitted": 8.455219510572547,
+        "Y_pooled_selected": 8.455062993744791,
+        "Y_resolved_selected": 8.478451552245838,
+        "D_selected": -0.023388558501045667,
+        "add_fitted_gas_dex": 0.00015651682775619236,
+        "total_contrast_dex": -0.023232041673290738,
+        "selected_fraction_Ha": 0.9624786902431177
+      }
+    },
+    "11022-6102": {
+      "0.5Re": {
+        "fitted": 70,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 292,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 674,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1190,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11743-6102": {
+      "0.5Re": {
+        "fitted": 23,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 89,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 200,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 986,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11745-12703": {
+      "0.5Re": {
+        "fitted": 131,
+        "selected": 65,
+        "status": "measured",
+        "Y_all_fitted": 8.525201656092168,
+        "Y_pooled_selected": 8.536966406914068,
+        "Y_resolved_selected": 8.53728647189794,
+        "D_selected": -0.000320064983871693,
+        "add_fitted_gas_dex": -0.011764750821900094,
+        "total_contrast_dex": -0.012084815805771143,
+        "selected_fraction_Ha": 0.5648479617646263
+      },
+      "1Re": {
+        "fitted": 531,
+        "selected": 277,
+        "status": "measured",
+        "Y_all_fitted": 8.493567259182692,
+        "Y_pooled_selected": 8.487272626666728,
+        "Y_resolved_selected": 8.489913258582368,
+        "D_selected": -0.0026406319156387706,
+        "add_fitted_gas_dex": 0.006294632515963627,
+        "total_contrast_dex": 0.003654000600324281,
+        "selected_fraction_Ha": 0.6119490945682562
+      },
+      "1.5Re": {
+        "fitted": 1203,
+        "selected": 468,
+        "status": "measured",
+        "Y_all_fitted": 8.464103355091517,
+        "Y_pooled_selected": 8.459157899056924,
+        "Y_resolved_selected": 8.462971204715172,
+        "D_selected": -0.003813305658249026,
+        "add_fitted_gas_dex": 0.00494545603459251,
+        "total_contrast_dex": 0.0011321503763443985,
+        "selected_fraction_Ha": 0.5741973290543432
+      },
+      "footprint": {
+        "fitted": 2546,
+        "selected": 473,
+        "status": "measured",
+        "Y_all_fitted": 8.446154972365848,
+        "Y_pooled_selected": 8.458093350495908,
+        "Y_resolved_selected": 8.462271304924784,
+        "D_selected": -0.0041779544288759385,
+        "add_fitted_gas_dex": -0.01193837813005949,
+        "total_contrast_dex": -0.016116332558935298,
+        "selected_fraction_Ha": 0.4495725819766821
+      }
+    },
+    "11758-6103": {
+      "0.5Re": {
+        "fitted": 234,
+        "selected": 231,
+        "status": "measured",
+        "Y_all_fitted": 8.474841699206642,
+        "Y_pooled_selected": 8.474916490719865,
+        "Y_resolved_selected": 8.477741391071962,
+        "D_selected": -0.0028249003520986215,
+        "add_fitted_gas_dex": -7.479151322264954e-05,
+        "total_contrast_dex": -0.002899691865319909,
+        "selected_fraction_Ha": 0.9978570871748242
+      },
+      "1Re": {
+        "fitted": 944,
+        "selected": 766,
+        "status": "measured",
+        "Y_all_fitted": 8.430238313507209,
+        "Y_pooled_selected": 8.42911695521059,
+        "Y_resolved_selected": 8.43166254222828,
+        "D_selected": -0.0025455870176887677,
+        "add_fitted_gas_dex": 0.0011213582966185243,
+        "total_contrast_dex": -0.0014242287210706195,
+        "selected_fraction_Ha": 0.9701778633428203
+      },
+      "1.5Re": {
+        "fitted": 1278,
+        "selected": 995,
+        "status": "measured",
+        "Y_all_fitted": 8.419108593640617,
+        "Y_pooled_selected": 8.417559424743057,
+        "Y_resolved_selected": 8.420360979054166,
+        "D_selected": -0.0028015543111083747,
+        "add_fitted_gas_dex": 0.0015491688975597384,
+        "total_contrast_dex": -0.0012523854135491064,
+        "selected_fraction_Ha": 0.9590694160906044
+      },
+      "footprint": {
+        "fitted": 1278,
+        "selected": 995,
+        "status": "measured",
+        "Y_all_fitted": 8.419108593640617,
+        "Y_pooled_selected": 8.417559424743057,
+        "Y_resolved_selected": 8.420360979054166,
+        "D_selected": -0.0028015543111083747,
+        "add_fitted_gas_dex": 0.0015491688975597384,
+        "total_contrast_dex": -0.0012523854135491064,
+        "selected_fraction_Ha": 0.9590694160906044
+      }
+    },
+    "11830-12703": {
+      "0.5Re": {
+        "fitted": 279,
+        "selected": 277,
+        "status": "measured",
+        "Y_all_fitted": 8.581245150065168,
+        "Y_pooled_selected": 8.581142667668455,
+        "Y_resolved_selected": 8.581965559158848,
+        "D_selected": -0.0008228914903920188,
+        "add_fitted_gas_dex": 0.00010248239671284409,
+        "total_contrast_dex": -0.0007204090936792085,
+        "selected_fraction_Ha": 0.9969098133205216
+      },
+      "1Re": {
+        "fitted": 1109,
+        "selected": 853,
+        "status": "measured",
+        "Y_all_fitted": 8.573268881875977,
+        "Y_pooled_selected": 8.574573404621955,
+        "Y_resolved_selected": 8.578502560833009,
+        "D_selected": -0.003929156211055016,
+        "add_fitted_gas_dex": -0.0013045227459773656,
+        "total_contrast_dex": -0.005233678957031529,
+        "selected_fraction_Ha": 0.9187693163201947
+      },
+      "1.5Re": {
+        "fitted": 2472,
+        "selected": 1557,
+        "status": "measured",
+        "Y_all_fitted": 8.559474278163878,
+        "Y_pooled_selected": 8.561297378292236,
+        "Y_resolved_selected": 8.567854410534036,
+        "D_selected": -0.006557032241799354,
+        "add_fitted_gas_dex": -0.0018231001283588455,
+        "total_contrast_dex": -0.008380132370158222,
+        "selected_fraction_Ha": 0.8756626268901085
+      },
+      "footprint": {
+        "fitted": 2712,
+        "selected": 1630,
+        "status": "measured",
+        "Y_all_fitted": 8.557524081282716,
+        "Y_pooled_selected": 8.559880505704571,
+        "Y_resolved_selected": 8.566816832435299,
+        "D_selected": -0.006936326730727077,
+        "add_fitted_gas_dex": -0.002356424421854797,
+        "total_contrast_dex": -0.009292751152582213,
+        "selected_fraction_Ha": 0.8658530852568107
+      }
+    },
+    "11832-12703": {
+      "0.5Re": {
+        "fitted": 103,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 543,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 1281,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 2054,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11833-3703": {
+      "0.5Re": {
+        "fitted": 7,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 79,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 257,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 573,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11868-3702": {
+      "0.5Re": {
+        "fitted": 13,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 61,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 132,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 614,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11977-3704": {
+      "0.5Re": {
+        "fitted": 7,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 34,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 111,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 580,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "11982-3704": {
+      "0.5Re": {
+        "fitted": 73,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 301,
+        "selected": 3,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 569,
+        "selected": 143,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 680,
+        "selected": 184,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "7979-3704": {
+      "0.5Re": {
+        "fitted": 19,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 81,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 176,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 533,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8081-12703": {
+      "0.5Re": {
+        "fitted": 105,
+        "selected": 4,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 421,
+        "selected": 7,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 932,
+        "selected": 7,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1662,
+        "selected": 7,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8146-12703": {
+      "0.5Re": {
+        "fitted": 89,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 331,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 744,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 2081,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8152-3703": {
+      "0.5Re": {
+        "fitted": 47,
+        "selected": 6,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 191,
+        "selected": 43,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 429,
+        "selected": 72,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 762,
+        "selected": 77,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8153-3703": {
+      "0.5Re": {
+        "fitted": 10,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 54,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 159,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 419,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8156-9102": {
+      "0.5Re": {
+        "fitted": 39,
+        "selected": 39,
+        "status": "measured",
+        "Y_all_fitted": 8.42319519554633,
+        "Y_pooled_selected": 8.42319519554633,
+        "Y_resolved_selected": 8.425658460882637,
+        "D_selected": -0.002463265336308237,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0024632653363081403,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 147,
+        "selected": 147,
+        "status": "measured",
+        "Y_all_fitted": 8.395139768935165,
+        "Y_pooled_selected": 8.395139768935165,
+        "Y_resolved_selected": 8.397363894461009,
+        "D_selected": -0.0022241255258441867,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.002224125525843945,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 337,
+        "selected": 335,
+        "status": "measured",
+        "Y_all_fitted": 8.384554177565214,
+        "Y_pooled_selected": 8.384556669438005,
+        "Y_resolved_selected": 8.386373258738153,
+        "D_selected": -0.0018165893001483037,
+        "add_fitted_gas_dex": -2.491872791665628e-06,
+        "total_contrast_dex": -0.0018190811729397183,
+        "selected_fraction_Ha": 0.9982758369512986
+      },
+      "footprint": {
+        "fitted": 897,
+        "selected": 415,
+        "status": "measured",
+        "Y_all_fitted": 8.381945484419225,
+        "Y_pooled_selected": 8.382820456285199,
+        "Y_resolved_selected": 8.384600279662585,
+        "D_selected": -0.0017798233773872046,
+        "add_fitted_gas_dex": -0.0008749718659739614,
+        "total_contrast_dex": -0.0026547952433606525,
+        "selected_fraction_Ha": 0.8840090745543222
+      }
+    },
+    "8241-6102": {
+      "0.5Re": {
+        "fitted": 79,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 323,
+        "selected": 27,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 728,
+        "selected": 122,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 1265,
+        "selected": 243,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8244-3703": {
+      "0.5Re": {
+        "fitted": 21,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 81,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 176,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 650,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8250-12702": {
+      "0.5Re": {
+        "fitted": 56,
+        "selected": 56,
+        "status": "measured",
+        "Y_all_fitted": 8.53907197765232,
+        "Y_pooled_selected": 8.53907197765232,
+        "Y_resolved_selected": 8.539947104157648,
+        "D_selected": -0.000875126505326407,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.000875126505327728,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 219,
+        "selected": 219,
+        "status": "measured",
+        "Y_all_fitted": 8.495207570964702,
+        "Y_pooled_selected": 8.495207570964702,
+        "Y_resolved_selected": 8.499256725582372,
+        "D_selected": -0.004049154617670626,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00404915461766997,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 497,
+        "selected": 497,
+        "status": "measured",
+        "Y_all_fitted": 8.460482571184269,
+        "Y_pooled_selected": 8.460482571184269,
+        "Y_resolved_selected": 8.469717816386435,
+        "D_selected": -0.009235245202165647,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.009235245202166453,
+        "selected_fraction_Ha": 1.0
+      },
+      "footprint": {
+        "fitted": 2002,
+        "selected": 913,
+        "status": "measured",
+        "Y_all_fitted": 8.40100054167909,
+        "Y_pooled_selected": 8.419195195056327,
+        "Y_resolved_selected": 8.431997981746251,
+        "D_selected": -0.012802786689924427,
+        "add_fitted_gas_dex": -0.018194653377236136,
+        "total_contrast_dex": -0.030997440067160653,
+        "selected_fraction_Ha": 0.7622651839475568
+      }
+    },
+    "8250-6103": {
+      "0.5Re": {
+        "fitted": 57,
+        "selected": 7,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 227,
+        "selected": 86,
+        "status": "measured",
+        "Y_all_fitted": 8.542440889790361,
+        "Y_pooled_selected": 8.542039508107884,
+        "Y_resolved_selected": 8.542761999082865,
+        "D_selected": -0.0007224909749804584,
+        "add_fitted_gas_dex": 0.00040138168247771944,
+        "total_contrast_dex": -0.0003211092925035075,
+        "selected_fraction_Ha": 0.48261869410316455
+      },
+      "1.5Re": {
+        "fitted": 502,
+        "selected": 110,
+        "status": "measured",
+        "Y_all_fitted": 8.536922815264568,
+        "Y_pooled_selected": 8.53876973116782,
+        "Y_resolved_selected": 8.539770646224952,
+        "D_selected": -0.0010009150571319947,
+        "add_fitted_gas_dex": -0.0018469159032523663,
+        "total_contrast_dex": -0.0028478309603841012,
+        "selected_fraction_Ha": 0.36589408692613323
+      },
+      "footprint": {
+        "fitted": 1080,
+        "selected": 110,
+        "status": "measured",
+        "Y_all_fitted": 8.525205555761529,
+        "Y_pooled_selected": 8.53876973116782,
+        "Y_resolved_selected": 8.539770646224952,
+        "D_selected": -0.0010009150571319947,
+        "add_fitted_gas_dex": -0.013564175406290957,
+        "total_contrast_dex": -0.014565090463422692,
+        "selected_fraction_Ha": 0.3322180954890822
+      }
+    },
+    "8252-3704": {
+      "0.5Re": {
+        "fitted": 23,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 102,
+        "selected": 1,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 231,
+        "selected": 1,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 671,
+        "selected": 1,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8259-12703": {
+      "0.5Re": {
+        "fitted": 87,
+        "selected": 87,
+        "status": "measured",
+        "Y_all_fitted": 8.39321830210791,
+        "Y_pooled_selected": 8.39321830210791,
+        "Y_resolved_selected": 8.393149974428551,
+        "D_selected": 6.832767935824902e-05,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": 6.832767935804895e-05,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 329,
+        "selected": 291,
+        "status": "measured",
+        "Y_all_fitted": 8.338978249527152,
+        "Y_pooled_selected": 8.33668575345696,
+        "Y_resolved_selected": 8.339853185961287,
+        "D_selected": -0.0031674325043277297,
+        "add_fitted_gas_dex": 0.002292496070191774,
+        "total_contrast_dex": -0.0008749364341351651,
+        "selected_fraction_Ha": 0.9618996685844694
+      },
+      "1.5Re": {
+        "fitted": 756,
+        "selected": 487,
+        "status": "measured",
+        "Y_all_fitted": 8.325236699136404,
+        "Y_pooled_selected": 8.318756422864723,
+        "Y_resolved_selected": 8.318503804677173,
+        "D_selected": 0.0002526181875495079,
+        "add_fitted_gas_dex": 0.006480276271680907,
+        "total_contrast_dex": 0.006732894459231531,
+        "selected_fraction_Ha": 0.9219597410322911
+      },
+      "footprint": {
+        "fitted": 1663,
+        "selected": 537,
+        "status": "measured",
+        "Y_all_fitted": 8.328728587175199,
+        "Y_pooled_selected": 8.31617106132643,
+        "Y_resolved_selected": 8.315510144099509,
+        "D_selected": 0.0006609172269219296,
+        "add_fitted_gas_dex": 0.012557525848768236,
+        "total_contrast_dex": 0.01321844307569009,
+        "selected_fraction_Ha": 0.843457877704935
+      }
+    },
+    "8312-3701": {
+      "0.5Re": {
+        "fitted": 9,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 100,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 309,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 485,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8313-9102": {
+      "0.5Re": {
+        "fitted": 114,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 459,
+        "selected": 172,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 1046,
+        "selected": 434,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 1909,
+        "selected": 797,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8439-12702": {
+      "0.5Re": {
+        "fitted": 189,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 758,
+        "selected": 136,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 1701,
+        "selected": 238,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2709,
+        "selected": 269,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8456-12705": {
+      "0.5Re": {
+        "fitted": 133,
+        "selected": 102,
+        "status": "measured",
+        "Y_all_fitted": 8.45458727050349,
+        "Y_pooled_selected": 8.44744770791986,
+        "Y_resolved_selected": 8.448946799081762,
+        "D_selected": -0.0014990911619017413,
+        "add_fitted_gas_dex": 0.00713956258362991,
+        "total_contrast_dex": 0.005640471421727966,
+        "selected_fraction_Ha": 0.8226244374453203
+      },
+      "1Re": {
+        "fitted": 514,
+        "selected": 398,
+        "status": "measured",
+        "Y_all_fitted": 8.402413127786224,
+        "Y_pooled_selected": 8.392712582626674,
+        "Y_resolved_selected": 8.402027056820595,
+        "D_selected": -0.009314474193920754,
+        "add_fitted_gas_dex": 0.00970054515954999,
+        "total_contrast_dex": 0.00038607096562870424,
+        "selected_fraction_Ha": 0.9072524942994864
+      },
+      "1.5Re": {
+        "fitted": 992,
+        "selected": 632,
+        "status": "measured",
+        "Y_all_fitted": 8.37939064135229,
+        "Y_pooled_selected": 8.368083629635496,
+        "Y_resolved_selected": 8.377417029651161,
+        "D_selected": -0.00933340001566413,
+        "add_fitted_gas_dex": 0.01130701171679327,
+        "total_contrast_dex": 0.0019736117011284193,
+        "selected_fraction_Ha": 0.8994653028874806
+      },
+      "footprint": {
+        "fitted": 1845,
+        "selected": 649,
+        "status": "measured",
+        "Y_all_fitted": 8.381825029720337,
+        "Y_pooled_selected": 8.36694617944106,
+        "Y_resolved_selected": 8.37629877045099,
+        "D_selected": -0.009352591009930812,
+        "add_fitted_gas_dex": 0.0148788502792776,
+        "total_contrast_dex": 0.0055262592693470225,
+        "selected_fraction_Ha": 0.8622521754057451
+      }
+    },
+    "8465-3701": {
+      "0.5Re": {
+        "fitted": 40,
+        "selected": 40,
+        "status": "measured",
+        "Y_all_fitted": 8.464893790446348,
+        "Y_pooled_selected": 8.464893790446348,
+        "Y_resolved_selected": 8.465151387631655,
+        "D_selected": -0.0002575971853072564,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00025759718530693476,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 169,
+        "selected": 164,
+        "status": "measured",
+        "Y_all_fitted": 8.446635408695801,
+        "Y_pooled_selected": 8.446470609697212,
+        "Y_resolved_selected": 8.447491851501514,
+        "D_selected": -0.0010212418043030068,
+        "add_fitted_gas_dex": 0.00016479899858978797,
+        "total_contrast_dex": -0.0008564428057127316,
+        "selected_fraction_Ha": 0.996302529327291
+      },
+      "1.5Re": {
+        "fitted": 375,
+        "selected": 343,
+        "status": "measured",
+        "Y_all_fitted": 8.443270064594142,
+        "Y_pooled_selected": 8.442765237207539,
+        "Y_resolved_selected": 8.44378262495888,
+        "D_selected": -0.0010173877513408088,
+        "add_fitted_gas_dex": 0.0005048273866030684,
+        "total_contrast_dex": -0.0005125603647382349,
+        "selected_fraction_Ha": 0.9890462454055821
+      },
+      "footprint": {
+        "fitted": 759,
+        "selected": 553,
+        "status": "measured",
+        "Y_all_fitted": 8.444063182327348,
+        "Y_pooled_selected": 8.44309518289,
+        "Y_resolved_selected": 8.444079235437261,
+        "D_selected": -0.0009840525472612086,
+        "add_fitted_gas_dex": 0.0009679994373481549,
+        "total_contrast_dex": -1.6053109913372055e-05,
+        "selected_fraction_Ha": 0.9750883962215914
+      }
+    },
+    "8481-3703": {
+      "0.5Re": {
+        "fitted": 13,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 51,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 109,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 485,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8483-3702": {
+      "0.5Re": {
+        "fitted": 33,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 128,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 318,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 567,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8565-3702": {
+      "0.5Re": {
+        "fitted": 3,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 60,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 163,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 574,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8588-12701": {
+      "0.5Re": {
+        "fitted": 83,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 339,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 755,
+        "selected": 62,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2318,
+        "selected": 86,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8604-12701": {
+      "0.5Re": {
+        "fitted": 473,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 1805,
+        "selected": 230,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 2602,
+        "selected": 248,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2602,
+        "selected": 248,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8624-6103": {
+      "0.5Re": {
+        "fitted": 53,
+        "selected": 20,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 213,
+        "selected": 29,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 465,
+        "selected": 29,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 784,
+        "selected": 29,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8711-3704": {
+      "0.5Re": {
+        "fitted": 24,
+        "selected": 24,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 97,
+        "selected": 97,
+        "status": "measured",
+        "Y_all_fitted": 8.489209339305319,
+        "Y_pooled_selected": 8.489209339305319,
+        "Y_resolved_selected": 8.489314206111768,
+        "D_selected": -0.00010486680644959534,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00010486680644916646,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 219,
+        "selected": 215,
+        "status": "measured",
+        "Y_all_fitted": 8.488784269499806,
+        "Y_pooled_selected": 8.488822392029334,
+        "Y_resolved_selected": 8.488937578025286,
+        "D_selected": -0.00011518599595284368,
+        "add_fitted_gas_dex": -3.812252952783979e-05,
+        "total_contrast_dex": -0.00015330852547990048,
+        "selected_fraction_Ha": 0.9984732455889861
+      },
+      "footprint": {
+        "fitted": 660,
+        "selected": 271,
+        "status": "measured",
+        "Y_all_fitted": 8.486339547599957,
+        "Y_pooled_selected": 8.48834156551809,
+        "Y_resolved_selected": 8.488539640362092,
+        "D_selected": -0.0001980748440021643,
+        "add_fitted_gas_dex": -0.0020020179181319264,
+        "total_contrast_dex": -0.002200092762134176,
+        "selected_fraction_Ha": 0.9378532964599573
+      }
+    },
+    "8713-12701": {
+      "0.5Re": {
+        "fitted": 121,
+        "selected": 114,
+        "status": "measured",
+        "Y_all_fitted": 8.53658381161256,
+        "Y_pooled_selected": 8.536666391129017,
+        "Y_resolved_selected": 8.543773958509489,
+        "D_selected": -0.007107567380470586,
+        "add_fitted_gas_dex": -8.257951645695982e-05,
+        "total_contrast_dex": -0.007190146896927985,
+        "selected_fraction_Ha": 0.947055058778082
+      },
+      "1Re": {
+        "fitted": 465,
+        "selected": 361,
+        "status": "measured",
+        "Y_all_fitted": 8.538259617745606,
+        "Y_pooled_selected": 8.5341843548371,
+        "Y_resolved_selected": 8.539545865063134,
+        "D_selected": -0.005361510226034948,
+        "add_fitted_gas_dex": 0.0040752629085059056,
+        "total_contrast_dex": -0.0012862473175285771,
+        "selected_fraction_Ha": 0.8353675974582085
+      },
+      "1.5Re": {
+        "fitted": 997,
+        "selected": 620,
+        "status": "measured",
+        "Y_all_fitted": 8.510196101628454,
+        "Y_pooled_selected": 8.50932348534656,
+        "Y_resolved_selected": 8.51948502543615,
+        "D_selected": -0.01016154008959144,
+        "add_fitted_gas_dex": 0.0008726162818941674,
+        "total_contrast_dex": -0.009288923807696747,
+        "selected_fraction_Ha": 0.779382882772044
+      },
+      "footprint": {
+        "fitted": 2419,
+        "selected": 768,
+        "status": "measured",
+        "Y_all_fitted": 8.478219437769397,
+        "Y_pooled_selected": 8.491014532432931,
+        "Y_resolved_selected": 8.506700481447126,
+        "D_selected": -0.015685949014194945,
+        "add_fitted_gas_dex": -0.012795094663534456,
+        "total_contrast_dex": -0.02848104367772919,
+        "selected_fraction_Ha": 0.6562683375687183
+      }
+    },
+    "8714-3704": {
+      "0.5Re": {
+        "fitted": 67,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 282,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 601,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 680,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8932-12702": {
+      "0.5Re": {
+        "fitted": 71,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 291,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 625,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1636,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8934-12703": {
+      "0.5Re": {
+        "fitted": 15,
+        "selected": 15,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 64,
+        "selected": 64,
+        "status": "measured",
+        "Y_all_fitted": 8.415501497137795,
+        "Y_pooled_selected": 8.415501497137795,
+        "Y_resolved_selected": 8.41586224082265,
+        "D_selected": -0.000360743684855259,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0003607436848547252,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 145,
+        "selected": 145,
+        "status": "measured",
+        "Y_all_fitted": 8.40725704634641,
+        "Y_pooled_selected": 8.40725704634641,
+        "Y_resolved_selected": 8.407725707011206,
+        "D_selected": -0.00046866066479527046,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00046866066479545054,
+        "selected_fraction_Ha": 1.0
+      },
+      "footprint": {
+        "fitted": 2002,
+        "selected": 344,
+        "status": "measured",
+        "Y_all_fitted": 8.394862766885447,
+        "Y_pooled_selected": 8.399109707944703,
+        "Y_resolved_selected": 8.399953538417709,
+        "D_selected": -0.0008438304730065695,
+        "add_fitted_gas_dex": -0.0042469410592556045,
+        "total_contrast_dex": -0.005090771532261229,
+        "selected_fraction_Ha": 0.8302667986954742
+      }
+    },
+    "8934-3704": {
+      "0.5Re": {
+        "fitted": 24,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 83,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 172,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 401,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8948-12701": {
+      "0.5Re": {
+        "fitted": 183,
+        "selected": 183,
+        "status": "measured",
+        "Y_all_fitted": 8.491005990288178,
+        "Y_pooled_selected": 8.491005990288178,
+        "Y_resolved_selected": 8.492813972403626,
+        "D_selected": -0.0018079821154479464,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0018079821154479703,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 727,
+        "selected": 723,
+        "status": "measured",
+        "Y_all_fitted": 8.46083373105334,
+        "Y_pooled_selected": 8.461007376338292,
+        "Y_resolved_selected": 8.46428596789907,
+        "D_selected": -0.0032785915607775776,
+        "add_fitted_gas_dex": -0.00017364528495278364,
+        "total_contrast_dex": -0.003452236845729928,
+        "selected_fraction_Ha": 0.9984722600525907
+      },
+      "1.5Re": {
+        "fitted": 1487,
+        "selected": 1351,
+        "status": "measured",
+        "Y_all_fitted": 8.424136347713096,
+        "Y_pooled_selected": 8.435837820383624,
+        "Y_resolved_selected": 8.442212287973604,
+        "D_selected": -0.006374467589980114,
+        "add_fitted_gas_dex": -0.011701472670527124,
+        "total_contrast_dex": -0.018075940260507295,
+        "selected_fraction_Ha": 0.8758315317840664
+      },
+      "footprint": {
+        "fitted": 2685,
+        "selected": 1631,
+        "status": "measured",
+        "Y_all_fitted": 8.40820912100195,
+        "Y_pooled_selected": 8.42099557884614,
+        "Y_resolved_selected": 8.430648556306862,
+        "D_selected": -0.009652977460721229,
+        "add_fitted_gas_dex": -0.01278645784419119,
+        "total_contrast_dex": -0.022439435304912436,
+        "selected_fraction_Ha": 0.8452809479267449
+      }
+    },
+    "8951-12704": {
+      "0.5Re": {
+        "fitted": 36,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 151,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 291,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 868,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8980-3702": {
+      "0.5Re": {
+        "fitted": 69,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 275,
+        "selected": 24,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 612,
+        "selected": 29,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 746,
+        "selected": 29,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8980-9102": {
+      "0.5Re": {
+        "fitted": 39,
+        "selected": 39,
+        "status": "measured",
+        "Y_all_fitted": 8.449429062762144,
+        "Y_pooled_selected": 8.449429062762144,
+        "Y_resolved_selected": 8.449230332909952,
+        "D_selected": 0.00019872985219238724,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": 0.00019872985219215877,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 167,
+        "selected": 167,
+        "status": "measured",
+        "Y_all_fitted": 8.428711942721161,
+        "Y_pooled_selected": 8.428711942721161,
+        "Y_resolved_selected": 8.429499205871648,
+        "D_selected": -0.0007872631504870821,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0007872631504870498,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 378,
+        "selected": 355,
+        "status": "measured",
+        "Y_all_fitted": 8.421043146050172,
+        "Y_pooled_selected": 8.421521717519225,
+        "Y_resolved_selected": 8.422671568179307,
+        "D_selected": -0.0011498506600827036,
+        "add_fitted_gas_dex": -0.0004785714690527243,
+        "total_contrast_dex": -0.0016284221291353873,
+        "selected_fraction_Ha": 0.9822036479525662
+      },
+      "footprint": {
+        "fitted": 1025,
+        "selected": 399,
+        "status": "measured",
+        "Y_all_fitted": 8.421016265727678,
+        "Y_pooled_selected": 8.421029974814918,
+        "Y_resolved_selected": 8.422162751579544,
+        "D_selected": -0.0011327767646256198,
+        "add_fitted_gas_dex": -1.3709087239632822e-05,
+        "total_contrast_dex": -0.0011464858518657195,
+        "selected_fraction_Ha": 0.8919300214074602
+      }
+    },
+    "8983-6104": {
+      "0.5Re": {
+        "fitted": 41,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 155,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 357,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1158,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8988-12704": {
+      "0.5Re": {
+        "fitted": 99,
+        "selected": 2,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 393,
+        "selected": 129,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 878,
+        "selected": 318,
+        "status": "measured",
+        "Y_all_fitted": 8.553172267758082,
+        "Y_pooled_selected": 8.555488165932188,
+        "Y_resolved_selected": 8.557315418160178,
+        "D_selected": -0.0018272522279912898,
+        "add_fitted_gas_dex": -0.0023158981741051576,
+        "total_contrast_dex": -0.00414315040209523,
+        "selected_fraction_Ha": 0.520495991202028
+      },
+      "footprint": {
+        "fitted": 2335,
+        "selected": 394,
+        "status": "measured",
+        "Y_all_fitted": 8.543595335700562,
+        "Y_pooled_selected": 8.550925183193304,
+        "Y_resolved_selected": 8.5537484870054,
+        "D_selected": -0.0028233038120961977,
+        "add_fitted_gas_dex": -0.007329847492741237,
+        "total_contrast_dex": -0.010153151304837849,
+        "selected_fraction_Ha": 0.47922925459991184
+      }
+    },
+    "8989-12705": {
+      "0.5Re": {
+        "fitted": 352,
+        "selected": 26,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 944,
+        "selected": 26,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 1437,
+        "selected": 26,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1546,
+        "selected": 26,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "8998-12701": {
+      "0.5Re": {
+        "fitted": 256,
+        "selected": 2,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 1003,
+        "selected": 106,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 1790,
+        "selected": 136,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 2396,
+        "selected": 136,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "8998-12703": {
+      "0.5Re": {
+        "fitted": 235,
+        "selected": 16,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 929,
+        "selected": 130,
+        "status": "measured",
+        "Y_all_fitted": 8.33733175393484,
+        "Y_pooled_selected": 8.32261847420749,
+        "Y_resolved_selected": 8.32535217141799,
+        "D_selected": -0.002733697210500013,
+        "add_fitted_gas_dex": 0.014713279727351036,
+        "total_contrast_dex": 0.01197958251685094,
+        "selected_fraction_Ha": 0.313369206198387
+      },
+      "1.5Re": {
+        "fitted": 1996,
+        "selected": 140,
+        "status": "measured",
+        "Y_all_fitted": 8.338525434927536,
+        "Y_pooled_selected": 8.324111308574869,
+        "Y_resolved_selected": 8.326554737817412,
+        "D_selected": -0.0024434292425436327,
+        "add_fitted_gas_dex": 0.014414126352667367,
+        "total_contrast_dex": 0.011970697110124107,
+        "selected_fraction_Ha": 0.2236162824319449
+      },
+      "footprint": {
+        "fitted": 2560,
+        "selected": 140,
+        "status": "measured",
+        "Y_all_fitted": 8.341085136001992,
+        "Y_pooled_selected": 8.324111308574869,
+        "Y_resolved_selected": 8.326554737817412,
+        "D_selected": -0.0024434292425436327,
+        "add_fitted_gas_dex": 0.0169738274271225,
+        "total_contrast_dex": 0.01453039818457924,
+        "selected_fraction_Ha": 0.20134244370980323
+      }
+    },
+    "8998-9102": {
+      "0.5Re": {
+        "fitted": 55,
+        "selected": 55,
+        "status": "measured",
+        "Y_all_fitted": 8.480986959265888,
+        "Y_pooled_selected": 8.480986959265888,
+        "Y_resolved_selected": 8.481370199219398,
+        "D_selected": -0.00038323995351106726,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.000383239953510639,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 223,
+        "selected": 223,
+        "status": "measured",
+        "Y_all_fitted": 8.436815591029184,
+        "Y_pooled_selected": 8.436815591029184,
+        "Y_resolved_selected": 8.441455537819229,
+        "D_selected": -0.0046399467900433795,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.004639946790044647,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 495,
+        "selected": 454,
+        "status": "measured",
+        "Y_all_fitted": 8.404994205388723,
+        "Y_pooled_selected": 8.405570399693458,
+        "Y_resolved_selected": 8.412988485423815,
+        "D_selected": -0.0074180857303565014,
+        "add_fitted_gas_dex": -0.0005761943047346563,
+        "total_contrast_dex": -0.00799428003509206,
+        "selected_fraction_Ha": 0.9749352724329505
+      },
+      "footprint": {
+        "fitted": 1607,
+        "selected": 503,
+        "status": "measured",
+        "Y_all_fitted": 8.381303758175948,
+        "Y_pooled_selected": 8.395675806246064,
+        "Y_resolved_selected": 8.40376664213177,
+        "D_selected": -0.008090835885703494,
+        "add_fitted_gas_dex": -0.014372048070116605,
+        "total_contrast_dex": -0.02246288395582141,
+        "selected_fraction_Ha": 0.7469339585333663
+      }
+    },
+    "9030-3701": {
+      "0.5Re": {
+        "fitted": 5,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 46,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 189,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 563,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9040-12704": {
+      "0.5Re": {
+        "fitted": 33,
+        "selected": 8,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 137,
+        "selected": 47,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "1.5Re": {
+        "fitted": 315,
+        "selected": 73,
+        "status": "integrated BPT outside stellar locus"
+      },
+      "footprint": {
+        "fitted": 1374,
+        "selected": 73,
+        "status": "integrated BPT outside stellar locus"
+      }
+    },
+    "9050-3702": {
+      "0.5Re": {
+        "fitted": 20,
+        "selected": 20,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 83,
+        "selected": 83,
+        "status": "measured",
+        "Y_all_fitted": 8.520959276810297,
+        "Y_pooled_selected": 8.520959276810297,
+        "Y_resolved_selected": 8.521327844244018,
+        "D_selected": -0.00036856743372067654,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00036856743372126743,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 188,
+        "selected": 184,
+        "status": "measured",
+        "Y_all_fitted": 8.515544137018688,
+        "Y_pooled_selected": 8.51551431386098,
+        "Y_resolved_selected": 8.516173693635412,
+        "D_selected": -0.0006593797744321601,
+        "add_fitted_gas_dex": 2.982315770871935e-05,
+        "total_contrast_dex": -0.0006295566167242583,
+        "selected_fraction_Ha": 0.995459685803196
+      },
+      "footprint": {
+        "fitted": 741,
+        "selected": 229,
+        "status": "measured",
+        "Y_all_fitted": 8.51252225225114,
+        "Y_pooled_selected": 8.514124872340128,
+        "Y_resolved_selected": 8.514932544998786,
+        "D_selected": -0.0008076726586574196,
+        "add_fitted_gas_dex": -0.0016026200889882602,
+        "total_contrast_dex": -0.0024102927476459257,
+        "selected_fraction_Ha": 0.887022691168211
+      }
+    },
+    "9090-12705": {
+      "0.5Re": {
+        "fitted": 78,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 597,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 1490,
+        "selected": 6,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 2552,
+        "selected": 6,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9191-6104": {
+      "0.5Re": {
+        "fitted": 5,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 92,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 362,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 758,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9491-3702": {
+      "0.5Re": {
+        "fitted": 23,
+        "selected": 23,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 94,
+        "selected": 94,
+        "status": "measured",
+        "Y_all_fitted": 8.449627011046381,
+        "Y_pooled_selected": 8.449627011046381,
+        "Y_resolved_selected": 8.451567394291132,
+        "D_selected": -0.0019403832447504735,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0019403832447508762,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 216,
+        "selected": 216,
+        "status": "measured",
+        "Y_all_fitted": 8.456424625776773,
+        "Y_pooled_selected": 8.456424625776773,
+        "Y_resolved_selected": 8.458406786362417,
+        "D_selected": -0.0019821605856440118,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.001982160585644266,
+        "selected_fraction_Ha": 1.0
+      },
+      "footprint": {
+        "fitted": 669,
+        "selected": 334,
+        "status": "measured",
+        "Y_all_fitted": 8.459962318896347,
+        "Y_pooled_selected": 8.457573946290966,
+        "Y_resolved_selected": 8.459444587641086,
+        "D_selected": -0.0018706413501204501,
+        "add_fitted_gas_dex": 0.0023883726053810506,
+        "total_contrast_dex": 0.0005177312552611113,
+        "selected_fraction_Ha": 0.9517044078953794
+      }
+    },
+    "9492-12703": {
+      "0.5Re": {
+        "fitted": 91,
+        "selected": 91,
+        "status": "measured",
+        "Y_all_fitted": 8.519911171634993,
+        "Y_pooled_selected": 8.519911171634993,
+        "Y_resolved_selected": 8.520172124179336,
+        "D_selected": -0.0002609525443421229,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.00026095254434288506,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 365,
+        "selected": 365,
+        "status": "measured",
+        "Y_all_fitted": 8.489478497173879,
+        "Y_pooled_selected": 8.489478497173879,
+        "Y_resolved_selected": 8.49140051124255,
+        "D_selected": -0.001922014068670525,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.001922014068670208,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 813,
+        "selected": 746,
+        "status": "measured",
+        "Y_all_fitted": 8.450355536665167,
+        "Y_pooled_selected": 8.451594809998015,
+        "Y_resolved_selected": 8.458108014096542,
+        "D_selected": -0.006513204098526966,
+        "add_fitted_gas_dex": -0.001239273332847901,
+        "total_contrast_dex": -0.007752477431374416,
+        "selected_fraction_Ha": 0.9752579753889694
+      },
+      "footprint": {
+        "fitted": 2177,
+        "selected": 982,
+        "status": "measured",
+        "Y_all_fitted": 8.420097054977436,
+        "Y_pooled_selected": 8.42245416130228,
+        "Y_resolved_selected": 8.432103896795649,
+        "D_selected": -0.009649735493369362,
+        "add_fitted_gas_dex": -0.0023571063248439827,
+        "total_contrast_dex": -0.012006841818212877,
+        "selected_fraction_Ha": 0.879012428224053
+      }
+    },
+    "9493-3704": {
+      "0.5Re": {
+        "fitted": 67,
+        "selected": 67,
+        "status": "measured",
+        "Y_all_fitted": 8.471916538189191,
+        "Y_pooled_selected": 8.471916538189191,
+        "Y_resolved_selected": 8.472597866055505,
+        "D_selected": -0.0006813278663133673,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0006813278663138078,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 270,
+        "selected": 270,
+        "status": "measured",
+        "Y_all_fitted": 8.428699439661429,
+        "Y_pooled_selected": 8.428699439661429,
+        "Y_resolved_selected": 8.43210830805638,
+        "D_selected": -0.003408868394950438,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0034088683949509146,
+        "selected_fraction_Ha": 1.0
+      },
+      "1.5Re": {
+        "fitted": 610,
+        "selected": 597,
+        "status": "measured",
+        "Y_all_fitted": 8.392726814638081,
+        "Y_pooled_selected": 8.392643035900278,
+        "Y_resolved_selected": 8.398353428710879,
+        "D_selected": -0.005710392810600859,
+        "add_fitted_gas_dex": 8.377873780318623e-05,
+        "total_contrast_dex": -0.005626614072797409,
+        "selected_fraction_Ha": 0.9960946531821212
+      },
+      "footprint": {
+        "fitted": 757,
+        "selected": 715,
+        "status": "measured",
+        "Y_all_fitted": 8.38870015261672,
+        "Y_pooled_selected": 8.388882446820368,
+        "Y_resolved_selected": 8.394545442875494,
+        "D_selected": -0.0056629960551249255,
+        "add_fitted_gas_dex": -0.00018229420364868076,
+        "total_contrast_dex": -0.005845290258774227,
+        "selected_fraction_Ha": 0.9897803558156338
+      }
+    },
+    "9499-3702": {
+      "0.5Re": {
+        "fitted": 20,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 91,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 199,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 553,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9500-6102": {
+      "0.5Re": {
+        "fitted": 13,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 47,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 99,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1023,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9503-3702": {
+      "0.5Re": {
+        "fitted": 13,
+        "selected": 13,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 45,
+        "selected": 44,
+        "status": "measured",
+        "Y_all_fitted": 8.596085009205217,
+        "Y_pooled_selected": 8.596409366596566,
+        "Y_resolved_selected": 8.597210886059084,
+        "D_selected": -0.0008015194625180206,
+        "add_fitted_gas_dex": -0.0003243573913493947,
+        "total_contrast_dex": -0.00112587685386778,
+        "selected_fraction_Ha": 0.992720444674813
+      },
+      "1.5Re": {
+        "fitted": 96,
+        "selected": 66,
+        "status": "measured",
+        "Y_all_fitted": 8.584678096201756,
+        "Y_pooled_selected": 8.592262344391996,
+        "Y_resolved_selected": 8.593846248034044,
+        "D_selected": -0.0015839036420485122,
+        "add_fitted_gas_dex": -0.0075842481902395065,
+        "total_contrast_dex": -0.009168151832287919,
+        "selected_fraction_Ha": 0.9374884803929627
+      },
+      "footprint": {
+        "fitted": 694,
+        "selected": 73,
+        "status": "measured",
+        "Y_all_fitted": 8.563394662118318,
+        "Y_pooled_selected": 8.59187668985491,
+        "Y_resolved_selected": 8.593648512083309,
+        "D_selected": -0.0017718222283977546,
+        "add_fitted_gas_dex": -0.02848202773659203,
+        "total_contrast_dex": -0.03025384996499092,
+        "selected_fraction_Ha": 0.8404748835640488
+      }
+    },
+    "9506-12704": {
+      "0.5Re": {
+        "fitted": 96,
+        "selected": 96,
+        "status": "measured",
+        "Y_all_fitted": 8.552746396342274,
+        "Y_pooled_selected": 8.552746396342274,
+        "Y_resolved_selected": 8.55653270449264,
+        "D_selected": -0.003786308150365121,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.003786308150365514,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 384,
+        "selected": 377,
+        "status": "measured",
+        "Y_all_fitted": 8.502136067002477,
+        "Y_pooled_selected": 8.502627927342136,
+        "Y_resolved_selected": 8.515733806487223,
+        "D_selected": -0.013105879145086957,
+        "add_fitted_gas_dex": -0.0004918603396593113,
+        "total_contrast_dex": -0.013597739484746185,
+        "selected_fraction_Ha": 0.995362979155869
+      },
+      "1.5Re": {
+        "fitted": 863,
+        "selected": 806,
+        "status": "measured",
+        "Y_all_fitted": 8.461049389067602,
+        "Y_pooled_selected": 8.462979052793887,
+        "Y_resolved_selected": 8.480103432669098,
+        "D_selected": -0.01712437987521185,
+        "add_fitted_gas_dex": -0.0019296637262851135,
+        "total_contrast_dex": -0.019054043601496318,
+        "selected_fraction_Ha": 0.9775992564594551
+      },
+      "footprint": {
+        "fitted": 1883,
+        "selected": 974,
+        "status": "measured",
+        "Y_all_fitted": 8.428825607330007,
+        "Y_pooled_selected": 8.442700109635487,
+        "Y_resolved_selected": 8.464313357300238,
+        "D_selected": -0.021613247664750573,
+        "add_fitted_gas_dex": -0.013874502305480263,
+        "total_contrast_dex": -0.03548774997023152,
+        "selected_fraction_Ha": 0.8576052022819552
+      }
+    },
+    "9508-12703": {
+      "0.5Re": {
+        "fitted": 152,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 744,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 1739,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 2297,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9862-12702": {
+      "0.5Re": {
+        "fitted": 12,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 39,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 96,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1345,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9863-6101": {
+      "0.5Re": {
+        "fitted": 95,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 374,
+        "selected": 1,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 840,
+        "selected": 22,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1252,
+        "selected": 22,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9869-12705": {
+      "0.5Re": {
+        "fitted": 64,
+        "selected": 64,
+        "status": "measured",
+        "Y_all_fitted": 8.435631208977766,
+        "Y_pooled_selected": 8.435631208977766,
+        "Y_resolved_selected": 8.436659864112919,
+        "D_selected": -0.0010286551351533521,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0010286551351530449,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 246,
+        "selected": 236,
+        "status": "measured",
+        "Y_all_fitted": 8.424334423281202,
+        "Y_pooled_selected": 8.423798148986727,
+        "Y_resolved_selected": 8.4251032468117,
+        "D_selected": -0.001305097824972503,
+        "add_fitted_gas_dex": 0.0005362742944754473,
+        "total_contrast_dex": -0.0007688235304978974,
+        "selected_fraction_Ha": 0.9870834760991881
+      },
+      "1.5Re": {
+        "fitted": 558,
+        "selected": 391,
+        "status": "measured",
+        "Y_all_fitted": 8.42111786221892,
+        "Y_pooled_selected": 8.41771686099009,
+        "Y_resolved_selected": 8.419026112048167,
+        "D_selected": -0.0013092510580752492,
+        "add_fitted_gas_dex": 0.003401001228828804,
+        "total_contrast_dex": 0.002091750170752249,
+        "selected_fraction_Ha": 0.9131706605218859
+      },
+      "footprint": {
+        "fitted": 1365,
+        "selected": 450,
+        "status": "measured",
+        "Y_all_fitted": 8.426846622714843,
+        "Y_pooled_selected": 8.414448965851596,
+        "Y_resolved_selected": 8.415828032570513,
+        "D_selected": -0.0013790667189157503,
+        "add_fitted_gas_dex": 0.012397656863246453,
+        "total_contrast_dex": 0.01101859014432982,
+        "selected_fraction_Ha": 0.8308359496554552
+      }
+    },
+    "9873-12704": {
+      "0.5Re": {
+        "fitted": 6,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 37,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 79,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 1355,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9874-6103": {
+      "0.5Re": {
+        "fitted": 20,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1Re": {
+        "fitted": 56,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "1.5Re": {
+        "fitted": 105,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      },
+      "footprint": {
+        "fitted": 266,
+        "selected": 0,
+        "status": "fewer than 30 selected spaxels"
+      }
+    },
+    "9893-12701": {
+      "0.5Re": {
+        "fitted": 77,
+        "selected": 77,
+        "status": "measured",
+        "Y_all_fitted": 8.565906815994731,
+        "Y_pooled_selected": 8.565906815994731,
+        "Y_resolved_selected": 8.567376576171263,
+        "D_selected": -0.0014697601765308048,
+        "add_fitted_gas_dex": 0.0,
+        "total_contrast_dex": -0.0014697601765316648,
+        "selected_fraction_Ha": 1.0
+      },
+      "1Re": {
+        "fitted": 310,
+        "selected": 219,
+        "status": "measured",
+        "Y_all_fitted": 8.581993917233275,
+        "Y_pooled_selected": 8.574246919472507,
+        "Y_resolved_selected": 8.57629555545337,
+        "D_selected": -0.002048635980861886,
+        "add_fitted_gas_dex": 0.007746997760767371,
+        "total_contrast_dex": 0.0056983617799044595,
+        "selected_fraction_Ha": 0.7722635640566268
+      },
+      "1.5Re": {
+        "fitted": 695,
+        "selected": 354,
+        "status": "measured",
+        "Y_all_fitted": 8.573178723039087,
+        "Y_pooled_selected": 8.57029653904037,
+        "Y_resolved_selected": 8.572925150573006,
+        "D_selected": -0.0026286115326353003,
+        "add_fitted_gas_dex": 0.0028821839987163145,
+        "total_contrast_dex": 0.00025357246608059825,
+        "selected_fraction_Ha": 0.6860847428432373
+      },
+      "footprint": {
+        "fitted": 2614,
+        "selected": 488,
+        "status": "measured",
+        "Y_all_fitted": 8.527783318627652,
+        "Y_pooled_selected": 8.552937763900763,
+        "Y_resolved_selected": 8.562106472306166,
+        "D_selected": -0.009168708405402792,
+        "add_fitted_gas_dex": -0.025154445273111392,
+        "total_contrast_dex": -0.03432315367851402,
+        "selected_fraction_Ha": 0.529800131159143
+      }
+    }
+  },
+  "summary": {
+    "0.5Re": {
+      "D_selected": {
+        "n_hosts": 22,
+        "median": -0.0009518908202398795,
+        "min": -0.007107567380470586,
+        "max": 0.00019872985219238724,
+        "ci95": [
+          -0.0017157299185012603,
+          -0.0006813278663133673
+        ]
+      },
+      "add_fitted_gas_dex": {
+        "n_hosts": 22,
+        "median": 0.0,
+        "min": -0.011764750821900094,
+        "max": 0.00713956258362991,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "total_contrast_dex": {
+        "n_hosts": 22,
+        "median": -0.0009518908202403864,
+        "min": -0.012084815805771143,
+        "max": 0.005640471421727966,
+        "ci95": [
+          -0.0018079821154479703,
+          -0.0005468986262950892
+        ]
+      },
+      "selected_fraction_Ha": {
+        "n_hosts": 22,
+        "median": 1.0,
+        "min": 0.5648479617646263,
+        "max": 1.0,
+        "ci95": [
+          0.989233026441115,
+          1.0
+        ]
+      }
+    },
+    "1Re": {
+      "D_selected": {
+        "n_hosts": 29,
+        "median": -0.0026406319156387706,
+        "min": -0.013105879145086957,
+        "max": -0.00010486680644959534,
+        "ci95": [
+          -0.003819522300382629,
+          -0.001922014068670525
+        ]
+      },
+      "add_fitted_gas_dex": {
+        "n_hosts": 29,
+        "median": 0.0,
+        "min": -0.0019962778899778044,
+        "max": 0.014713279727351036,
+        "ci95": [
+          0.0,
+          0.0011213582966185243
+        ]
+      },
+      "total_contrast_dex": {
+        "n_hosts": 29,
+        "median": -0.00112587685386778,
+        "min": -0.013597739484746185,
+        "max": 0.01197958251685094,
+        "ci95": [
+          -0.002224125525843945,
+          -0.0006432339319069058
+        ]
+      },
+      "selected_fraction_Ha": {
+        "n_hosts": 29,
+        "median": 0.9870834760991881,
+        "min": 0.313369206198387,
+        "max": 1.0,
+        "ci95": [
+          0.9195125675898461,
+          1.0
+        ]
+      }
+    },
+    "1.5Re": {
+      "D_selected": {
+        "n_hosts": 30,
+        "median": -0.0025360203875894665,
+        "min": -0.01712437987521185,
+        "max": 0.0002526181875495079,
+        "ci95": [
+          -0.0064438358442535405,
+          -0.001700246471098408
+        ]
+      },
+      "add_fitted_gas_dex": {
+        "n_hosts": 30,
+        "median": 0.0,
+        "min": -0.011701472670527124,
+        "max": 0.014414126352667367,
+        "ci95": [
+          -0.0005273828868936903,
+          0.0006887218342486179
+        ]
+      },
+      "total_contrast_dex": {
+        "n_hosts": 30,
+        "median": -0.002748723240647344,
+        "min": -0.019054043601496318,
+        "max": 0.011970697110124107,
+        "ci95": [
+          -0.0066895457520859125,
+          -0.0009409710151366824
+        ]
+      },
+      "selected_fraction_Ha": {
+        "n_hosts": 30,
+        "median": 0.9482789482417835,
+        "min": 0.2236162824319449,
+        "max": 1.0,
+        "ci95": [
+          0.8796313553605449,
+          0.9764286159242123
+        ]
+      }
+    },
+    "footprint": {
+      "D_selected": {
+        "n_hosts": 29,
+        "median": -0.0028233038120961977,
+        "min": -0.023388558501045667,
+        "max": 0.0006609172269219296,
+        "ci95": [
+          -0.009168708405402792,
+          -0.0017718222283977546
+        ]
+      },
+      "add_fitted_gas_dex": {
+        "n_hosts": 29,
+        "median": -0.002356424421854797,
+        "min": -0.02848202773659203,
+        "max": 0.0169738274271225,
+        "ci95": [
+          -0.007329847492741237,
+          -0.00018229420364868076
+        ]
+      },
+      "total_contrast_dex": {
+        "n_hosts": 29,
+        "median": -0.009292751152582213,
+        "min": -0.03548774997023152,
+        "max": 0.01453039818457924,
+        "ci95": [
+          -0.01695285164923277,
+          -0.002200092762134176
+        ]
+      },
+      "selected_fraction_Ha": {
+        "n_hosts": 29,
+        "median": 0.8452809479267449,
+        "min": 0.20134244370980323,
+        "max": 0.9897803558156338,
+        "ci95": [
+          0.7843511942447885,
+          0.8840090745543222
+        ]
+      }
+    }
+  },
+  "footprint_minus_half_Re": {
+    "D_selected": {
+      "n_hosts": 21,
+      "median": -0.007698948228871988,
+      "min": -0.021544494565857903,
+      "max": 0.0006834419589210323,
+      "ci95": [
+        -0.008205365121697018,
+        -0.0013315066168180071
+      ]
+    },
+    "add_fitted_gas_dex": {
+      "n_hosts": 21,
+      "median": -0.0008749718659739614,
+      "min": -0.025154445273111392,
+      "max": 0.012557525848768236,
+      "ci95": [
+        -0.00822480229754774,
+        -1.3709087239632822e-05
+      ]
+    },
+    "total_contrast_dex": {
+      "n_hosts": 21,
+      "median": -0.008572342058903004,
+      "min": -0.03285339350198235,
+      "max": 0.01315011539633204,
+      "ci95": [
+        -0.020631453189464466,
+        -0.0012527963580932777
+      ]
+    },
+    "Y_all_fitted": {
+      "n_hosts": 21,
+      "median": -0.06448971493271038,
+      "min": -0.13807143597322913,
+      "max": -0.008784586262923,
+      "ci95": [
+        -0.08279686928622887,
+        -0.041249711127104405
+      ]
+    }
+  }
+}

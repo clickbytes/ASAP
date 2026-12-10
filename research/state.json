@@ -4,7 +4,7 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0009",
+  "latest_iteration": "I-0010",
   "scientific_model_assertions": {
     "screen": 28,
     "inverse": 24,
@@ -73,7 +73,7 @@
       "state": "conditional scaling and restricted synthetic profile fit; shared formation nonidentifiability, physical dynamics and empirical gain open"
     }
   ],
-  "next": "B0: replicate the three mass/D4000 population contrasts in an independent survey and the doublet offset with independent wavelength calibration. B4-F3: forward-model an independent geometry-sensitive measurement with correlated nuisance and a physical light cone. B1: state-resolved nuclear detail.",
+  "next": "For field allocation, compare the frozen r-image rule on independent spectroscopy using real pointings, exposure and overhead costs. B0: replicate the three mass/D4000 population contrasts in an independent survey and the doublet offset with independent wavelength calibration. B4-F3: forward-model an independent geometry-sensitive measurement with correlated nuisance and a physical light cone. B1: state-resolved nuclear detail.",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -87,6 +87,8 @@
     "research_tree": "docs/RESEARCH-TREE.md",
     "contextual_bandit_tensor": "docs/BANDIT-TENSOR.md",
     "reinforcement_learning_tree": "docs/RL-RESEARCH-TREE.md",
+    "nebular_research": "iterations/I-0010.md",
+    "nebular_data": "results/nebulae/README.md",
     "information_distortion_review": "docs/INFORMATION-DISTORTION.md",
     "master": "docs/MASTER-RESEARCH.md",
     "hypotheses": "HYPOTHESIS.md",
@@ -153,6 +155,27 @@
       "status": "bounded scan and synthetic center diagnostics reproduced; physical geometry nonidentifiable under shared formation",
       "baseline_parameter_families": 57,
       "linked_descriptors": 9
+    },
+    "nebular_followup": {
+      "iteration": "I-0010",
+      "protocols": ["P-0006", "P-0007", "P-0008", "P-0009", "P-0010", "P-0011"],
+      "mixing_units": "dex, H-alpha-weighted O3N2 abundance proxy",
+      "phangs_regions": 23665,
+      "phangs_hosts": 19,
+      "ecalifa_hosts": 256,
+      "manga_transfer_hosts": 42,
+      "manga_candidate_blocks": [80, 160, 80],
+      "legacy_r_images": 320,
+      "primary_broadband_hosts": 102,
+      "fresh_broadband_hosts": 49,
+      "fresh_imaging_gain_dex": 0.0005542506319568148,
+      "fresh_imaging_gain_ci95_dex": [0.00027846280324967103, 0.0008347880329579488],
+      "selected_feedback_weight": 0,
+      "status": "Empirical survey and archival decision replay with unit virtual-field cost. The broadband rule replicated on fresh galaxy IDs from the same survey.",
+      "data": "results/nebulae/README.md",
+      "workbook": "results/nebulae/nebular-research.xlsx",
+      "verification": "analysis/nebulae/verify.py",
+      "reproduction": "analysis/nebulae/reproduce.py"
     },
     "sdss_sky_followup": {
       "iteration": "I-0009",

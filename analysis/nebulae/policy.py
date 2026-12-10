@@ -73,7 +73,9 @@ def replay(fields, permutation, draws, mode, power=0.0, predictions=None, known_
                 priority *= scatter**power
             if mode == "image_feedback":
                 scatter = variance_estimate(count, sums, products, influence_gradient(total))
-                priority *= (1 - power) * relative_scatter(known_variances) + power * relative_scatter(scatter)
+                priority *= (1 - power) * relative_scatter(
+                    known_variances
+                ) + power * relative_scatter(scatter)
             best = np.where(left > 0, priority, -np.inf).argmax(axis=1)
             if mode in ("adaptive", "imaging_only", "image_feedback"):
                 exploratory = (draws[1, :, t, None] * (n - t) >= np.cumsum(left, axis=1)).sum(

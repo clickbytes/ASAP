@@ -17,8 +17,12 @@ def read(path):
 
 
 def measure(host, row, weight, *, area=False):
-    fields = Fields(*[np.asarray(row[k]) for k in
-                      ("field_xy", "radius", "stratum", "area", "eligible", "statistics")])
+    fields = Fields(
+        *[
+            np.asarray(row[k])
+            for k in ("field_xy", "radius", "stratum", "area", "eligible", "statistics")
+        ]
+    )
     perm, draws = random_stream("MaNGA-" + host, 8, len(fields.xy))
     scatter = fixed_scatter(np.asarray(row["area" if area else "r_light"]), fields.strata)
     mode = "image_feedback" if weight else "imaging_only"
@@ -37,10 +41,14 @@ def fit(source, out):
             if host in loss:
                 raise ValueError(f"Duplicated development galaxy {host}")
             loss[host] = [float(np.nanmean(abs(measure(host, row, w)[2][:, 1]))) for w in weights]
-            np.testing.assert_allclose(loss[host][0], previous["hosts"][host]["metrics"]["r_light"]["mae"][1], atol=1e-12)
+            np.testing.assert_allclose(
+                loss[host][0], previous["hosts"][host]["metrics"]["r_light"]["mae"][1], atol=1e-12
+            )
     risk = np.mean(list(loss.values()), axis=0)
     chosen = weights[np.argmin(risk)]
-    save_json(out, dict(weights=weights, host_loss=loss, development_risk=risk.tolist(), chosen=chosen))
+    save_json(
+        out, dict(weights=weights, host_loss=loss, development_risk=risk.tolist(), chosen=chosen)
+    )
     print(len(loss), "development galaxies; risks", risk, "selected weight", chosen)
 
 
@@ -48,8 +56,11 @@ def test(source, folder, model):
     fit_record = read(model)
     new = read(folder / "transfer-sources.json")
     for key in ("plateifu", "mangaid"):
-        old_ids = {t[key] for f in (source, source / "holdout")
-                   for t in read(f / "transfer-sources.json")["targets"]}
+        old_ids = {
+            t[key]
+            for f in (source, source / "holdout")
+            for t in read(f / "transfer-sources.json")["targets"]
+        }
         new_ids = {t[key] for t in new["targets"]}
         assert len(new_ids) == 80 and not old_ids.intersection(new_ids)
     inventory = read(folder / "legacy-fields.json")
@@ -58,33 +69,68 @@ def test(source, folder, model):
         metrics = {}
         for arm, w in (("r_light", 0), ("area", 0), ("learned", fit_record["chosen"])):
             seq, p, err = measure(host, row, w, area=arm == "area")
-            metrics[arm] = dict(mae=np.nanmean(abs(err), axis=0).tolist(),
-                                signed=np.nanmean(err, axis=0).tolist(),
-                                valid=np.isfinite(err).sum(axis=0).tolist())
+            metrics[arm] = dict(
+                mae=np.nanmean(abs(err), axis=0).tolist(),
+                signed=np.nanmean(err, axis=0).tolist(),
+                valid=np.isfinite(err).sum(axis=0).tolist(),
+            )
             traces[host + "__" + arm + "_sequence"] = seq.astype(np.int16)
             traces[host + "__" + arm + "_conditional_p"] = p
             traces[host + "__" + arm + "_error"] = err
-        result[host] = dict(fields=len(row["area"]), regions=sum(row["eligible"]), D=row["D"], metrics=metrics)
+        budgets = np.maximum(3, np.ceil(len(row["area"]) * np.asarray(BUDGETS)).astype(int))
+        result[host] = dict(
+            fields=len(row["area"]),
+            regions=sum(row["eligible"]),
+            D=row["D"],
+            budgets=budgets.tolist(),
+            metrics=metrics,
+        )
     draws = bootstrap_hosts(len(result), seed=27111)
     performance = {}
     for i, budget in enumerate(BUDGETS):
-        losses = {a: np.array([v["metrics"][a]["mae"][i] for v in result.values()])
-                  for a in ("r_light", "area", "learned")}
+        losses = {
+            a: np.array([v["metrics"][a]["mae"][i] for v in result.values()])
+            for a in ("r_light", "area", "learned")
+        }
         comp = {}
         for base, arm in (("r_light", "learned"), ("area", "r_light")):
             delta = losses[base] - losses[arm]
-            ci = np.quantile(delta[draws].mean(axis=1), [.025, .975])
-            valid = min(np.mean([v["metrics"][a]["valid"][i] / REPEATS for v in result.values()])
-                        for a in (base, arm))
-            gate = ("insufficient" if len(result) < 30 or valid < .95 else
-                    "identical" if np.all(delta == 0) else
-                    "gain" if ci[0] > 0 else "loss" if ci[1] < 0 else "unresolved")
-            comp[base + "_minus_" + arm] = dict(difference=float(delta.mean()), ci95=ci.tolist(),
-                 relative_reduction=float(delta.mean() / losses[base].mean()), wins=int((delta>0).sum()),
-                 ties=int((delta==0).sum()), valid_fraction=float(valid), gate=gate)
-        performance[str(budget)] = dict(mean_mae={a: float(x.mean()) for a,x in losses.items()}, comparisons=comp)
-    report = dict(chosen=fit_record["chosen"], n_selected=80, n_eligible=len(result),
-                  hosts=result, excluded=inventory["excluded"], performance=performance)
+            ci = np.quantile(delta[draws].mean(axis=1), [0.025, 0.975])
+            valid = min(
+                np.mean([v["metrics"][a]["valid"][i] / REPEATS for v in result.values()])
+                for a in (base, arm)
+            )
+            gate = (
+                "insufficient"
+                if len(result) < 30 or valid < 0.95
+                else "identical"
+                if np.all(delta == 0)
+                else "gain"
+                if ci[0] > 0
+                else "loss"
+                if ci[1] < 0
+                else "unresolved"
+            )
+            comp[base + "_minus_" + arm] = dict(
+                difference=float(delta.mean()),
+                ci95=ci.tolist(),
+                relative_reduction=float(delta.mean() / losses[base].mean()),
+                wins=int((delta > 0).sum()),
+                ties=int((delta == 0).sum()),
+                valid_fraction=float(valid),
+                gate=gate,
+            )
+        performance[str(budget)] = dict(
+            mean_mae={a: float(x.mean()) for a, x in losses.items()}, comparisons=comp
+        )
+    report = dict(
+        chosen=fit_record["chosen"],
+        n_selected=80,
+        n_eligible=len(result),
+        hosts=result,
+        excluded=inventory["excluded"],
+        performance=performance,
+    )
     save_json(folder / "feedback.json", report)
     np.savez_compressed(folder / "feedback-traces.npz", **traces)
     print(len(result), "test galaxies", performance["0.5"])

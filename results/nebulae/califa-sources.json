@@ -1,0 +1,2456 @@
+{
+  "combined": {
+    "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/main_table.fits.gz",
+    "file": "ecalifa-main_table.fits.gz",
+    "bytes": 22046105,
+    "sha256": "ad7ec9e68b65db5ecb9f18b9113d6d0b4b4e732819701e8620b72a575b04bf7e"
+  },
+  "total_regions": 27108,
+  "total_hosts": 725,
+  "candidate_hosts": 349,
+  "hosts": {
+    "2MASXJ01331766+1319567": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.2MASXJ01331766%2B1319567.flux_elines.fits",
+      "file": "HII.2MASXJ01331766+1319567.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "82ce97eac7d4714f9a8de7104a0cd6629c9555d7d5f5918d9eea33d3c5d52610"
+    },
+    "ARP220": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ARP220.flux_elines.fits",
+      "file": "HII.ARP220.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "2250d3d9eb263f0110ef3a92bc0db074fb240aefcc4a42ac5a80293076dfaea3"
+    },
+    "ASAS15db": {
+      "combined_regions": 86,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ASAS15db.flux_elines.fits",
+      "file": "HII.ASAS15db.flux_elines.fits",
+      "bytes": 181440,
+      "sha256": "8f169f0f55a55bcb3ae78eb1873f52a26b8f0c2e4d9aa510be671d755a088f76"
+    },
+    "Arp143": {
+      "combined_regions": 84,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.Arp143.flux_elines.fits",
+      "file": "HII.Arp143.flux_elines.fits",
+      "bytes": 192960,
+      "sha256": "d66bc07bf79476983a64eacf1c26821c3cb30551f6798c84a06a36b06c77817d"
+    },
+    "BKD2008WR209": {
+      "combined_regions": 72,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.BKD2008WR209.flux_elines.fits",
+      "file": "HII.BKD2008WR209.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "12164555e5612b25166cc7223651da4cd2e73cadcfabedf61ad188f5637bc5fc"
+    },
+    "CGCG115-018aF2": {
+      "combined_regions": 110,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CGCG115-018aF2.flux_elines.fits",
+      "file": "HII.CGCG115-018aF2.flux_elines.fits",
+      "bytes": 198720,
+      "sha256": "05be754539c15d0f824cfbb556af520d5ac2bdb3558473827999290385985d61"
+    },
+    "CGCG229-009": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CGCG229-009.flux_elines.fits",
+      "file": "HII.CGCG229-009.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "821af9b14c425d0e56eff637adc03f150cb64b113b25bfe11b346bf2ed80bbf1"
+    },
+    "CGCG97041d": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CGCG97041d.flux_elines.fits",
+      "file": "HII.CGCG97041d.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "b59245b41ed2e4a21f7eb537896ac397ed5e1d19c40ec46e028130cc6298b296"
+    },
+    "CGCG97068": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CGCG97068.flux_elines.fits",
+      "file": "HII.CGCG97068.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "db93be134b32dde5b889b01a2ea2578a1c2fa5dbb3095fff08932cbe7bb639ab"
+    },
+    "CGCG97121": {
+      "combined_regions": 38,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CGCG97121.flux_elines.fits",
+      "file": "HII.CGCG97121.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "230ec43004d5dd64311cf7c4200e8deffdfa2cdf9b7237342d80a1bced4e1abd"
+    },
+    "CSP13N": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.CSP13N.flux_elines.fits",
+      "file": "HII.CSP13N.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "1845532dd80c42964eb1b3a377604978ea573336cf895548913db1d7870376a8"
+    },
+    "ESO540-G003": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ESO540-G003.flux_elines.fits",
+      "file": "HII.ESO540-G003.flux_elines.fits",
+      "bytes": 213120,
+      "sha256": "6e191ca55de3dcb043bb9919c346399445b1253084b679878a347171ed8798af"
+    },
+    "IC0159": {
+      "combined_regions": 57,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC0159.flux_elines.fits",
+      "file": "HII.IC0159.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "85b0ad49c2eb6440b9545c9b317a11d50f77b8b0e266d10ae2d76861161ff45d"
+    },
+    "IC0208": {
+      "combined_regions": 88,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC0208.flux_elines.fits",
+      "file": "HII.IC0208.flux_elines.fits",
+      "bytes": 198720,
+      "sha256": "f2f566619eeadb7e61e358f72f35984254e0e6809bf1d04c38233a3f04de19ea"
+    },
+    "IC0674": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC0674.flux_elines.fits",
+      "file": "HII.IC0674.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "c79f473ed32a24097b936d03bff52bcaebc1b9101d33f4e1e15703e427d479a4"
+    },
+    "IC0776": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC0776.flux_elines.fits",
+      "file": "HII.IC0776.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "d499945218ceb0300aae5bd253408c9e14aaee6149c6312bf62214f9d0b2dc51"
+    },
+    "IC0851": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC0851.flux_elines.fits",
+      "file": "HII.IC0851.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "450832adedfbd9be4793debe0cba7c67d5ae19fe7f6db600efe4511f192c4017"
+    },
+    "IC1014": {
+      "combined_regions": 49,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1014.flux_elines.fits",
+      "file": "HII.IC1014.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "4982121b5df17b5406dfaebff5af970f483b20d1e1294986f485adf64a6a1636"
+    },
+    "IC1078": {
+      "combined_regions": 52,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1078.flux_elines.fits",
+      "file": "HII.IC1078.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "cef734c4e9196e2a5ea4b3ca60dc21f6eaa69a9955d83aa26de3f76b17424cfb"
+    },
+    "IC1151": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1151.flux_elines.fits",
+      "file": "HII.IC1151.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "72748233edca09bdfce6330052b217dcaf8fdd1b9cd8ee1d25803876828c3d75"
+    },
+    "IC1199": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1199.flux_elines.fits",
+      "file": "HII.IC1199.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "5eeda343791a16804f28cc30b8a115af6b7df53dc0b57214951b815011e11a31"
+    },
+    "IC1256": {
+      "combined_regions": 65,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1256.flux_elines.fits",
+      "file": "HII.IC1256.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "824fd1420287eac74df0845be5c9b7ae8579917f37f1f93682374fc59cf1668f"
+    },
+    "IC1528": {
+      "combined_regions": 99,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC1528.flux_elines.fits",
+      "file": "HII.IC1528.flux_elines.fits",
+      "bytes": 198720,
+      "sha256": "aa8d2273ee38d3251a3d64d436ace8d78bdba307ff4d5893334e85cd911ba3d0"
+    },
+    "IC2101": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2101.flux_elines.fits",
+      "file": "HII.IC2101.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "0632e4580c1c15056431eaf27bef7a020e38b0714c532de65cd3bb48b0280ebc"
+    },
+    "IC2204": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2204.flux_elines.fits",
+      "file": "HII.IC2204.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "50c03fb7d09e4a87850f53b2939f8b58dfc517a1c1eceb4c7059060f3241d801"
+    },
+    "IC2373": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2373.flux_elines.fits",
+      "file": "HII.IC2373.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "d3c0a10127aefef9cad3cdd563a187daa4ce4c26bd929ec25d392902c2965ae1"
+    },
+    "IC2481": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2481.flux_elines.fits",
+      "file": "HII.IC2481.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "d92d36605a0c3b6caafa2aef1ab23156dd929c2e3e909094258784e834bc358d"
+    },
+    "IC2487": {
+      "combined_regions": 58,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2487.flux_elines.fits",
+      "file": "HII.IC2487.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "d7a896b20fb9bc76be938a4a3d9843f3b6b6e0677fff5cd2cb0763da6dcca2d7"
+    },
+    "IC2604": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC2604.flux_elines.fits",
+      "file": "HII.IC2604.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "05ff58f09f16634f27f9a71661566a8121545fb1e66b45215eb2de601cfac2c6"
+    },
+    "IC391": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC391.flux_elines.fits",
+      "file": "HII.IC391.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "37573e4163a7c4327a0055f0de0c6c1af8ae0f0905428c3e2926d8cbacd69e0f"
+    },
+    "IC4566": {
+      "combined_regions": 32,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC4566.flux_elines.fits",
+      "file": "HII.IC4566.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "796c226297e52849839381d3537d7cf30a4311e3691c868fcf669e8fd8e530a7"
+    },
+    "IC5309": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC5309.flux_elines.fits",
+      "file": "HII.IC5309.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "be10f7b03a0661131320fd36605855d3fc76433c821745ede77ece4a9d387e10"
+    },
+    "IC5376": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.IC5376.flux_elines.fits",
+      "file": "HII.IC5376.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "326fe9e3d28ed9bd04e1021bfc052c3fd4c425f99d5ccc8f005e69d94b3570e3"
+    },
+    "LSQ13vy": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.LSQ13vy.flux_elines.fits",
+      "file": "HII.LSQ13vy.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "a2d019b0e5f546db9b45e3faeedb67e780325a840dec2ec74c2da923bd06798c"
+    },
+    "MCG+09-22-53": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG%2B09-22-53.flux_elines.fits",
+      "file": "HII.MCG+09-22-53.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "692550ba55e58de361f8960f163ab69be261155fd1267950c6010753f67b05be"
+    },
+    "MCG+10-17-007": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG%2B10-17-007.flux_elines.fits",
+      "file": "HII.MCG+10-17-007.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "a0089b2895289c4ebd028b1463e211133fa7c76c2a4144453001cbbc52aee7a3"
+    },
+    "MCG-01-09-006": {
+      "combined_regions": 61,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-01-09-006.flux_elines.fits",
+      "file": "HII.MCG-01-09-006.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "11c6d68281797e94e19b68a53b47a2919d99ea17a2007c10603cf4a7fefadb52"
+    },
+    "MCG-01-10-015": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-01-10-015.flux_elines.fits",
+      "file": "HII.MCG-01-10-015.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "4503e5b63f5adb617ab0951f95151d06940bfbc8256474c15c7835b2412d0f2c"
+    },
+    "MCG-01-10-019": {
+      "combined_regions": 98,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-01-10-019.flux_elines.fits",
+      "file": "HII.MCG-01-10-019.flux_elines.fits",
+      "bytes": 207360,
+      "sha256": "688ccb7be955e570409432a4e49b3222383505c5fcf6982a5b70a79503ee10b7"
+    },
+    "MCG-02-02-030": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-02-02-030.flux_elines.fits",
+      "file": "HII.MCG-02-02-030.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "858153e97b4f1c1b5f10e0472a60f2e68be2025bc9b1d66c8eb12ea6665abfb6"
+    },
+    "MCG-02-02-040": {
+      "combined_regions": 32,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-02-02-040.flux_elines.fits",
+      "file": "HII.MCG-02-02-040.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "aad90c1b54a305c82abe735d48826a0a941040a92bc96ab40e93c1c75dc9ecd5"
+    },
+    "MCG-02-51-004": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.MCG-02-51-004.flux_elines.fits",
+      "file": "HII.MCG-02-51-004.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "da8616a129ada4497b4f5074a27083e84e4e98716a545205f9340e1555e4e22f"
+    },
+    "NGC0001": {
+      "combined_regions": 94,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0001.flux_elines.fits",
+      "file": "HII.NGC0001.flux_elines.fits",
+      "bytes": 175680,
+      "sha256": "70e33dbf3aa30b82a9399e8cc9abc5a05708d47d9b6f9a7b77d3fb582617d6f1"
+    },
+    "NGC0014": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0014.flux_elines.fits",
+      "file": "HII.NGC0014.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "219ed9b5736a8441a143fad2327dfc6a967ea8bdf8794920f0b7c05a8d1de286"
+    },
+    "NGC0023": {
+      "combined_regions": 64,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0023.flux_elines.fits",
+      "file": "HII.NGC0023.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "0abd0b97df9542f6a87c0aa428ca6cb0607ae274a33b5af4ba429950211a68b9"
+    },
+    "NGC0036": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0036.flux_elines.fits",
+      "file": "HII.NGC0036.flux_elines.fits",
+      "bytes": 178560,
+      "sha256": "6552288d771f455437462aeaf95ddda204057ed7428eb89700cb9fceae21b573"
+    },
+    "NGC0160": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0160.flux_elines.fits",
+      "file": "HII.NGC0160.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "332c373390d6cac84df20735acb263a53ad0e47a918bacb951bf4ce67c3beb3b"
+    },
+    "NGC0165": {
+      "combined_regions": 78,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0165.flux_elines.fits",
+      "file": "HII.NGC0165.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "1759da05decd0acee1e05bf0e02f037918d8b0098cb190abd3601a60f9205bc1"
+    },
+    "NGC0180": {
+      "combined_regions": 120,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0180.flux_elines.fits",
+      "file": "HII.NGC0180.flux_elines.fits",
+      "bytes": 244800,
+      "sha256": "745a09f7bfc00947a2cd4238409c4928daac3d24e5bd6d3c2722f162adce272d"
+    },
+    "NGC0214": {
+      "combined_regions": 112,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0214.flux_elines.fits",
+      "file": "HII.NGC0214.flux_elines.fits",
+      "bytes": 221760,
+      "sha256": "8799fc14d5bd1405d15db9cfdf1f0481550da3bd216f90498a9ebd7b302c727e"
+    },
+    "NGC0234": {
+      "combined_regions": 83,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0234.flux_elines.fits",
+      "file": "HII.NGC0234.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "f3532a61db7060b5796b286e88569e108cb39630ce6dc589d8e7ee5c248e6d9e"
+    },
+    "NGC0237": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0237.flux_elines.fits",
+      "file": "HII.NGC0237.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "64ea984301fc33c7a4e928fe913f86d342224ee295064d469f9c384a33e2f93e"
+    },
+    "NGC0257": {
+      "combined_regions": 125,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0257.flux_elines.fits",
+      "file": "HII.NGC0257.flux_elines.fits",
+      "bytes": 218880,
+      "sha256": "5b09ee8e88e7a2e00f569db8394263a436b43197fb59d8aa68fc68dec0c3749f"
+    },
+    "NGC0309": {
+      "combined_regions": 138,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0309.flux_elines.fits",
+      "file": "HII.NGC0309.flux_elines.fits",
+      "bytes": 250560,
+      "sha256": "922dc034f0731139486cfa04bbdb706e926f031a9c0f3af980f783c5e645a931"
+    },
+    "NGC0444": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0444.flux_elines.fits",
+      "file": "HII.NGC0444.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "d4a70a246669579bf241f901dc347aabf43e5b625e69784f54e1042da01fdfa3"
+    },
+    "NGC0477": {
+      "combined_regions": 103,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0477.flux_elines.fits",
+      "file": "HII.NGC0477.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "9c129d4a2faf3026c7236400bf61117e3471a8d5a47987568295a7f033fc0743"
+    },
+    "NGC0496": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0496.flux_elines.fits",
+      "file": "HII.NGC0496.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "f36105db945f935ae785fb3976ccca1f460ec2060449f7b87abe1beabbe16d90"
+    },
+    "NGC0523": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0523.flux_elines.fits",
+      "file": "HII.NGC0523.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "021e0900855a46ef35d7bb814fb6f0644b503df890504221d8a577b7ad154d91"
+    },
+    "NGC0551": {
+      "combined_regions": 64,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0551.flux_elines.fits",
+      "file": "HII.NGC0551.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "e9b3a529f7c6835d386ee51698fa9e1ac387abf4733b939be49c26bb92f03df5"
+    },
+    "NGC0681": {
+      "combined_regions": 38,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0681.flux_elines.fits",
+      "file": "HII.NGC0681.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "eb2bb916a717208c6a9f3effadfcb4bb32378155f48abcf259c0b2ec7287106b"
+    },
+    "NGC0716": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0716.flux_elines.fits",
+      "file": "HII.NGC0716.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "d4ab0246de99ff3f121a27efb99f56f7f5661ba59ebb5ca0fc5fc9fd86936e49"
+    },
+    "NGC0755": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0755.flux_elines.fits",
+      "file": "HII.NGC0755.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "ddafd4b8e5c197821fb4cf5fd130d16ae7c7467a14a8fb63a27183f3eefdb6eb"
+    },
+    "NGC0768": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0768.flux_elines.fits",
+      "file": "HII.NGC0768.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "72b2c05e4d509cfb428052b6751fefbcbd84909c7f0d126428160be1994f959d"
+    },
+    "NGC0776": {
+      "combined_regions": 67,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0776.flux_elines.fits",
+      "file": "HII.NGC0776.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "7bf97edc1722d2590a7727a474026e2f400faf66e694476c8a0718a00ce22f5f"
+    },
+    "NGC0787": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0787.flux_elines.fits",
+      "file": "HII.NGC0787.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "42a12a3409f55787ed193d25b922b600c4ecf0803e89889405c8a2d9aa5b53cb"
+    },
+    "NGC0835": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0835.flux_elines.fits",
+      "file": "HII.NGC0835.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "d4660f6801fe602becdd2ab5f5fe5ee7e31c1583de4e60cd21daff6d88c12eb7"
+    },
+    "NGC0873": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0873.flux_elines.fits",
+      "file": "HII.NGC0873.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "afe3053bcb1b72aa4f01a11a11f07b0545bb5bbe9f1bd5c8a86e57b635a4c6f7"
+    },
+    "NGC0932": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0932.flux_elines.fits",
+      "file": "HII.NGC0932.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "2974522d7b91aa978975e199e31c0f5bd350b383af4bc078e72ea0a2db9c140d"
+    },
+    "NGC0941": {
+      "combined_regions": 126,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0941.flux_elines.fits",
+      "file": "HII.NGC0941.flux_elines.fits",
+      "bytes": 250560,
+      "sha256": "a5696c900a26363ebd7120a3d5466da3a72bd541f0c2e1a1eaff85d3cd091ff9"
+    },
+    "NGC0991": {
+      "combined_regions": 97,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC0991.flux_elines.fits",
+      "file": "HII.NGC0991.flux_elines.fits",
+      "bytes": 253440,
+      "sha256": "8e4344a500605df7c44c14df8c777189dec921b471db9fb3d80edb3627bf43aa"
+    },
+    "NGC1056": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1056.flux_elines.fits",
+      "file": "HII.NGC1056.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "bcb22b7af803e65295f4dfa1c67efedb1af6b95325c83c4252ee1463c148486d"
+    },
+    "NGC1070": {
+      "combined_regions": 139,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1070.flux_elines.fits",
+      "file": "HII.NGC1070.flux_elines.fits",
+      "bytes": 244800,
+      "sha256": "da6a8ef2d9301059c56528ad0c4c93ec273b4e3893aa5cae67112338aaaa99cd"
+    },
+    "NGC1093": {
+      "combined_regions": 76,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1093.flux_elines.fits",
+      "file": "HII.NGC1093.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "80715dc5ff721c63e6decc47f52378280a11523b5fa929dc96e46016a30fd96a"
+    },
+    "NGC1094": {
+      "combined_regions": 78,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1094.flux_elines.fits",
+      "file": "HII.NGC1094.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "cbdaed16b1af8e718ee5f7b01d8a64b221b9b2fa98073c1069828336a5938590"
+    },
+    "NGC1324": {
+      "combined_regions": 81,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1324.flux_elines.fits",
+      "file": "HII.NGC1324.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "3d055245d0854cde4995b42ffda1c3765fa4d13e3333a1a0fe43db7cf10220bb"
+    },
+    "NGC1590": {
+      "combined_regions": 32,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1590.flux_elines.fits",
+      "file": "HII.NGC1590.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "a0b3fd90b91178081bbba3735348a1899a871291886a0edf577e4a268339533b"
+    },
+    "NGC1645": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1645.flux_elines.fits",
+      "file": "HII.NGC1645.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "e4b32bf939b94a04ef34ffeb9c1ec9387a14f15085ddcf69a4b2d650f0d7d3ef"
+    },
+    "NGC1659": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1659.flux_elines.fits",
+      "file": "HII.NGC1659.flux_elines.fits",
+      "bytes": 181440,
+      "sha256": "f2d3a56fdf81e36c714c427a961915a3dd4a1c623e3d357aaf5545a081d6b781"
+    },
+    "NGC1667": {
+      "combined_regions": 94,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC1667.flux_elines.fits",
+      "file": "HII.NGC1667.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "94ea74bc402a2454e7d23b9e287cfbbf2966b93f703d4c8f1fff66d2c52cd7d4"
+    },
+    "NGC2253": {
+      "combined_regions": 106,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2253.flux_elines.fits",
+      "file": "HII.NGC2253.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "e34d52e8283d5d87a99e54cd6eabb65df3083dccbe11149bc37ef2d9b91d8ce3"
+    },
+    "NGC2333": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2333.flux_elines.fits",
+      "file": "HII.NGC2333.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "9933cdea2dcbad17ab857ffc966712f6b71599e0ddf027633c7db3d4b9a1d695"
+    },
+    "NGC2347": {
+      "combined_regions": 106,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2347.flux_elines.fits",
+      "file": "HII.NGC2347.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "45b276f7d492d076304ef0604db497847eb0de18cdd700cff4b8a6f4e8be6a90"
+    },
+    "NGC2410": {
+      "combined_regions": 74,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2410.flux_elines.fits",
+      "file": "HII.NGC2410.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "9c35ee57617c7011a77b2ee7a0744a6ac9adc0022266ebec06a2d711d04f06d2"
+    },
+    "NGC2445": {
+      "combined_regions": 78,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2445.flux_elines.fits",
+      "file": "HII.NGC2445.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "2909a70730652cef39339bc8ef036d44ef16f336ba31655c7b03f562b034158e"
+    },
+    "NGC2487": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2487.flux_elines.fits",
+      "file": "HII.NGC2487.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "99c5d875252404e10043a2175be5b0891c2ad8a296a8030e887b4af36b979bcd"
+    },
+    "NGC2530": {
+      "combined_regions": 80,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2530.flux_elines.fits",
+      "file": "HII.NGC2530.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "28e4032931dbf50a90659ebd5c7e9a9c66d1a15c1e1104347be310c32eade3da"
+    },
+    "NGC2540": {
+      "combined_regions": 61,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2540.flux_elines.fits",
+      "file": "HII.NGC2540.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "85f8083c4908f25240484a1b366a0b6d51f8cbf9430e459971f98f85108e32ef"
+    },
+    "NGC2543": {
+      "combined_regions": 83,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2543.flux_elines.fits",
+      "file": "HII.NGC2543.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "265bfa691080c574075edd0d9c007f849f9d81e1b5ab2cacd494e58832c4d904"
+    },
+    "NGC2558": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2558.flux_elines.fits",
+      "file": "HII.NGC2558.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "8daf2514b270b2cf7a26271d1898c20b435ff46a821680fbb9920825ecdbea1e"
+    },
+    "NGC2565": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2565.flux_elines.fits",
+      "file": "HII.NGC2565.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "1ab2fcf673887da32a77796df52283238d494042ed83cb2e3003353184028e2c"
+    },
+    "NGC2595": {
+      "combined_regions": 101,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2595.flux_elines.fits",
+      "file": "HII.NGC2595.flux_elines.fits",
+      "bytes": 210240,
+      "sha256": "98d8959451714e99e8bb8bd3219298f8b7d6932d8e7d26fc73eed10da195f853"
+    },
+    "NGC2596": {
+      "combined_regions": 68,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2596.flux_elines.fits",
+      "file": "HII.NGC2596.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "f8cbfd3af9fd6645a912e2d65f6a77d4ba546f4ea7215fee34183ea1a65ef4ea"
+    },
+    "NGC2604": {
+      "combined_regions": 66,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2604.flux_elines.fits",
+      "file": "HII.NGC2604.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "574ae91101cc33960bc2dacf2e0567ecdd49f64315fec174810b29cf4645f6f2"
+    },
+    "NGC2730": {
+      "combined_regions": 113,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2730.flux_elines.fits",
+      "file": "HII.NGC2730.flux_elines.fits",
+      "bytes": 207360,
+      "sha256": "c8e913a21bf46dcf324ded7aa06360b5cbc1b491af7cb27ca99a35db1b3f7342"
+    },
+    "NGC2748": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2748.flux_elines.fits",
+      "file": "HII.NGC2748.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "d505c2595e5ea7621d5b46a19e2b8521c44a75edd05595ae53f34b704f66ade9"
+    },
+    "NGC2771": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2771.flux_elines.fits",
+      "file": "HII.NGC2771.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "3084df3b2f07dc97a1d9d6a24a7ca14bec93b103922c32408f2f752afddc2e44"
+    },
+    "NGC2780": {
+      "combined_regions": 44,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2780.flux_elines.fits",
+      "file": "HII.NGC2780.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "aec316a53c3a52e2e98709ef99ede8aa53bc493e9d3ceae9f4072150e7f00516"
+    },
+    "NGC2793": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2793.flux_elines.fits",
+      "file": "HII.NGC2793.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "739c92c4a550be3b980ca3807e470bb7d3f2cefa9039aaa251996455bb76f02b"
+    },
+    "NGC2805": {
+      "combined_regions": 93,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2805.flux_elines.fits",
+      "file": "HII.NGC2805.flux_elines.fits",
+      "bytes": 210240,
+      "sha256": "e72611ec78eac749021e02d1ffbd16b78f48300ba97bc21b1f75d338d5288923"
+    },
+    "NGC2906": {
+      "combined_regions": 50,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2906.flux_elines.fits",
+      "file": "HII.NGC2906.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "c33983f9af8b73e90ebf8fa2f082ec52138089dbec6f00c74d666a72d5102d19"
+    },
+    "NGC2916": {
+      "combined_regions": 98,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2916.flux_elines.fits",
+      "file": "HII.NGC2916.flux_elines.fits",
+      "bytes": 224640,
+      "sha256": "5ee89fbc7fe87b8a71131fcc7efb8bb39e6219c9147097f452f18f841b5d5564"
+    },
+    "NGC2926": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC2926.flux_elines.fits",
+      "file": "HII.NGC2926.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "d04a73ef563b792b325e9224d24b539c841952335d2d57ae8848fedb4fdbfb28"
+    },
+    "NGC3057": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3057.flux_elines.fits",
+      "file": "HII.NGC3057.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "6e712c181fc46e5cfbbb3a8e9348bf521508d7642673213136548869c74e1cbf"
+    },
+    "NGC3106": {
+      "combined_regions": 51,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3106.flux_elines.fits",
+      "file": "HII.NGC3106.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "9fadc06e40d0ddc79f50dd35f4939be6246ef61a030cbb46ac6219305e5da3af"
+    },
+    "NGC3220": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3220.flux_elines.fits",
+      "file": "HII.NGC3220.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "59f9b7744589e0e4ffc9ee1e341b0934b72f1cdaf64de09acf236d43c24bab8d"
+    },
+    "NGC3323": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3323.flux_elines.fits",
+      "file": "HII.NGC3323.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "f9fcee2a38cb048609ba6983204917e5bd6e867cc750efbcdf97c9b94147d8c8"
+    },
+    "NGC3381": {
+      "combined_regions": 112,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3381.flux_elines.fits",
+      "file": "HII.NGC3381.flux_elines.fits",
+      "bytes": 233280,
+      "sha256": "249cde593c36fcd33028804a745931a194bb35962cdb1432f08aeb499785b508"
+    },
+    "NGC3395": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3395.flux_elines.fits",
+      "file": "HII.NGC3395.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "562f43496cb8675d91c614835f7b284fe2d37d806790cc664fbd01e8d32882b4"
+    },
+    "NGC3451": {
+      "combined_regions": 110,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3451.flux_elines.fits",
+      "file": "HII.NGC3451.flux_elines.fits",
+      "bytes": 210240,
+      "sha256": "04b8e2a4189a60d3206a441b36f2f3c15b20c6ac41b17d74796b54537dd97159"
+    },
+    "NGC3600": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3600.flux_elines.fits",
+      "file": "HII.NGC3600.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "a2618a2657500b05bf328ca1b2510e4dd503ce8425219c956dc774b2fa235132"
+    },
+    "NGC3614": {
+      "combined_regions": 90,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3614.flux_elines.fits",
+      "file": "HII.NGC3614.flux_elines.fits",
+      "bytes": 175680,
+      "sha256": "d00af568370fbd1b5b4e397225782afedea8196cb0e6c0e67780c07301a0015e"
+    },
+    "NGC3687": {
+      "combined_regions": 102,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3687.flux_elines.fits",
+      "file": "HII.NGC3687.flux_elines.fits",
+      "bytes": 207360,
+      "sha256": "94794f0acd1019bc168af6e444ac267857128c6ee20df5fa04b30fe712b2d832"
+    },
+    "NGC3773": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3773.flux_elines.fits",
+      "file": "HII.NGC3773.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "5221ee504557fb0dddb43fd486f15d24d8725c7ff9e1dcb21044be4602e5a61c"
+    },
+    "NGC3811": {
+      "combined_regions": 111,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3811.flux_elines.fits",
+      "file": "HII.NGC3811.flux_elines.fits",
+      "bytes": 213120,
+      "sha256": "ef2e7626b39999305ac855c768d1879c09296a05d40d48a655b6179371dcc7be"
+    },
+    "NGC3815": {
+      "combined_regions": 74,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3815.flux_elines.fits",
+      "file": "HII.NGC3815.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "80df77a5f2036a113278e557885fed19b95ade78ac4e42b6318e4c106305f54b"
+    },
+    "NGC3893": {
+      "combined_regions": 145,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3893.flux_elines.fits",
+      "file": "HII.NGC3893.flux_elines.fits",
+      "bytes": 236160,
+      "sha256": "26a2955e47863538d836795e84de4191a9e6751fc76805c705e30fee98c3c601"
+    },
+    "NGC3905": {
+      "combined_regions": 103,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3905.flux_elines.fits",
+      "file": "HII.NGC3905.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "a0f93e8d5b4d907591a259c3cf8667c6926f36508cfdaaddb7b618fb92c9c81f"
+    },
+    "NGC3913": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3913.flux_elines.fits",
+      "file": "HII.NGC3913.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "a4eadfe2c0d7b025a52e6950e4a736cd6c3f93eb971bb3b58bf6ec0a1ab33713"
+    },
+    "NGC3994": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC3994.flux_elines.fits",
+      "file": "HII.NGC3994.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "b10119fe37139858bf9d608ff925578abc6e175c93b568e75e9ef548554367cd"
+    },
+    "NGC4037": {
+      "combined_regions": 88,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4037.flux_elines.fits",
+      "file": "HII.NGC4037.flux_elines.fits",
+      "bytes": 207360,
+      "sha256": "bb2d5396ceceeb1fb7853c6fcf1b618f63c4e997fc27f08ed28fc9ba66f3060e"
+    },
+    "NGC4047": {
+      "combined_regions": 99,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4047.flux_elines.fits",
+      "file": "HII.NGC4047.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "77698385daf3ddbf040a7cd555b6ecb225dc874d887521fe809a22510971d991"
+    },
+    "NGC4185": {
+      "combined_regions": 80,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4185.flux_elines.fits",
+      "file": "HII.NGC4185.flux_elines.fits",
+      "bytes": 178560,
+      "sha256": "045a0c4b95456290f2e696ebb5c8a27558d76ed3ae744cb711fa1e6f9473a187"
+    },
+    "NGC4210": {
+      "combined_regions": 114,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4210.flux_elines.fits",
+      "file": "HII.NGC4210.flux_elines.fits",
+      "bytes": 213120,
+      "sha256": "acdad8efcbca42d2a32179b5264693778f97081b050b84b4e1b063249828a300"
+    },
+    "NGC4390": {
+      "combined_regions": 65,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4390.flux_elines.fits",
+      "file": "HII.NGC4390.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "eecafd6c55ef5dc9537ccfd217647907f9989771236eef13414bc942154a19e0"
+    },
+    "NGC4470": {
+      "combined_regions": 49,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4470.flux_elines.fits",
+      "file": "HII.NGC4470.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "a7cd1cec89a4b0fba936be4406d0f3220d0bef23620b37c498b070c901cfb66b"
+    },
+    "NGC4630": {
+      "combined_regions": 91,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4630.flux_elines.fits",
+      "file": "HII.NGC4630.flux_elines.fits",
+      "bytes": 218880,
+      "sha256": "e9c8d9f08c089405ae46c54557f8ce10e81cc60cb69ca45cb2d29790f2228def"
+    },
+    "NGC4644": {
+      "combined_regions": 38,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4644.flux_elines.fits",
+      "file": "HII.NGC4644.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "e70f49d0d178726a6f09c9e8f2dbaf4c6abce8107a282e7e9a036e64ad364632"
+    },
+    "NGC4861a": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4861a.flux_elines.fits",
+      "file": "HII.NGC4861a.flux_elines.fits",
+      "bytes": 218880,
+      "sha256": "bc93ad4f12afb4a6ddfcddf98b738afb5a035a9e7d4052edabe098dbc4269ed4"
+    },
+    "NGC4961": {
+      "combined_regions": 91,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC4961.flux_elines.fits",
+      "file": "HII.NGC4961.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "19ac83b1a9432cadaa94e6d9f3165cd7639373e207e3002cdc7f52662ef1c85a"
+    },
+    "NGC5000": {
+      "combined_regions": 79,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5000.flux_elines.fits",
+      "file": "HII.NGC5000.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "e90a870583bea9dc5d9036d67361874265df0a26b916f48c804981c90156d8cf"
+    },
+    "NGC5016": {
+      "combined_regions": 119,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5016.flux_elines.fits",
+      "file": "HII.NGC5016.flux_elines.fits",
+      "bytes": 227520,
+      "sha256": "88cb7d00e1ae3729d706ea3b77ce71f91ca45e4dda8541abfd59709fa99ea4c6"
+    },
+    "NGC5056": {
+      "combined_regions": 76,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5056.flux_elines.fits",
+      "file": "HII.NGC5056.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "590eaa3c3d9bd6938318e60af1e3fbff93dd464044248d26aa06a0064ddb71be"
+    },
+    "NGC5145": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5145.flux_elines.fits",
+      "file": "HII.NGC5145.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "9a6d8f645e30d603ce9145b6bb4e624fefbf27d9ec2766e3960f09507db4a0b4"
+    },
+    "NGC5205": {
+      "combined_regions": 82,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5205.flux_elines.fits",
+      "file": "HII.NGC5205.flux_elines.fits",
+      "bytes": 207360,
+      "sha256": "2b3c57aea62aa537123bee1a3782842eeb7f706f3f8c0df581f94495839aa9e6"
+    },
+    "NGC5218": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5218.flux_elines.fits",
+      "file": "HII.NGC5218.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "49ec896428fac4ddd5875e7e966b248a8a1cd3ba2df8bf896e4d6f7f53c80988"
+    },
+    "NGC5267": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5267.flux_elines.fits",
+      "file": "HII.NGC5267.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "306a405abaa0af217b0353fd3fcd127c9e52bef26d86d6f105ad55d0300b91ec"
+    },
+    "NGC5289": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5289.flux_elines.fits",
+      "file": "HII.NGC5289.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "031f85233faa05fbecdd13c6045ac6f7a304b511f6858d246877cdf4738a8417"
+    },
+    "NGC5320": {
+      "combined_regions": 136,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5320.flux_elines.fits",
+      "file": "HII.NGC5320.flux_elines.fits",
+      "bytes": 236160,
+      "sha256": "6cdf44b613337273f4974a280a03f4f06f2318e400233334cdb91e69c7d53222"
+    },
+    "NGC5339": {
+      "combined_regions": 105,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5339.flux_elines.fits",
+      "file": "HII.NGC5339.flux_elines.fits",
+      "bytes": 216000,
+      "sha256": "bb29ad4ab6b3c364128326708a39c81cfc58c6ca6ec3c5ff9f2df2345ba56875"
+    },
+    "NGC5376": {
+      "combined_regions": 99,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5376.flux_elines.fits",
+      "file": "HII.NGC5376.flux_elines.fits",
+      "bytes": 198720,
+      "sha256": "663f5fb611e248de4ed89f8c49b0f043439c96d22101b56fc781733d695f4b36"
+    },
+    "NGC5395": {
+      "combined_regions": 44,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5395.flux_elines.fits",
+      "file": "HII.NGC5395.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "a9d51b3daa1ab769a1a4f4a3163faa333cf1e00c1d920683ee0e4270941f37f7"
+    },
+    "NGC5406": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5406.flux_elines.fits",
+      "file": "HII.NGC5406.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "0adb6d5dfccc07de6c5a79e0627fa1f4e13dd3e0e55ac6b077df11a35c3caf05"
+    },
+    "NGC5410": {
+      "combined_regions": 96,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5410.flux_elines.fits",
+      "file": "HII.NGC5410.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "b42371a34b202a603ddb6a5e310b5e8c53593a22ba5ce1e8561b58298ec04847"
+    },
+    "NGC5425": {
+      "combined_regions": 44,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5425.flux_elines.fits",
+      "file": "HII.NGC5425.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "14faecc3bc271b8fddaeb56f7fa9a84943160321de5a22d95ea39bb7ff65bb65"
+    },
+    "NGC5426": {
+      "combined_regions": 115,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5426.flux_elines.fits",
+      "file": "HII.NGC5426.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "46a3d73d489c2fdb23ae2bc926d49e3b9da79cb7d7b1a58686fac01f0c9df56f"
+    },
+    "NGC5427": {
+      "combined_regions": 129,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5427.flux_elines.fits",
+      "file": "HII.NGC5427.flux_elines.fits",
+      "bytes": 253440,
+      "sha256": "2f16f5a03e2acc0a74931b8a08ba85edc2390651f8bec67cce1074425f285a85"
+    },
+    "NGC5434B": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5434B.flux_elines.fits",
+      "file": "HII.NGC5434B.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "276a62d8c3597fd99aec5901dbedd6273c5f4b2a49866029e8a247d73ed9c085"
+    },
+    "NGC5468": {
+      "combined_regions": 129,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5468.flux_elines.fits",
+      "file": "HII.NGC5468.flux_elines.fits",
+      "bytes": 236160,
+      "sha256": "a25aa41217751008b29666c49b532e0596f3f94eb51bbc5f5aeeb6bb5a420405"
+    },
+    "NGC5480": {
+      "combined_regions": 99,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5480.flux_elines.fits",
+      "file": "HII.NGC5480.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "92a53645abff44a42c5cf5e29091e3d79fd94373822da61d89933e29c0f65ec5"
+    },
+    "NGC5520": {
+      "combined_regions": 84,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5520.flux_elines.fits",
+      "file": "HII.NGC5520.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "4a5380c2c6615cb6493c439f290bc1c9e9e81192e3626113ae9e0cd8259a0f22"
+    },
+    "NGC5522": {
+      "combined_regions": 50,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5522.flux_elines.fits",
+      "file": "HII.NGC5522.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "d72d6e8006d624936a63ce300df7abab7ba4c9fafd62d01becc61f33200e0b5e"
+    },
+    "NGC5533": {
+      "combined_regions": 90,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5533.flux_elines.fits",
+      "file": "HII.NGC5533.flux_elines.fits",
+      "bytes": 227520,
+      "sha256": "cf47762e3155cb78f79806944ecfb755dec92f4240bee9b9945a882cc355be11"
+    },
+    "NGC5559": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5559.flux_elines.fits",
+      "file": "HII.NGC5559.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "0f12efb798ad256bddcffbb71bb022999f424993bae9f6fe59577a61e7faec2d"
+    },
+    "NGC5587": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5587.flux_elines.fits",
+      "file": "HII.NGC5587.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "fdee92dbdbb72d196e7d73be167483e02c6f46dcc23271339eed90d11603e500"
+    },
+    "NGC5610": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5610.flux_elines.fits",
+      "file": "HII.NGC5610.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "9b1e455dd4cc4489d5ca7c462043a3dcaed246568740ed3eb2eece7c9c16c0a5"
+    },
+    "NGC5614": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5614.flux_elines.fits",
+      "file": "HII.NGC5614.flux_elines.fits",
+      "bytes": 175680,
+      "sha256": "c6a169449ccc27ea32985c01488c910ec056bcf5c018466788e3ff65ebe7b20b"
+    },
+    "NGC5616": {
+      "combined_regions": 44,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5616.flux_elines.fits",
+      "file": "HII.NGC5616.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "b67a2dfae5906bfdea667f9d836a9383e1dad5703270b5cb007f2b40d5ed785b"
+    },
+    "NGC5622": {
+      "combined_regions": 61,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5622.flux_elines.fits",
+      "file": "HII.NGC5622.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "e99c779377110c9945f88df5aa9b42e390241b8ed5f2919fd611af451e772116"
+    },
+    "NGC5633": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5633.flux_elines.fits",
+      "file": "HII.NGC5633.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "acb9a510d8f8d2f8e70549e0f66dbece7293283e333db17cf41bcdf49b2948dc"
+    },
+    "NGC5656": {
+      "combined_regions": 82,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5656.flux_elines.fits",
+      "file": "HII.NGC5656.flux_elines.fits",
+      "bytes": 178560,
+      "sha256": "4648a3c61884706d5e4e5e10bb427223f3840a492e34df69e13893a026ca5944"
+    },
+    "NGC5657": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5657.flux_elines.fits",
+      "file": "HII.NGC5657.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "f547a4f2854e16fdada26be92e3ec843a34de41ee60aa671e48010177fc43d3f"
+    },
+    "NGC5659": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5659.flux_elines.fits",
+      "file": "HII.NGC5659.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "2b95ebbac9fcc8151af436812ad7c0419640777e56b9c0a4a26e0cc18de1dc35"
+    },
+    "NGC5665": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5665.flux_elines.fits",
+      "file": "HII.NGC5665.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "53ea66ebe613d385c0dbaab3a5484d68659bcb459ae0cfbc06d640a165d23ac0"
+    },
+    "NGC5714": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5714.flux_elines.fits",
+      "file": "HII.NGC5714.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "532acb77a075e2f3ac94b5d4fe66c2edad9fa4301db353b8634cc8493691aa07"
+    },
+    "NGC5720": {
+      "combined_regions": 63,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5720.flux_elines.fits",
+      "file": "HII.NGC5720.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "d16b492b3dfea3c728a71dae9729b416e136e5cc43ad2ff5a2d8d01573d03f56"
+    },
+    "NGC5730": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5730.flux_elines.fits",
+      "file": "HII.NGC5730.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "198d7b788eff0fed047c8cd66baae137fc58ce7ec0bafad12a2bb5bfc4cc62b4"
+    },
+    "NGC5732": {
+      "combined_regions": 62,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5732.flux_elines.fits",
+      "file": "HII.NGC5732.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "02b1e408611206baf60d4fb57285b078a27386656cf38212fe15e0d7c4137d88"
+    },
+    "NGC5735": {
+      "combined_regions": 116,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5735.flux_elines.fits",
+      "file": "HII.NGC5735.flux_elines.fits",
+      "bytes": 218880,
+      "sha256": "71fbe7e65faa9a70a99d76ac676037e106e1a6d50e4618a8d5bf8c08e453cc70"
+    },
+    "NGC5772": {
+      "combined_regions": 100,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5772.flux_elines.fits",
+      "file": "HII.NGC5772.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "55bfedb231b91efa00f8d4f9e4989e6c0c0a28c6487095f2d766238b49fc2010"
+    },
+    "NGC5888": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5888.flux_elines.fits",
+      "file": "HII.NGC5888.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "dcbe2da1581db5893fb95aaf6fc7d3f80c557dfe9f3c31ada7cd6155df1bbd34"
+    },
+    "NGC5908": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5908.flux_elines.fits",
+      "file": "HII.NGC5908.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "e59834c3408094279cc4b46421bc2ffd798751ccedda38b6bc2b64ff997991d2"
+    },
+    "NGC5929": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5929.flux_elines.fits",
+      "file": "HII.NGC5929.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "4a416e36ce1575f2871b86fbd836d5b9d385991432a8c478533c9d4f7bde0328"
+    },
+    "NGC5947": {
+      "combined_regions": 81,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5947.flux_elines.fits",
+      "file": "HII.NGC5947.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "24e324500d10e3fb624809f57e4bb0f2283ad5c5f24151bc3c768cc922a9a6a0"
+    },
+    "NGC5951": {
+      "combined_regions": 72,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5951.flux_elines.fits",
+      "file": "HII.NGC5951.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "fa9f6eb9e43b9c54ba01b41671fa52520f882bb80968276f23bdc63723da996d"
+    },
+    "NGC5953": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5953.flux_elines.fits",
+      "file": "HII.NGC5953.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "df2a9a55f443a0716cf183eb6742dad4921fbf2d4293cdddfbf6eaa9c611e619"
+    },
+    "NGC5954": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5954.flux_elines.fits",
+      "file": "HII.NGC5954.flux_elines.fits",
+      "bytes": 172800,
+      "sha256": "0c3cbf6f29f0746618f97eccb3c7fa276c8508723022a34ac426a4712ce5295d"
+    },
+    "NGC5957": {
+      "combined_regions": 108,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5957.flux_elines.fits",
+      "file": "HII.NGC5957.flux_elines.fits",
+      "bytes": 230400,
+      "sha256": "70342ad426a924bb2d68662fcbdbd4b2dd7e2720462fff5cdfa8707d57b26d02"
+    },
+    "NGC5980": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC5980.flux_elines.fits",
+      "file": "HII.NGC5980.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "3b138f464efe6da1befb6b27a90fcb3419c5a4be2a2e707bc7addef6c28a3b22"
+    },
+    "NGC6004": {
+      "combined_regions": 120,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6004.flux_elines.fits",
+      "file": "HII.NGC6004.flux_elines.fits",
+      "bytes": 213120,
+      "sha256": "a080e0e7ebd2d1bdcb034a60a60bc44ac06238226977a182dcf0f95322c2ec6b"
+    },
+    "NGC6032": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6032.flux_elines.fits",
+      "file": "HII.NGC6032.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "27cdc52a790fde2667c6dac65c847e0dd9c0ede50726601b93a4797c1ed6cc8c"
+    },
+    "NGC6060": {
+      "combined_regions": 99,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6060.flux_elines.fits",
+      "file": "HII.NGC6060.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "aac1e67aaf23ae5fc71ec928315218dc35415c99c5235b5e57947b600c847020"
+    },
+    "NGC6063": {
+      "combined_regions": 100,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6063.flux_elines.fits",
+      "file": "HII.NGC6063.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "593e6282e16e69c652ef8a7c7659947c6d8df8a30461509d600a4e67e6520980"
+    },
+    "NGC6132": {
+      "combined_regions": 49,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6132.flux_elines.fits",
+      "file": "HII.NGC6132.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "9c67d42e6ad3bb61b47d52cd868eff6769603e21425c393b457b7487d4261491"
+    },
+    "NGC6154": {
+      "combined_regions": 58,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6154.flux_elines.fits",
+      "file": "HII.NGC6154.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "a40c7469c5f629db1cd1d42501e493372afffbd40178b533971516000662c6d4"
+    },
+    "NGC6155": {
+      "combined_regions": 80,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6155.flux_elines.fits",
+      "file": "HII.NGC6155.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "ae3bfd6677642eeb9d6c80daf1b60aad270f7af8763386456bf5f49193129ba0"
+    },
+    "NGC6168": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6168.flux_elines.fits",
+      "file": "HII.NGC6168.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "74a3962dcc62d056d72b4feddd2485022113485b768d480e640c30f0e0914e33"
+    },
+    "NGC6186": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6186.flux_elines.fits",
+      "file": "HII.NGC6186.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "f3cf0b00f1ad41eba3c4a5468df8680d657355190ab11b1b4bdde63042cc9e1b"
+    },
+    "NGC6301": {
+      "combined_regions": 112,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6301.flux_elines.fits",
+      "file": "HII.NGC6301.flux_elines.fits",
+      "bytes": 236160,
+      "sha256": "948538c6753c57db2fda0e79a2c1d790b39e17cd8ab642ffe7b4253fafd4d25c"
+    },
+    "NGC6361": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6361.flux_elines.fits",
+      "file": "HII.NGC6361.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "010a18b24fab8183da7936c3ed7f3b3a546232d60397c1e6bc8ba8915e95c6a3"
+    },
+    "NGC6478": {
+      "combined_regions": 70,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6478.flux_elines.fits",
+      "file": "HII.NGC6478.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "9391453d9f0f1868e11a2852904bf084d535c74331737501f152b487b13b2fa6"
+    },
+    "NGC6497": {
+      "combined_regions": 63,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6497.flux_elines.fits",
+      "file": "HII.NGC6497.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "2b5213670bc3225fc36b2ce702e6fadf08756514acbd9b2a735f2e9d6f041061"
+    },
+    "NGC6941": {
+      "combined_regions": 98,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6941.flux_elines.fits",
+      "file": "HII.NGC6941.flux_elines.fits",
+      "bytes": 216000,
+      "sha256": "1625cdb5c9325873d8ac57d33ad63e3f1a7123cc35b9d57ff8dee65ee5b6a663"
+    },
+    "NGC6977": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC6977.flux_elines.fits",
+      "file": "HII.NGC6977.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "42025a6ef801fbc26aa22de2dd4853e6c9c3542958b8fc7747eb63e38aa6a433"
+    },
+    "NGC7047": {
+      "combined_regions": 43,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7047.flux_elines.fits",
+      "file": "HII.NGC7047.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "7a27ade9776bbaeb9e553964e21089496d7774a3a0c291dd4703b1ecb05444be"
+    },
+    "NGC7253B": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7253B.flux_elines.fits",
+      "file": "HII.NGC7253B.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "7ac09c418b52fb0ff95845bb99ba850bb812b6dd60f8cf26213025064bdcc547"
+    },
+    "NGC7311": {
+      "combined_regions": 62,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7311.flux_elines.fits",
+      "file": "HII.NGC7311.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "44fc15943af5e1dc275d253e2763878dd3ef8aaac7152107cdfac77f5368beca"
+    },
+    "NGC7321": {
+      "combined_regions": 83,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7321.flux_elines.fits",
+      "file": "HII.NGC7321.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "28de82b06ad3adf12f0c136eeb48c8a1c14cc22f4b9cce3d03d15eb8ec8a2cb2"
+    },
+    "NGC7364": {
+      "combined_regions": 60,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7364.flux_elines.fits",
+      "file": "HII.NGC7364.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "d10d8150683e81eb4942fed416b85c7e38426ff3928b22cbd694aa18afee724a"
+    },
+    "NGC7466": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7466.flux_elines.fits",
+      "file": "HII.NGC7466.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "c3e15bd5e1f45db9365f0f8bba20de1a3c280ddf67534b11d39e92c0a9e547db"
+    },
+    "NGC7469": {
+      "combined_regions": 59,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7469.flux_elines.fits",
+      "file": "HII.NGC7469.flux_elines.fits",
+      "bytes": 224640,
+      "sha256": "4a40cb6c8c98eace5c5ac93da168c2da6657677c3296897f4a9146a9fc97a214"
+    },
+    "NGC7489": {
+      "combined_regions": 113,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7489.flux_elines.fits",
+      "file": "HII.NGC7489.flux_elines.fits",
+      "bytes": 230400,
+      "sha256": "4c9704fe2ee3ee1fa0f47b04ad5b8f420a28b185e80c02e65df79d45c4ef3816"
+    },
+    "NGC7536": {
+      "combined_regions": 81,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7536.flux_elines.fits",
+      "file": "HII.NGC7536.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "684203d951e672845ec21be0ed0c90455522a9bac05c332ad0a6e3e1349ea30a"
+    },
+    "NGC7549": {
+      "combined_regions": 51,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7549.flux_elines.fits",
+      "file": "HII.NGC7549.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "09e7f528ef6cad977ff85a8db8c0e30866e6203bd5fdcb14c794b7ac34f03033"
+    },
+    "NGC7570": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7570.flux_elines.fits",
+      "file": "HII.NGC7570.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "29bcc3d5bc32aadd6a64272517692234fd08ed83824d12cd7e80bc74c4cfcf7e"
+    },
+    "NGC7591": {
+      "combined_regions": 57,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7591.flux_elines.fits",
+      "file": "HII.NGC7591.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "76b33517604d2e4ab506eceee6b85633f4ec6b2014ec3bb2eb99730b7bce5878"
+    },
+    "NGC7625": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7625.flux_elines.fits",
+      "file": "HII.NGC7625.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "c56c378c778b628ace5e08b2bca3a4e0a3c9066bb854a64ee2c1361dab9c5cc0"
+    },
+    "NGC7631": {
+      "combined_regions": 60,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7631.flux_elines.fits",
+      "file": "HII.NGC7631.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "db6a97cae61cedc371d2d898033d318fbf33a0505ca83cc71ab75c6cecc2879d"
+    },
+    "NGC7653": {
+      "combined_regions": 142,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7653.flux_elines.fits",
+      "file": "HII.NGC7653.flux_elines.fits",
+      "bytes": 236160,
+      "sha256": "10db097a17b0431406239498ba1376e906c7bafe690d49e24af9f4416cdc70e3"
+    },
+    "NGC7716": {
+      "combined_regions": 135,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7716.flux_elines.fits",
+      "file": "HII.NGC7716.flux_elines.fits",
+      "bytes": 256320,
+      "sha256": "35e3dc4120631a58da49774daaffa8ae6545c284f5f5b487c14db075c61ffebb"
+    },
+    "NGC7738": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7738.flux_elines.fits",
+      "file": "HII.NGC7738.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "023645dec4be5a7029dee4cc22ec242f8b3a6903145d976be90a41c8c133e937"
+    },
+    "NGC7782": {
+      "combined_regions": 64,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7782.flux_elines.fits",
+      "file": "HII.NGC7782.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "a0f1ab2efa25468c38389b0b9b01d9783474b962e4cad27ab9b4058e205e051c"
+    },
+    "NGC7800": {
+      "combined_regions": 41,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7800.flux_elines.fits",
+      "file": "HII.NGC7800.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "85dc1a96a5ebbc2da07a877c3611309fbb968b11828cc9fb65534cc891084d2f"
+    },
+    "NGC7819": {
+      "combined_regions": 96,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC7819.flux_elines.fits",
+      "file": "HII.NGC7819.flux_elines.fits",
+      "bytes": 187200,
+      "sha256": "ba72a4cf577020ee5430c57efe188c49cee949eaeb2bdf9f4f89dc87654d6f5d"
+    },
+    "NGC99": {
+      "combined_regions": 65,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.NGC99.flux_elines.fits",
+      "file": "HII.NGC99.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "5df3372c108766f84f640d02a1542248496f99133a17a50ba962d0e8895f08ac"
+    },
+    "PSNJ1504": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.PSNJ1504.flux_elines.fits",
+      "file": "HII.PSNJ1504.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "0afd1493c482b3151ef80b7eedcd4e93d6f0ddc8d47d100e7b04669134a06b5e"
+    },
+    "SDSSJ100141.02+371447.4": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SDSSJ100141.02%2B371447.4.flux_elines.fits",
+      "file": "HII.SDSSJ100141.02+371447.4.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "2c3219aed2d0113d0bbc6ec1bf2d9ba2b3fa632eee772d0da5494538a02c4814"
+    },
+    "SN2000cn": {
+      "combined_regions": 57,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2000cn.flux_elines.fits",
+      "file": "HII.SN2000cn.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "714ad4715e877fbacadbdfd9dd374e414f0569b298730b488c65590d48879b59"
+    },
+    "SN2002ji": {
+      "combined_regions": 97,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2002ji.flux_elines.fits",
+      "file": "HII.SN2002ji.flux_elines.fits",
+      "bytes": 198720,
+      "sha256": "969651dff17e7811865f59dead1d7a41ff6c8663fde79f0499dadc946378c413"
+    },
+    "SN2003du": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2003du.flux_elines.fits",
+      "file": "HII.SN2003du.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "91e8632d641175a0d5bb6a23ed4af9698327c7f4dea3f4814500f9175fbed915"
+    },
+    "SN2006ev": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2006ev.flux_elines.fits",
+      "file": "HII.SN2006ev.flux_elines.fits",
+      "bytes": 112320,
+      "sha256": "237cbb721f35767ba45b6d8621f9d5aa3ca79f39d4975f6e81af30d111bf0d2f"
+    },
+    "SN2006gz": {
+      "combined_regions": 78,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2006gz.flux_elines.fits",
+      "file": "HII.SN2006gz.flux_elines.fits",
+      "bytes": 181440,
+      "sha256": "1fa40bba987b9f82a1b02400716658fd7f632f657a4ebfa5eddf6d33c6dcb62a"
+    },
+    "SN2007N": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2007N.flux_elines.fits",
+      "file": "HII.SN2007N.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "9bf1b90f8d5f8ae7e790e9e330ebae255a256e12553e8eb75cd37882a3e03a12"
+    },
+    "SN2008bw": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2008bw.flux_elines.fits",
+      "file": "HII.SN2008bw.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "5fc71c14e274594562e73bd54786398e68431d97bed80d57c6d1d37621723b83"
+    },
+    "SN2011iu": {
+      "combined_regions": 63,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2011iu.flux_elines.fits",
+      "file": "HII.SN2011iu.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "256b0a1bcf0e04c18a5d5a9ea3a453b57f46ae3c001dfdb6847f51f50bb26b6a"
+    },
+    "SN2013fw": {
+      "combined_regions": 86,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.SN2013fw.flux_elines.fits",
+      "file": "HII.SN2013fw.flux_elines.fits",
+      "bytes": 184320,
+      "sha256": "c31f4c56a37a69b92188565dbc6ac27478f695b541d317cecf956e5d987b4d7f"
+    },
+    "UGC00005": {
+      "combined_regions": 62,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC00005.flux_elines.fits",
+      "file": "HII.UGC00005.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "4f6c799564ebeee8882b74607c8474724a51c1384efccdfa94b8cc7fba72b7d5"
+    },
+    "UGC00139": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC00139.flux_elines.fits",
+      "file": "HII.UGC00139.flux_elines.fits",
+      "bytes": 178560,
+      "sha256": "ff626556f33ed61ad923f2e7fe71fe167d48e438fedddf88fa09c383d7c70277"
+    },
+    "UGC00148": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC00148.flux_elines.fits",
+      "file": "HII.UGC00148.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "353a9db132ad61849986c3a5c45afd7a04853a2b95e5390363822f67580f2072"
+    },
+    "UGC00312": {
+      "combined_regions": 77,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC00312.flux_elines.fits",
+      "file": "HII.UGC00312.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "516849e0251cba048a55ef2d72fc1631cc49498d05cda78ad5876fe11813e1e8"
+    },
+    "UGC00987": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC00987.flux_elines.fits",
+      "file": "HII.UGC00987.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "09d3a1ad2fd89fc1e3bcb13e651710e1e40fe3ef215135125b070156d3a3c8d4"
+    },
+    "UGC01057": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC01057.flux_elines.fits",
+      "file": "HII.UGC01057.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "021d74a974b017dcb175f30f62eed821e3b389be934776a8e061ead8edf2c3ca"
+    },
+    "UGC01659": {
+      "combined_regions": 77,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC01659.flux_elines.fits",
+      "file": "HII.UGC01659.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "19907db7e5c770c29b975d24672226fda1f76c904cb779ace6f1c7a76a8e7c07"
+    },
+    "UGC01938": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC01938.flux_elines.fits",
+      "file": "HII.UGC01938.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "bf7652f9caead3ba78d8528d79bb21461bf5628c5c8c18000d1b0bcd618943b2"
+    },
+    "UGC02134": {
+      "combined_regions": 78,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02134.flux_elines.fits",
+      "file": "HII.UGC02134.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "c285c7a5ea99733c0cebb750baf06b4419c8f69009dad6fb44bd8f85d26918c4"
+    },
+    "UGC02311": {
+      "combined_regions": 51,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02311.flux_elines.fits",
+      "file": "HII.UGC02311.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "e702381565f4441596f06449d96f153510e93704a1cba7af5b2ad1b18530f6b5"
+    },
+    "UGC02367": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02367.flux_elines.fits",
+      "file": "HII.UGC02367.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "459d938a46f88cec41c70e1787de50a51dd9d8f052e3703f1931f9b952095dbc"
+    },
+    "UGC02403": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02403.flux_elines.fits",
+      "file": "HII.UGC02403.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "51b92500f88cf1b595d0d3de9d98a1ae76ad5bdc41c87eb866d32335e238489c"
+    },
+    "UGC02405": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02405.flux_elines.fits",
+      "file": "HII.UGC02405.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "c938a0ad9929fa185a74b3074b31d2c846cb52a3b2b760ac91ce5a14637b0477"
+    },
+    "UGC02443": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02443.flux_elines.fits",
+      "file": "HII.UGC02443.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "d543decc720754dc25f056fe6a35b059976f38415211f645f37c21703edae592"
+    },
+    "UGC02628": {
+      "combined_regions": 52,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC02628.flux_elines.fits",
+      "file": "HII.UGC02628.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "8222a62fd139f17e590af848f402f53d75dc803e1a048fff2fc9906c0117d72f"
+    },
+    "UGC03539": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03539.flux_elines.fits",
+      "file": "HII.UGC03539.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "dafc55a35ef2a31bfeedf72cc86ae5790ad6489dabbf9d96e9706651c3bca7f6"
+    },
+    "UGC03552": {
+      "combined_regions": 31,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03552.flux_elines.fits",
+      "file": "HII.UGC03552.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "831d0e613acb679600a29ba77d0e02432d9149449f82b621a3c69f83f3368e09"
+    },
+    "UGC03627": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03627.flux_elines.fits",
+      "file": "HII.UGC03627.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "857a77453dfc2fb6e2bdb5cb3013c2cde8b336e799029adb7d27d3ffafd6c0b0"
+    },
+    "UGC03789": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03789.flux_elines.fits",
+      "file": "HII.UGC03789.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "7a70ea36eebc07c3abdb1c94ea1f2df531381e6a312c7fe80feb3e70c0b5ed3d"
+    },
+    "UGC03944": {
+      "combined_regions": 65,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03944.flux_elines.fits",
+      "file": "HII.UGC03944.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "0545e54019d130dd44fc429998fe871fb14aee651113ea2bf3dd4378b59d71bc"
+    },
+    "UGC03973": {
+      "combined_regions": 63,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03973.flux_elines.fits",
+      "file": "HII.UGC03973.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "e724102222e1c0f644d37e0d646a8030ec6f2ceb3b3b03dd534d215d81d99a28"
+    },
+    "UGC03995": {
+      "combined_regions": 52,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC03995.flux_elines.fits",
+      "file": "HII.UGC03995.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "08c79cc2798408caf8ec864d18d2d875a2615c2b0d93ce5b2cc0331ca70dc7ab"
+    },
+    "UGC04054": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04054.flux_elines.fits",
+      "file": "HII.UGC04054.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "28eeec645e7f03fec44190e52b6f1d672588bf5dec6482bb7e1227de60f46677"
+    },
+    "UGC04132": {
+      "combined_regions": 59,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04132.flux_elines.fits",
+      "file": "HII.UGC04132.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "e4f221ef3384968f4f27f84d5aff9588a59da04391acc4f46dc09bbd905b7346"
+    },
+    "UGC04195": {
+      "combined_regions": 98,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04195.flux_elines.fits",
+      "file": "HII.UGC04195.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "10266af8a8e3ba224e8296c7f71b9f853f962e2917e0afd0420da496c3a5c35e"
+    },
+    "UGC04233": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04233.flux_elines.fits",
+      "file": "HII.UGC04233.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "b9225230492cb05202fbfe336d0033f50ba9b7e23f131d9bac11f8a9f25154cb"
+    },
+    "UGC04245": {
+      "combined_regions": 44,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04245.flux_elines.fits",
+      "file": "HII.UGC04245.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "00f0165bb072ecff62ff813af716ca039a31003853ab8da34b1ff0f2c5dee260"
+    },
+    "UGC04262": {
+      "combined_regions": 104,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04262.flux_elines.fits",
+      "file": "HII.UGC04262.flux_elines.fits",
+      "bytes": 213120,
+      "sha256": "c63b89afbe9b30754bac84529327bf96115de6fe36d52e2ccfa5fbe567d1b5f7"
+    },
+    "UGC04308": {
+      "combined_regions": 112,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04308.flux_elines.fits",
+      "file": "HII.UGC04308.flux_elines.fits",
+      "bytes": 230400,
+      "sha256": "9299625b78cbcd419c50813ca85178fb448a24f9592b5e5123e9580756270d37"
+    },
+    "UGC04461": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04461.flux_elines.fits",
+      "file": "HII.UGC04461.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "70f954f81b73716fe3e14794a774855334818afefbbe597a07ab2ff133f94c60"
+    },
+    "UGC04659": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04659.flux_elines.fits",
+      "file": "HII.UGC04659.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "f4759921477d3a9e614e43e82e7f31fe22e3138d43f3cdfeb17504846cfc645b"
+    },
+    "UGC04981": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04981.flux_elines.fits",
+      "file": "HII.UGC04981.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "1c3181b7513fc4856c8acbe39c3d677e895d0ab8a996f72679e45869588b78c5"
+    },
+    "UGC04988": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC04988.flux_elines.fits",
+      "file": "HII.UGC04988.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "10d70ca46d92aa746acea0bb04e4d6c4467b6f068b4b10b50a3414b2eaed98c9"
+    },
+    "UGC05187": {
+      "combined_regions": 66,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05187.flux_elines.fits",
+      "file": "HII.UGC05187.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "10c8b7cacbda53aad261c5c674a210e76e2e7d2d61bd3eeee040cb97d3ae001b"
+    },
+    "UGC05244": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05244.flux_elines.fits",
+      "file": "HII.UGC05244.flux_elines.fits",
+      "bytes": 106560,
+      "sha256": "b3df162e4ee64a04c5aca44d7beb7804b6a3d0c6c4a2fc51d10a7b7277a79d67"
+    },
+    "UGC05326": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05326.flux_elines.fits",
+      "file": "HII.UGC05326.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "4b9401eaa5ebbbdfe48655a7b81f53ac68e3dda8db2729b276a70aec047a531c"
+    },
+    "UGC05358": {
+      "combined_regions": 45,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05358.flux_elines.fits",
+      "file": "HII.UGC05358.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "ce69753959ee126870bd80eaf80ac30444a692520f7977ab538b87d017197ab3"
+    },
+    "UGC05359": {
+      "combined_regions": 46,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05359.flux_elines.fits",
+      "file": "HII.UGC05359.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "ad9477ecfec012b07bc94fadecd09230967df4563a0571093ead2a439af63d09"
+    },
+    "UGC05377": {
+      "combined_regions": 69,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05377.flux_elines.fits",
+      "file": "HII.UGC05377.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "2e18f91e7cba0fdff319c097850ed5a91464f3befd45a5dd4b0a33d3c22e30ac"
+    },
+    "UGC05396": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05396.flux_elines.fits",
+      "file": "HII.UGC05396.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "4bb1f8cb5a98b2a9ca7dcc2ec5be389804701e4718b1bae4221bf8ab0a4aa9fc"
+    },
+    "UGC05520": {
+      "combined_regions": 87,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05520.flux_elines.fits",
+      "file": "HII.UGC05520.flux_elines.fits",
+      "bytes": 187200,
+      "sha256": "b80b3db25a40715f732235f944aeab6a68d2f18cd2c12f00ce8708cbbec25b18"
+    },
+    "UGC05976": {
+      "combined_regions": 58,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC05976.flux_elines.fits",
+      "file": "HII.UGC05976.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "25084334268f6ebf156122fd636044de41190f2415da1fc2d0f05fe9427cd1dd"
+    },
+    "UGC06181": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC06181.flux_elines.fits",
+      "file": "HII.UGC06181.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "bf086a8411efe437250fc712482b061ddb2e9d55f4744514f2e3200dc82affca"
+    },
+    "UGC06249": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC06249.flux_elines.fits",
+      "file": "HII.UGC06249.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "8af59a6fc8cd18da6363ce41eab528e2773d69c0a28cc7335c1b6926db5e6c25"
+    },
+    "UGC06410": {
+      "combined_regions": 64,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC06410.flux_elines.fits",
+      "file": "HII.UGC06410.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "ce47690b38fa1d1ddfb8805d03bc98b2d98b7ffbb3ce58b2ce67727202860ee3"
+    },
+    "UGC06517": {
+      "combined_regions": 79,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC06517.flux_elines.fits",
+      "file": "HII.UGC06517.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "c404d5a0d88588e1b215217e9c0e65945764ee36e83c4a4a151234be91265e7c"
+    },
+    "UGC06616": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC06616.flux_elines.fits",
+      "file": "HII.UGC06616.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "f7476852aa7d253caa570ba34b7e5b73dd763261a366df8a5797d93831be74d8"
+    },
+    "UGC07012": {
+      "combined_regions": 58,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC07012.flux_elines.fits",
+      "file": "HII.UGC07012.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "4ae1d51a52f798ed0fed88455bd68906a50461aa1c4eb0b69eb5ebc160691cce"
+    },
+    "UGC07145": {
+      "combined_regions": 51,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC07145.flux_elines.fits",
+      "file": "HII.UGC07145.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "078accae9d2b167257cd6ea57c8db8a2a01a79d5c60572f661d8ca9178be0bcf"
+    },
+    "UGC08004": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08004.flux_elines.fits",
+      "file": "HII.UGC08004.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "a178e07a911897ae6190138ca81de6320f22737353d3633c88580deec141c025"
+    },
+    "UGC08107": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08107.flux_elines.fits",
+      "file": "HII.UGC08107.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "8723537ce19daf7ea3e9f53e7d73f76472ccaefc65a22d8016373cd795be76b2"
+    },
+    "UGC08231": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08231.flux_elines.fits",
+      "file": "HII.UGC08231.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "9f21224162e16878a470647df7949fe5932af604455189aceb3a0c9a81fc8cc8"
+    },
+    "UGC08516": {
+      "combined_regions": 38,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08516.flux_elines.fits",
+      "file": "HII.UGC08516.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "d02c7e2182c47317a1e5edef374a6d2f565065402fbd4d7ecdf5987f20ccb0cb"
+    },
+    "UGC08733": {
+      "combined_regions": 61,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08733.flux_elines.fits",
+      "file": "HII.UGC08733.flux_elines.fits",
+      "bytes": 152640,
+      "sha256": "a430db98252c109b7680d49cd203bc6a3fab251b6a79350626627621e7df9c05"
+    },
+    "UGC08781": {
+      "combined_regions": 61,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC08781.flux_elines.fits",
+      "file": "HII.UGC08781.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "42f274f3a9a501d2995ebf9ed94fce7f400bfdd4d2d5fb2931adfde8564e1ae1"
+    },
+    "UGC09071": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09071.flux_elines.fits",
+      "file": "HII.UGC09071.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "f67a9ffb4c6672c9e84d9b888092140c7d08eba5f6b29e4b2540120c354b3964"
+    },
+    "UGC09110": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09110.flux_elines.fits",
+      "file": "HII.UGC09110.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "8ce7ab14727daa29b082dd878167768f1b02598814dd62e8ee6d0a41088c642a"
+    },
+    "UGC09113": {
+      "combined_regions": 32,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09113.flux_elines.fits",
+      "file": "HII.UGC09113.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "8d2b55e665d5c6e355820a1ee161592db3f9ad94e01ff66b73e883c5c7bfe1f2"
+    },
+    "UGC09182": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09182.flux_elines.fits",
+      "file": "HII.UGC09182.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "8397b44a794f498f33a34df5488ee719c41d0a1937b071ac656bd106fd6c6e52"
+    },
+    "UGC09253": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09253.flux_elines.fits",
+      "file": "HII.UGC09253.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "04857d26ddd8a4188bc631f4233eae0a5749cfc126a1439ee9f0d7e6918db279"
+    },
+    "UGC09291": {
+      "combined_regions": 108,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09291.flux_elines.fits",
+      "file": "HII.UGC09291.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "9745c6a2aa9f1039d6d4c19295dfd47a22e4e0b4323ffd5114c5a0bceca21476"
+    },
+    "UGC09356": {
+      "combined_regions": 52,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09356.flux_elines.fits",
+      "file": "HII.UGC09356.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "3a8206b63634d6c1fa5b85c8dd59ba90b1e8ab505c81c0226ed6a15b451fa828"
+    },
+    "UGC09476": {
+      "combined_regions": 86,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09476.flux_elines.fits",
+      "file": "HII.UGC09476.flux_elines.fits",
+      "bytes": 169920,
+      "sha256": "99b6fe5def09409026cb93235df6dbf50ae8411f88fffa5e43cc85ffe2d773f4"
+    },
+    "UGC09542": {
+      "combined_regions": 51,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09542.flux_elines.fits",
+      "file": "HII.UGC09542.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "3217ccaefb0f17dc5aa18daac47f16265c135948ee4bd08126926b48a4c8fe66"
+    },
+    "UGC09598": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09598.flux_elines.fits",
+      "file": "HII.UGC09598.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "dcd10cb9f694b5bb97ff033247507c754e6aa9750175517cbbe4c6da5b25d98a"
+    },
+    "UGC09708": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09708.flux_elines.fits",
+      "file": "HII.UGC09708.flux_elines.fits",
+      "bytes": 144000,
+      "sha256": "0da70ae8783910192d746f7a8c684bcce50133d5aed0be6c2301490a0f4a70c7"
+    },
+    "UGC09777": {
+      "combined_regions": 49,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09777.flux_elines.fits",
+      "file": "HII.UGC09777.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "f61872d1ccb90b1d8c78dc9f31e136e779cfa14308be8e70966d6b5d639711b1"
+    },
+    "UGC09842": {
+      "combined_regions": 30,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09842.flux_elines.fits",
+      "file": "HII.UGC09842.flux_elines.fits",
+      "bytes": 109440,
+      "sha256": "70accd9f786e90cb629149af147d8c6cb5988aa395ba663453c033747adb6729"
+    },
+    "UGC09892": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC09892.flux_elines.fits",
+      "file": "HII.UGC09892.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "8b383a4511c312e0de8f1a3abdf31fac92202778c9e4d27e5c71f2f999be8d74"
+    },
+    "UGC10042": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10042.flux_elines.fits",
+      "file": "HII.UGC10042.flux_elines.fits",
+      "bytes": 178560,
+      "sha256": "7fad8c6ad595bb7e09685581b61f41d8922d46a53cca33c575ab1082423e3e9e"
+    },
+    "UGC10257": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10257.flux_elines.fits",
+      "file": "HII.UGC10257.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "ea99b280adf5cce02fd40048d348e34ec621711ecf405ff5581ee6441fc7fb49"
+    },
+    "UGC10337": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10337.flux_elines.fits",
+      "file": "HII.UGC10337.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "70612daf0cdf7e7f91f5b2900ae969039568fd2dda12e1b94f83a17b2e835750"
+    },
+    "UGC10384": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10384.flux_elines.fits",
+      "file": "HII.UGC10384.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "df63eba894110cdc71b3259e5f5a19000546a4170a0b5784c3ced63707fed96d"
+    },
+    "UGC10796": {
+      "combined_regions": 42,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10796.flux_elines.fits",
+      "file": "HII.UGC10796.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "43959c1ed840219d24b6aa2540cbf650dc0dd50e7c7d206d3e9f1f2169e1b7a8"
+    },
+    "UGC10803": {
+      "combined_regions": 52,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10803.flux_elines.fits",
+      "file": "HII.UGC10803.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "91067df7f4208ac64054831d765401cf3d24dea89d0b84104a61a97af1cde42d"
+    },
+    "UGC1081": {
+      "combined_regions": 56,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC1081.flux_elines.fits",
+      "file": "HII.UGC1081.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "6e209a898c79e89afca1e99a4e1c6fba49d41a88c9c8a06b0569ba58ff6dcdcc"
+    },
+    "UGC10811": {
+      "combined_regions": 38,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10811.flux_elines.fits",
+      "file": "HII.UGC10811.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "0576afa37fe968612dc757b48bb21b7bcb8f60e85eb1bab7f16efb0b241bc8a4"
+    },
+    "UGC1087": {
+      "combined_regions": 81,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC1087.flux_elines.fits",
+      "file": "HII.UGC1087.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "c9acc32cc84934c4f736f5d6527362acf5bdbeaec80a655a7c130b6bc49a0aa0"
+    },
+    "UGC10972": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC10972.flux_elines.fits",
+      "file": "HII.UGC10972.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "f347c266fecf6ec89f3e577e301a1d2d8d030366dc46b219de744f76d9334778"
+    },
+    "UGC11162": {
+      "combined_regions": 64,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC11162.flux_elines.fits",
+      "file": "HII.UGC11162.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "812ba66cf6a1e61b12bb3e8975247f8d41fe09b75502b94f2bf969033773ab58"
+    },
+    "UGC11262": {
+      "combined_regions": 36,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC11262.flux_elines.fits",
+      "file": "HII.UGC11262.flux_elines.fits",
+      "bytes": 126720,
+      "sha256": "30eca5debadd97585acb461c58add24738307431b33e8875bc5793aadd6aec2a"
+    },
+    "UGC112866": {
+      "combined_regions": 47,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC112866.flux_elines.fits",
+      "file": "HII.UGC112866.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "519737a8daa71aecc698b23e6d6642d6aaee15d164a58d9b911abefde66ab510"
+    },
+    "UGC11318": {
+      "combined_regions": 84,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC11318.flux_elines.fits",
+      "file": "HII.UGC11318.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "a8f4583bdbbc1d1840261f17775883f79883ebf45147fbd349c27ba4d24861fa"
+    },
+    "UGC11740": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC11740.flux_elines.fits",
+      "file": "HII.UGC11740.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "5e9c4dcab9f6ad9fabc7f84104d4a65d410f6254518a613db3ee55630cd25cf7"
+    },
+    "UGC11922": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC11922.flux_elines.fits",
+      "file": "HII.UGC11922.flux_elines.fits",
+      "bytes": 115200,
+      "sha256": "f41f602d0b149a8c710f3fe80db62fdd7340122f96fe8a18b80861d768d2c031"
+    },
+    "UGC12185": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12185.flux_elines.fits",
+      "file": "HII.UGC12185.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "57699ab4c138001cc9ce30b2e78e3d180343d3fbbc10457bc244d3775cd423be"
+    },
+    "UGC12224": {
+      "combined_regions": 127,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12224.flux_elines.fits",
+      "file": "HII.UGC12224.flux_elines.fits",
+      "bytes": 241920,
+      "sha256": "db3410e9ba113e050e3523aa36a96fd8127b72ff8c0331353131ff6f47458629"
+    },
+    "UGC12250": {
+      "combined_regions": 33,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12250.flux_elines.fits",
+      "file": "HII.UGC12250.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "ee5023447db42cf80534b314500319ee3955ca6fa4232f520b958affbe90ce57"
+    },
+    "UGC12308": {
+      "combined_regions": 59,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12308.flux_elines.fits",
+      "file": "HII.UGC12308.flux_elines.fits",
+      "bytes": 146880,
+      "sha256": "84e12f6fbc5dab13a9187750c144c8f6a79db316eed456270ed3a48c4a7602b4"
+    },
+    "UGC12391": {
+      "combined_regions": 84,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12391.flux_elines.fits",
+      "file": "HII.UGC12391.flux_elines.fits",
+      "bytes": 187200,
+      "sha256": "da85b8f3d119e91b88170f062d96f11c9cb7d2cc0482fd543fd157aef5263439"
+    },
+    "UGC12519": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12519.flux_elines.fits",
+      "file": "HII.UGC12519.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "7ce8e6a444f001aa174c98e517d0f3387ca05a68b8412a837bae0351d58204d6"
+    },
+    "UGC12810": {
+      "combined_regions": 69,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12810.flux_elines.fits",
+      "file": "HII.UGC12810.flux_elines.fits",
+      "bytes": 164160,
+      "sha256": "658c87b9b4aac6810159584cf60374507af44e18c2c28bab206108c7febbbd97"
+    },
+    "UGC12816": {
+      "combined_regions": 53,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12816.flux_elines.fits",
+      "file": "HII.UGC12816.flux_elines.fits",
+      "bytes": 161280,
+      "sha256": "443bfe5b281cf421b90f7aba5f6ee1ed022560e34772e5e465dc11c83a9af60f"
+    },
+    "UGC12857": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12857.flux_elines.fits",
+      "file": "HII.UGC12857.flux_elines.fits",
+      "bytes": 118080,
+      "sha256": "55a02d8ba3bf97c0a4038eb22ed742b89b2b0c280efeefe6bc66536cb36eca3d"
+    },
+    "UGC12864": {
+      "combined_regions": 41,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC12864.flux_elines.fits",
+      "file": "HII.UGC12864.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "fee79693059ad483730f75a948fb90c1a3fadad6bae3e72c11b7db068a90b59d"
+    },
+    "UGC1529": {
+      "combined_regions": 82,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC1529.flux_elines.fits",
+      "file": "HII.UGC1529.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "f52a8f8115d896a7691985f0b23ae94204666ad73941a4001b0d6c63dea3810b"
+    },
+    "UGC1635": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC1635.flux_elines.fits",
+      "file": "HII.UGC1635.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "e8558e103c41dd81a751fa74ed5ce9f49bdaa338fe01b2d3b6aa4f757d3aa77c"
+    },
+    "UGC1862": {
+      "combined_regions": 37,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC1862.flux_elines.fits",
+      "file": "HII.UGC1862.flux_elines.fits",
+      "bytes": 132480,
+      "sha256": "ccca5c1bc47dd84b34404d06d678bf4bb2374225a38ae0a7c2be3119607faa2b"
+    },
+    "UGC2164": {
+      "combined_regions": 39,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC2164.flux_elines.fits",
+      "file": "HII.UGC2164.flux_elines.fits",
+      "bytes": 123840,
+      "sha256": "6f7601f8b39c27df9f5ca061f92dfc52dede4877d00ef1fe08b2858eae722a92"
+    },
+    "UGC2308": {
+      "combined_regions": 57,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC2308.flux_elines.fits",
+      "file": "HII.UGC2308.flux_elines.fits",
+      "bytes": 167040,
+      "sha256": "684522ab3d4f190ef9f6e9b1e8c51f0f90b8072ff2ecf907282a09a9e631fd13"
+    },
+    "UGC2931": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC2931.flux_elines.fits",
+      "file": "HII.UGC2931.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "1aeb7d52230170492ade465af7df8b10b661311b32dc8899c46c032f0715c75b"
+    },
+    "UGC3140": {
+      "combined_regions": 101,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC3140.flux_elines.fits",
+      "file": "HII.UGC3140.flux_elines.fits",
+      "bytes": 195840,
+      "sha256": "787864d07870cf03c28add1d305746b630622b4726b8766d0dabf8cc96ba02c7"
+    },
+    "UGC3236": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC3236.flux_elines.fits",
+      "file": "HII.UGC3236.flux_elines.fits",
+      "bytes": 120960,
+      "sha256": "78c28ea76128bfad82b0048057662b04775d8613d44206b473571b9ef2b3f59b"
+    },
+    "UGC3701": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC3701.flux_elines.fits",
+      "file": "HII.UGC3701.flux_elines.fits",
+      "bytes": 187200,
+      "sha256": "f250699518c7141e4f34c3e71592795918db7139dc2976f790ce1dc80e5af61b"
+    },
+    "UGC4036": {
+      "combined_regions": 85,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC4036.flux_elines.fits",
+      "file": "HII.UGC4036.flux_elines.fits",
+      "bytes": 216000,
+      "sha256": "c8702a4c4944631e832de786a73e07e653931c39ba62e5414c9c231a3eb7fe12"
+    },
+    "UGC4310": {
+      "combined_regions": 54,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC4310.flux_elines.fits",
+      "file": "HII.UGC4310.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "dc76f0df63847975513106e51ae6ba0ada4f5f9efff6a4084523b354ad0d6acd"
+    },
+    "UGC463": {
+      "combined_regions": 83,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC463.flux_elines.fits",
+      "file": "HII.UGC463.flux_elines.fits",
+      "bytes": 181440,
+      "sha256": "ef541da4b6dc2fecb0dba8194f8dbdd9d02eba6c00a620c884c394f07f29186d"
+    },
+    "UGC5695": {
+      "combined_regions": 34,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC5695.flux_elines.fits",
+      "file": "HII.UGC5695.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "6a30102362d945055daf52865bf34c85337c0c77714631844517722ba7aa08f4"
+    },
+    "UGC6320": {
+      "combined_regions": 41,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC6320.flux_elines.fits",
+      "file": "HII.UGC6320.flux_elines.fits",
+      "bytes": 129600,
+      "sha256": "96c723297904a6e0b579efbc92e1b34d3c64c69c0f556deea53b8aa095447b63"
+    },
+    "UGC6930": {
+      "combined_regions": 77,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC6930.flux_elines.fits",
+      "file": "HII.UGC6930.flux_elines.fits",
+      "bytes": 204480,
+      "sha256": "85b94aea89557ce7a7d24faffc08d8e7d5881481abebb71419657dae4682643f"
+    },
+    "UGC74": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC74.flux_elines.fits",
+      "file": "HII.UGC74.flux_elines.fits",
+      "bytes": 175680,
+      "sha256": "77cd071cdae729bcf86d4b47099d370f2173fa826a240281e76570ab0e91d0cb"
+    },
+    "UGC8909": {
+      "combined_regions": 60,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC8909.flux_elines.fits",
+      "file": "HII.UGC8909.flux_elines.fits",
+      "bytes": 190080,
+      "sha256": "48f5fb4127a74e39526708c2a625df76c135f9df4199d154f1fcad9acabdb0c9"
+    },
+    "UGC9661": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC9661.flux_elines.fits",
+      "file": "HII.UGC9661.flux_elines.fits",
+      "bytes": 141120,
+      "sha256": "6afc8a858850d4f017b5859ad1079b72b8d9f6c28e10f266db55199c45fda36d"
+    },
+    "UGC9663": {
+      "combined_regions": 48,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC9663.flux_elines.fits",
+      "file": "HII.UGC9663.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "e64ef91ca15cb1a85af8d1dcf624e591e860bd489a5ee0e3de00aa6c57bb626d"
+    },
+    "UGC9837": {
+      "combined_regions": 74,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC9837.flux_elines.fits",
+      "file": "HII.UGC9837.flux_elines.fits",
+      "bytes": 158400,
+      "sha256": "f6055e56a898a24b89c66fa545f960ac147c053437ce46ca060cef0b1ba10438"
+    },
+    "UGC9965": {
+      "combined_regions": 75,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.UGC9965.flux_elines.fits",
+      "file": "HII.UGC9965.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "011c50d0ced5794f854aba107437967fbbbc421d5c1812d202fcb3012fe6733a"
+    },
+    "VV488NED02": {
+      "combined_regions": 58,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.VV488NED02.flux_elines.fits",
+      "file": "HII.VV488NED02.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "e1b075bff3f82ca8ca6b4adc89f809b7e5fdbf0be74ff59117117ef98dfa72ec"
+    },
+    "ngc1058": {
+      "combined_regions": 134,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ngc1058.flux_elines.fits",
+      "file": "HII.ngc1058.flux_elines.fits",
+      "bytes": 221760,
+      "sha256": "f0ad8b2dca9739ebcb4ece7f5ec2a512ba50fa75a4206b059007573bfdfcb4b2"
+    },
+    "ngc1637": {
+      "combined_regions": 305,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ngc1637.flux_elines.fits",
+      "file": "HII.ngc1637.flux_elines.fits",
+      "bytes": 760320,
+      "sha256": "58ddbb1d1deca397f708346b01dde3dea0b8b6e118af7c1749ef575aa062514c"
+    },
+    "ngc3184": {
+      "combined_regions": 55,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ngc3184.flux_elines.fits",
+      "file": "HII.ngc3184.flux_elines.fits",
+      "bytes": 138240,
+      "sha256": "ffc8bd6dd828d76a98b7ee2523c90221f000516eee0912d6aa622374d47f4200"
+    },
+    "ngc4625": {
+      "combined_regions": 40,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ngc4625.flux_elines.fits",
+      "file": "HII.ngc4625.flux_elines.fits",
+      "bytes": 135360,
+      "sha256": "28bdee0787843c0478f1fb0e5f19c2f9bea4de48c55aaa1404d1d3cad936572a"
+    },
+    "ngc628": {
+      "combined_regions": 197,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.ngc628.flux_elines.fits",
+      "file": "HII.ngc628.flux_elines.fits",
+      "bytes": 339840,
+      "sha256": "febab9d92984af6b826510ec51bc560223f04bc1f3e44b5b6d0f9acc5e3c1df1"
+    },
+    "sn2005A": {
+      "combined_regions": 73,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.sn2005A.flux_elines.fits",
+      "file": "HII.sn2005A.flux_elines.fits",
+      "bytes": 155520,
+      "sha256": "c6f0a73a3065b31160916fa58726210c6ffe1922edad44ff9452bfd7f9d6d6a8"
+    },
+    "sn2007co": {
+      "combined_regions": 35,
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/new_fitsfiles/HII.sn2007co.flux_elines.fits",
+      "file": "HII.sn2007co.flux_elines.fits",
+      "bytes": 149760,
+      "sha256": "d3583a98495e6807db4215c0685fcc5563c65594f50b0d28ded3a5a8f098cfc3"
+    }
+  }
+}

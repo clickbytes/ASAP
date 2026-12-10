@@ -257,6 +257,8 @@ Two frozen protocols compare a local multiscale derivative guard with a pooled r
 
 ## I-0009 — SDSS galaxy populations and spectral line spacing
 
+The subsequent [I-0010 study of resolved gas and observing decisions](../iterations/I-0010.md) uses three spectroscopic surveys and independent broadband images. It measures how unresolved line mixing can bias an abundance proxy and quantifies the benefit of pre-imaging for choosing fields. The [RL research tree](RL-RESEARCH-TREE.md) organizes related experiments and their decision rules.
+
 The [review of information distortion](INFORMATION-DISTORTION.md) relates this measurement to the rest of ASAP. It identifies where a calibration, aperture, selection or reconstruction can change the inferred result, how to measure that change, and where physical evolution or non-identifiability calls for a different explanation.
 
 In 143,414 galaxies, the far-minus-near gas oxygen contrast is +0.08709 dex in the full selected catalogue, −0.02644 dex among classes present in every shell and −0.04896 dex after equalizing the class mixture across shells. An axis fitted on nearby galaxies gave a higher-redshift interval spanning zero. A separate fit of 141 accepted [O III] doublets found a mean relative spacing offset of −1,875 ppm, with instrument calibration unresolved. The [observational report](../iterations/I-0009.md) includes all four shells, controls, the earlier synthetic sphere, the observed sky map and the complete replay.

@@ -57,3 +57,10 @@
 The [information distortion review](docs/INFORMATION-DISTORTION.md) defines the working term in English and Polish. It specifies what the SDSS controls establish, where the term applies across the research branches, and how to reproduce the exploratory aperture comparison.
 
 The [SDSS contextual bandit replay](docs/BANDIT-TENSOR.md) adds a population cube, compares three- and four-feature photometric acquisition policies and checks how closely each recovers the catalogue's measured selection distortion.
+
+## 2026-12-10 — I-0010
+
+- Added the [project RL decision tree](docs/RL-RESEARCH-TREE.md), six sequential archival protocols, line-mixing and targeted observing results from PHANGS–MUSE, eCALIFA, SDSS MaNGA and Legacy Surveys DR9. [Findings and prior knowledge](iterations/I-0010.md)
+- Archived the complete PHANGS catalogue, selected MaNGA arrays, image-derived field summaries, per-host cuts, input hashes, replay probabilities, figures and a recalculable workbook. A clean native replay matches 38 data products. [Data and reproduction](results/nebulae/README.md)
+- Recorded the failed estimator transfer, comparison with a simple Hα rule, and replication of the independent r-band targeting gain on 49 new galaxies. The fitted feedback weight was zero.
+- Made historical figure checks portable to Windows line endings and rounded the displayed ordinate of the inverse-time curve to eight decimal places to remove last-bit differences in `Math.expm1`. The repository now verifies the generated figures alongside the original 156 research assertions on this checkout.

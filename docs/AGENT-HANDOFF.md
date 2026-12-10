@@ -41,3 +41,5 @@ Read [benchmark report](B4F-CENTER-BENCHMARK.md), P-0004/P-0005 and I-0007/I-000
 ## Follow-up to the empirical SDSS sky test
 
 Use the [I-0009 report and replay](../iterations/I-0009.md) as the record of what was measured. An independent population test would repeat the full, common-support and weighted oxygen contrasts with the same class definitions in another survey. A wavelength test would reobserve the same [O III] sources with independent calibration. The nearby dipole did not give a resolved signed amplitude on held-out higher-redshift plates. The B4-F3 geometry test still needs an independent distance-sensitive observable.
+
+For the [I-0010 nebular results](../iterations/I-0010.md), run the [native or packaged replay](../results/nebulae/README.md). Three MaNGA blocks (hash ranks 1–320) have contributed outcomes. Treat each as previously examined in future studies. The measured benchmark is independent broadband targeting. The candidate feedback family selected zero additional spectroscopic weight. The next transfer should price actual pointing footprints and elapsed observing time on different spectroscopy.

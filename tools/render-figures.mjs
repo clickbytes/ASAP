@@ -56,7 +56,8 @@ function makeFigures(s,i,t){
   body+=rect(620,158,532,374)+tx(642,190,"RENEWAL DESTROYS A GLOBAL MEAN-AGE CLOCK",15,gold,700);
   const px=v=>675+445*v/20,py=v=>465-210*v/2.5;
   [0,1,2].forEach(v=>{body+=ln(675,py(v),1120,py(v),border,1)+tx(665,py(v)+5,v,15,muted,400,"end")});[0,5,10,15,20].forEach(v=>{body+=ln(px(v),255,px(v),465,border,1)+tx(px(v),487,v,15,muted,400,"middle")});
-  let curve=[];for(let k=0;k<=100;k++){let v=k*.2;let age=v===0?0:2-v/Math.expm1(.5*v);curve.push(`${k?"L":"M"}${px(v)} ${py(age)}`)}body+=path(curve.join(" "),teal,4)+ln(675,py(2),1120,py(2),gold,2,"6 4")+tx(675,237,"Mean age [Gyr]",16,muted)+tx(1120,513,"System duration [Gyr]",15,muted,400,"end");
+  // Round display coordinates so last-bit differences in Math.expm1 render identically across engines.
+  let curve=[];for(let k=0;k<=100;k++){let v=k*.2;let age=v===0?0:2-v/Math.expm1(.5*v);curve.push(`${k?"L":"M"}${px(v)} ${Number(py(age).toFixed(8))}`)}body+=path(curve.join(" "),teal,4)+ln(675,py(2),1120,py(2),gold,2,"6 4")+tx(675,237,"Mean age [Gyr]",16,muted)+tx(1120,513,"System duration [Gyr]",15,muted,400,"end");
   a["06-inverse-time.svg"]=make("06","Why matter age alone cannot identify cosmic time","I-0003  |  controlled model counterexamples, not competing observational cosmology fits.",body,600);
   body="";
   body+=rect(48,158,536,346)+tx(70,190,"FLRW: NO PREFERRED SPATIAL CENTER",16,teal,700);
@@ -94,5 +95,5 @@ function makeFigures(s,i,t){
 const load=name=>JSON.parse(fs.readFileSync(path.join(root,'results',name+'.json'),'utf8'));
 const files=makeFigures(load('screen'),load('inverse'),load('tomography'));
 fs.mkdirSync(path.join(root,'docs','figures'),{recursive:true});
-for(const [name,svg] of Object.entries(files)){const p=path.join(root,'docs','figures',name);if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8')!==svg)throw new Error('stale figure: '+name)}else fs.writeFileSync(p,svg);}
+for(const [name,svg] of Object.entries(files)){const p=path.join(root,'docs','figures',name);if(process.argv.includes('--check')){if(fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n')!==svg)throw new Error('stale figure: '+name)}else fs.writeFileSync(p,svg);}
 console.log('Figures '+(process.argv.includes('--check')?'verified':'generated')+': '+Object.keys(files).length);

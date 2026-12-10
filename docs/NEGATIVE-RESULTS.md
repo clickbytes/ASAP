@@ -1,5 +1,7 @@
 # Negative results and scope of exclusions
 
+The [nebular observing experiments](../iterations/I-0010.md) found an unresolved advantage for spectral feedback in PHANGS, a failed cross-survey transfer of an Hα-assisted estimator, and higher held-out error for adaptive sampling relative to a simple Hα allocation. They constrain the tested algorithms at the registered virtual-field cost. Ordinary photometric allocation remains a strong baseline for future scheduling.
+
 The laboratory preserves failures and counterexamples rather than replacing them with a more flexible theory after each result. A negative computational result is conditional on the assumptions and data; a logical counterexample rejects an unconditional implication; neither is an observational exclusion of all alternatives.
 
 | ID | Claim tested | Evidence | What fails | What remains open |

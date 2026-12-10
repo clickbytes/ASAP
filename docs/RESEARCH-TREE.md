@@ -1,5 +1,7 @@
 # ASAP research tree
 
+The [reinforcement-learning tree](RL-RESEARCH-TREE.md) expands the decision branches. The [nebular field experiment](../iterations/I-0010.md) measures the abundance shift from mixing spectra and compares field allocation on real maps. It supplies empirical controls for the observation-process branch of a future sky test.
+
 The primary question is what a galaxy spectrum can tell us about the state and history of its matter at emission. **The highest-priority empirical branch is B0: compare the gas oxygen proxy across comparable galaxy populations, then test whether the residual difference varies with environment.** The current SDSS data establish sensitivity to population selection. The environmental comparison requires group membership, completeness information and independent observations.
 
 ```mermaid

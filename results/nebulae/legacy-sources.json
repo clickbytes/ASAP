@@ -1,0 +1,482 @@
+{
+  "11745-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=127.796397595&dec=44.6931705365&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11745-12703.fits",
+    "bytes": 267840,
+    "sha256": "df3ff1b01009580df268f517e238092131a94169cf06320935a35ed62da92f54"
+  },
+  "11004-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=195.871154137&dec=26.5505176578&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11004-12703.fits",
+    "bytes": 267840,
+    "sha256": "23a1adc4ab6a4044c228c488c85d9b28baa118de52255fa5b58241022fafa765"
+  },
+  "8588-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=249.471809515&dec=39.2498229771&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8588-12701.fits",
+    "bytes": 267840,
+    "sha256": "458ec3806e8c86db4a645e2c4d3ecf6b7e370ec2ef240252f81f06e761dbd7cc"
+  },
+  "8624-6103": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=261.954203279&dec=58.6983323825&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8624-6103.fits",
+    "bytes": 267840,
+    "sha256": "30f7f865e97a8ba2770f08fe73556d2020e7c23582b5f98da79490975166dabb"
+  },
+  "9191-6104": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=312.711611768&dec=-0.730794906176&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9191-6104.fits",
+    "bytes": 267840,
+    "sha256": "c8e6d0ec4acf3c5e5d949317a8bbf521692697a6439ba11490d7c9cfe2fecbd7"
+  },
+  "8439-12702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=141.539307103&dec=49.3102016203&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8439-12702.fits",
+    "bytes": 267840,
+    "sha256": "e13afd4c8e8979ae16b1dfed24bf90413c54c07c63bddb9b58aae9dc325a7e11"
+  },
+  "8951-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=195.019122857&dec=27.0324274279&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8951-12704.fits",
+    "bytes": 267840,
+    "sha256": "2a6a45b79f5c3f548e0354615f83fa3a4428555c3c23294b8d6e6242f4f05af5"
+  },
+  "7979-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=334.218347273&dec=13.4259577625&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "7979-3704.fits",
+    "bytes": 267840,
+    "sha256": "1999cf1972e758f9fb02437cf3726e071efa31403da5065b712afa46496388a3"
+  },
+  "8244-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=131.992758279&dec=51.6010157977&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8244-3703.fits",
+    "bytes": 267840,
+    "sha256": "8217a255dc62b407a58a68417796d50c28d76064a18ec463cf1856f7d9ea8518"
+  },
+  "8988-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=186.759919597&dec=40.1128369119&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8988-12704.fits",
+    "bytes": 267840,
+    "sha256": "dd9ad1e4d522c4db78a39f40982dc89ec84fe82a00501c32602e1962a7f6f203"
+  },
+  "10845-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=150.284667141&dec=3.27964173031&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10845-12704.fits",
+    "bytes": 267840,
+    "sha256": "7ecafe26d62283915dd1d5d198049b20f8484e751d11c58459e7a6d592cbf970"
+  },
+  "10838-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=146.660607822&dec=35.9951893756&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10838-3703.fits",
+    "bytes": 267840,
+    "sha256": "53df623920448302edd8b0b12a4547fc2685b2bcf52e4f7ba81c61c0d62a4b0c"
+  },
+  "8081-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=50.3913688543&dec=-0.178367722703&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8081-12703.fits",
+    "bytes": 267840,
+    "sha256": "2ef83c4c72fc983da4d228e214cc98a6e9de35a4855f214bc44269c631ba11b3"
+  },
+  "9491-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=118.904235852&dec=19.1550346256&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9491-3702.fits",
+    "bytes": 267840,
+    "sha256": "0645b98445d8fb86669194aa69a1268189d889aad9ec4c2ab40ddb9a6c938552"
+  },
+  "10503-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=160.228870157&dec=5.99188959885&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10503-12703.fits",
+    "bytes": 267840,
+    "sha256": "bdc5121062f280d2131fd372fcffe11e0232b0c60c38334d036433366e8f672e"
+  },
+  "8983-6104": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=206.838330135&dec=25.8419183794&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8983-6104.fits",
+    "bytes": 267840,
+    "sha256": "f6c57fc97e030707e2fe6464b9994821e73dff7916d749836021d6562aecc040"
+  },
+  "8932-12702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=194.442339202&dec=27.7570477124&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8932-12702.fits",
+    "bytes": 267840,
+    "sha256": "9dfa5b35f4b0d25e92b95bb6e956d55dc0f3c48ca16578ec9aa4fe1d51fc2a35"
+  },
+  "8980-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=225.676453111&dec=43.2424156598&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8980-3702.fits",
+    "bytes": 267840,
+    "sha256": "09501131ed0a480b464974286e756f25b82a41b6c3afe851ac547c11adcad6ec"
+  },
+  "11868-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=248.750921836&dec=26.0365556918&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11868-3702.fits",
+    "bytes": 267840,
+    "sha256": "ff2dd05c365bdfb68e37c246d2c2cdc62abf8ba8960fdd6b6b609d0adaa30d86"
+  },
+  "9862-12702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=194.44710252&dec=27.8333159446&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9862-12702.fits",
+    "bytes": 267840,
+    "sha256": "cb5ef42b482941ec2efdc3c2e54536ff87d9cff764264f1f1d5ff2a082153f26"
+  },
+  "11743-6102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=118.414213708&dec=13.4338957778&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11743-6102.fits",
+    "bytes": 267840,
+    "sha256": "8dd8710cf0265177940cf6664f8b4c28ed527a8d400c42b19f6253e69ba66a28"
+  },
+  "8604-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=245.886475694&dec=39.121095897&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8604-12701.fits",
+    "bytes": 267840,
+    "sha256": "f9318385c1eb55e5c7323234c64f3a19f492f60082cb8c5cb4c78a1febd80a69"
+  },
+  "8259-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=180.942559765&dec=43.9844602936&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8259-12703.fits",
+    "bytes": 267840,
+    "sha256": "a39496f94c28183582fcce90bb8893f4c63bda4184135a9cd5c94a460e674b38"
+  },
+  "9893-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=254.68642186&dec=25.1505628873&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9893-12701.fits",
+    "bytes": 267840,
+    "sha256": "6459d6a1c8429b6086335779fd8324c86b9594b651a0c7585809247115fbf6d8"
+  },
+  "9508-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=127.374084016&dec=26.5499609357&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9508-12703.fits",
+    "bytes": 267840,
+    "sha256": "33d20e89c5aabeaa4ae40e32c31f3d7e67adc11f784469ae45bc062518bea1a9"
+  },
+  "11982-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=310.552847325&dec=-5.57859070078&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11982-3704.fits",
+    "bytes": 267840,
+    "sha256": "31a63c84a6427ca156e693cbdb5208ab1b117ca0c97a9ad5517cd39b68f6553d"
+  },
+  "10493-12705": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=123.634296628&dec=51.8848676438&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10493-12705.fits",
+    "bytes": 267840,
+    "sha256": "47a112bc9f1486240bdb0c3c815e6d30f05602aacbae10c7597916d771c78d58"
+  },
+  "8714-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=118.184152672&dec=45.949276388&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8714-3704.fits",
+    "bytes": 267840,
+    "sha256": "6c3cf98c70e886f848859a6117b38f98c4254548bc751df2204ddd8814d59e4e"
+  },
+  "11017-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=201.508002477&dec=51.3020366089&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11017-12703.fits",
+    "bytes": 267840,
+    "sha256": "3934044ed40c8d30244f19f215f7a3f7515f2c3ac22401ba6e978890eb81a571"
+  },
+  "8465-3701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=195.319316171&dec=48.0601858091&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8465-3701.fits",
+    "bytes": 267840,
+    "sha256": "bf93e8d6455a287edb838f771d9f3f00d0c443ae8c767dcae6677a2de0aef98f"
+  },
+  "8252-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=145.308121958&dec=47.6885981864&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8252-3704.fits",
+    "bytes": 267840,
+    "sha256": "66d0431a4086e45628ee8259c466c18197fabd8fbae5e707510570f3398d10d5"
+  },
+  "11832-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=188.624025706&dec=50.6711826385&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11832-12703.fits",
+    "bytes": 267840,
+    "sha256": "a33b34ad5aa0d8e26f9650e7df04b48b55dfdfc19dbd2ecd097ffe32c032833d"
+  },
+  "11758-6103": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=201.305215035&dec=53.8535273971&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11758-6103.fits",
+    "bytes": 267840,
+    "sha256": "ab896fd449e0e4ad04ce099ebaabe9112a0f7193ed257097be3025b4546cecf5"
+  },
+  "10516-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=151.32819022&dec=2.49572834451&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10516-3704.fits",
+    "bytes": 267840,
+    "sha256": "117900634ae16549fab50cd6ce6093e78e9acbf2f64403aa0b3dfe066991597f"
+  },
+  "9050-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=244.054687724&dec=23.379428084&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9050-3702.fits",
+    "bytes": 267840,
+    "sha256": "5d3154596e87cfba90fe39e8831a7cbe181d2f6fb0b039cb4895f4e581ed80c9"
+  },
+  "8934-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=194.199046366&dec=27.4209902014&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8934-3704.fits",
+    "bytes": 267840,
+    "sha256": "3d6d97469baa56556fa5c9a6ba35632c36d0db79be3517249b237d93ce3662b1"
+  },
+  "11833-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=185.645882731&dec=51.154901646&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11833-3703.fits",
+    "bytes": 267840,
+    "sha256": "7e2f5aa96074605cddfb97de9a895544f5aa7a614c2f5c2346cb19c6cf1967c8"
+  },
+  "8456-12705": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=151.284661833&dec=44.5140468179&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8456-12705.fits",
+    "bytes": 267840,
+    "sha256": "fcae55275eb565a78c1996830ab7077422a12fe0531ea467e87d8613282bf527"
+  },
+  "9503-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=120.696306396&dec=24.7713962991&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9503-3702.fits",
+    "bytes": 267840,
+    "sha256": "d38a3ac3d3bed63d8747a7a46b5a6698a81a9c40f918ced7eb8d51ba3bd54c0e"
+  },
+  "8153-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=41.1529202911&dec=0.142105128887&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8153-3703.fits",
+    "bytes": 267840,
+    "sha256": "b1925c24f77994c847561c7a9a1cb2062f92ec74acc126cc7012095da460531c"
+  },
+  "8250-12702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=140.359627792&dec=43.1021548866&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8250-12702.fits",
+    "bytes": 267840,
+    "sha256": "f72a08759e47d99f4e4dec6584b4df3bc48427ab566d4c12585046c6db33dc86"
+  },
+  "8948-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=165.40834058&dec=50.8322152847&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8948-12701.fits",
+    "bytes": 267840,
+    "sha256": "509f1c9afa9e2b46401abc67990f5442a82fe245f61e3ca9161a46ab395e1aba"
+  },
+  "8998-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=163.420213727&dec=49.1797403729&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8998-12703.fits",
+    "bytes": 267840,
+    "sha256": "c4e3816903efedc931baa524f9002b5253a829afa0a76a7f9aac00c52d879ffd"
+  },
+  "9499-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=119.405856038&dec=25.2211325436&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9499-3702.fits",
+    "bytes": 267840,
+    "sha256": "03abf4ee09f52d628289a78949c2d34dffbc3ffc18c03b724defe7f00d052fd8"
+  },
+  "10492-6103": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=122.972980643&dec=57.9518925517&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10492-6103.fits",
+    "bytes": 267840,
+    "sha256": "e3142b5205f58a15ad2f6a1aabdd47b957e8973cc2840e048a7a612387081ae1"
+  },
+  "9030-3701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=242.449861504&dec=30.143129494&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9030-3701.fits",
+    "bytes": 267840,
+    "sha256": "534d26375d69119ee926fd66ab04fe767ccf40fcf4b3fd7b715c6dfc1860f281"
+  },
+  "8241-6102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=126.059633434&dec=17.3319505175&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8241-6102.fits",
+    "bytes": 267840,
+    "sha256": "87566746b73d27f9caaa7a5b5da4bf53c7435bf0bcd13b5b81f07d440d9d06ef"
+  },
+  "8998-9102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=164.25811451&dec=46.7000796391&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8998-9102.fits",
+    "bytes": 267840,
+    "sha256": "22f0e1340242f2fd3806d830239b963f9e9610a561d151a75adcf39ec95841ee"
+  },
+  "9873-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=194.430129892&dec=27.5776196029&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9873-12704.fits",
+    "bytes": 267840,
+    "sha256": "05995b87450e4a51b1fff4f3f2fc6b69ed619d431bd0b1374106b8d6bdc45265"
+  },
+  "9492-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=117.83073714&dec=19.59454415&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9492-12703.fits",
+    "bytes": 267840,
+    "sha256": "f4eec9125ded7b9e07f53c995c53f2f22cb698fdd0804963a864cf467d0f83f1"
+  },
+  "8146-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=116.605086099&dec=30.4404922234&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8146-12703.fits",
+    "bytes": 267840,
+    "sha256": "bf3b9f21d3637fa115e32f456b49fd093a5f1c449019a410613deac58db2b434"
+  },
+  "8998-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=164.038997871&dec=46.8949081779&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8998-12701.fits",
+    "bytes": 267840,
+    "sha256": "601696c32abab609ff6831e992dfc7b0d59ebed9c92c5827cb14bf929edbdd2a"
+  },
+  "8565-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=242.045468119&dec=48.6003868655&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8565-3702.fits",
+    "bytes": 267840,
+    "sha256": "05aa8698e33d635abcd913b890e728eec0c4770033b162f784568ab56219a0c0"
+  },
+  "8312-3701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=246.994480533&dec=39.6039607014&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8312-3701.fits",
+    "bytes": 267840,
+    "sha256": "9f65c8e9130cb8d9b2bb057cecafdbe6df2961fcac44062a73e290bd8e5f2ecb"
+  },
+  "8989-12705": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=177.647168816&dec=50.5793467796&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8989-12705.fits",
+    "bytes": 267840,
+    "sha256": "6f03f17ea5d7d0bf98882be385b899ddacbb8c775a38528e6ef0de50b624ad74"
+  },
+  "11977-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=254.814738872&dec=24.8591926016&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11977-3704.fits",
+    "bytes": 267840,
+    "sha256": "c80f5a0fbaefc8db3489b08a67f0f20bff52b235dd128ab39fee0ad0b570515b"
+  },
+  "10506-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=138.412900123&dec=34.5699546428&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10506-12701.fits",
+    "bytes": 267840,
+    "sha256": "5a1244b8e13013ceb3b79208a68e63a651f6503d0fb844b481dad166653e7c55"
+  },
+  "8156-9102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=56.3891521567&dec=-1.04690320706&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8156-9102.fits",
+    "bytes": 267840,
+    "sha256": "bdc512bc13c1fc451c70d8f44bdadbde6d9060800148af3139d3bab7e60f0807"
+  },
+  "8250-6103": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=140.289436005&dec=42.6868547538&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8250-6103.fits",
+    "bytes": 267840,
+    "sha256": "b8c3b095870588f0132f3b952d24559eaf9f5754b5e5fc80062043d20ed7fc67"
+  },
+  "10503-12702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=159.529601439&dec=4.89434523822&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10503-12702.fits",
+    "bytes": 267840,
+    "sha256": "ee6b9fd8cf50e42291e6c89c145685d5ecf8717970b9a6b73188c496e0d596fb"
+  },
+  "9500-6102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=132.890681611&dec=24.9646268131&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9500-6102.fits",
+    "bytes": 267840,
+    "sha256": "33bad5b94218a91f94889e2b3473eccd46f4bc7b76ff24d190b37420aa90433f"
+  },
+  "8713-12701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=116.182137064&dec=38.6350147539&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8713-12701.fits",
+    "bytes": 267840,
+    "sha256": "a2dc3816f6c201fe1642b3a032e4a5a879e827ed3adc0481be60ddb7e2e7457b"
+  },
+  "9090-12705": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=242.86022795&dec=29.3529994901&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9090-12705.fits",
+    "bytes": 267840,
+    "sha256": "cc84ad5b163df9f23894a0d61c099934edcf55c39a2cdb8dbb881e8be8397085"
+  },
+  "8934-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=196.784236491&dec=28.633303933&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8934-12703.fits",
+    "bytes": 267840,
+    "sha256": "c63cc17ac64ec93c06341cbb5b1720cb17162e95d6d1d396c13146202ac9ea1a"
+  },
+  "8313-9102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=239.987945488&dec=41.4777751316&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8313-9102.fits",
+    "bytes": 267840,
+    "sha256": "2a44692010f2c15e6a79787dadd303ec5d0fddce078fdc047eaad509cc2ad0e9"
+  },
+  "9863-6101": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=192.932438898&dec=27.9628222375&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9863-6101.fits",
+    "bytes": 267840,
+    "sha256": "e253dc60a2b6627b085a12b2d076b118a549dd85050aa7d138636842d5533ff3"
+  },
+  "10216-3701": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=117.186922861&dec=17.966051805&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10216-3701.fits",
+    "bytes": 267840,
+    "sha256": "a1fc08553bdacaf15526b4f767aa5918bb126de6e3791c4206ceec5dab844908"
+  },
+  "9874-6103": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=195.412986614&dec=28.2458127998&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9874-6103.fits",
+    "bytes": 267840,
+    "sha256": "b90a7b9f0cbb3b5ababe67f2a5e304f61d00ead10e60e4088d60c2157ea437b7"
+  },
+  "8980-9102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=225.791524074&dec=41.8163174826&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8980-9102.fits",
+    "bytes": 267840,
+    "sha256": "7395bc15638a0db7ee25a1068794cc8d0c5865030163270d31d5918fb5e3baef"
+  },
+  "8481-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=238.945129679&dec=56.1255500747&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8481-3703.fits",
+    "bytes": 267840,
+    "sha256": "be594b72a170e0b48cbb56951c857e55940727af2cffd5c04937e4605b7a0ecb"
+  },
+  "11830-12703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=197.042299783&dec=50.6637107178&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11830-12703.fits",
+    "bytes": 267840,
+    "sha256": "c88a5e14b9f05935666b9783a098afd277202d737735b75ca206bdab6b265f1e"
+  },
+  "8711-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=119.623553117&dec=52.4169826473&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8711-3704.fits",
+    "bytes": 267840,
+    "sha256": "33919c22c4c9b45e82fe12b300c6426af785f0a6adb220f57925098a6b407adc"
+  },
+  "8152-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=142.724744471&dec=35.4397842245&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8152-3703.fits",
+    "bytes": 267840,
+    "sha256": "837849f6d4debd39aae22cfef70344590d1ec123baea2abd474bccb8eba722b4"
+  },
+  "9493-3704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=129.117928251&dec=22.8474440791&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9493-3704.fits",
+    "bytes": 267840,
+    "sha256": "29f2302c2c0ee7edd139aa97a970711edc80dc8728caf09df5b3fedeeea9c3c7"
+  },
+  "8483-3702": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=247.148175739&dec=48.7836275645&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "8483-3702.fits",
+    "bytes": 267840,
+    "sha256": "46c9b337f7054164d8348bce8a639f3a83d0c7c8c95db2258f4b93593fd9a40f"
+  },
+  "11022-6102": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=220.263896196&dec=4.19413360961&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "11022-6102.fits",
+    "bytes": 267840,
+    "sha256": "b4e2b7d36ff52259a7920c5be1f0605e06e14f4edb28e28fecae6fb61ecaa17e"
+  },
+  "9506-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=133.25889354&dec=28.5402331687&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9506-12704.fits",
+    "bytes": 267840,
+    "sha256": "472878847438468205db0e0439715b571ad0c29cadb42e825987e427395a5ba6"
+  },
+  "10496-3703": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=125.527645553&dec=41.5090793057&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "10496-3703.fits",
+    "bytes": 267840,
+    "sha256": "6d02fda2f73bb7cb70a6d7762585f37c61ce7746754ff417e0a26921a9c96504"
+  },
+  "9869-12705": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=247.714769446&dec=39.9896624805&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9869-12705.fits",
+    "bytes": 267840,
+    "sha256": "7f0d6e131d1c0d71162a201c54da700a72ca6ef578aae128bfb26b9a7048caa3"
+  },
+  "9040-12704": {
+    "url": "https://www.legacysurvey.org/viewer/cutout.fits?ra=244.244005476&dec=27.6184162359&layer=ls-dr9&pixscale=0.262&bands=r&size=256",
+    "file": "9040-12704.fits",
+    "bytes": 267840,
+    "sha256": "6c61af3a32d1c3800dde4b7bf78e75dcff801691d5b24d169e4743e24de19e7e"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "interval_level": 0.9,
+  "budget_fraction": 0.5,
+  "design": "Exploratory after P-0010. One deterministic order per host for interval assessment.",
+  "coverage": {
+    "r_light": {
+      "calibration_valid": 42,
+      "rank": 39,
+      "radius_dex": 0.002354042097991834,
+      "test_hosts": 102,
+      "test_valid": 102,
+      "test_covered": 95,
+      "coverage_given_valid": 0.9313725490196079,
+      "coverage_counting_invalid_as_miss": 0.9313725490196079,
+      "wilson95_given_valid": [
+        0.8650704496132519,
+        0.9663617791231328
+      ],
+      "host_mean_coverage_over_valid_orders": 0.9342156862745097
+    },
+    "area": {
+      "calibration_valid": 42,
+      "rank": 39,
+      "radius_dex": 0.0031606126364222137,
+      "test_hosts": 102,
+      "test_valid": 101,
+      "test_covered": 92,
+      "coverage_given_valid": 0.9108910891089109,
+      "coverage_counting_invalid_as_miss": 0.9019607843137255,
+      "wilson95_given_valid": [
+        0.8392607857800265,
+        0.9524107622280125
+      ],
+      "host_mean_coverage_over_valid_orders": 0.9008823529411766
+    },
+    "stratified": {
+      "calibration_valid": 42,
+      "rank": 39,
+      "radius_dex": 0.002097235401960421,
+      "test_hosts": 102,
+      "test_valid": 102,
+      "test_covered": 93,
+      "coverage_given_valid": 0.9117647058823529,
+      "coverage_counting_invalid_as_miss": 0.9117647058823529,
+      "wilson95_given_valid": [
+        0.8407554144604857,
+        0.9528844402424269
+      ],
+      "host_mean_coverage_over_valid_orders": 0.8921568627450979
+    },
+    "shuffled_r": {
+      "calibration_valid": 42,
+      "rank": 39,
+      "radius_dex": 0.0025603744654319367,
+      "test_hosts": 102,
+      "test_valid": 102,
+      "test_covered": 92,
+      "coverage_given_valid": 0.9019607843137255,
+      "coverage_counting_invalid_as_miss": 0.9019607843137255,
+      "wilson95_given_valid": [
+        0.8288716882111405,
+        0.945871979475036
+      ],
+      "host_mean_coverage_over_valid_orders": 0.8987254901960787
+    }
+  },
+  "paired_valid": {
+    "area": {
+      "hosts": 102,
+      "complete_pairs": 10138,
+      "paired_mean_gain_dex": 0.0005727688185454694,
+      "conditional_monte_carlo_se_dex": 1.4614844753307828e-05,
+      "leave_one_host_out_range_dex": [
+        0.0005388623257215618,
+        0.0005885111064128347
+      ]
+    },
+    "stratified": {
+      "hosts": 102,
+      "complete_pairs": 10193,
+      "paired_mean_gain_dex": 0.0002000454607654413,
+      "conditional_monte_carlo_se_dex": 1.0580571814289856e-05,
+      "leave_one_host_out_range_dex": [
+        0.00018174180892102475,
+        0.00021159540188087105
+      ]
+    },
+    "shuffled_r": {
+      "hosts": 102,
+      "complete_pairs": 10181,
+      "paired_mean_gain_dex": 0.00034766573059858135,
+      "conditional_monte_carlo_se_dex": 1.2578021440864758e-05,
+      "leave_one_host_out_range_dex": [
+        0.0003234510009418362,
+        0.0003604523282999547
+      ]
+    }
+  }
+}

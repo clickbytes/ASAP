@@ -79,3 +79,17 @@ These support established population-level motivation, not a new deterministic r
 | S41 | [DES Supernova Program: slow supernovae show cosmological time dilation (2024)](https://doi.org/10.1093/mnras/stae2008) | publisher abstract | 1,504 Type Ia supernovae, z roughly 0.1–1.2; light-curve duration consistent with 1+z scaling |
 
 No new dataset was downloaded or reanalyzed; no full-text systematic review or evidence of priority. These are targeted checks of the archive's anchors. Real alternatives must match independent geometry, structure and time observations.
+
+## I-0010 — observed nebulae, pre-imaging and scheduling
+
+| ID | Source | Reading or access level | Use in this study |
+|---|---|---|---|
+| S42 | [ESO PHANGS–MUSE Nebula Catalog DR1.1](https://www.eso.org/rm/api/v1/public/releaseDescriptions/235) | Survey release description, catalogue metadata, distribution terms and all 31,399 FITS rows | Source aperture fluxes and uncertainties, classification, flags, positions and inclusion criteria. Includes citations to Emsellem, Santoro and Groves and collaborators. |
+| S43 | [Marino et al. 2013](https://doi.org/10.1051/0004-6361/201321956) | Published O3N2 calibration relation and validity domain | Maps the dimensionless four-line index to a gas oxygen proxy in dex. |
+| S44 | [Sanders et al. 2017](https://arxiv.org/abs/1708.04625) | Paper abstract | Prior work on flux weighting and diffuse gas in galaxy spectra. The present experiments quantify a narrower paired estimand. |
+| S45 | [MaNGA DR17](https://www.sdss4.org/dr17/manga/) and [DAP data model](https://sdss-mangadap.readthedocs.io/en/latest/datamodel.html) | Archive documentation, targeting table and 319 native MAPS files | Independent spectroscopy, uncertainty planes, masks, continuum footprint and galaxy radius. One assigned MAPS file returned HTTP 404. |
+| S46 | [Espinosa-Ponce et al.](https://arxiv.org/abs/2003.07865) and [host tables](https://ifs.astroscu.unam.mx/CALIFA/HII_regions/) | Author archive, extraction definition, combined FITS table and 349 candidate host tables | Independent instrument and regional extraction, with published membership and native file checksums. |
+| S47 | [Legacy Surveys DR9](https://www.legacysurvey.org/dr9/description/) and [viewer API](https://www.legacysurvey.org/svtips/) | Release and API documentation, FITS headers and all 320 r-band cutouts | Independent pre-existing imaging reprojected to spectroscopic positions. |
+| S48 | [ROARS](https://arxiv.org/abs/2502.11134) and [GRRIS](https://arxiv.org/abs/2410.09881) | Paper abstracts | Astronomical precedents for resource-constrained follow-up and distributed telescope scheduling. Their performance numbers do not enter the ASAP replay. |
+
+[Survey acknowledgments, licenses, exact source manifests and reproduction commands](../results/nebulae/README.md)

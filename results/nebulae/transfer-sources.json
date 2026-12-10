@@ -1,0 +1,1065 @@
+{
+  "selection": {
+    "catalogue": 11273,
+    "quality_redshift_bundle": 4180,
+    "outside_phangs": 4180,
+    "unique_ids": 4135,
+    "selected": 80
+  },
+  "targets": [
+    {
+      "plateifu": "11745-12703",
+      "mangaid": "1-123195",
+      "ra": 127.796397595,
+      "dec": 44.6931705365,
+      "z": 0.042926025
+    },
+    {
+      "plateifu": "11004-12703",
+      "mangaid": "1-457076",
+      "ra": 195.871154137,
+      "dec": 26.5505176578,
+      "z": 0.02210015
+    },
+    {
+      "plateifu": "8588-12701",
+      "mangaid": "1-594602",
+      "ra": 249.471809515,
+      "dec": 39.2498229771,
+      "z": 0.0309035
+    },
+    {
+      "plateifu": "8624-6103",
+      "mangaid": "1-25707",
+      "ra": 261.954203279,
+      "dec": 58.6983323825,
+      "z": 0.0260131
+    },
+    {
+      "plateifu": "9191-6104",
+      "mangaid": "1-178988",
+      "ra": 312.711611768,
+      "dec": -0.730794906176,
+      "z": 0.0570956
+    },
+    {
+      "plateifu": "8439-12702",
+      "mangaid": "1-155926",
+      "ra": 141.539307103,
+      "dec": 49.3102016203,
+      "z": 0.0269288
+    },
+    {
+      "plateifu": "8951-12704",
+      "mangaid": "1-456286",
+      "ra": 195.019122857,
+      "dec": 27.0324274279,
+      "z": 0.0232099
+    },
+    {
+      "plateifu": "7979-3704",
+      "mangaid": "1-115437",
+      "ra": 334.218347273,
+      "dec": 13.4259577625,
+      "z": 0.0255886
+    },
+    {
+      "plateifu": "8244-3703",
+      "mangaid": "1-47627",
+      "ra": 131.992758279,
+      "dec": 51.6010157977,
+      "z": 0.0482784
+    },
+    {
+      "plateifu": "8988-12704",
+      "mangaid": "1-397224",
+      "ra": 186.759919597,
+      "dec": 40.1128369119,
+      "z": 0.0583504
+    },
+    {
+      "plateifu": "10845-12704",
+      "mangaid": "1-78452",
+      "ra": 150.284667141,
+      "dec": 3.27964173031,
+      "z": 0.04745598
+    },
+    {
+      "plateifu": "10838-3703",
+      "mangaid": "1-301609",
+      "ra": 146.660607822,
+      "dec": 35.9951893756,
+      "z": 0.022045365
+    },
+    {
+      "plateifu": "8081-12703",
+      "mangaid": "1-38398",
+      "ra": 50.3913688543,
+      "dec": -0.178367722703,
+      "z": 0.0252591
+    },
+    {
+      "plateifu": "9491-3702",
+      "mangaid": "1-382860",
+      "ra": 118.904235852,
+      "dec": 19.1550346256,
+      "z": 0.0411611
+    },
+    {
+      "plateifu": "10503-12703",
+      "mangaid": "1-587259",
+      "ra": 160.228870157,
+      "dec": 5.99188959885,
+      "z": 0.0276125
+    },
+    {
+      "plateifu": "8983-6104",
+      "mangaid": "1-423049",
+      "ra": 206.838330135,
+      "dec": 25.8419183794,
+      "z": 0.0508315
+    },
+    {
+      "plateifu": "8932-12702",
+      "mangaid": "1-456865",
+      "ra": 194.442339202,
+      "dec": 27.7570477124,
+      "z": 0.0204487
+    },
+    {
+      "plateifu": "8980-3702",
+      "mangaid": "1-236045",
+      "ra": 225.676453111,
+      "dec": 43.2424156598,
+      "z": 0.0408577
+    },
+    {
+      "plateifu": "11868-3702",
+      "mangaid": "1-270216",
+      "ra": 248.750921836,
+      "dec": 26.0365556918,
+      "z": 0.044867136
+    },
+    {
+      "plateifu": "9862-12702",
+      "mangaid": "1-456867",
+      "ra": 194.44710252,
+      "dec": 27.8333159446,
+      "z": 0.0201877
+    },
+    {
+      "plateifu": "11743-6102",
+      "mangaid": "1-458604",
+      "ra": 118.414213708,
+      "dec": 13.4338957778,
+      "z": 0.04784975
+    },
+    {
+      "plateifu": "8604-12701",
+      "mangaid": "1-210881",
+      "ra": 245.886475694,
+      "dec": 39.121095897,
+      "z": 0.0350385
+    },
+    {
+      "plateifu": "8259-12703",
+      "mangaid": "1-257940",
+      "ra": 180.942559765,
+      "dec": 43.9844602936,
+      "z": 0.0227985
+    },
+    {
+      "plateifu": "9893-12701",
+      "mangaid": "1-325663",
+      "ra": 254.68642186,
+      "dec": 25.1505628873,
+      "z": 0.0532521
+    },
+    {
+      "plateifu": "9508-12703",
+      "mangaid": "1-298950",
+      "ra": 127.374084016,
+      "dec": 26.5499609357,
+      "z": 0.0566516
+    },
+    {
+      "plateifu": "11982-3704",
+      "mangaid": "1-96434",
+      "ra": 310.552847325,
+      "dec": -5.57859070078,
+      "z": 0.028545173
+    },
+    {
+      "plateifu": "10493-12705",
+      "mangaid": "1-352120",
+      "ra": 123.634296628,
+      "dec": 51.8848676438,
+      "z": 0.0391871
+    },
+    {
+      "plateifu": "8714-3704",
+      "mangaid": "1-604860",
+      "ra": 118.184152672,
+      "dec": 45.949276388,
+      "z": 0.0516947
+    },
+    {
+      "plateifu": "11017-12703",
+      "mangaid": "1-319368",
+      "ra": 201.508002477,
+      "dec": 51.3020366089,
+      "z": 0.030425321
+    },
+    {
+      "plateifu": "8465-3701",
+      "mangaid": "1-284048",
+      "ra": 195.319316171,
+      "dec": 48.0601858091,
+      "z": 0.0299815
+    },
+    {
+      "plateifu": "8252-3704",
+      "mangaid": "1-138140",
+      "ra": 145.308121958,
+      "dec": 47.6885981864,
+      "z": 0.0467992
+    },
+    {
+      "plateifu": "11832-12703",
+      "mangaid": "1-233225",
+      "ra": 188.624025706,
+      "dec": 50.6711826385,
+      "z": 0.039621368
+    },
+    {
+      "plateifu": "11758-6103",
+      "mangaid": "1-196017",
+      "ra": 201.305215035,
+      "dec": 53.8535273971,
+      "z": 0.025251439
+    },
+    {
+      "plateifu": "10516-3704",
+      "mangaid": "1-60707",
+      "ra": 151.32819022,
+      "dec": 2.49572834451,
+      "z": 0.0220177
+    },
+    {
+      "plateifu": "9050-3702",
+      "mangaid": "1-318255",
+      "ra": 244.054687724,
+      "dec": 23.379428084,
+      "z": 0.041919
+    },
+    {
+      "plateifu": "8934-3704",
+      "mangaid": "1-456380",
+      "ra": 194.199046366,
+      "dec": 27.4209902014,
+      "z": 0.0259178
+    },
+    {
+      "plateifu": "11833-3703",
+      "mangaid": "1-176123",
+      "ra": 185.645882731,
+      "dec": 51.154901646,
+      "z": 0.029644007
+    },
+    {
+      "plateifu": "8456-12705",
+      "mangaid": "1-167169",
+      "ra": 151.284661833,
+      "dec": 44.5140468179,
+      "z": 0.0263223
+    },
+    {
+      "plateifu": "9503-3702",
+      "mangaid": "1-218019",
+      "ra": 120.696306396,
+      "dec": 24.7713962991,
+      "z": 0.0413063
+    },
+    {
+      "plateifu": "8153-3703",
+      "mangaid": "1-36847",
+      "ra": 41.1529202911,
+      "dec": 0.142105128887,
+      "z": 0.0282795
+    },
+    {
+      "plateifu": "8250-12702",
+      "mangaid": "1-217331",
+      "ra": 140.359627792,
+      "dec": 43.1021548866,
+      "z": 0.0451539
+    },
+    {
+      "plateifu": "8948-12701",
+      "mangaid": "1-149054",
+      "ra": 165.40834058,
+      "dec": 50.8322152847,
+      "z": 0.0219341
+    },
+    {
+      "plateifu": "8998-12703",
+      "mangaid": "1-173592",
+      "ra": 163.420213727,
+      "dec": 49.1797403729,
+      "z": 0.0217008
+    },
+    {
+      "plateifu": "9499-3702",
+      "mangaid": "1-217876",
+      "ra": 119.405856038,
+      "dec": 25.2211325436,
+      "z": 0.0274299
+    },
+    {
+      "plateifu": "10492-6103",
+      "mangaid": "1-605069",
+      "ra": 122.972980643,
+      "dec": 57.9518925517,
+      "z": 0.0277501
+    },
+    {
+      "plateifu": "9030-3701",
+      "mangaid": "1-633722",
+      "ra": 242.449861504,
+      "dec": 30.143129494,
+      "z": 0.0472344
+    },
+    {
+      "plateifu": "8241-6102",
+      "mangaid": "1-460288",
+      "ra": 126.059633434,
+      "dec": 17.3319505175,
+      "z": 0.0372518
+    },
+    {
+      "plateifu": "8998-9102",
+      "mangaid": "1-277375",
+      "ra": 164.25811451,
+      "dec": 46.7000796391,
+      "z": 0.0383277
+    },
+    {
+      "plateifu": "9873-12704",
+      "mangaid": "1-456550",
+      "ra": 194.430129892,
+      "dec": 27.5776196029,
+      "z": 0.0241099
+    },
+    {
+      "plateifu": "9492-12703",
+      "mangaid": "1-298089",
+      "ra": 117.83073714,
+      "dec": 19.59454415,
+      "z": 0.0467243
+    },
+    {
+      "plateifu": "8146-12703",
+      "mangaid": "1-152719",
+      "ra": 116.605086099,
+      "dec": 30.4404922234,
+      "z": 0.0553666
+    },
+    {
+      "plateifu": "8998-12701",
+      "mangaid": "1-173385",
+      "ra": 164.038997871,
+      "dec": 46.8949081779,
+      "z": 0.0290835
+    },
+    {
+      "plateifu": "8565-3702",
+      "mangaid": "1-92603",
+      "ra": 242.045468119,
+      "dec": 48.6003868655,
+      "z": 0.0442373
+    },
+    {
+      "plateifu": "8312-3701",
+      "mangaid": "1-211006",
+      "ra": 246.994480533,
+      "dec": 39.6039607014,
+      "z": 0.0261375
+    },
+    {
+      "plateifu": "8989-12705",
+      "mangaid": "1-175185",
+      "ra": 177.647168816,
+      "dec": 50.5793467796,
+      "z": 0.0226327
+    },
+    {
+      "plateifu": "11977-3704",
+      "mangaid": "1-325967",
+      "ra": 254.814738872,
+      "dec": 24.8591926016,
+      "z": 0.049492635
+    },
+    {
+      "plateifu": "10506-12701",
+      "mangaid": "1-231911",
+      "ra": 138.412900123,
+      "dec": 34.5699546428,
+      "z": 0.0386581
+    },
+    {
+      "plateifu": "8156-9102",
+      "mangaid": "1-38775",
+      "ra": 56.3891521567,
+      "dec": -1.04690320706,
+      "z": 0.0365299
+    },
+    {
+      "plateifu": "8250-6103",
+      "mangaid": "1-217326",
+      "ra": 140.289436005,
+      "dec": 42.6868547538,
+      "z": 0.0252691
+    },
+    {
+      "plateifu": "10503-12702",
+      "mangaid": "1-80034",
+      "ra": 159.529601439,
+      "dec": 4.89434523822,
+      "z": 0.0219937
+    },
+    {
+      "plateifu": "9500-6102",
+      "mangaid": "1-386107",
+      "ra": 132.890681611,
+      "dec": 24.9646268131,
+      "z": 0.0583714
+    },
+    {
+      "plateifu": "8713-12701",
+      "mangaid": "1-43528",
+      "ra": 116.182137064,
+      "dec": 38.6350147539,
+      "z": 0.0596303
+    },
+    {
+      "plateifu": "9090-12705",
+      "mangaid": "1-633755",
+      "ra": 242.86022795,
+      "dec": 29.3529994901,
+      "z": 0.0528193
+    },
+    {
+      "plateifu": "8934-12703",
+      "mangaid": "1-403684",
+      "ra": 196.784236491,
+      "dec": 28.633303933,
+      "z": 0.0392838
+    },
+    {
+      "plateifu": "8313-9102",
+      "mangaid": "1-248357",
+      "ra": 239.987945488,
+      "dec": 41.4777751316,
+      "z": 0.0332509
+    },
+    {
+      "plateifu": "9863-6101",
+      "mangaid": "1-455924",
+      "ra": 192.932438898,
+      "dec": 27.9628222375,
+      "z": 0.0230878
+    },
+    {
+      "plateifu": "10216-3701",
+      "mangaid": "1-382352",
+      "ra": 117.186922861,
+      "dec": 17.966051805,
+      "z": 0.0462185
+    },
+    {
+      "plateifu": "9874-6103",
+      "mangaid": "1-456972",
+      "ra": 195.412986614,
+      "dec": 28.2458127998,
+      "z": 0.0253384
+    },
+    {
+      "plateifu": "8980-9102",
+      "mangaid": "1-236141",
+      "ra": 225.791524074,
+      "dec": 41.8163174826,
+      "z": 0.0252015
+    },
+    {
+      "plateifu": "8481-3703",
+      "mangaid": "1-91747",
+      "ra": 238.945129679,
+      "dec": 56.1255500747,
+      "z": 0.04201
+    },
+    {
+      "plateifu": "11830-12703",
+      "mangaid": "1-591433",
+      "ra": 197.042299783,
+      "dec": 50.6637107178,
+      "z": 0.029737284
+    },
+    {
+      "plateifu": "8711-3704",
+      "mangaid": "1-379209",
+      "ra": 119.623553117,
+      "dec": 52.4169826473,
+      "z": 0.0406569
+    },
+    {
+      "plateifu": "8152-3703",
+      "mangaid": "1-232087",
+      "ra": 142.724744471,
+      "dec": 35.4397842245,
+      "z": 0.0276642
+    },
+    {
+      "plateifu": "9493-3704",
+      "mangaid": "1-384952",
+      "ra": 129.117928251,
+      "dec": 22.8474440791,
+      "z": 0.0383447
+    },
+    {
+      "plateifu": "8483-3702",
+      "mangaid": "1-93706",
+      "ra": 247.148175739,
+      "dec": 48.7836275645,
+      "z": 0.0330797
+    },
+    {
+      "plateifu": "11022-6102",
+      "mangaid": "1-83113",
+      "ra": 220.263896196,
+      "dec": 4.19413360961,
+      "z": 0.02709519
+    },
+    {
+      "plateifu": "9506-12704",
+      "mangaid": "1-299793",
+      "ra": 133.25889354,
+      "dec": 28.5402331687,
+      "z": 0.0489385
+    },
+    {
+      "plateifu": "10496-3703",
+      "mangaid": "1-122708",
+      "ra": 125.527645553,
+      "dec": 41.5090793057,
+      "z": 0.0596034
+    },
+    {
+      "plateifu": "9869-12705",
+      "mangaid": "1-135500",
+      "ra": 247.714769446,
+      "dec": 39.9896624805,
+      "z": 0.0253577
+    },
+    {
+      "plateifu": "9040-12704",
+      "mangaid": "1-296466",
+      "ra": 244.244005476,
+      "dec": 27.6184162359,
+      "z": 0.0497741
+    }
+  ],
+  "files": [
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/drpall-v3_1_1.fits",
+      "file": "drpall-v3_1_1.fits",
+      "bytes": 75360960,
+      "sha256": "9d34371c157bf7d1b98eb389afd8553243af1f37f2efd2527d02fd8698d862b4"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11745/12703/manga-11745-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11745-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10307648,
+      "sha256": "eaf8aeebdc3d5cec5f85293de4daeff98f7c9b4e1b9077d062da35ffe6fa29e4"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11004/12703/manga-11004-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11004-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10777601,
+      "sha256": "1a61f150d9767e304979327477bf032fc74f555275de4fd134eb5b72204f2d5d"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8588/12701/manga-8588-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8588-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10423752,
+      "sha256": "5b93d0cba7e519adc5dbacb327b2d18306e0bf062884083a625568b3f8f18987"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8624/6103/manga-8624-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8624-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 4640857,
+      "sha256": "372a633d4ab531d6799e74e1b050d157433554bb0c21b42621171245321a283e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9191/6104/manga-9191-6104-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9191-6104-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 4879625,
+      "sha256": "a6d6a93b78320ae92006aaf9226463d42a6e811d8c4efb5a20ed6f175cbdd98d"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8439/12702/manga-8439-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8439-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10849327,
+      "sha256": "8238c9824ab373e357e20943ea6ebd6236d301958bf5873bc955a83ffa122c7e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8951/12704/manga-8951-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8951-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9759735,
+      "sha256": "5e7331bedd0ff9ea4762d90e7162f6990db307bdb606c9c994857bd312feb915"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/7979/3704/manga-7979-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-7979-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3132964,
+      "sha256": "a597774597d864a341a4d27172dccdcb83a09b6a8aeb1b236f1bf27c1e2fd32f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8244/3703/manga-8244-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8244-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3081015,
+      "sha256": "23f22e3b5e907e146571883424016290ba7a39deea0ebccfc1acb58247895d99"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8988/12704/manga-8988-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8988-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10376388,
+      "sha256": "9a1172787eaad6c9410307dd1a312078a3d05c3ab717c4f22b382dc38ea52a1b"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10845/12704/manga-10845-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10845-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9958087,
+      "sha256": "e7494676fcf2b60310a3e12d4f51ee7378ab177ece7ab972c36a80c3a5bc7b5f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10838/3703/manga-10838-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10838-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3159101,
+      "sha256": "9a9325bf20478f97c9d2f898f30e5c37de689384f1e884b7b7e1c4a036e64a00"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8081/12703/manga-8081-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8081-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9832603,
+      "sha256": "5a04bfcc265f17387b5d429e570757c90e4e28798baf370a8bda87a3af361a71"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9491/3702/manga-9491-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9491-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3018439,
+      "sha256": "1afcfb428fd697921fb0186ab1dfc04a20e574cbf4280122310a5a0629e1adaa"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10503/12703/manga-10503-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10503-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10514727,
+      "sha256": "f63107d53bc146988814136cf79a4d3ef2c4960e791dbcc7391a9a850d812c24"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8983/6104/manga-8983-6104-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8983-6104-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5111025,
+      "sha256": "ca8f913116152bbb8c54ceb5a03b02a21e1bc73b08d2ddfb5a45f9b590df37cf"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8932/12702/manga-8932-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8932-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10267776,
+      "sha256": "44332d0db8d94038c9e96dd8558ec91bfe5fed17de057749f32b9507837fd4d2"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8980/3702/manga-8980-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8980-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3108731,
+      "sha256": "11f2761bcd8cb5e59513a964f7613131700f22b72488b480f535b2e4f830d9d1"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11868/3702/manga-11868-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11868-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3015587,
+      "sha256": "7028f2c29c46fe4f3b4a66434d74666d7b3e5bc320fb39c99cde0e83caa4ac8f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9862/12702/manga-9862-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9862-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10043667,
+      "sha256": "1a00c4bb85fd9fd42d6aecd07b387e272ff3c89ac1b4eb032695810e41047513"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11743/6102/manga-11743-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11743-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5012843,
+      "sha256": "5df3c2910d662290b558d5b3b6a26a2c8d51983a3abd95b38e45dacd94b0fb1f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8604/12701/manga-8604-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8604-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10444437,
+      "sha256": "88815201695dae27344f4bd6ad4e2cf7634f6ae331808cffee363a5cf5203357"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8259/12703/manga-8259-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8259-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10227154,
+      "sha256": "ca4557653fdb33d717d07957c8008223da44aba63893ae167fd7dd11a048ab8d"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9893/12701/manga-9893-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9893-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10708371,
+      "sha256": "ab229fd5434b4bd53b33529dc751cf0446877d069bf52fdec5b13bcb68fc00bb"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9508/12703/manga-9508-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9508-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10116634,
+      "sha256": "2018aa4f6a22ac9e4bd76bb50e0baeb53d43786db1d9b1a651b799b2889515f4"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11982/3704/manga-11982-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11982-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2930912,
+      "sha256": "48c6d3e46492e6b981fb37aa27bcacf4c76f0fb37a299bf7dc94b738565e9abf"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10493/12705/manga-10493-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10493-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10365056,
+      "sha256": "63a306565dfa329fd2c30ed7fa9b8ccf6203b4d2b148acc1fab6d3cd02d4f705"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8714/3704/manga-8714-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8714-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2960525,
+      "sha256": "054023c41381e938b5b239067af2c8c6c424f1b1d7dadc6fe43bfafd97cdc310"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11017/12703/manga-11017-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11017-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10871875,
+      "sha256": "7bd726ebbf130cc8e075e9235484cf1c2d44f6db5c1e0dd1700d106700461929"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8465/3701/manga-8465-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8465-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3271395,
+      "sha256": "23b8e39556cb67934b86d98f3a26a6f9495d416b371b16f007111e18ead2c060"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8252/3704/manga-8252-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8252-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2864405,
+      "sha256": "fdf4567e346b4fabf62dc8a5f4e3a00fca67896d25dbd8330cf1c0b87b2722ae"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11832/12703/manga-11832-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11832-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10393961,
+      "sha256": "09bff6f27c67474e8bd0f23033b9bb771f65a920e00e6a8559d45b5bebda42e8"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11758/6103/manga-11758-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11758-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5251106,
+      "sha256": "b3d89e84141a71f366e3677beae8018173bf93f256281a1457efbfe5607de4c1"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10516/3704/manga-10516-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10516-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3024721,
+      "sha256": "df8a3a4a180bd94d604fa897a7a8da598ae0fa9a04435e28c7d8ff4b58085c55"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9050/3702/manga-9050-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9050-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3233312,
+      "sha256": "78fe77a307b7eb57e17389c058b365ecd7effae3799b6bccb1ff339885a85737"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8934/3704/manga-8934-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8934-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2674349,
+      "sha256": "225d564dc4a082bf28b0c9ab2a2718678cf49153066ea92fb3e4d71db75bcabe"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11833/3703/manga-11833-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11833-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3119440,
+      "sha256": "58aaf5c08d3a3fd4d42a4a6e5c964506b2764a67c97a2f3f2f1ccc6f4af52d1f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8456/12705/manga-8456-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8456-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10025985,
+      "sha256": "d75eb146fcfd5a3def09c63d0081c1457e0b2c93e6dbd3a6243e9a47acaaa77b"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9503/3702/manga-9503-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9503-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3111961,
+      "sha256": "6bdd380b7b843851a2ef8067e710695f21f75ae60f69a2530d515af5216fce0e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8153/3703/manga-8153-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8153-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2988052,
+      "sha256": "ff23ffdb995e00c5cdc6e153889735a16450a2226107eb70fdaa2b3b48606af1"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8250/12702/manga-8250-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8250-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9995745,
+      "sha256": "bd701be9d5f24bd0aebcb9b9ff91499af58031cbb5217d3bba87a32081b4370a"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8948/12701/manga-8948-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8948-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10856545,
+      "sha256": "c35fe99567778bd912a1eafadbcc6688abb93d05d56f5e712d5c18c6eb2ef725"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8998/12703/manga-8998-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8998-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10273417,
+      "sha256": "bf0b696a2c1b94156de74e2df50100e74529d827d98e3f9e72ca17da9f4edb72"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9499/3702/manga-9499-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9499-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3146675,
+      "sha256": "3fa18aa7a7b3e9bf1db37acb25bc335549cfa5a8a23e2c25bfc54a1e0c808bfd"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10492/6103/manga-10492-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10492-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5298074,
+      "sha256": "8a2b3ce521e14c3e1c6f39fb5eadd1967dd90223ccba703b65541b2d30f5808d"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9030/3701/manga-9030-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9030-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3031076,
+      "sha256": "2923a034bbf1def6a03d8ba75bd18fdaade88510246a3ab360a16a3bb10fae56"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8241/6102/manga-8241-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8241-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5353611,
+      "sha256": "56fdd6cc389975afcca634e5fe25e00ba9ec64b71bb6b1562d7495433ca1dce0"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8998/9102/manga-8998-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8998-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 7342766,
+      "sha256": "3fcb16df81b4f1314bd051d4f48032166a1f2b74f4704626caa656da97585ddc"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9873/12704/manga-9873-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9873-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9822157,
+      "sha256": "9d1058f07aac676aae8d4f84b77a23b271d133598cb39db81d6148e592bbc730"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9492/12703/manga-9492-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9492-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10094122,
+      "sha256": "ce0c026c760142f406588be510dde1f5ff1df2e8b5c6ff96e34e63016ac61342"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8146/12703/manga-8146-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8146-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9872425,
+      "sha256": "964aae264bff1e98ece3d769170c08ca28efee3407f7f29e0a83202fad854fca"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8998/12701/manga-8998-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8998-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10576024,
+      "sha256": "3bd625026f5741175c809a26c67ba413e093162241a687e0dc1d4f119a0fc719"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8565/3702/manga-8565-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8565-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2961310,
+      "sha256": "7d98ab606bc6a7c09a33991e0bf39f235d41e82b5a1176e9682c5b931f778a09"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8312/3701/manga-8312-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8312-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3124143,
+      "sha256": "70b712806c48d031832c641fa928ba86f28052e5e13e705e59a47fca00fc131b"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8989/12705/manga-8989-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8989-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9748731,
+      "sha256": "f21fa695d1c721fa13da83147acb68433b661c6846b02a02b7e89ddce237c421"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11977/3704/manga-11977-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11977-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3016570,
+      "sha256": "59e15a1e35e5839d03b4424376a2404f20e765e6af0c92ed4fd160a4f2e5e226"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10506/12701/manga-10506-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10506-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9312461,
+      "sha256": "5e1cdac5c0172b785ca0b76a587a060822c0f2bc461b196e8304d1f35bb09243"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8156/9102/manga-8156-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8156-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 6265743,
+      "sha256": "88745fe1b7a2f86cb25dde37269cc2b58b933b85cb04095bd52e3dd0fd5239cd"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8250/6103/manga-8250-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8250-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5122962,
+      "sha256": "9c5b1bb80cee5164e881669277e6925b97ce0ead4753b34a5cd12403fe6242b2"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10503/12702/manga-10503-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10503-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10523775,
+      "sha256": "ddf526136331be2ee1ae16c2e547b9700f9db3c9fbce9cc7c68b75b46e81900e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9500/6102/manga-9500-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9500-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5045775,
+      "sha256": "c07b6587afcbfa861b9cda3dce362877b4f9522dae9d016a2145c424b49af2f1"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8713/12701/manga-8713-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8713-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9992577,
+      "sha256": "f3793a58405e961cb7d4238368a5dd2774727b61e514fef7f94afcd470def8b6"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9090/12705/manga-9090-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9090-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10498431,
+      "sha256": "a22896d7d5c92936f8fa18785dd3fe1649e08ec42ac435838cdae728ab312ab9"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8934/12703/manga-8934-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8934-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10252498,
+      "sha256": "b496919d18352fb8b12dbdaf98112bc3de1fef43864e6f63df974cb89321c467"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8313/9102/manga-8313-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8313-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 7674269,
+      "sha256": "daa91a451644c1dfd24aeb773454ed9678cf48bc171bb0ea7f18d1ba0bf82da4"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9863/6101/manga-9863-6101-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9863-6101-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 5247120,
+      "sha256": "d5378853b0b445249b7688177a4d8ca75b0aa0a91bd099e4df37973935348330"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10216/3701/manga-10216-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10216-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2786441,
+      "sha256": "d833abbceaf67feca953bf4ed369309e23208cc55c17cf8d6a2e3a73f944534c"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9874/6103/manga-9874-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9874-6103-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 4426683,
+      "sha256": "707a109c33e68464c941a2b556ef7091c2a893d7bdd2e05656c63c052a2d10dd"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8980/9102/manga-8980-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8980-9102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 6986714,
+      "sha256": "06559395bb6ba146b51a380b8a8b71985a8aaf87c26a8e249b365f19264db200"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8481/3703/manga-8481-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8481-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2947783,
+      "sha256": "c6d43d0e716d0ad22830e080fe3869932e732e7ff1e714acf8b57b8cbb1cba7b"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11830/12703/manga-11830-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11830-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10769609,
+      "sha256": "37d2cb6dbfcddecf57c7ad3fca4f19d32a6309f7b4dc8b79998498fdb53db154"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8711/3704/manga-8711-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8711-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 2771212,
+      "sha256": "bcb3ea44d173cb09f913dd2e2f75ac64fef6e30150c1439365e9671109323795"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8152/3703/manga-8152-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8152-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3285312,
+      "sha256": "63caeae2c59137d1ded3b28f16c15d6e2a9e1b46580b2ecfcff2af66be08b51e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9493/3704/manga-9493-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9493-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3254638,
+      "sha256": "1783e1b210885f50eef03ab76260b95430ffe6ab5e0ab0c27f558a7ef3b0dd3e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/8483/3702/manga-8483-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-8483-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3079753,
+      "sha256": "12fc401a5c00ab2696bd792c2cd2f15f880837a015660442c6d0dd9c21f5b3ae"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/11022/6102/manga-11022-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-11022-6102-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 4905944,
+      "sha256": "075148af1300bf1370b9e45cc5068d3d64be3eccea5e1a9b02425b5cfc1f5272"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9506/12704/manga-9506-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9506-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9938486,
+      "sha256": "b294efe68b91bda28e4568695c36eb3adfb35f652953cb90f9030abf6b5ef33e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/10496/3703/manga-10496-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-10496-3703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 3011758,
+      "sha256": "b6640502f4dd3d05e7f11fab25a3b48feedc9a3f52584110235c11b0bafe7487"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9869/12705/manga-9869-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9869-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 9476710,
+      "sha256": "6dc66c35678f3fb56df66f12dd0fe1d002c167a8c55cea8972d300c7e852ea16"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/manga/spectro/analysis/v3_1_1/3.1.0/HYB10-MILESHC-MASTARSSP/9040/12704/manga-9040-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "file": "manga-9040-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "bytes": 10290095,
+      "sha256": "55042702fbd7f883a77b427a32106a340461c55c0035a5bb2c9d8b7e839ae99c"
+    },
+    {
+      "url": "https://ifs.astroscu.unam.mx/CALIFA/HII_regions/main_table.fits.gz",
+      "file": "ecalifa-main_table.fits.gz",
+      "bytes": 22046105,
+      "sha256": "ad7ec9e68b65db5ecb9f18b9113d6d0b4b4e732819701e8620b72a575b04bf7e"
+    }
+  ]
+}
