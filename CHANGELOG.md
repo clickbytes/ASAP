@@ -64,3 +64,9 @@ The [SDSS contextual bandit replay](docs/BANDIT-TENSOR.md) adds a population cub
 - Archived the complete PHANGS catalogue, selected MaNGA arrays, image-derived field summaries, per-host cuts, input hashes, replay probabilities, figures and a recalculable workbook. A clean native replay matches 38 data products. [Data and reproduction](results/nebulae/README.md)
 - Recorded the failed estimator transfer, comparison with a simple Hα rule, and replication of the independent r-band targeting gain on 49 new galaxies. The fitted feedback weight was zero.
 - Made historical figure checks portable to Windows line endings and rounded the displayed ordinate of the inverse-time curve to eight decimal places to remove last-bit differences in `Math.expm1`. The repository now verifies the generated figures alongside the original 156 research assertions on this checkout.
+
+## 2026-12-10 — project guide and observing-order example
+
+The [project guide](README.md) connects each research question to its measurement, data, replay and next test. Its field-budget table reports the two existing MaNGA evaluations at all three recorded budgets. The [NGC 628 example](results/nebulae/README.md#three-observing-orders-for-ngc-628) illustrates the error after nine visits in each of three reproducible orders. Each example was checked against the individual PHANGS catalogue fluxes. The last scientific iteration is I-0010.
+
+Verification from the repository root on Windows took 25.8 s for `python -B analysis/nebulae/reproduce.py` (25 products), 2.8 s for `python -B analysis/nebulae/verify.py`, and 3.1 s for `node tools/check.mjs` (156 numerical assertions). Both documentation pages rendered with all 112 local destinations and 11 section fragments resolved.

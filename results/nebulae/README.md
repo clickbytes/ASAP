@@ -15,6 +15,47 @@ Based on data obtained from the ESO Science Archive Facility with DOI [10.18727/
 
 The spectroscopy uses Sloan Digital Sky Survey IV MaNGA and the extended CALIFA catalogue distributed by C. Espinosa-Ponce and collaborators. The broadband data were produced by the DESI Legacy Imaging Surveys, including DECaLS and BASS optical imaging in r. Use the survey acknowledgments in publications. [SDSS-IV credit](https://www.sdss4.org/collaboration/) · [eCALIFA credit](https://ifs.astroscu.unam.mx/CALIFA/HII_regions/) · [Legacy Surveys credit](https://www.legacysurvey.org/acknowledgment/)
 
+## Three observing orders for NGC 628
+
+Start with the same 18 occupied PHANGS fields used in the map of NGC 628. They fall into three radial groups of six fields. Shuffle each group independently, then alternate among the groups until every field appears once. After nine visits, every group is half sampled. The factor of two that expands each sampled flux sum to the full group size cancels in the ratios and the weighted mean.
+
+| Random seed | First nine field IDs, in visit order | Estimated mixing, dex | Estimate minus full map, dex |
+|---:|---|---:|---:|
+| 1 | 6, 11, 0, 13, 17, 9, 5, 16, 10 | −0.018640 | −0.001540 |
+| 2 | 5, 8, 9, 14, 16, 15, 13, 2, 4 | −0.015740 | +0.001360 |
+| 3 | 6, 16, 15, 13, 1, 9, 14, 11, 10 | −0.017331 | −0.000231 |
+
+All three permutations give −0.017100 dex after 18 visits. The differences at half coverage arise because each selection includes different regions. The seeds are consecutive and the galaxy is the existing map example. This retrospective exercise illustrates sampling error. The registered comparison of observing strategies uses 100 orders per galaxy and the protocols' own random streams. [Field inputs](fields-60.json) · [Full-map reference](mixing.json) · [Registered design](../../protocols/P-0006.md)
+
+Run this Python example from the repository root. Field IDs are zero-based. The fifth statistic in the field file is the sum of Hα times the calibrated abundance offset from the intercept, −0.214 × Hα × O3N2.
+
+```python
+import json
+import math
+from pathlib import Path
+from random import Random
+
+root = Path("results/nebulae")
+galaxy = json.loads((root / "fields-60.json").read_bytes())["NGC0628"]
+strata = galaxy["radial_stratum"]
+stats = galaxy["sufficient_statistics"]
+groups = [[i for i, group in enumerate(strata) if group == k] for k in range(3)]
+assert [len(group) for group in groups] == [6, 6, 6]
+
+def mixing(fields):
+    hb, o3, ha, n2, centered_y_sum = map(sum, zip(*(stats[i] for i in fields)))
+    return -0.214 * math.log10((o3 / hb) / (n2 / ha)) - centered_y_sum / ha
+
+reference = mixing(range(len(stats)))
+for seed in (1, 2, 3):
+    rng = Random(seed)
+    draws = [rng.sample(group, len(group)) for group in groups]
+    order = [i for triplet in zip(*draws) for i in triplet]
+    assert sorted(order) == list(range(18))
+    estimate = mixing(order[:9])
+    print(seed, order[:9], f"{estimate:.6f}", f"{estimate - reference:+.6f}")
+```
+
 ## How to reproduce
 
 From the repository root, install the pinned Python dependencies, check the frozen inputs and replay the numeric results in a temporary directory. The run used Python 3.14.7, NumPy 2.5.4, SciPy 1.18.1, Astropy 8.0.3 and Matplotlib 3.11.2. The offline replay reads the packaged fields and arrays. The native replay also rebuilds the eCALIFA endpoint, MaNGA spaxel arrays and Legacy WCS matches from FITS inputs. It compares JSON values and each array, including masks, invalid estimates, field orders and probabilities. Both modes leave the reference outputs in place.

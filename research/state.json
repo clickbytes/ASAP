@@ -84,6 +84,7 @@
     "pinned submodules are not yet API-integrated; upstream licenses, nested pins and independent scientific reproduction require review"
   ],
   "links": {
+    "project_guide": "README.md",
     "research_tree": "docs/RESEARCH-TREE.md",
     "contextual_bandit_tensor": "docs/BANDIT-TENSOR.md",
     "reinforcement_learning_tree": "docs/RL-RESEARCH-TREE.md",
