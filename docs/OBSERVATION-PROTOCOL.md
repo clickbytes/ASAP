@@ -21,6 +21,8 @@ Minimum machine schema for an age observation: obs_id, source_id, provenance_roo
 
 ## 2. Generative model
 
+For an [information distortion](INFORMATION-DISTORTION.md) comparison, specify the target population, measured quantity and reference. Identify which step changes, which objects or exposures are shared, and how uncertainty in their difference is estimated. A same-exposure refit tests a processing choice. Reweighting a population changes the population contrast. To attribute a wavelength offset to an instrument, compare against an independent calibration.
+
 Start with a fixed-coupling FLRW H0 plus known environmental effects, realistic formation/reset and observer selection. An alternative changes only a declared subset of parameters and uses the same nuisance flexibility. Denote expansion/geometry parameters η, coupling trajectory θ(x), population parameters ψ, and calibration/systematic variables ν. For each model solve the past light cone and material histories, then forward-predict the actual measured quantities, not a pre-corrected cosmological age.
 
 For isotope state i, use Q and partial rates from a validated response kernel. Model population evolution with conservation and appropriate reaction stoichiometry; rate ratios are dimensionless. For chronometer j predict the integrated hazard or clock phase along its history. For a stellar tracer model the elapsed time since formation and population inference. For CMAT sample a physically specified radial profile if used, and integrate appropriate null geodesics. Compare measured redshifts, distances, chronometers and independent geometry jointly.

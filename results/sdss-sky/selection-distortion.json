@@ -1,0 +1,59 @@
+{
+  "unit": "dex",
+  "sign": "far minus near; total = catalogue minus standardized",
+  "interval": "95% spatial delete-one-cell jackknife, fixed support and pooled weights",
+  "occupied_endpoint_cells": 103,
+  "reference_classes": 13,
+  "catalogue_n_near_far": [
+    55005,
+    9069
+  ],
+  "shared_classes_n_near_far": [
+    4166,
+    6721
+  ],
+  "estimates": {
+    "catalogue": {
+      "estimate": 0.08709025595513431,
+      "ci95": [
+        0.08529254776152854,
+        0.08888796414874008
+      ]
+    },
+    "shared_classes": {
+      "estimate": -0.026436787210272428,
+      "ci95": [
+        -0.028313580186233353,
+        -0.024559994234311502
+      ]
+    },
+    "standardized": {
+      "estimate": -0.04896268702168882,
+      "ci95": [
+        -0.05129567096135427,
+        -0.046629703082023376
+      ]
+    },
+    "restriction": {
+      "estimate": 0.11352704316540674,
+      "ci95": [
+        0.11132494014958334,
+        0.11572914618123013
+      ]
+    },
+    "weighting": {
+      "estimate": 0.022525899811416394,
+      "ci95": [
+        0.020651204409450032,
+        0.024400595213382757
+      ]
+    },
+    "total": {
+      "estimate": 0.13605294297682313,
+      "ci95": [
+        0.13374662630323758,
+        0.13835925965040868
+      ]
+    }
+  }
+}

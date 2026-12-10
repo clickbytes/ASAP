@@ -32,6 +32,8 @@ Beyond redshift, investigate formation/reset histories, thermodynamics, nuclear 
 
 ## Operational pipeline
 
+Use *information distortion* when describing how the observation or selection step changes the estimate of emitted composition. In B0, the far-minus-near oxygen contrast changes sign when the comparison is restricted to population classes present in every shell. This establishes dependence on which galaxies enter the comparison. The physical history of the gas remains a separate inference. [Worked examples](INFORMATION-DISTORTION.md#what-the-existing-observations-justify)
+
 ```mermaid
 flowchart LR
  Z[Observed redshift] --> T[Emission-epoch likelihood]

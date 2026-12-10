@@ -27,6 +27,7 @@
 | β, C, D, g | CMAT toy curvature, candidate center vector, its norm, and dipole gradient g=2βC |
 | Clock response | Sensitivity of a dimensionless measured clock ratio to model parameters |
 | Identifiability | Whether different parameter choices produce distinguishable observations with stated nuisances |
+| Information distortion (*dystorsja informacji*) | ASAP working term for a systematic change in an inferred result relative to a stated reference, arising from observation, selection or reconstruction. In a result, name the specific effect and its units. An unexplained difference is a residual. [Examples and scope](INFORMATION-DISTORTION.md) |
 | CMAT | Cosmic Matter Age Tomography, working name of ASAP's proposed geometry module |
 | Null / control | Standard prediction or known comparison used to test alternatives |
 | Synthetic | Generated values with known injected truth; not observations |

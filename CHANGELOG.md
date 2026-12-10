@@ -51,3 +51,9 @@
 
 - Documented the four-shell oxygen comparison, held-out direction test and independently fitted doublet centres, including the sample cuts, statistical intervals and calibration limits.
 - Archived the [full offline replay](results/sdss-sky/sdss-replay.zip), calculation workbook, machine-readable results, observed map and synthetic sphere illustration. [Iteration and reproduction instructions](iterations/I-0009.md).
+
+## 2026-12-10 — terminology review
+
+The [information distortion review](docs/INFORMATION-DISTORTION.md) defines the working term in English and Polish. It specifies what the SDSS controls establish, where the term applies across the research branches, and how to reproduce the exploratory aperture comparison.
+
+The [SDSS contextual bandit replay](docs/BANDIT-TENSOR.md) adds a population cube, compares three- and four-feature photometric acquisition policies and checks how closely each recovers the catalogue's measured selection distortion.

@@ -8,6 +8,10 @@
 
 ## Primary postulate (P0)
 
+The [research tree](docs/RESEARCH-TREE.md) connects the hypotheses to the empirical and synthetic benchmarks. It gives a reproducible calculation of how sample selection changes the SDSS oxygen contrast.
+
+ASAP uses *information distortion* (*dystorsja informacji*) to ask how observing, selecting or processing a sample changes what we infer from it. The [project-wide terminology review](docs/INFORMATION-DISTORTION.md) works through paired exposures, population selection, sky coverage and line spacing, with the control needed for each interpretation.
+
 The [SDSS population and sky analysis](iterations/I-0009.md) compares 143,414 galaxies over four redshift shells and remeasures the [O III] doublet in 160 spectra. The oxygen trend reverses when comparable populations are selected. The nearby dipole has an uncertain amplitude on held-out plates at higher redshift. [Data and offline replay](results/sdss-sky/sdss-replay.zip) · [Calculation workbook](results/sdss-sky/sdss-summary.xlsx).
 
 The [SDSS/GAMA B0 pilot report](asap-b0-pilot/RAPORT.md) records the oxygen-abundance proxy benchmark and the limits of its transfer between surveys. The report also includes a separate exploratory [replay of 100 lake-water observation orders](asap-b0-pilot/permutacje-jezioro.json). The [interactive knowledge graph](graf-wiedzy.html) opens locally and is also available as [GraphML](graf-wiedzy.graphml). The original report and graph are in Polish.

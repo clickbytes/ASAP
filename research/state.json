@@ -84,6 +84,9 @@
     "pinned submodules are not yet API-integrated; upstream licenses, nested pins and independent scientific reproduction require review"
   ],
   "links": {
+    "research_tree": "docs/RESEARCH-TREE.md",
+    "contextual_bandit_tensor": "docs/BANDIT-TENSOR.md",
+    "information_distortion_review": "docs/INFORMATION-DISTORTION.md",
     "master": "docs/MASTER-RESEARCH.md",
     "hypotheses": "HYPOTHESIS.md",
     "roadmap": "docs/ROADMAP.md",
