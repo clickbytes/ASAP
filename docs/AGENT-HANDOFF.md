@@ -37,3 +37,7 @@ Read [FRACTAL-FIELD](FRACTAL-FIELD.md), [I-0006](../iterations/I-0006.md) and [a
 ## B4-F1/F2 results and next task
 
 Read [benchmark report](B4F-CENTER-BENCHMARK.md), P-0004/P-0005 and I-0007/I-0008. Preserve failed derivative sensitivity gate and exact shared-formation equivalence. The pooled method is a restricted quadratic profile fit, not a universal center reconstruction. Design B4-F3 around an independent geometry-sensitive observable with proper forward model, not another shared age-like field. Register new thresholds/seeds before execution; report realistic covariance, sky mask, selection, coverage and false positives. Do not tune old tests or equate profile center with geometry. Keep P0/B0 as main observational programme, including the concurrent B0 pilot.
+
+## Follow-up to the empirical SDSS sky test
+
+Use the [I-0009 report and replay](../iterations/I-0009.md) as the record of what was measured. An independent population test would repeat the full, common-support and weighted oxygen contrasts with the same class definitions in another survey. A wavelength test would reobserve the same [O III] sources with independent calibration. The nearby dipole did not give a resolved signed amplitude on held-out higher-redshift plates. The B4-F3 geometry test still needs an independent distance-sensitive observable.

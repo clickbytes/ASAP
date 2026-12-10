@@ -4,7 +4,7 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0008",
+  "latest_iteration": "I-0009",
   "scientific_model_assertions": {
     "screen": 28,
     "inverse": 24,
@@ -73,7 +73,7 @@
       "state": "conditional scaling and restricted synthetic profile fit; shared formation nonidentifiability, physical dynamics and empirical gain open"
     }
   ],
-  "next": "B0 primary abundance benchmark: review archived SDSS/GAMA pilot and independent transfer; B4-F3 independent geometry-sensitive joint mock with correlated nuisance and physical light cone; B1 prerequisite for state-resolved nuclear detail",
+  "next": "B0: replicate the three mass/D4000 population contrasts in an independent survey and the doublet offset with independent wavelength calibration. B4-F3: forward-model an independent geometry-sensitive measurement with correlated nuisance and a physical light cone. B1: state-resolved nuclear detail.",
   "blockers": [
     "full nuclear atlas and response covariance",
     "independent real observations and full likelihood",
@@ -149,6 +149,22 @@
       "status": "bounded scan and synthetic center diagnostics reproduced; physical geometry nonidentifiable under shared formation",
       "baseline_parameter_families": 57,
       "linked_descriptors": 9
+    },
+    "sdss_sky_followup": {
+      "iteration": "I-0009",
+      "status": "exploratory SDSS observation and same-survey held-out test",
+      "report": "iterations/I-0009.md",
+      "statistics": "results/sdss-sky/statistics.json",
+      "catalog_manifest": "results/sdss-sky/catalog-manifest.json",
+      "workbook": "results/sdss-sky/sdss-summary.xlsx",
+      "observed_map": "results/sdss-sky/oxygen-sky.png",
+      "synthetic_illustration": "results/sdss-sky/synthetic-shells.png",
+      "offline_archive": "results/sdss-sky/sdss-replay.zip",
+      "archive_sha256": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+      "selected_galaxies": 143414,
+      "spectra_attempted": 160,
+      "spectra_accepted": 141,
+      "findings": "The abundance contrast reverses on shared population support. The signed held-out dipole interval includes zero. The doublet spacing offset has unresolved calibration uncertainty."
     }
   },
   "fractal": {

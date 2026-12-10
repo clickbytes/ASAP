@@ -1,0 +1,40 @@
+{
+  "cutflow": {
+    "raw": 661598,
+    "deduplicated": 661464,
+    "redshift": 635470,
+    "star_forming": 143836,
+    "nii_6584": 143836,
+    "h_alpha": 143836,
+    "oiii_5007": 143836,
+    "h_beta": 143836,
+    "O3N2_domain": 143766,
+    "phot_u": 143732,
+    "phot_g": 143731,
+    "phot_r": 143731,
+    "phot_i": 143707,
+    "phot_z": 143671,
+    "r_profile": 143671,
+    "D4000_quality": 143445,
+    "stellar_mass_quality": 143414
+  },
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/astroML/astroML-data/869ca28294159d4c6302c1e63b9402bd54abf29f/datasets/SDSSspecgalsDR8_1.fit.gz",
+      "git_blob": "6f874c412a5a2593b412f0e50cd0cf65d9c9a4a6",
+      "sha256": "32bdd24ceaf24bc1090af8eb46f37bd2419d0e2e3a694f4759c177969c5e0bc8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/astroML/astroML-data/869ca28294159d4c6302c1e63b9402bd54abf29f/datasets/SDSSspecgalsDR8_2.fit.gz",
+      "git_blob": "deff015ae01792d84cae7f2600c58e01d892af14",
+      "sha256": "b7b9cee8c159fb54bcf70871895c0f653dc2293f5f70b29726224d2ce2b482bc"
+    }
+  ],
+  "edges": [
+    0.02,
+    0.06,
+    0.1,
+    0.14,
+    0.22
+  ]
+}

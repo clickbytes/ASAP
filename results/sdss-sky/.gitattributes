@@ -1,0 +1,2 @@
+# The standalone JSON exports also occur inside the archived byte-for-byte replay.
+*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

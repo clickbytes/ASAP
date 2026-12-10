@@ -8,6 +8,8 @@
 
 ## Primary postulate (P0)
 
+The [SDSS population and sky analysis](iterations/I-0009.md) compares 143,414 galaxies over four redshift shells and remeasures the [O III] doublet in 160 spectra. The oxygen trend reverses when comparable populations are selected. The nearby dipole has an uncertain amplitude on held-out plates at higher redshift. [Data and offline replay](results/sdss-sky/sdss-replay.zip) · [Calculation workbook](results/sdss-sky/sdss-summary.xlsx).
+
 The [SDSS/GAMA B0 pilot report](asap-b0-pilot/RAPORT.md) records the oxygen-abundance proxy benchmark and the limits of its transfer between surveys. The report also includes a separate exploratory [replay of 100 lake-water observation orders](asap-b0-pilot/permutacje-jezioro.json). The [interactive knowledge graph](graf-wiedzy.html) opens locally and is also available as [GraphML](graf-wiedzy.graphml). The original report and graph are in Polish.
 
 > Given the cosmological redshift of an observed region, we can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations.
@@ -105,6 +107,7 @@ NICEIL and BABE supply nuclear state and history models; SEED and Objectivity su
 | [I-0006](iterations/I-0006.md) | Can multiscale descriptors and radial derivatives extend P0/CMAT? | Bounded scan reproduced; local center inference insufficient |
 | [I-0007](iterations/I-0007.md) | Can a local multiscale derivative guard recover a common radial scalar? | Failed sensitivity gate; lookback and shared formation confounders |
 | [I-0008](iterations/I-0008.md) | Does a pooled restricted quadratic profile recover the injected signal? | Targeted toy gates passed; physical geometry still nonidentifiable |
+| [I-0009](iterations/I-0009.md) | How does population selection affect the SDSS oxygen trend, and does the sky direction repeat? | Selection reverses the trend. The held-out axis interval includes zero. The doublet offset needs an independent wavelength calibration. |
 
 Run with Node.js 20+ (no npm packages):
 
@@ -119,4 +122,4 @@ node tools/check.mjs
 node tools/check-submodules.mjs
 ```
 
-[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. No blind experimental discovery is claimed. Next: define the redshift-conditioned population benchmark B0, ingest a pinned evaluated mass/decay dataset for the state-resolved extension, and design an independent multi-clock mock catalogue; design B4-F3's independent geometry-sensitive joint mock with realistic nuisance; do not jump directly to a cosmological claim.
+[Analysis guide](analysis/README.md). Original exploratory protocols [P-0001](protocols/P-0001.md), [P-0002](protocols/P-0002.md), [P-0003](protocols/P-0003.md) remain in the history. The empirical B0 follow-up calls for an independent survey comparison and wavelength calibration. The nuclear extension requires a pinned mass/decay dataset. B4-F3 calls for a geometry-sensitive joint mock with realistic nuisance. [Research handoff](docs/AGENT-HANDOFF.md).

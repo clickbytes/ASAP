@@ -46,3 +46,8 @@
 ## 2026-12-10 — I-0007 and I-0008 / B4-F synthetic center diagnostics
 - Two separate pre-result protocols and reproducible scripts/results; 8,000 scenario-trial evaluations (paired controls), 81 software assertions. Local derivative guard failed sensitivity; pooled quadratic profile passed targeted toy gates, not general radial inference.
 - Both methods preserve exact shared-formation nonidentifiability. Added result figure, report, next independent-geometry gate and status. No actual astronomical data or new physical claim in B4-F, all submodules unchanged. Concurrent B0 pilot import preserved.
+
+## 2026-12-10 — I-0009 / SDSS population and spectral sky measurements
+
+- Documented the four-shell oxygen comparison, held-out direction test and independently fitted doublet centres, including the sample cuts, statistical intervals and calibration limits.
+- Archived the [full offline replay](results/sdss-sky/sdss-replay.zip), calculation workbook, machine-readable results, observed map and synthetic sphere illustration. [Iteration and reproduction instructions](iterations/I-0009.md).
