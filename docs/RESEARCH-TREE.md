@@ -77,3 +77,7 @@ From the repository root, run `python analysis/selection-distortion.py` with Num
 Use independent spectra and a catalogue with documented group completeness. Apply the same abundance calibration, luminosity coverage, aperture criterion and common mass/D4000 classes to the near and far samples in both environments. Use identical target weights across environments. Compare **E = Δstandardized,group − Δstandardized,isolated** with a paired spatial interval. Define isolation using neighbour sensitivity and coverage. An absent group ID alone can also mean undetected companions. One candidate data source is the [GAMA group catalogue](https://academic.oup.com/mnras/article/416/4/2640/975087).
 
 A reproducible E different from zero would support an association between environment and the abundance trend within the specified population. A precise interval around zero would bound that environmental difference. Insufficient common classes, large uncertainty or shared calibration would leave the question open. Confirming the overall abundance contrast and attributing an environmental dependence are two separate results.
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](middle-ground-stability.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
