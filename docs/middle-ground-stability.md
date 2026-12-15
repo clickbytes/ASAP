@@ -7,3 +7,15 @@ R-06 static response: three model shell laws at +1% radius yield stress residual
 ## Integration gate
 
 Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
+
+## A control for apparent age dependence
+
+15 December 2026 · External exploratory follow-up · [Physical property inheritance and emergence](https://github.com/clickbytes/HARMONY/tree/b26041f075ef99eaebfa29c7800c3da161c0b605/research/experiments/R-PROPERTY-INHERITANCE). The linked HARMONY archive contains the cited paths, assumptions, proofs, numerical controls and negative results.
+
+A changing observable can reflect discarded correlations even when the update rule is fixed. In the archived periodic 4 × 4 lattice, preparations 1463 and 64072 have identical laws separately for the magnetization and selected Fourier power histories. At q = 1/2 their joint distribution after one Metropolis attempt differs by 21/32 in total variation. From attempt 46 onward the simultaneous-readout distance stays at most 10⁻⁶ for this pair.
+
+The step counts depend on the update kernel and tolerance. No physical duration, isotope half-life or redshift trend is assigned. See thermal_spins/README.md and memory/README.md.
+
+Use this as a negative control for an inference pipeline. Simulate a fixed transition law, vary initial mixture and selection, then compare marginal versus joint models on held-out populations. Report the first horizon satisfying a predeclared error tolerance. Keep intrinsic rates, environmental effects and observational selection separate. Existing H0–H5 statuses remain unchanged.
+
+**Evidence status.** Imported reference only. Reproduction in the source package does not confer native validation, independent peer review or release status. No accepted claim, version or runtime behaviour changes.
