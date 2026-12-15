@@ -1,0 +1,9 @@
+# Conditional stability and matter evolution
+
+2026-12-15 · External exploratory research intake. No native claim ID, release, preregistration, or accepted solver is asserted. [Canonical hypothesis and limits](https://github.com/clickbytes/OBJECTIVITY/blob/main/docs/middle-ground.md) · [Raw evidence and replay](https://github.com/clickbytes/HARMONY/tree/main/research/experiments) · [Lab coordination](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLE_GROUND_HANDOFF.md).
+
+R-06 static response: three model shell laws at +1% radius yield stress residual −0.02912,0,+0.00951 Pa (radial adiabatic perturbation only). P-02 fixed-rim spherical caps may share ΔP but have differing curvature branch stability under fixed pressure. N-07 near-equal normalized profiles need not mean equal compactness. This is a distinction between equilibrium, response to perturbation, latent parameters and environmental stability—not evidence of a universal decay or a dependence of nuclear half-lives on cosmic age. Use redshift only as model-dependent emission epoch prior; keep formation histories and environments distinct. Next: specify physically known dependencies of population/transition rates on environment; compare held-out baseline with no new law, explicit input covariance, detect parameter degeneracy and avoid target leakage. No changes to H0–H5, P0, B0 and frozen B4-F controls, no new observation. Priority 6/10.
+
+## Integration gate
+
+Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
