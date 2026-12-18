@@ -89,7 +89,3 @@ The interactive knowledge graph connects the pilot to related projects. Open the
 | Galaxy observations | [SDSS/GAMA B0 pilot](asap-b0-pilot/RAPORT.md) → [I-0009 · populations and sky direction](iterations/I-0009.md) → [I-0010 · gas mixing and observing decisions](iterations/I-0010.md) |
 
 Use the [claim ledger](claims/README.md) to trace an individual conclusion, the [source register](sources/README.md) for its provenance, and the [negative results](docs/NEGATIVE-RESULTS.md) for the scope of an exclusion. The remaining records cover the frozen designs, terminology, current status and repository conventions. [Protocols](protocols/) · [Glossary](docs/GLOSSARY.md) · [Model reproduction guide](analysis/README.md) · [Research state](research/state.json) · [Changelog](CHANGELOG.md) · [Contribution rules](AGENTS.md)
-
-## Related research proposal
-
-[Material time — population clock controls](docs/material-time.md) describes the proposed comparison and its limits.
