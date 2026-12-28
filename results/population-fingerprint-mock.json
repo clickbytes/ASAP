@@ -1,0 +1,89 @@
+{
+  "title": "Synthetic paired age/chemistry fingerprint degradation diagnostic",
+  "status": "exploratory synthetic control; no empirical outcome evaluated",
+  "question": "Does a hard negative with the same age, [Fe/H], and [Mg/Fe] marginals remain distinguishable when joint structure is resolved, and does unresolved linear-light integration erase that signal?",
+  "settings": {
+    "seed": 20261228,
+    "replicates": 300,
+    "starsPerPopulation": 256,
+    "resolvedCompleteness": 0.85,
+    "resolvedMeasurementSigma": [
+      0.35,
+      0.04,
+      0.025
+    ],
+    "distantApertureContamination": 0.15,
+    "distantIndexNoiseSigma": 0.012,
+    "bootstrapReplicates": 10000
+  },
+  "model": {
+    "latent_reference_and_analogue": "Equal mixture of young, metal-rich, low-[Mg/Fe] and old, metal-poor, high-[Mg/Fe] components with fixed Gaussian within-component scatter.",
+    "hard_negative": "Same exact one-dimensional feature values as its paired analogue, with [Mg/Fe] reassigned across the age/[Fe/H] components; joint covariance differs while each marginal is identical.",
+    "resolved_condition": "Independent 85% star retention and per-star Gaussian measurement errors; score uses standardized sample means and covariance entries.",
+    "distant_condition": "15% common aperture contaminant, five linear integrated-light channels, and independent Gaussian channel noise. The channels intentionally see only feature means, not cross-feature covariance.",
+    "target_unit": "One independently generated matched reference/analogue/hard-negative set per replicate."
+  },
+  "invariants": {
+    "paired_analogue_and_hard_negative_have_identical_sorted_marginals": "asserted for every replicate",
+    "pre_noise_integrated_signal_is_identical_for_each_paired_analogue_and_hard_negative": "follows from exact marginal equality and the linear channel model"
+  },
+  "metric_definition": "Share of paired replicates where the hard negative scores closer to the reference than the true analogue; exact score ties count as 0.5. Per-condition binary-share intervals use Wilson score intervals; if a tie occurs, the share interval uses a percentile bootstrap. The paired degradation-delta interval uses a percentile bootstrap over replicate units.",
+  "results": {
+    "resolved_age_only": {
+      "hard_negative_top1_share": 0.51,
+      "paired_replicates": 300,
+      "interval_method": "Wilson score interval across replicate-level binary outcomes",
+      "interval_95": [
+        0.4537,
+        0.5661
+      ]
+    },
+    "resolved_feh_only": {
+      "hard_negative_top1_share": 0.4933,
+      "paired_replicates": 300,
+      "interval_method": "Wilson score interval across replicate-level binary outcomes",
+      "interval_95": [
+        0.4372,
+        0.5496
+      ]
+    },
+    "resolved_joint_age_feh_mgfe": {
+      "hard_negative_top1_share": 0,
+      "paired_replicates": 300,
+      "interval_method": "Wilson score interval across replicate-level binary outcomes",
+      "interval_95": [
+        0,
+        0.0126
+      ]
+    },
+    "distant_integrated_linear_spectrum": {
+      "hard_negative_top1_share": 0.51,
+      "paired_replicates": 300,
+      "interval_method": "Wilson score interval across replicate-level binary outcomes",
+      "interval_95": [
+        0.4537,
+        0.5661
+      ]
+    },
+    "degradation_delta_distant_minus_resolved_joint": {
+      "mean": 0.51,
+      "paired_replicates": 300,
+      "bootstrap_95_interval": [
+        0.4533,
+        0.5667
+      ]
+    },
+    "resolved_selected_stars_per_population": {
+      "min": 200,
+      "max": 236,
+      "mean": 217.85
+    }
+  },
+  "limits": [
+    "This is a constructed identifiability control, not a stellar-population synthesis model or an empirical survey simulation.",
+    "The hard negative is designed to share all univariate marginals; the integrated-light operator is deliberately linear in those features, so loss of covariance information is expected by construction.",
+    "The mock omits realistic age likelihoods, chemical calibration covariance, dust-dependent selection, stellar evolution libraries, kinematic migration, spatially varying PSFs, and survey completeness functions.",
+    "The reported bootstrap intervals describe finite Monte Carlo variation under this fixed generator only; they do not quantify uncertainty for real populations.",
+    "A successful synthetic contrast would not establish a solar analogue, a birth environment, or planet occurrence."
+  ]
+}

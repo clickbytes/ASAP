@@ -1,0 +1,140 @@
+{
+  "schema": "asap-geometry-distance-control/1",
+  "scope": "exploratory synthetic SN-like distance-modulus residual design control; no FLRW/LTB forward model and no empirical data",
+  "config": {
+    "seed": 20261228,
+    "trials": 500,
+    "sigmaMag": 0.1,
+    "thetaMag": 0.12,
+    "calibrationSigmaMag": 0.035,
+    "interceptMag": 0.03,
+    "axis": [
+      0.6,
+      0.8,
+      0
+    ],
+    "redshiftBins": [
+      0.06,
+      0.15,
+      0.4,
+      0.9
+    ],
+    "identifiableShape": [
+      0.15,
+      0.35,
+      0.65,
+      0.95
+    ],
+    "coverageCounts": [
+      [
+        34,
+        30,
+        26,
+        20
+      ],
+      [
+        10,
+        12,
+        14,
+        16
+      ],
+      [
+        26,
+        22,
+        18,
+        14
+      ],
+      [
+        14,
+        16,
+        18,
+        20
+      ],
+      [
+        18,
+        20,
+        22,
+        24
+      ],
+      [
+        12,
+        14,
+        16,
+        18
+      ],
+      [
+        28,
+        24,
+        20,
+        16
+      ],
+      [
+        8,
+        10,
+        12,
+        14
+      ],
+      [
+        20,
+        18,
+        16,
+        14
+      ],
+      [
+        9,
+        11,
+        13,
+        15
+      ]
+    ]
+  },
+  "design": {
+    "observations": 702,
+    "directionCount": 10,
+    "directionCoverageCounts": [
+      110,
+      52,
+      80,
+      68,
+      84,
+      60,
+      88,
+      44,
+      68,
+      48
+    ],
+    "positiveVersusNegativeAxisCounts": {
+      "positive": 390,
+      "negative": 168
+    },
+    "sharedAngularCalibration": "one unknown dipole coefficient shared across every redshift bin in each trial",
+    "noiseModel": "independent Gaussian measurement noise; calibration draw is shared, not repeated per observation"
+  },
+  "identifiablePattern": {
+    "template": "fixed-axis dipole multiplied by a prechosen redshift shape",
+    "coefficientRank": 3,
+    "trueGeometryAmplitudeMag": 0.12,
+    "geometryAmplitudeMeanHatMag": 0.11967649631273332,
+    "geometryAmplitudeBiasMag": -0.0003235036872666769,
+    "geometryAmplitudeRmseMag": 0.02107927379748566,
+    "geometryAmplitudeHatQuantilesMag": [
+      0.0783378305910161,
+      0.11936877425652603,
+      0.15948997283382693
+    ],
+    "sharedCalibrationHatMeanMag": 0.0007507918825756629,
+    "nominal95GeometryIntervalCoverage": 0.944,
+    "nominal95GeometryDetectionRate": 1
+  },
+  "exactDegeneratePattern": {
+    "template": "fixed-axis dipole at every redshift, identical to the shared calibration template",
+    "coefficientRank": 2,
+    "templateCorrelation": 1,
+    "separateGeometryAndCalibrationAmplitudesIdentifiable": false,
+    "combinedAmplitudeMeanHatMag": 0.12412306052215864,
+    "pairedGeometryVersusCalibrationOnlyMaxAbsDifferenceMag": 0,
+    "interpretation": "Only geometry plus shared angular calibration is identified; the paired latent explanations produce the same observations."
+  },
+  "softwareAssertions": 7,
+  "caveat": "The redshift shapes are chosen synthetic templates. A recoverable coefficient is a design property here, not evidence that a physical cosmology generates it."
+}
