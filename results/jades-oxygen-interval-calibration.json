@@ -1,0 +1,187 @@
+{
+  "protocol": "P-0102",
+  "status": "scored",
+  "source_pins": {
+    "protocol": "P-0102",
+    "inputs": {
+      "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+      "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+      "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+      ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+      "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a"
+    }
+  },
+  "observed_flux_read": false,
+  "source_partition_sizes": [
+    221,
+    221
+  ],
+  "opposite_field_donor_radii": {
+    "GN": {
+      "single": 0.19899940490693346,
+      "common_screen_mixture": 0.3186774577833731
+    },
+    "GS": {
+      "single": 0.1739994049069331,
+      "common_screen_mixture": 0.3186774577833731
+    }
+  },
+  "results_by_field": {
+    "GN": {
+      "source_counts": {
+        "unique_single_zone_parents": 96,
+        "distinct_mixture_pairs": 96,
+        "unique_mixture_parents": 124
+      },
+      "donor_field": "GS",
+      "results": {
+        "single": {
+          "raw_profile": {
+            "coverage": 0.15625,
+            "mean_width_dex": 0.08562499086064579,
+            "mean_interval_score_dex": 1.0821867962675185
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.7916666666666666,
+              "mean_width_dex": 0.3479988098138662,
+              "mean_interval_score_dex": 0.7486240585642422
+            },
+            "common_screen_mixture": {
+              "coverage": 0.9270833333333334,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 0.8334231689041468
+            }
+          },
+          "median_signed_point_error_dex": 0.035999774932935935
+        },
+        "common_screen_mixture": {
+          "raw_profile": {
+            "coverage": 0.041666666666666664,
+            "mean_width_dex": 0.05167707999548953,
+            "mean_interval_score_dex": 1.7800192422992283
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.6041666666666666,
+              "mean_width_dex": 0.3479988098138662,
+              "mean_interval_score_dex": 1.1970765593884762
+            },
+            "common_screen_mixture": {
+              "coverage": 0.8125,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 1.0720376143228327
+            }
+          },
+          "median_signed_point_error_dex": -0.0021003908986365616
+        },
+        "differential_screen_mixture": {
+          "raw_profile": {
+            "coverage": 0.041666666666666664,
+            "mean_width_dex": 0.059895819425604124,
+            "mean_interval_score_dex": 1.8298328508064474
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.6041666666666666,
+              "mean_width_dex": 0.3479988098138662,
+              "mean_interval_score_dex": 1.2455564335092855
+            },
+            "common_screen_mixture": {
+              "coverage": 0.7708333333333334,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 1.0884898349748175
+            }
+          },
+          "median_signed_point_error_dex": -0.020689465353371794
+        }
+      }
+    },
+    "GS": {
+      "source_counts": {
+        "unique_single_zone_parents": 96,
+        "distinct_mixture_pairs": 96,
+        "unique_mixture_parents": 128
+      },
+      "donor_field": "GN",
+      "results": {
+        "single": {
+          "raw_profile": {
+            "coverage": 0.17708333333333334,
+            "mean_width_dex": 0.04680208365123955,
+            "mean_interval_score_dex": 0.8704479535421208
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.84375,
+              "mean_width_dex": 0.3979988098138669,
+              "mean_interval_score_dex": 0.5759164293607854
+            },
+            "common_screen_mixture": {
+              "coverage": 0.9479166666666666,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 0.6979396127077605
+            }
+          },
+          "median_signed_point_error_dex": 0.008999824523835187
+        },
+        "common_screen_mixture": {
+          "raw_profile": {
+            "coverage": 0.041666666666666664,
+            "mean_width_dex": 0.020385406414666612,
+            "mean_interval_score_dex": 1.695451095844611
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.6458333333333334,
+              "mean_width_dex": 0.3979988098138669,
+              "mean_interval_score_dex": 0.9824536371511341
+            },
+            "common_screen_mixture": {
+              "coverage": 0.8125,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 0.8731437375904944
+            }
+          },
+          "median_signed_point_error_dex": -0.0023861575921193534
+        },
+        "differential_screen_mixture": {
+          "raw_profile": {
+            "coverage": 0.07291666666666667,
+            "mean_width_dex": 0.039208312829333354,
+            "mean_interval_score_dex": 2.1395469030113308
+          },
+          "calibration_results": {
+            "single": {
+              "coverage": 0.5104166666666666,
+              "mean_width_dex": 0.3979988098138669,
+              "mean_interval_score_dex": 1.2442427811829138
+            },
+            "common_screen_mixture": {
+              "coverage": 0.7291666666666666,
+              "mean_width_dex": 0.6373549155667462,
+              "mean_interval_score_dex": 1.0438480864359778
+            }
+          },
+          "median_signed_point_error_dex": -0.027633857100425985
+        }
+      }
+    }
+  },
+  "matched_family_interval_score_gains": [
+    0.33356273770327627,
+    0.7079816279763955,
+    0.29453152418133544,
+    0.8223073582541166
+  ],
+  "matched_family_coverages": [
+    0.7916666666666666,
+    0.8125,
+    0.84375,
+    0.8125
+  ],
+  "nominal_coverage_and_proper_score_gate": true,
+  "synthetic_assertions": 6,
+  "runtime_seconds": 4.344080799986841
+}

@@ -1,0 +1,729 @@
+{
+  "protocol": "P-0098",
+  "status": "scored",
+  "scope": "synthetic photoionization sensitivity on the explicitly reused P-0085 cohort; not an observed-galaxy spectrum",
+  "prior_information_reused": {
+    "P-0085_reference_sha256_verified": true,
+    "P-0085_pinned_archive_inputs_verified": true,
+    "P-0088_grid_sha256": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+    "P-0088_grid_pin_verified": true,
+    "P-0085_endpoint_fits_and_model_clocks": "recomputed by the frozen P-0085 recipe on its unchanged TNG CV0-2 cohort before photoionization support filtering"
+  },
+  "roles": {
+    "training": [
+      0,
+      1,
+      2
+    ],
+    "calibration": [
+      6,
+      7,
+      8
+    ],
+    "evaluation": [
+      9,
+      10,
+      11
+    ]
+  },
+  "generation": {
+    "seed": 98089,
+    "generator": "NumPy PCG64 with SeedSequence([98089, role_stream_code, CV_box])",
+    "role_stream_codes": {
+      "training": 1,
+      "calibration": 2,
+      "evaluation": 3
+    },
+    "draws_per_lineage": 4,
+    "shared_across_single_and_mixture_pair": [
+      "E(B-V)",
+      "[NII]6583 shift",
+      "nine-line noise vector"
+    ],
+    "shared_across_seven_and_nine_line_fit": "one generated noisy spectrum per case and draw",
+    "mixture": "equal-Hbeta linear flux mixture at O/H factors 0.65 and 1.35; components choose independent valid native U,P pairs",
+    "native_generation": "linear interpolation of log flux between adjacent native O/H nodes; no extrapolation or invalid-spectrum imputation",
+    "minimum_valid_native_u_p_choices_per_interpolation": 4,
+    "native_u_p_choices_uniformly_sampled": true,
+    "mass_weighting_caveat": "no forced equality of native gas mass weighting and nebular Hbeta flux weighting",
+    "paired_scale_assumption": "synthetic gas midpoint abundance is the Hbeta-weighted abundance of its paired nebular cases"
+  },
+  "retention": {
+    "training": [
+      {
+        "cv": 0,
+        "role": "training",
+        "input_lineages": 130,
+        "retained_common_lineages": 128,
+        "excluded_lineages": 2,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 2
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 1,
+        "role": "training",
+        "input_lineages": 148,
+        "retained_common_lineages": 142,
+        "excluded_lineages": 6,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 6
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 2,
+        "role": "training",
+        "input_lineages": 144,
+        "retained_common_lineages": 138,
+        "excluded_lineages": 6,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 6
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      }
+    ],
+    "calibration": [
+      {
+        "cv": 6,
+        "role": "calibration",
+        "input_lineages": 127,
+        "retained_common_lineages": 127,
+        "excluded_lineages": 0,
+        "exclusion_reasons": {},
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 7,
+        "role": "calibration",
+        "input_lineages": 135,
+        "retained_common_lineages": 135,
+        "excluded_lineages": 0,
+        "exclusion_reasons": {},
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 8,
+        "role": "calibration",
+        "input_lineages": 146,
+        "retained_common_lineages": 145,
+        "excluded_lineages": 1,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 1
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      }
+    ],
+    "evaluation": [
+      {
+        "cv": 9,
+        "role": "evaluation",
+        "input_lineages": 155,
+        "retained_common_lineages": 155,
+        "excluded_lineages": 0,
+        "exclusion_reasons": {},
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 10,
+        "role": "evaluation",
+        "input_lineages": 126,
+        "retained_common_lineages": 126,
+        "excluded_lineages": 0,
+        "exclusion_reasons": {},
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 11,
+        "role": "evaluation",
+        "input_lineages": 153,
+        "retained_common_lineages": 153,
+        "excluded_lineages": 0,
+        "exclusion_reasons": {},
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      }
+    ]
+  },
+  "minimum_retained_lineages_per_calibration_and_evaluation_box": 30,
+  "candidate_and_reference_results": {
+    "single_zone": {
+      "seven_line": {
+        "family": "single_zone",
+        "fit": "seven_line",
+        "candidate_calibration_student_t5": {
+          "location_offset_dex": 0.04507480886213955,
+          "scale_dex": 0.09405211807043617
+        },
+        "direct_calibration_student_t5": {
+          "location_offset_dex": 0.07991407579271659,
+          "scale_dex": 0.08648993420708548
+        },
+        "exact_midpoint_oracle_calibration_student_t5": {
+          "location_offset_dex": 0.0459133788270325,
+          "scale_dex": 0.06967947990917646
+        },
+        "evaluation_per_box": [
+          {
+            "cv": 9,
+            "retained_lineages": 155,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.42606809811269447,
+              "mae_dex": 0.11741306669202584,
+              "coverage_80": 0.7645161290322581,
+              "width_80_dex": 0.27762004163662707
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+              "mae_dex": 0.11234768266133939,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7741935483870968
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6563150960816205,
+              "mae_dex": 0.09379398931234911,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7483870967741936
+            },
+            "gain_vs_direct_nats_per_available_label": -0.0652196624270589,
+            "wins_vs_direct": false
+          },
+          {
+            "cv": 10,
+            "retained_lineages": 126,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.3075962209273039,
+              "mae_dex": 0.127250328698063,
+              "coverage_80": 0.7023809523809523,
+              "width_80_dex": 0.27762004163662707
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+              "mae_dex": 0.12245772274107071,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7698412698412699
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6181712228056958,
+              "mae_dex": 0.09807106220497001,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7698412698412699
+            },
+            "gain_vs_direct_nats_per_available_label": -0.05680756428857747,
+            "wins_vs_direct": false
+          },
+          {
+            "cv": 11,
+            "retained_lineages": 153,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.49642224313717803,
+              "mae_dex": 0.10878706465941226,
+              "coverage_80": 0.7630718954248366,
+              "width_80_dex": 0.27762004163662707
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+              "mae_dex": 0.09346915987605134,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7973856209150327
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.7106286030426068,
+              "mae_dex": 0.0886570744628563,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7647058823529411
+            },
+            "gain_vs_direct_nats_per_available_label": -0.18201795661147563,
+            "wins_vs_direct": false
+          }
+        ],
+        "equal_box_mean_candidate_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.4100288540590588,
+          "mae_dex": 0.11781682001650036,
+          "coverage_80": 0.743322992279349,
+          "width_80_dex": 0.27762004163662707
+        },
+        "equal_box_mean_direct_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.5113772485014295,
+          "mae_dex": 0.10942485509282047,
+          "coverage_80": 0.7804734797144665,
+          "width_80_dex": 0.25529822856023265
+        },
+        "equal_box_mean_oracle_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.6617049739766411,
+          "mae_dex": 0.09350737532672515,
+          "coverage_80": 0.7609780829894682,
+          "width_80_dex": 0.20567766585667893
+        },
+        "equal_box_gain_vs_direct_nats_per_available_label": -0.10134839444237066,
+        "per_box_gain_vs_direct_nats_per_available_label": [
+          -0.0652196624270589,
+          -0.05680756428857747,
+          -0.18201795661147563
+        ],
+        "positive_gain_box_count": 0,
+        "gate": {
+          "minimum_equal_box_gain_nats_per_available_label": 0.01,
+          "minimum_positive_boxes": 2,
+          "passed": false
+        },
+        "oxygen_estimation_per_box": [
+          {
+            "cv": 9,
+            "median_signed_oxygen_error_dex": 0.013791899277700637,
+            "oxygen_mae_dex": 0.06214387312574394
+          },
+          {
+            "cv": 10,
+            "median_signed_oxygen_error_dex": 0.012535158914261046,
+            "oxygen_mae_dex": 0.0696018509198752
+          },
+          {
+            "cv": 11,
+            "median_signed_oxygen_error_dex": 0.008269980028051016,
+            "oxygen_mae_dex": 0.05759410894247283
+          }
+        ],
+        "pooled_median_signed_oxygen_error_dex": 0.010767194448690454,
+        "equal_box_mean_oxygen_mae_dex": 0.06311327766269732
+      },
+      "nine_line": {
+        "family": "single_zone",
+        "fit": "nine_line",
+        "candidate_calibration_student_t5": {
+          "location_offset_dex": 0.03602555297177368,
+          "scale_dex": 0.08285158480163757
+        },
+        "direct_calibration_student_t5": {
+          "location_offset_dex": 0.07991407579271659,
+          "scale_dex": 0.08648993420708548
+        },
+        "exact_midpoint_oracle_calibration_student_t5": {
+          "location_offset_dex": 0.0459133788270325,
+          "scale_dex": 0.06967947990917646
+        },
+        "evaluation_per_box": [
+          {
+            "cv": 9,
+            "retained_lineages": 155,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.5701951056377731,
+              "mae_dex": 0.10345685101723204,
+              "coverage_80": 0.7467741935483871,
+              "width_80_dex": 0.24455866485713146
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+              "mae_dex": 0.11234768266133939,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7741935483870968
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6563150960816205,
+              "mae_dex": 0.09379398931234911,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7483870967741936
+            },
+            "gain_vs_direct_nats_per_available_label": 0.07890734509801972,
+            "wins_vs_direct": true
+          },
+          {
+            "cv": 10,
+            "retained_lineages": 126,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.5363344311446676,
+              "mae_dex": 0.10666338300830587,
+              "coverage_80": 0.7579365079365079,
+              "width_80_dex": 0.24455866485713146
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+              "mae_dex": 0.12245772274107071,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7698412698412699
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6181712228056958,
+              "mae_dex": 0.09807106220497001,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7698412698412699
+            },
+            "gain_vs_direct_nats_per_available_label": 0.17193064592878626,
+            "wins_vs_direct": true
+          },
+          {
+            "cv": 11,
+            "retained_lineages": 153,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.5986862560481099,
+              "mae_dex": 0.09896745348774898,
+              "coverage_80": 0.7696078431372548,
+              "width_80_dex": 0.24455866485713146
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+              "mae_dex": 0.09346915987605134,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7973856209150327
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.7106286030426068,
+              "mae_dex": 0.0886570744628563,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7647058823529411
+            },
+            "gain_vs_direct_nats_per_available_label": -0.07975394370054378,
+            "wins_vs_direct": false
+          }
+        ],
+        "equal_box_mean_candidate_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.5684052642768502,
+          "mae_dex": 0.10302922917109564,
+          "coverage_80": 0.7581061815407167,
+          "width_80_dex": 0.24455866485713149
+        },
+        "equal_box_mean_direct_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.5113772485014295,
+          "mae_dex": 0.10942485509282047,
+          "coverage_80": 0.7804734797144665,
+          "width_80_dex": 0.25529822856023265
+        },
+        "equal_box_mean_oracle_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.6617049739766411,
+          "mae_dex": 0.09350737532672515,
+          "coverage_80": 0.7609780829894682,
+          "width_80_dex": 0.20567766585667893
+        },
+        "equal_box_gain_vs_direct_nats_per_available_label": 0.057028015775420736,
+        "per_box_gain_vs_direct_nats_per_available_label": [
+          0.07890734509801972,
+          0.17193064592878626,
+          -0.07975394370054378
+        ],
+        "positive_gain_box_count": 2,
+        "gate": {
+          "minimum_equal_box_gain_nats_per_available_label": 0.01,
+          "minimum_positive_boxes": 2,
+          "passed": true
+        },
+        "oxygen_estimation_per_box": [
+          {
+            "cv": 9,
+            "median_signed_oxygen_error_dex": 0.01826824716282527,
+            "oxygen_mae_dex": 0.03704686734984234
+          },
+          {
+            "cv": 10,
+            "median_signed_oxygen_error_dex": 0.018097069157487766,
+            "oxygen_mae_dex": 0.038626397099463444
+          },
+          {
+            "cv": 11,
+            "median_signed_oxygen_error_dex": 0.013269230958893097,
+            "oxygen_mae_dex": 0.03810864356710206
+          }
+        ],
+        "pooled_median_signed_oxygen_error_dex": 0.01725351782140283,
+        "equal_box_mean_oxygen_mae_dex": 0.03792730267213595
+      }
+    },
+    "mixture": {
+      "seven_line": {
+        "family": "mixture",
+        "fit": "seven_line",
+        "candidate_calibration_student_t5": {
+          "location_offset_dex": 0.04775762885156887,
+          "scale_dex": 0.11792600807019514
+        },
+        "direct_calibration_student_t5": {
+          "location_offset_dex": 0.07991407579271659,
+          "scale_dex": 0.08648993420708548
+        },
+        "exact_midpoint_oracle_calibration_student_t5": {
+          "location_offset_dex": 0.0459133788270325,
+          "scale_dex": 0.06967947990917646
+        },
+        "evaluation_per_box": [
+          {
+            "cv": 9,
+            "retained_lineages": 155,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.34725152693365485,
+              "mae_dex": 0.1308786491289705,
+              "coverage_80": 0.7516129032258065,
+              "width_80_dex": 0.3480902285046962
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+              "mae_dex": 0.11234768266133939,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7741935483870968
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6563150960816205,
+              "mae_dex": 0.09379398931234911,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7483870967741936
+            },
+            "gain_vs_direct_nats_per_available_label": -0.14403623360609852,
+            "wins_vs_direct": false
+          },
+          {
+            "cv": 10,
+            "retained_lineages": 126,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.286704396073601,
+              "mae_dex": 0.135995309463659,
+              "coverage_80": 0.75,
+              "width_80_dex": 0.3480902285046962
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+              "mae_dex": 0.12245772274107071,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7698412698412699
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6181712228056958,
+              "mae_dex": 0.09807106220497001,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7698412698412699
+            },
+            "gain_vs_direct_nats_per_available_label": -0.07769938914228036,
+            "wins_vs_direct": false
+          },
+          {
+            "cv": 11,
+            "retained_lineages": 153,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.42243979528199915,
+              "mae_dex": 0.12072931600905568,
+              "coverage_80": 0.7826797385620915,
+              "width_80_dex": 0.3480902285046962
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+              "mae_dex": 0.09346915987605134,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7973856209150327
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.7106286030426068,
+              "mae_dex": 0.0886570744628563,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7647058823529411
+            },
+            "gain_vs_direct_nats_per_available_label": -0.2560004044666545,
+            "wins_vs_direct": false
+          }
+        ],
+        "equal_box_mean_candidate_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.3521319060964183,
+          "mae_dex": 0.12920109153389506,
+          "coverage_80": 0.7614308805959661,
+          "width_80_dex": 0.34809022850469623
+        },
+        "equal_box_mean_direct_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.5113772485014295,
+          "mae_dex": 0.10942485509282047,
+          "coverage_80": 0.7804734797144665,
+          "width_80_dex": 0.25529822856023265
+        },
+        "equal_box_mean_oracle_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.6617049739766411,
+          "mae_dex": 0.09350737532672515,
+          "coverage_80": 0.7609780829894682,
+          "width_80_dex": 0.20567766585667893
+        },
+        "equal_box_gain_vs_direct_nats_per_available_label": -0.15924534240501112,
+        "per_box_gain_vs_direct_nats_per_available_label": [
+          -0.14403623360609852,
+          -0.07769938914228036,
+          -0.2560004044666545
+        ],
+        "positive_gain_box_count": 0,
+        "gate": {
+          "minimum_equal_box_gain_nats_per_available_label": 0.01,
+          "minimum_positive_boxes": 2,
+          "passed": false
+        },
+        "oxygen_estimation_per_box": [
+          {
+            "cv": 9,
+            "median_signed_oxygen_error_dex": -0.007681878804199904,
+            "oxygen_mae_dex": 0.10204545138434432
+          },
+          {
+            "cv": 10,
+            "median_signed_oxygen_error_dex": -0.009550966535463168,
+            "oxygen_mae_dex": 0.10259930295086502
+          },
+          {
+            "cv": 11,
+            "median_signed_oxygen_error_dex": -0.006710641414022334,
+            "oxygen_mae_dex": 0.10174924182440705
+          }
+        ],
+        "pooled_median_signed_oxygen_error_dex": -0.007681647429440552,
+        "equal_box_mean_oxygen_mae_dex": 0.10213133205320546
+      },
+      "nine_line": {
+        "family": "mixture",
+        "fit": "nine_line",
+        "candidate_calibration_student_t5": {
+          "location_offset_dex": 0.07611570451211414,
+          "scale_dex": 0.10311095264176678
+        },
+        "direct_calibration_student_t5": {
+          "location_offset_dex": 0.07991407579271659,
+          "scale_dex": 0.08648993420708548
+        },
+        "exact_midpoint_oracle_calibration_student_t5": {
+          "location_offset_dex": 0.0459133788270325,
+          "scale_dex": 0.06967947990917646
+        },
+        "evaluation_per_box": [
+          {
+            "cv": 9,
+            "retained_lineages": 155,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.44475738879086024,
+              "mae_dex": 0.11923503244786551,
+              "coverage_80": 0.7709677419354838,
+              "width_80_dex": 0.3043596205261603
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+              "mae_dex": 0.11234768266133939,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7741935483870968
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6563150960816205,
+              "mae_dex": 0.09379398931234911,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7483870967741936
+            },
+            "gain_vs_direct_nats_per_available_label": -0.04653037174889313,
+            "wins_vs_direct": false
+          },
+          {
+            "cv": 10,
+            "retained_lineages": 126,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.40082014098905705,
+              "mae_dex": 0.12229092688633209,
+              "coverage_80": 0.7420634920634921,
+              "width_80_dex": 0.3043596205261603
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+              "mae_dex": 0.12245772274107071,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7698412698412699
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6181712228056958,
+              "mae_dex": 0.09807106220497001,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7698412698412699
+            },
+            "gain_vs_direct_nats_per_available_label": 0.0364163557731757,
+            "wins_vs_direct": true
+          },
+          {
+            "cv": 11,
+            "retained_lineages": 153,
+            "candidate_scores_mean_over_four_draws_per_lineage": {
+              "conditional_density_loss_nats_per_available_label": -0.5324171683812273,
+              "mae_dex": 0.10820109606906834,
+              "coverage_80": 0.7908496732026142,
+              "width_80_dex": 0.3043596205261603
+            },
+            "direct_early_baseline_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+              "mae_dex": 0.09346915987605134,
+              "width_80_dex": 0.25529822856023265,
+              "coverage_80": 0.7973856209150327
+            },
+            "exact_midpoint_oxygen_oracle_scores": {
+              "conditional_density_loss_nats_per_available_label": -0.7106286030426068,
+              "mae_dex": 0.0886570744628563,
+              "width_80_dex": 0.20567766585667893,
+              "coverage_80": 0.7647058823529411
+            },
+            "gain_vs_direct_nats_per_available_label": -0.14602303136742634,
+            "wins_vs_direct": false
+          }
+        ],
+        "equal_box_mean_candidate_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.4593315660537149,
+          "mae_dex": 0.11657568513442197,
+          "coverage_80": 0.76796030240053,
+          "width_80_dex": 0.3043596205261603
+        },
+        "equal_box_mean_direct_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.5113772485014295,
+          "mae_dex": 0.10942485509282047,
+          "coverage_80": 0.7804734797144665,
+          "width_80_dex": 0.25529822856023265
+        },
+        "equal_box_mean_oracle_metrics": {
+          "conditional_density_loss_nats_per_available_label": -0.6617049739766411,
+          "mae_dex": 0.09350737532672515,
+          "coverage_80": 0.7609780829894682,
+          "width_80_dex": 0.20567766585667893
+        },
+        "equal_box_gain_vs_direct_nats_per_available_label": -0.05204568244771459,
+        "per_box_gain_vs_direct_nats_per_available_label": [
+          -0.04653037174889313,
+          0.0364163557731757,
+          -0.14602303136742634
+        ],
+        "positive_gain_box_count": 1,
+        "gate": {
+          "minimum_equal_box_gain_nats_per_available_label": 0.01,
+          "minimum_positive_boxes": 2,
+          "passed": false
+        },
+        "oxygen_estimation_per_box": [
+          {
+            "cv": 9,
+            "median_signed_oxygen_error_dex": -0.039174868065567914,
+            "oxygen_mae_dex": 0.08820036321914514
+          },
+          {
+            "cv": 10,
+            "median_signed_oxygen_error_dex": -0.03979320618890103,
+            "oxygen_mae_dex": 0.09033641877575951
+          },
+          {
+            "cv": 11,
+            "median_signed_oxygen_error_dex": -0.039954203928992627,
+            "oxygen_mae_dex": 0.08778548245622805
+          }
+        ],
+        "pooled_median_signed_oxygen_error_dex": -0.039903335702227594,
+        "equal_box_mean_oxygen_mae_dex": 0.08877408815037757
+      }
+    }
+  },
+  "both_single_zone_and_mixture_families_pass": {
+    "seven_line": false,
+    "nine_line": false
+  },
+  "both_case_families_pass_for_both_seven_and_nine_line_fits": false,
+  "model_clocks_and_endpoint_fits_held_fixed": true,
+  "heldout_final_labels_used_only_for_calibration_and_evaluation": true,
+  "independent_observational_replication": false,
+  "runtime_seconds": 238.75268930001766
+}
