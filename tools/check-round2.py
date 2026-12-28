@@ -56,7 +56,47 @@ def check_records():
     support = saved("03/role-support")
     assert support["groups_both_and_same_original_stratum"] <= support["groups_both_retained_roles"]
     assert support["roster_rows"] == roles["rows"] == 79572
-    print("P-0125 through P-0131 saved comparisons passed")
+    nonlinear = saved("02/nonlinear-result")
+    assert nonlinear["rows"] + nonlinear["loss_from_P0131"] == roles["rows"]
+    assert nonlinear["blocks"] == 101 and nonlinear["supported"]
+    c = nonlinear["coefficients"]
+    for i in (0, 3, 6):
+        assert abs(c[i+1] - c[i] - c[i+2]) < 1e-10
+    for i in range(3):
+        assert abs(c[i+3] - c[i] - c[i+6]) < 1e-10
+    assert nonlinear["interval95"][5][0] > 0
+    lo, hi = nonlinear["interval95"][8]
+    assert lo < 0 < hi
+    prediction = saved("03/predict-role-result")
+    verify_prediction(prediction, saved("02/prediction-verification"))
+    print("P-0125 through P-0133 saved comparisons passed")
+
+
+def verify_prediction(record, second):
+    assert record["complete_prediction_coverage"] and record["groups_disjoint_in_every_fold"]
+    assert record["rows_predicted_once"] == second["rows"] == 79572
+    assert record["folds"] == second["blocks"] == 101
+    assert record["outcomes_accessed"] and second["outcomes_accessed"]
+    for i, name in enumerate(("baseline", "binary", "role")):
+        model = record["models"][name]
+        for metric in ("rmse", "mae"):
+            assert abs(model[metric.upper() + "_dex"] - second[metric][i]) < 1e-10
+        if not i:
+            continue
+        gain = record["gains"][name]
+        mse = gain["baseline_minus_alternative_MSE_dex2"]
+        assert abs(mse - second["mean_mse_gains"][i-1]) < 1e-12
+        assert abs(gain["relative_MSE_gain"] - second["relative_gains"][i-1]) < 1e-10
+        assert gain["blocks_improved"] == second["positive_blocks"][i-1]
+        parts = gain["paired_squared_error_change_by_role"]
+        for j, role in enumerate(("singleton", "reference", "other")):
+            assert parts[role]["rows"] == second["role_counts"][j]
+            total = parts[role]["sum_baseline_minus_alternative_squared_error_dex2"]
+            assert abs(total - second["role_total_squared_error_changes"][i-1][j]) < 1e-8
+        assert abs(sum(second["role_total_squared_error_changes"][i-1])/record["rows"] - mse) < 1e-12
+    role_gain = record["gains"]["role"]
+    passed = role_gain["blocks_improved"] > 50 and role_gain["relative_MSE_gain"] > 0
+    assert record["primary_diagnostic_positive"] == second["diagnostic_pass"] == passed
 
 
 def check(file, *args):
@@ -95,6 +135,7 @@ if __name__ == "__main__":
     for name in ("history_bounds", "validate_bounds", "static_orbit_bound", "validate_orbit"):
         check(f"04/{name}.py")
     check("04/aperture_bins.py")
+    check("04/fibre_model.py")
     for name in ("pilot", "stress", "incomplete"):
         assert check(f"05/{name}.mjs")["fresh_seeds_scored"] is False
     check("05/cubic-check.py")

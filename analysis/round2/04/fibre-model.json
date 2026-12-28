@@ -1,0 +1,89 @@
+{
+  "status": "synthetic face-on exponential reference-line model; not oxygen calibration",
+  "angular_diameter_arcsec": {
+    "AAOmega": 2,
+    "SDSS": 3
+  },
+  "same_redshift_physical_radius_ratio": 0.6666666666666666,
+  "same_angular_size_coverage_radius_ratio": 0.6666666666666666,
+  "required_GAMA_to_SDSS_angular_half_light_radius_ratio_for_equal_coverage": 0.6666666666666666,
+  "controls": [
+    "zero gradient",
+    "direct enclosed-flux quadrature",
+    "gradient sign reversal"
+  ],
+  "rows": [
+    {
+      "GAMA_radius_over_Rd": 0.5,
+      "SDSS_radius_over_Rd": 0.75,
+      "gradient_dex_per_Rd": -0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.014606821236018815,
+      "GAMA_enclosed_reference_fraction": 0.09020401043104986,
+      "SDSS_enclosed_reference_fraction": 0.17335853270322432
+    },
+    {
+      "GAMA_radius_over_Rd": 0.5,
+      "SDSS_radius_over_Rd": 0.75,
+      "gradient_dex_per_Rd": 0,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.0,
+      "GAMA_enclosed_reference_fraction": 0.09020401043104986,
+      "SDSS_enclosed_reference_fraction": 0.17335853270322432
+    },
+    {
+      "GAMA_radius_over_Rd": 0.5,
+      "SDSS_radius_over_Rd": 0.75,
+      "gradient_dex_per_Rd": 0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": -0.015050331648111911,
+      "GAMA_enclosed_reference_fraction": 0.09020401043104986,
+      "SDSS_enclosed_reference_fraction": 0.17335853270322432
+    },
+    {
+      "GAMA_radius_over_Rd": 1,
+      "SDSS_radius_over_Rd": 1.5,
+      "gradient_dex_per_Rd": -0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.024740754394294066,
+      "GAMA_enclosed_reference_fraction": 0.26424111765711533,
+      "SDSS_enclosed_reference_fraction": 0.44217459962892547
+    },
+    {
+      "GAMA_radius_over_Rd": 1,
+      "SDSS_radius_over_Rd": 1.5,
+      "gradient_dex_per_Rd": 0,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.0,
+      "GAMA_enclosed_reference_fraction": 0.26424111765711533,
+      "SDSS_enclosed_reference_fraction": 0.44217459962892547
+    },
+    {
+      "GAMA_radius_over_Rd": 1,
+      "SDSS_radius_over_Rd": 1.5,
+      "gradient_dex_per_Rd": 0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": -0.026614078777343612,
+      "GAMA_enclosed_reference_fraction": 0.26424111765711533,
+      "SDSS_enclosed_reference_fraction": 0.44217459962892547
+    },
+    {
+      "GAMA_radius_over_Rd": 2,
+      "SDSS_radius_over_Rd": 3.0,
+      "gradient_dex_per_Rd": -0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.031715770820744255,
+      "GAMA_enclosed_reference_fraction": 0.5939941502901619,
+      "SDSS_enclosed_reference_fraction": 0.8008517265285442
+    },
+    {
+      "GAMA_radius_over_Rd": 2,
+      "SDSS_radius_over_Rd": 3.0,
+      "gradient_dex_per_Rd": 0,
+      "GAMA_minus_SDSS_log_ratio_dex": 0.0,
+      "GAMA_enclosed_reference_fraction": 0.5939941502901619,
+      "SDSS_enclosed_reference_fraction": 0.8008517265285442
+    },
+    {
+      "GAMA_radius_over_Rd": 2,
+      "SDSS_radius_over_Rd": 3.0,
+      "gradient_dex_per_Rd": 0.1,
+      "GAMA_minus_SDSS_log_ratio_dex": -0.038826719288955064,
+      "GAMA_enclosed_reference_fraction": 0.5939941502901619,
+      "SDSS_enclosed_reference_fraction": 0.8008517265285442
+    }
+  ]
+}

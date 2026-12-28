@@ -1,0 +1,46 @@
+{
+  "mass_redshift_lineage": {
+    "query": "SELECT m.SURVEY_CODE, COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN StellarMassesv19 m ON m.CATAID=g.CATAID JOIN SersicCatSDSSv09 z ON z.CATAID=g.CATAID JOIN DirectSummationv05 d ON d.CATAID=s.CATAID AND d.SPECID=s.SPECID WHERE s.SURVEY_CODE=5 GROUP BY m.SURVEY_CODE",
+    "aggregate_rows": [
+      {
+        "SURVEY_CODE": "5",
+        "n": "162377"
+      }
+    ],
+    "response_sha256": "343b24b7fd909914446779199eb59b93e41e4b1c4c885c47460c5a115624b9b4",
+    "runtime_s": 11.87465140002314
+  },
+  "d4000_lineage": {
+    "query": "SELECT d.SURVEY_CODE, COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN StellarMassesv19 m ON m.CATAID=g.CATAID JOIN SersicCatSDSSv09 z ON z.CATAID=g.CATAID JOIN DirectSummationv05 d ON d.CATAID=s.CATAID AND d.SPECID=s.SPECID WHERE s.SURVEY_CODE=5 GROUP BY d.SURVEY_CODE",
+    "aggregate_rows": [
+      {
+        "SURVEY_CODE": "5",
+        "n": "162377"
+      }
+    ],
+    "response_sha256": "343b24b7fd909914446779199eb59b93e41e4b1c4c885c47460c5a115624b9b4",
+    "runtime_s": 11.301126500009559
+  },
+  "positive_radius_support": {
+    "query": "SELECT COUNT(*) AS n, SUM(g.GroupID=0) AS ungrouped_rows, SUM(g.GroupID>0) AS grouped_rows FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN StellarMassesv19 m ON m.CATAID=g.CATAID JOIN SersicCatSDSSv09 z ON z.CATAID=g.CATAID JOIN DirectSummationv05 d ON d.CATAID=s.CATAID AND d.SPECID=s.SPECID WHERE s.SURVEY_CODE=5 AND z.GALRE_r>0",
+    "aggregate_rows": [
+      {
+        "n": "162339",
+        "ungrouped_rows": "99727",
+        "grouped_rows": "62612"
+      }
+    ],
+    "response_sha256": "aaaffbfa98383d594188e55c051bebb172138a5735978c317b60ce38fc495476",
+    "runtime_s": 10.6797659000149
+  },
+  "positive_radius_aperture_scale": {
+    "query": "SELECT COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN StellarMassesv19 m ON m.CATAID=g.CATAID JOIN SersicCatSDSSv09 z ON z.CATAID=g.CATAID JOIN DirectSummationv05 d ON d.CATAID=s.CATAID AND d.SPECID=s.SPECID WHERE s.SURVEY_CODE=5 AND z.GALRE_r>0 AND m.fluxscale>0",
+    "aggregate_rows": [
+      {
+        "n": "162046"
+      }
+    ],
+    "response_sha256": "80056a21d4b2b09352b787cdc7345a1522ad265c2815d96c51cee4a9bc22023c",
+    "runtime_s": 12.285539399978006
+  }
+}

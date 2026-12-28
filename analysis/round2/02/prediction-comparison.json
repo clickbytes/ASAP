@@ -1,0 +1,7 @@
+{
+  "maximum_absolute_comparison_error_mixed_units": 3.387394531539911e-14,
+  "tolerance": 1e-10,
+  "counts_and_diagnostic_agree": true,
+  "wall_seconds": 61.5153172,
+  "scope": "shared observations, distinct sufficient-statistic estimator"
+}

@@ -1,0 +1,81 @@
+{
+  "protocol": "P-0133",
+  "outcomes_accessed": true,
+  "synthetic": {
+    "known_advantage": true,
+    "exact_null": true,
+    "unseen_stratum_rejection": true,
+    "held_target_invariance": true
+  },
+  "rows": 79572,
+  "blocks": 101,
+  "all_metadata_folds_supported": true,
+  "representation": "train totals minus held-block sufficient statistics per stratum",
+  "held_rows_plate_overlap_fraction_range": [
+    0.10437710437710437,
+    1.0
+  ],
+  "model_order": [
+    "baseline",
+    "binary",
+    "roles"
+  ],
+  "rmse": [
+    0.045835299485436874,
+    0.045830280599395284,
+    0.045821639024058634
+  ],
+  "mae": [
+    0.035414375216754626,
+    0.035412166979747604,
+    0.03541130682747677
+  ],
+  "mean_mse_gains": [
+    4.6005910038247484e-07,
+    1.2520760685565877e-06
+  ],
+  "relative_gains": [
+    0.0002189845520052848,
+    0.000595978466074154
+  ],
+  "equal_block_mean_gains": [
+    1.0257164910113178e-06,
+    2.1785627564848656e-06
+  ],
+  "positive_blocks": [
+    56,
+    67
+  ],
+  "block_gain_ranges": [
+    [
+      -1.414880010880639e-05,
+      3.75173530745619e-05
+    ],
+    [
+      -2.162243150687799e-05,
+      3.52905519305742e-05
+    ]
+  ],
+  "block_gain_medians": [
+    4.4427644718889945e-07,
+    1.2497530890788444e-06
+  ],
+  "role_counts": [
+    68104,
+    2805,
+    8663
+  ],
+  "role_total_squared_error_changes": [
+    [
+      0.004326743837856098,
+      -0.03340866970695507,
+      0.06568974860473327
+    ],
+    [
+      0.006591113811803911,
+      0.015254166211489823,
+      0.07778491690389107
+    ]
+  ],
+  "diagnostic_pass": true
+}

@@ -1,0 +1,13 @@
+{
+  "positive_petrosian_radius": {
+    "query": "SELECT COUNT(*) AS joined_rows, COUNT(DISTINCT g.CATAID) AS unique_objects FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN InputCatAv07 p ON p.CATAID=g.CATAID WHERE s.SURVEY_CODE=5 AND p.PETROR50_R>0",
+    "aggregate_rows": [
+      {
+        "joined_rows": "162377",
+        "unique_objects": "162377"
+      }
+    ],
+    "response_sha256": "ac5f0eb080260da2172e3448356bb5e54f63c5f477f5fca298c7daffb5b44824",
+    "runtime_s": 7.478614699997706
+  }
+}
