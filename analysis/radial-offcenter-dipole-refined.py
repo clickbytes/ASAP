@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Frozen P-0074 refinement of the off-center remote-dipole interpolation.
+"""Frozen P-0074/P-0086 refinement of the off-center remote-dipole interpolation.
 
 ``--self-test`` is synthetic-only. ``--check-anchors`` validates and counts
 the frozen P-0061 result grid without solving any new rays. ``--score`` adds
-the P-0074 direct cells and withheld controls to a new result file; it never
-overwrites the P-0061 result.
+the selected offset's direct cells and withheld controls to a separate result
+file; it never overwrites the P-0061 result or the other offset's result.
 """
 
 from __future__ import annotations
@@ -27,7 +27,10 @@ from scipy.interpolate import PchipInterpolator
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ANCHORS = ROOT / ".git" / "asap-session-inputs" / "radial-offcenter-dipole-data.json"
-DEFAULT_OUTPUT = ROOT / "results" / "radial-offcenter-dipole-refined.json"
+DEFAULT_OUTPUTS = {
+    0.1: ROOT / "results" / "radial-offcenter-dipole-refined-d01.json",
+    0.5: ROOT / "results" / "radial-offcenter-dipole-refined.json",
+}
 DEFAULT_ANCHOR_SHA256 = "63464061b0287360fbc5b538d57f38cdd522a2020da1bebe905b541ce8f9c451"
 
 OBSERVER_OFFSET = 0.5
@@ -41,6 +44,15 @@ HELDOUT_POSITIONS = (
 )
 MAX_PRIMARY_ERROR_KM_S = 30.0
 MAX_WORKERS = 4
+SUPPORTED_OFFSETS = (0.1, 0.5)
+
+
+def protocol_for_offset(observer_offset: float) -> str:
+    if observer_offset == 0.1:
+        return "P-0086"
+    if observer_offset == 0.5:
+        return "P-0074"
+    raise ValueError("observer offset must be exactly 0.1 or 0.5 c/H0")
 
 
 def load_neighbor(module_name: str, file_path: Path):
@@ -99,14 +111,15 @@ def _anchor_rows(path: Path, expected_sha256: str | None) -> tuple[dict[str, Any
     return payload, actual_sha256
 
 
-def exact_anchor_map(payload: dict[str, Any]) -> dict[tuple[float, float, float], dict[str, Any]]:
-    """Return d=0.5 source nodes only, keyed by (seed, alpha, z)."""
+def exact_anchor_map(payload: dict[str, Any], observer_offset: float = OBSERVER_OFFSET) -> dict[tuple[float, float, float], dict[str, Any]]:
+    """Return the requested exact P-0061 nodes, keyed by (seed, alpha, z)."""
+    protocol_for_offset(observer_offset)
     expected_angles = {float(x) for x in P0061.ANGLES_DEGREES}
     expected_redshifts = {float(x) for x in P0061.TARGET_REDSHIFTS}
     expected_seeds = {float(x) for x in SEED_SCALES}
     anchors: dict[tuple[float, float, float], dict[str, Any]] = {}
     for row in payload["projected_grid"]:
-        if float(row["observer_offset_c_over_H0"]) != OBSERVER_OFFSET:
+        if float(row["observer_offset_c_over_H0"]) != observer_offset:
             continue
         seed = float(row["seed_scale_factor"])
         angle = float(row["observer_alpha_degrees"])
@@ -128,17 +141,18 @@ def exact_anchor_map(payload: dict[str, Any]) -> dict[tuple[float, float, float]
     }
     missing = expected - set(anchors)
     if missing:
-        raise InputError(f"P-0061 source is missing {len(missing)} exact d=0.5 grid coordinates")
+        raise InputError(f"P-0061 source is missing {len(missing)} exact d={observer_offset:g} grid coordinates")
     if len(anchors) != 70:
-        raise InputError(f"expected 70 exact d=0.5 P-0061 anchors, found {len(anchors)}")
+        raise InputError(f"expected 70 exact d={observer_offset:g} P-0061 anchors, found {len(anchors)}")
     return anchors
 
 
-def check_anchor_source(path: Path, expected_sha256: str | None) -> dict[str, Any]:
+def check_anchor_source(path: Path, expected_sha256: str | None,
+                        observer_offset: float = OBSERVER_OFFSET) -> dict[str, Any]:
     payload, actual_sha256 = _anchor_rows(path, expected_sha256)
-    anchors = exact_anchor_map(payload)
+    anchors = exact_anchor_map(payload, observer_offset)
     return {
-        "protocol": "P-0074",
+        "protocol": protocol_for_offset(observer_offset),
         "mode": "anchor-source check only; no new model integration",
         "anchor_source": {
             "protocol": "P-0061",
@@ -147,7 +161,7 @@ def check_anchor_source(path: Path, expected_sha256: str | None) -> dict[str, An
             "reused_exact_p0061_rows": len(anchors),
         },
         "old_grid_coordinates": {
-            "observer_offset_c_over_H0": OBSERVER_OFFSET,
+            "observer_offset_c_over_H0": observer_offset,
             "angles_degrees": list(P0061.ANGLES_DEGREES),
             "redshifts": list(P0061.TARGET_REDSHIFTS),
             "seed_scale_factors": list(SEED_SCALES),
@@ -227,10 +241,10 @@ def shape_preserving_cubic_interpolate(
     return float(PchipInterpolator(redshifts, by_redshift, extrapolate=False)(z_value))
 
 
-def _compute_angle_group(task: tuple[str, float, tuple[float, ...]]) -> tuple[str, float, list[dict[str, Any]], dict[str, Any]]:
-    task_name, angle, redshifts = task
+def _compute_angle_group(task: tuple[str, float, float, tuple[float, ...]]) -> tuple[str, float, list[dict[str, Any]], dict[str, Any]]:
+    task_name, observer_offset, angle, redshifts = task
     events, diagnostics = P0061.trace_events(
-        OBSERVER_OFFSET, angle, redshifts, nonuniform=True
+        observer_offset, angle, redshifts, nonuniform=True
     )
     rows: list[dict[str, Any]] = []
     for z in redshifts:
@@ -240,12 +254,12 @@ def _compute_angle_group(task: tuple[str, float, tuple[float, ...]]) -> tuple[st
                 event, seed, nonuniform=True, node_count=24
             )
             rows.append({
-                "observer_offset_c_over_H0": OBSERVER_OFFSET,
+                "observer_offset_c_over_H0": observer_offset,
                 "seed_scale_factor": float(seed),
                 "observer_alpha_degrees": float(angle),
                 "scatterer_redshift": float(z),
                 "projected_c_a1_mu_km_s": float(projected["projected_c_a1_mu_km_s"]),
-                "source": "P-0074 direct",
+                "source": f"{protocol_for_offset(observer_offset)} direct",
                 "normalized_null_residual": float(event["normalized_null_residual"]),
                 "max_angular_momentum_relative_error": float(projected["max_angular_momentum_relative_error"]),
                 "a1": float(projected["a1"]),
@@ -263,9 +277,11 @@ def _run_angle_groups(
     groups: dict[float, set[float]],
     workers: int,
     progress: bool,
+    observer_offset: float = OBSERVER_OFFSET,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    protocol = protocol_for_offset(observer_offset)
     tasks = [
-        (task_name, angle, tuple(sorted(redshifts)))
+        (task_name, observer_offset, angle, tuple(sorted(redshifts)))
         for angle, redshifts in sorted(groups.items())
     ]
     rows: list[dict[str, Any]] = []
@@ -276,18 +292,18 @@ def _run_angle_groups(
         finished = [_compute_angle_group(task) for task in tasks]
     else:
         finished = []
-        with ThreadPoolExecutor(max_workers=workers, thread_name_prefix="p0074-ray") as pool:
+        with ThreadPoolExecutor(max_workers=workers, thread_name_prefix=f"{protocol.lower()}-ray") as pool:
             future_map = {pool.submit(_compute_angle_group, task): task for task in tasks}
             for done_count, future in enumerate(as_completed(future_map), start=1):
                 finished.append(future.result())
                 if progress:
                     _name, angle, _rows, _diag = finished[-1]
-                    print(f"P-0074 {task_name}: alpha={angle:g} complete ({done_count}/{len(tasks)})",
+                    print(f"{protocol} {task_name}: alpha={angle:g} complete ({done_count}/{len(tasks)})",
                           file=sys.stderr, flush=True)
     if workers == 1 and progress:
         for done_count, item in enumerate(finished, start=1):
             _name, angle, _rows, _diag = item
-            print(f"P-0074 {task_name}: alpha={angle:g} complete ({done_count}/{len(tasks)})",
+            print(f"{protocol} {task_name}: alpha={angle:g} complete ({done_count}/{len(tasks)})",
                   file=sys.stderr, flush=True)
     finished.sort(key=lambda result: result[1])
     for _name, angle, angle_rows, diag in finished:
@@ -365,10 +381,12 @@ def _heldout_diagnostics(checks: list[dict[str, Any]]) -> dict[str, Any]:
     return {"two_seed_joint_windows": windows}
 
 
-def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, progress: bool) -> dict[str, Any]:
+def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, progress: bool,
+          observer_offset: float = OBSERVER_OFFSET) -> dict[str, Any]:
     started = time.perf_counter()
+    protocol = protocol_for_offset(observer_offset)
     payload, anchor_sha256 = _anchor_rows(anchor_path, expected_anchor_sha256)
-    old_anchors = exact_anchor_map(payload)
+    old_anchors = exact_anchor_map(payload, observer_offset)
 
     full_keys = {
         (float(seed), float(angle), float(z))
@@ -385,7 +403,9 @@ def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, p
     grid_angle_groups: dict[float, set[float]] = {}
     for _seed, angle, z in new_grid_keys:
         grid_angle_groups.setdefault(float(angle), set()).add(float(z))
-    new_grid_rows, grid_diagnostics = _run_angle_groups("dense-grid", grid_angle_groups, workers, progress)
+    new_grid_rows, grid_diagnostics = _run_angle_groups(
+        "dense-grid", grid_angle_groups, workers, progress, observer_offset
+    )
     new_grid_map = {
         (float(row["seed_scale_factor"]), float(row["observer_alpha_degrees"]), float(row["scatterer_redshift"])): row
         for row in new_grid_rows
@@ -397,7 +417,7 @@ def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, p
     for angle, z in HELDOUT_POSITIONS:
         heldout_groups.setdefault(float(angle), set()).add(float(z))
     heldout_direct_rows, heldout_diagnostics = _run_angle_groups(
-        "heldout-controls", heldout_groups, workers, progress
+        "heldout-controls", heldout_groups, workers, progress, observer_offset
     )
     heldout_map = {
         (float(row["seed_scale_factor"]), float(row["observer_alpha_degrees"]), float(row["scatterer_redshift"])): row
@@ -416,7 +436,7 @@ def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, p
         if key in old_anchors:
             old = old_anchors[key]
             row = {
-                "observer_offset_c_over_H0": OBSERVER_OFFSET,
+                "observer_offset_c_over_H0": observer_offset,
                 "seed_scale_factor": seed,
                 "observer_alpha_degrees": angle,
                 "scatterer_redshift": z,
@@ -518,9 +538,9 @@ def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, p
     )
 
     return {
-        "protocol": "P-0074",
+        "protocol": protocol,
         "status": "passed" if primary_passed else "failed_primary_interpolation_gate",
-        "scope": "d=0.5 off-center synthetic projection only; no ACT scatterer inference, center fit, observed temperatures or inferred physical radius",
+        "scope": f"d={observer_offset:g} off-center synthetic projection only; no ACT scatterer inference, center fit, observed temperatures or inferred physical radius",
         "units": "projected c*a1*mu in km/s; coordinates in c/H0 units",
         "anchor_source": {
             "protocol": "P-0061",
@@ -535,7 +555,7 @@ def score(anchor_path: Path, expected_anchor_sha256: str | None, workers: int, p
             "p0061_solver_sha256": sha256_file(ROOT / "analysis" / "radial-offcenter-dipole.py"),
         },
         "grid_spec": {
-            "observer_offset_c_over_H0": OBSERVER_OFFSET,
+            "observer_offset_c_over_H0": observer_offset,
             "observer_angles_degrees_from_outward": list(GRID_ANGLES_DEGREES),
             "target_redshifts": list(GRID_REDSHIFTS),
             "seed_scale_factors": list(SEED_SCALES),
@@ -689,7 +709,7 @@ def self_test() -> dict[str, Any]:
         "runtime_seconds": 929.5622877000133,
         "projected_grid": [
             {
-                "observer_offset_c_over_H0": OBSERVER_OFFSET,
+                "observer_offset_c_over_H0": observer_offset,
                 "seed_scale_factor": seed,
                 "observer_alpha_degrees": angle,
                 "scatterer_redshift": z,
@@ -703,6 +723,7 @@ def self_test() -> dict[str, Any]:
                 "rtol": P0061.P0053.STRICT_TOLERANCE["rtol"],
                 "atol": P0061.P0053.STRICT_TOLERANCE["atol"],
             }
+            for observer_offset in SUPPORTED_OFFSETS
             for seed in SEED_SCALES
             for angle in P0061.ANGLES_DEGREES
             for z in P0061.TARGET_REDSHIFTS
@@ -748,6 +769,8 @@ def self_test() -> dict[str, Any]:
             P0061.project_event = synthetic_project_event
             serial = score(synthetic_path, synthetic_hash, workers=1, progress=False)
             parallel = score(synthetic_path, synthetic_hash, workers=2, progress=False)
+            d01_serial = score(synthetic_path, synthetic_hash, workers=1, progress=False,
+                               observer_offset=0.1)
     finally:
         P0061.trace_events = original_trace
         P0061.project_event = original_project
@@ -758,7 +781,14 @@ def self_test() -> dict[str, Any]:
     assert len(serial["interpolation_validation"]["heldout_checks"]) == 12
     assert serial["full_anchor_grid"] == parallel["full_anchor_grid"]
     assert serial["interpolation_validation"]["heldout_checks"] == parallel["interpolation_validation"]["heldout_checks"]
-    checks.append("synthetic full-path coverage, exact old-node reuse, holdout separation and 1-vs-2 worker determinism")
+    assert d01_serial["protocol"] == "P-0086"
+    assert d01_serial["grid_spec"]["observer_offset_c_over_H0"] == 0.1
+    assert d01_serial["anchor_source"]["reused_exact_p0061_rows"] == 70
+    assert d01_serial["grid_spec"]["direct_new_grid_cells"] == 164
+    assert [row["projected_c_a1_mu_km_s"] for row in d01_serial["full_anchor_grid"]] == [
+        row["projected_c_a1_mu_km_s"] for row in serial["full_anchor_grid"]
+    ]
+    checks.append("synthetic full-path coverage at both offsets, exact-node reuse, holdout separation and worker determinism")
 
     p0061_check = P0061.self_test()
     near_axis = p0061_check["near_axis_positive_radius_control"]
@@ -787,7 +817,9 @@ def main() -> int:
     modes = parser.add_mutually_exclusive_group(required=True)
     modes.add_argument("--self-test", action="store_true", help="run synthetic interpolation and P-0061 diagnostics only")
     modes.add_argument("--check-anchors", action="store_true", help="validate/count P-0061 nodes only; no new integrations")
-    modes.add_argument("--score", action="store_true", help="compute new P-0074 grid cells and held-out controls")
+    modes.add_argument("--score", action="store_true", help="compute the selected offset's grid and held-out controls")
+    parser.add_argument("--observer-offset", type=float, choices=SUPPORTED_OFFSETS, default=OBSERVER_OFFSET,
+                        help="observer distance in c/H0 units (default 0.5; 0.1 selects frozen P-0086)")
     parser.add_argument("--anchors", type=Path, default=DEFAULT_ANCHORS,
                         help="frozen P-0061 result JSON")
     parser.add_argument("--anchor-sha256", type=str, default=None,
@@ -795,8 +827,8 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=1,
                         help=f"optional worker threads (1 through {MAX_WORKERS})")
     parser.add_argument("--progress", action="store_true", help="report completed alpha groups to stderr")
-    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT,
-                        help="new P-0074 result path; P-0061 output is never overwritten")
+    parser.add_argument("--output", type=Path, default=None,
+                        help="new result path; defaults to a separate file for each observer offset")
     args = parser.parse_args()
     if args.workers < 1 or args.workers > MAX_WORKERS:
         parser.error(f"--workers must be in [1,{MAX_WORKERS}]")
@@ -810,14 +842,16 @@ def main() -> int:
         if args.self_test:
             result = self_test()
         elif args.check_anchors:
-            result = check_anchor_source(args.anchors, expected_sha256)
+            result = check_anchor_source(args.anchors, expected_sha256, args.observer_offset)
         else:
-            result = score(args.anchors, expected_sha256, args.workers, args.progress)
-            args.output.parent.mkdir(parents=True, exist_ok=True)
-            args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+            result = score(args.anchors, expected_sha256, args.workers, args.progress,
+                           args.observer_offset)
+            output_path = args.output or DEFAULT_OUTPUTS[args.observer_offset]
+            output_path.parent.mkdir(parents=True, exist_ok=True)
+            output_path.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     except Exception as error:
         result = {
-            "protocol": "P-0074",
+            "protocol": protocol_for_offset(args.observer_offset),
             "status": "failed_before_completion",
             "detail": str(error),
             "new_grid_scored": bool(args.score),

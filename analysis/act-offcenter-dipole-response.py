@@ -158,7 +158,7 @@ def interpolators(angles, redshifts, velocity):
     return evaluate
 
 
-def load_refined_grid(report):
+def load_refined_grid(report, *, displacement=0.5):
     rows = report["full_anchor_grid"]
     seeds = sorted({row["seed_scale_factor"] for row in rows})
     angles = sorted({row["observer_alpha_degrees"] for row in rows})
@@ -169,8 +169,8 @@ def load_refined_grid(report):
             r["projected_c_a1_mu_km_s"] for r in rows}
     if len(keys) != len(rows) or len(keys) != len(seeds) * len(angles) * len(redshifts):
         raise ValueError("refined grid is not a unique full tensor")
-    if any(row["observer_offset_c_over_H0"] != 0.5 for row in rows):
-        raise ValueError("refined grid displacement does not match P-0076")
+    if any(row["observer_offset_c_over_H0"] != displacement for row in rows):
+        raise ValueError("refined grid displacement does not match requested template")
     return {seed: interpolators(angles, np.array(redshifts),
                                 [[keys[seed, angle, z] for z in redshifts] for angle in angles])
             for seed in seeds}
