@@ -1,0 +1,358 @@
+{
+  "status": "synthetic software check, not independent scientific validation",
+  "method": "independent scipy HiGHS linear programs on 250-interval meshes plus snapshot knots",
+  "seed": 2026122804,
+  "cases": 24,
+  "maximum_lp_gap": 0.0027881153118999168,
+  "all_gaps_within_lipschitz_trapezoid_bound": true,
+  "saved_research_product_reproduced": true,
+  "saved_replay_tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-14,
+    "counts_and_strings": "exact"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "history_bounds_source_sha256_after_crlf_to_lf": "765ecae63b68f23cba495c22f0a94e4a7c0491a10231c74400acbe214c08785d",
+  "cases_detail": [
+    {
+      "case": 0,
+      "rate_derivative_cap": 9.635594361699143,
+      "exact_integral_bounds": [
+        0.14691733485608632,
+        0.9126245512716046
+      ],
+      "lp_integral_bounds": [
+        0.14698713701281055,
+        0.9125174201065563
+      ],
+      "maximum_lp_gap": 0.00010713116504823539,
+      "certified_discretization_error_bound": 0.009600461063809742
+    },
+    {
+      "case": 1,
+      "rate_derivative_cap": 2.9581505581778282,
+      "exact_integral_bounds": [
+        0.2752525081933875,
+        0.7410754172565075
+      ],
+      "lp_integral_bounds": [
+        0.27528298081038555,
+        0.7410530333916984
+      ],
+      "maximum_lp_gap": 3.047261699806736e-05,
+      "certified_discretization_error_bound": 0.002942456715417882
+    },
+    {
+      "case": 2,
+      "rate_derivative_cap": 2.1947013743519532,
+      "exact_integral_bounds": [
+        0.19274360522616313,
+        0.5499351089643874
+      ],
+      "lp_integral_bounds": [
+        0.1927554460157914,
+        0.5499126811787264
+      ],
+      "maximum_lp_gap": 2.2427785660972255e-05,
+      "certified_discretization_error_bound": 0.002182946985156995
+    },
+    {
+      "case": 3,
+      "rate_derivative_cap": 9.75247505676323,
+      "exact_integral_bounds": [
+        0.14286420522804116,
+        0.959075974377039
+      ],
+      "lp_integral_bounds": [
+        0.1429664511760607,
+        0.958962044350843
+      ],
+      "maximum_lp_gap": 0.00011393002619597414,
+      "certified_discretization_error_bound": 0.009706389164015804
+    },
+    {
+      "case": 4,
+      "rate_derivative_cap": 11.450374719877207,
+      "exact_integral_bounds": [
+        0.08937700799529777,
+        0.9079247555760368
+      ],
+      "lp_integral_bounds": [
+        0.08945216583734578,
+        0.9078211325740347
+      ],
+      "maximum_lp_gap": 0.00010362300200206231,
+      "certified_discretization_error_bound": 0.011433265051284948
+    },
+    {
+      "case": 5,
+      "rate_derivative_cap": 4.482465814446112,
+      "exact_integral_bounds": [
+        0.23359443679112468,
+        0.9342872112213931
+      ],
+      "lp_integral_bounds": [
+        0.2336376089622778,
+        0.9342246258896989
+      ],
+      "maximum_lp_gap": 6.258533169423153e-05,
+      "certified_discretization_error_bound": 0.0044558641685661675
+    },
+    {
+      "case": 6,
+      "rate_derivative_cap": 2.879165235119717,
+      "exact_integral_bounds": [
+        0.2039563023988199,
+        0.5775601792751891
+      ],
+      "lp_integral_bounds": [
+        0.20399139127822205,
+        0.5775369881312998
+      ],
+      "maximum_lp_gap": 3.5088879402150885e-05,
+      "certified_discretization_error_bound": 0.0028700661727568003
+    },
+    {
+      "case": 7,
+      "rate_derivative_cap": 24.60947599494902,
+      "exact_integral_bounds": [
+        0.03014254917024046,
+        0.9557029897588765
+      ],
+      "lp_integral_bounds": [
+        0.03036110245117517,
+        0.9554591742738054
+      ],
+      "maximum_lp_gap": 0.00024381548507101947,
+      "certified_discretization_error_bound": 0.024487960704149016
+    },
+    {
+      "case": 8,
+      "rate_derivative_cap": 23.59449756810496,
+      "exact_integral_bounds": [
+        0.03466808111037486,
+        0.9364966444428422
+      ],
+      "lp_integral_bounds": [
+        0.03492702416443654,
+        0.9362087832283542
+      ],
+      "maximum_lp_gap": 0.0002878612144879833,
+      "certified_discretization_error_bound": 0.023480032051348534
+    },
+    {
+      "case": 9,
+      "rate_derivative_cap": 7.466425520578732,
+      "exact_integral_bounds": [
+        0.12897530620576464,
+        0.8802394420532613
+      ],
+      "lp_integral_bounds": [
+        0.12908057672438872,
+        0.8801533205490596
+      ],
+      "maximum_lp_gap": 0.00010527051862407877,
+      "certified_discretization_error_bound": 0.007431295423810003
+    },
+    {
+      "case": 10,
+      "rate_derivative_cap": 5.195012751727363,
+      "exact_integral_bounds": [
+        0.1086654286945642,
+        0.7050170613828877
+      ],
+      "lp_integral_bounds": [
+        0.1087041364061605,
+        0.7049711560339958
+      ],
+      "maximum_lp_gap": 4.590534889181708e-05,
+      "certified_discretization_error_bound": 0.005172128997391649
+    },
+    {
+      "case": 11,
+      "rate_derivative_cap": 9.09485640007396,
+      "exact_integral_bounds": [
+        0.14536968743501955,
+        0.8965944987214696
+      ],
+      "lp_integral_bounds": [
+        0.14547552301120314,
+        0.89647414949825
+      ],
+      "maximum_lp_gap": 0.00012034922321957353,
+      "certified_discretization_error_bound": 0.009048245245225121
+    },
+    {
+      "case": 12,
+      "rate_derivative_cap": 3.608017562986833,
+      "exact_integral_bounds": [
+        0.17352732795142015,
+        0.5988790349862034
+      ],
+      "lp_integral_bounds": [
+        0.17356233405041555,
+        0.5988374398850835
+      ],
+      "maximum_lp_gap": 4.159510111989562e-05,
+      "certified_discretization_error_bound": 0.0035948906270593306
+    },
+    {
+      "case": 13,
+      "rate_derivative_cap": 11.0003244576141,
+      "exact_integral_bounds": [
+        0.16985398160913243,
+        0.9602879297974714
+      ],
+      "lp_integral_bounds": [
+        0.16996627431355676,
+        0.9601803374930572
+      ],
+      "maximum_lp_gap": 0.00011229270442433825,
+      "certified_discretization_error_bound": 0.01093856821019696
+    },
+    {
+      "case": 14,
+      "rate_derivative_cap": 3.4024052072179325,
+      "exact_integral_bounds": [
+        0.10959990634124461,
+        0.707709712125849
+      ],
+      "lp_integral_bounds": [
+        0.10964387578462796,
+        0.707671266898405
+      ],
+      "maximum_lp_gap": 4.396944338334874e-05,
+      "certified_discretization_error_bound": 0.003394451391113066
+    },
+    {
+      "case": 15,
+      "rate_derivative_cap": 6.3291616136097515,
+      "exact_integral_bounds": [
+        0.25431461101299446,
+        0.9156156316598576
+      ],
+      "lp_integral_bounds": [
+        0.25438483047362975,
+        0.915557372992155
+      ],
+      "maximum_lp_gap": 7.021946063529017e-05,
+      "certified_discretization_error_bound": 0.006300622176344659
+    },
+    {
+      "case": 16,
+      "rate_derivative_cap": 22.732417322978865,
+      "exact_integral_bounds": [
+        0.0655579657702325,
+        0.9876921311398597
+      ],
+      "lp_integral_bounds": [
+        0.065794571237568,
+        0.9874984723609539
+      ],
+      "maximum_lp_gap": 0.00023660546733550447,
+      "certified_discretization_error_bound": 0.022710138887368468
+    },
+    {
+      "case": 17,
+      "rate_derivative_cap": 58.930304735170665,
+      "exact_integral_bounds": [
+        0.0150171123859529,
+        0.9761330816577387
+      ],
+      "lp_integral_bounds": [
+        0.015375803805489285,
+        0.9755711821786348
+      ],
+      "maximum_lp_gap": 0.0005618994791039,
+      "certified_discretization_error_bound": 0.05864708939066918
+    },
+    {
+      "case": 18,
+      "rate_derivative_cap": 2.600860111585103,
+      "exact_integral_bounds": [
+        0.31593229800072103,
+        0.747723460828255
+      ],
+      "lp_integral_bounds": [
+        0.31595759173058346,
+        0.7476957725967046
+      ],
+      "maximum_lp_gap": 2.7688231550415665e-05,
+      "certified_discretization_error_bound": 0.002591493606336288
+    },
+    {
+      "case": 19,
+      "rate_derivative_cap": 1.6642065747901755,
+      "exact_integral_bounds": [
+        0.19543171159892891,
+        0.4143399677596367
+      ],
+      "lp_integral_bounds": [
+        0.19544610336735377,
+        0.41431584608838123
+      ],
+      "maximum_lp_gap": 2.41216712554837e-05,
+      "certified_discretization_error_bound": 0.00165759366665894
+    },
+    {
+      "case": 20,
+      "rate_derivative_cap": 2.9512262740544095,
+      "exact_integral_bounds": [
+        0.1966512300677386,
+        0.8094141891669864
+      ],
+      "lp_integral_bounds": [
+        0.1966762220244632,
+        0.8093792246423173
+      ],
+      "maximum_lp_gap": 3.496452466911215e-05,
+      "certified_discretization_error_bound": 0.0029441191096521067
+    },
+    {
+      "case": 21,
+      "rate_derivative_cap": 413.4585632432437,
+      "exact_integral_bounds": [
+        0.002496216884767964,
+        0.9985446530262033
+      ],
+      "lp_integral_bounds": [
+        0.005284332196667881,
+        0.9962453306824925
+      ],
+      "maximum_lp_gap": 0.0027881153118999168,
+      "certified_discretization_error_bound": 0.4120081605386077
+    },
+    {
+      "case": 22,
+      "rate_derivative_cap": 2.7913254928946465,
+      "exact_integral_bounds": [
+        0.3844767028962381,
+        0.876900639504948
+      ],
+      "lp_integral_bounds": [
+        0.38450789917452544,
+        0.8768615081510223
+      ],
+      "maximum_lp_gap": 3.9131353925747625e-05,
+      "certified_discretization_error_bound": 0.002784420015384822
+    },
+    {
+      "case": 23,
+      "rate_derivative_cap": 6.959829614692118,
+      "exact_integral_bounds": [
+        0.12816537258974914,
+        0.801919564135367
+      ],
+      "lp_integral_bounds": [
+        0.12824359377446806,
+        0.8018492902660479
+      ],
+      "maximum_lp_gap": 7.822118471892403e-05,
+      "certified_discretization_error_bound": 0.006942036291649601
+    }
+  ]
+}

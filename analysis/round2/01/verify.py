@@ -36,6 +36,15 @@ def main():
     for data in [recomputed, recorded]:
         del data["runtime_seconds"]
     assert recomputed == recorded
+    field_path = HERE / 'field-audit.json'
+    if field_path.exists():
+        fields = json.loads(field_path.read_text(encoding='utf-8-sig'))
+        assert fields['raw_metadata_bytes'] <= 5_000_000
+        assert sum(int(k)*v for k,v in fields['quadrants_per_exposure_histogram'].items()) == fields['rows']
+        assert sum(fields['quadrants_per_exposure_histogram'].values()) == fields['distinct_exposures']
+        assert sum(sum(v.values()) for v in fields['exposures_by_field_and_band'].values()) == fields['distinct_exposures']
+        assert sum(v['quadrant_records'] for v in fields['bands'].values()) == fields['rows']
+        assert fields['target_fluxes_read'] == fields['images_downloaded'] == 0
     print(json.dumps({"status": "pass", "offline": True,
                       "assertions": "parser, schema, footer invariants and exact analytic replay",
                       "runtime_seconds": time.perf_counter()-started}, indent=2))

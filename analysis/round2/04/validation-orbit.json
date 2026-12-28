@@ -1,0 +1,14 @@
+{
+  "status": "independent ODE software formulation; same analyst and same exact synthetic constants",
+  "method": "DOP853 proper-time radial equation with apocentre and mean-clock-rate events",
+  "accepted_steps": 38,
+  "relative_comparison_tolerance": 1e-09,
+  "ode_radial_period_gyr": 0.2047889392438793,
+  "ode_proper_period_gyr": 0.20478863163458427,
+  "ode_loss_per_period_years": 307.60929502454667,
+  "ode_phase_range_bound_years": 65.27673436252846,
+  "quadrature_loss_per_period_years": 307.6092950244928,
+  "quadrature_phase_range_bound_years": 65.27673436243657,
+  "maximum_conserved_energy_squared_residual": 2.220446049250313e-16,
+  "all_comparisons_pass": true
+}

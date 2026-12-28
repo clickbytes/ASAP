@@ -1,0 +1,48 @@
+{
+  "kind": "limited_public_image_metadata",
+  "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci?WHERE=field%3D375+AND+obsjd%3E%3D2458288.5+AND+obsjd%3C2458295.5",
+  "where": "field=375 AND obsjd>=2458288.5 AND obsjd<2458295.5",
+  "accessed_utc": "2026-12-28T10:55:30.681313+00:00",
+  "raw_metadata_bytes": 150384,
+  "raw_metadata_sha256": "f28a6ba98a05364cde91646adcaff588d61bd7cb70921fefa1ee60c5512e071d",
+  "rows": 256,
+  "distinct_exposures": 4,
+  "duplicate_exposure_quadrant_band_rows": 0,
+  "quadrants_per_exposure_histogram": {
+    "64": 4
+  },
+  "bands": {
+    "zg": {
+      "quadrant_records": 128,
+      "bad_bit25_records": 0,
+      "exposures": 2,
+      "distinct_times": 2,
+      "observer_day_gaps": [
+        4.998229099903256
+      ]
+    },
+    "zi": {
+      "quadrant_records": 64,
+      "bad_bit25_records": 0,
+      "exposures": 1,
+      "distinct_times": 1,
+      "observer_day_gaps": []
+    },
+    "zr": {
+      "quadrant_records": 64,
+      "bad_bit25_records": 0,
+      "exposures": 1,
+      "distinct_times": 1,
+      "observer_day_gaps": []
+    }
+  },
+  "target_fluxes_read": 0,
+  "images_downloaded": 0,
+  "limits": [
+    "One public field and seven calendar days; not representative of SN Ia DR2",
+    "Public image opportunities do not establish SN footprint membership",
+    "Image INFOBITS is distinct from source CATFLAGS",
+    "No raw metadata rows or coordinates exported"
+  ],
+  "runtime_seconds": 5.225432600011118
+}

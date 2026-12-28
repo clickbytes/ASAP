@@ -11,6 +11,7 @@ import hashlib
 import io
 import json
 import math
+import re
 import struct
 import time
 import urllib.request
@@ -178,6 +179,9 @@ def audit():
     # The 240-byte length was established by initial header-only inspection.
     # A range request now prevents even HTTP client prefetch of outcome rows.
     _, csv_headers, header = request(header_url, {"Range": "bytes=0-239"}, limit=240)
+    match = re.fullmatch(r"bytes 0-239/(\d+)", csv_headers.get("Content-Range", ""))
+    if not match or int(match[1]) < 240 or len(header) != 240:
+        raise ValueError("Invalid CSV Content-Range or body length")
     if not header.endswith(b"\n") or header.count(b"\n") != 1:
         raise ValueError("Changed CSV header; do not extend into outcome rows")
     names = next(csv.reader(io.StringIO(header.decode())))

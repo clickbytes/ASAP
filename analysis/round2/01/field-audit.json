@@ -1,0 +1,159 @@
+{
+  "kind": "limited_public_image_metadata",
+  "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci?WHERE=%28field%3D375+OR+field%3D535+OR+field%3D805%29+AND+obsjd%3E%3D2458288.5+AND+obsjd%3C2458295.5",
+  "where": "(field=375 OR field=535 OR field=805) AND obsjd>=2458288.5 AND obsjd<2458295.5",
+  "accessed_utc": "2026-12-28T10:57:22.729482+00:00",
+  "raw_metadata_bytes": 844721,
+  "raw_metadata_sha256": "de601521c5ac6a3c79c9ddb82301168aea730eab9b9902ba572d817cd6eb146b",
+  "rows": 1472,
+  "distinct_exposures": 23,
+  "duplicate_exposure_quadrant_band_rows": 0,
+  "quadrants_per_exposure_histogram": {
+    "64": 23
+  },
+  "bands": {
+    "zg": {
+      "quadrant_records": 704,
+      "bad_bit25_records": 0,
+      "exposures": 11,
+      "distinct_times": 11,
+      "observer_day_gaps": [
+        0.7595602003857493,
+        0.23326379992067814,
+        1.0265277996659279,
+        0.8998033003881574,
+        0.10398139990866184,
+        1.0008101998828351,
+        0.9980092998594046,
+        0.7358333002775908,
+        0.17458339966833591,
+        0.0951157002709806
+      ],
+      "gap_scope": "Pooled across queried fields; not a target cadence"
+    },
+    "zr": {
+      "quadrant_records": 704,
+      "bad_bit25_records": 0,
+      "exposures": 11,
+      "distinct_times": 11,
+      "observer_day_gaps": [
+        0.1785647999495268,
+        0.7584954001940787,
+        0.22155090002343059,
+        1.023819399997592,
+        0.8181712999939919,
+        0.17309029959142208,
+        1.0027315001934767,
+        1.0001735999248922,
+        0.7993056001141667,
+        0.20166660007089376
+      ],
+      "gap_scope": "Pooled across queried fields; not a target cadence"
+    },
+    "zi": {
+      "quadrant_records": 64,
+      "bad_bit25_records": 0,
+      "exposures": 1,
+      "distinct_times": 1,
+      "observer_day_gaps": [],
+      "gap_scope": "Pooled across queried fields; not a target cadence"
+    }
+  },
+  "target_fluxes_read": 0,
+  "images_downloaded": 0,
+  "within_field_band_gaps": {
+    "375": {
+      "zg": {
+        "distinct_exposures": 2,
+        "gap_count": 1,
+        "gap_min_median_max_observer_days": [
+          4.998229099903256,
+          4.998229099903256,
+          4.998229099903256
+        ]
+      },
+      "zr": {
+        "distinct_exposures": 1,
+        "gap_count": 0,
+        "gap_min_median_max_observer_days": null
+      },
+      "zi": {
+        "distinct_exposures": 1,
+        "gap_count": 0,
+        "gap_min_median_max_observer_days": null
+      }
+    },
+    "535": {
+      "zg": {
+        "distinct_exposures": 2,
+        "gap_count": 1,
+        "gap_min_median_max_observer_days": [
+          3.0132175995968282,
+          3.0132175995968282,
+          3.0132175995968282
+        ]
+      },
+      "zr": {
+        "distinct_exposures": 3,
+        "gap_count": 2,
+        "gap_min_median_max_observer_days": [
+          2.9753009998239577,
+          2.987951399991289,
+          3.00060180015862
+        ]
+      },
+      "zi": {
+        "distinct_exposures": 0,
+        "gap_count": 0,
+        "gap_min_median_max_observer_days": null
+      }
+    },
+    "805": {
+      "zg": {
+        "distinct_exposures": 7,
+        "gap_count": 6,
+        "gap_min_median_max_observer_days": [
+          0.9928240003064275,
+          1.0022974500898272,
+          1.0265277996659279
+        ]
+      },
+      "zr": {
+        "distinct_exposures": 7,
+        "gap_count": 6,
+        "gap_min_median_max_observer_days": [
+          0.9800463002175093,
+          1.0005729000549763,
+          1.023819399997592
+        ]
+      },
+      "zi": {
+        "distinct_exposures": 0,
+        "gap_count": 0,
+        "gap_min_median_max_observer_days": null
+      }
+    }
+  },
+  "exposures_by_field_and_band": {
+    "375": {
+      "zg": 2,
+      "zi": 1,
+      "zr": 1
+    },
+    "535": {
+      "zg": 2,
+      "zr": 3
+    },
+    "805": {
+      "zr": 7,
+      "zg": 7
+    }
+  },
+  "limits": [
+    "Declared public fields and seven calendar days; not representative of SN Ia DR2",
+    "Public image opportunities do not establish SN footprint membership",
+    "Image INFOBITS is distinct from source CATFLAGS",
+    "No raw metadata rows or coordinates exported"
+  ],
+  "runtime_seconds": 18.95192690001568
+}

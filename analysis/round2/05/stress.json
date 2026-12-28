@@ -1,0 +1,1660 @@
+{
+  "protocol": "P-0126",
+  "seed_first": 2026123200,
+  "seed_last": 2026123599,
+  "results": {
+    "N0": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "N1": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "N2": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 1,
+              "rate": 0.0025,
+              "wilson95": [
+                0.0004414477868016362,
+                0.01402328507582339
+              ],
+              "conditional_supported_rate": 0.0025
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "N3": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "F-shared": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 65,
+              "rate": 0.1625,
+              "wilson95": [
+                0.12958740844606098,
+                0.20183339022958918
+              ],
+              "conditional_supported_rate": 0.1625
+            },
+            "guarded": {
+              "count": 65,
+              "rate": 0.1625,
+              "wilson95": [
+                0.12958740844606098,
+                0.20183339022958918
+              ],
+              "conditional_supported_rate": 0.1625
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 76,
+              "rate": 0.19,
+              "wilson95": [
+                0.15457385084236502,
+                0.2313237716448988
+              ],
+              "conditional_supported_rate": 0.19
+            },
+            "guarded": {
+              "count": 76,
+              "rate": 0.19,
+              "wilson95": [
+                0.15457385084236502,
+                0.2313237716448988
+              ],
+              "conditional_supported_rate": 0.19
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 21,
+              "rate": 0.0525,
+              "wilson95": [
+                0.034591528357920405,
+                0.07892197507127496
+              ],
+              "conditional_supported_rate": 0.09292035398230089
+            },
+            "guarded": {
+              "count": 9,
+              "rate": 0.0225,
+              "wilson95": [
+                0.011881583530495034,
+                0.04220265755875813
+              ],
+              "conditional_supported_rate": 0.072
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 226,
+              "rate": 0.565,
+              "wilson95": [
+                0.516026076233405,
+                0.6127373255031363
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 125,
+              "rate": 0.3125,
+              "wilson95": [
+                0.2690415608130786,
+                0.35952554956228255
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "F-independent": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 65,
+              "rate": 0.1625,
+              "wilson95": [
+                0.12958740844606098,
+                0.20183339022958918
+              ],
+              "conditional_supported_rate": 0.1625
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 76,
+              "rate": 0.19,
+              "wilson95": [
+                0.15457385084236502,
+                0.2313237716448988
+              ],
+              "conditional_supported_rate": 0.19
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 21,
+              "rate": 0.0525,
+              "wilson95": [
+                0.034591528357920405,
+                0.07892197507127496
+              ],
+              "conditional_supported_rate": 0.09292035398230089
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 226,
+              "rate": 0.565,
+              "wilson95": [
+                0.516026076233405,
+                0.6127373255031363
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "R1": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 65,
+              "rate": 0.1625,
+              "wilson95": [
+                0.12958740844606098,
+                0.20183339022958918
+              ],
+              "conditional_supported_rate": 0.1625
+            },
+            "guarded": {
+              "count": 65,
+              "rate": 0.1625,
+              "wilson95": [
+                0.12958740844606098,
+                0.20183339022958918
+              ],
+              "conditional_supported_rate": 0.1625
+            },
+            "accepted_position_error_Gly": {
+              "n": 65,
+              "median": 0.2339394686283798
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 0,
+                "condition_only": 0
+              },
+              "guarded": {
+                "reference_only": 0,
+                "condition_only": 0
+              }
+            }
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": {
+              "n": 400,
+              "median": 0.08352196390784343
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 0,
+                "condition_only": 0
+              },
+              "guarded": {
+                "reference_only": 0,
+                "condition_only": 0
+              }
+            }
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 76,
+              "rate": 0.19,
+              "wilson95": [
+                0.15457385084236502,
+                0.2313237716448988
+              ],
+              "conditional_supported_rate": 0.19
+            },
+            "guarded": {
+              "count": 76,
+              "rate": 0.19,
+              "wilson95": [
+                0.15457385084236502,
+                0.2313237716448988
+              ],
+              "conditional_supported_rate": 0.19
+            },
+            "accepted_position_error_Gly": {
+              "n": 76,
+              "median": 0.24808975035237427
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 40,
+                "condition_only": 51
+              },
+              "guarded": {
+                "reference_only": 40,
+                "condition_only": 51
+              }
+            }
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": {
+              "n": 400,
+              "median": 0.07392670318492026
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 0,
+                "condition_only": 0
+              },
+              "guarded": {
+                "reference_only": 0,
+                "condition_only": 0
+              }
+            }
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 21,
+              "rate": 0.0525,
+              "wilson95": [
+                0.034591528357920405,
+                0.07892197507127496
+              ],
+              "conditional_supported_rate": 0.09292035398230089
+            },
+            "guarded": {
+              "count": 9,
+              "rate": 0.0225,
+              "wilson95": [
+                0.011881583530495034,
+                0.04220265755875813
+              ],
+              "conditional_supported_rate": 0.072
+            },
+            "accepted_position_error_Gly": {
+              "n": 9,
+              "median": 0.22158456638436178
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 44,
+                "condition_only": 0
+              },
+              "guarded": {
+                "reference_only": 56,
+                "condition_only": 0
+              }
+            }
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 226,
+              "rate": 0.565,
+              "wilson95": [
+                0.516026076233405,
+                0.6127373255031363
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 125,
+              "rate": 0.3125,
+              "wilson95": [
+                0.2690415608130786,
+                0.35952554956228255
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": {
+              "n": 125,
+              "median": 0.08476716395190194
+            },
+            "R1_discordances_against_reference": {
+              "discovery": {
+                "reference_only": 174,
+                "condition_only": 0
+              },
+              "guarded": {
+                "reference_only": 275,
+                "condition_only": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "R2": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 75,
+              "rate": 0.1875,
+              "wilson95": [
+                0.15228915456130324,
+                0.2286560293976321
+              ],
+              "conditional_supported_rate": 0.1875
+            },
+            "guarded": {
+              "count": 71,
+              "rate": 0.1775,
+              "wilson95": [
+                0.14317591908715524,
+                0.217959510758466
+              ],
+              "conditional_supported_rate": 0.1775
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 90,
+              "rate": 0.225,
+              "wilson95": [
+                0.1868047408249817,
+                0.2684270210588814
+              ],
+              "conditional_supported_rate": 0.225
+            },
+            "guarded": {
+              "count": 85,
+              "rate": 0.2125,
+              "wilson95": [
+                0.17524350992363666,
+                0.2552260593185839
+              ],
+              "conditional_supported_rate": 0.2125
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 24,
+              "rate": 0.06,
+              "wilson95": [
+                0.040647970113724695,
+                0.0877228489004562
+              ],
+              "conditional_supported_rate": 0.10619469026548672
+            },
+            "guarded": {
+              "count": 9,
+              "rate": 0.0225,
+              "wilson95": [
+                0.011881583530495034,
+                0.04220265755875813
+              ],
+              "conditional_supported_rate": 0.072
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "Rweak": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "guarded": {
+              "count": 0,
+              "rate": 0,
+              "wilson95": [
+                8.673617379884035E-19,
+                0.009512294334296508
+              ],
+              "conditional_supported_rate": 0
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    },
+    "N0-uncorrected": {
+      "reference": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "correlated": {
+        "supported_trials": 400,
+        "supported_discovery_trials": 400,
+        "supported_rows": 6400,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 400,
+              "rate": 1,
+              "wilson95": [
+                0.9904877056657034,
+                0.9999999999999999
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      },
+      "missing": {
+        "supported_trials": 125,
+        "supported_discovery_trials": 226,
+        "supported_rows": 4815,
+        "arms": {
+          "control": {
+            "discovery": {
+              "count": 226,
+              "rate": 0.565,
+              "wilson95": [
+                0.516026076233405,
+                0.6127373255031363
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 125,
+              "rate": 0.3125,
+              "wilson95": [
+                0.2690415608130786,
+                0.35952554956228255
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          },
+          "polynomial": {
+            "discovery": {
+              "count": 226,
+              "rate": 0.565,
+              "wilson95": [
+                0.516026076233405,
+                0.6127373255031363
+              ],
+              "conditional_supported_rate": 1
+            },
+            "guarded": {
+              "count": 125,
+              "rate": 0.3125,
+              "wilson95": [
+                0.2690415608130786,
+                0.35952554956228255
+              ],
+              "conditional_supported_rate": 1
+            },
+            "accepted_position_error_Gly": null,
+            "R1_discordances_against_reference": null
+          }
+        }
+      }
+    }
+  },
+  "decisions": {
+    "reference": {
+      "R1_at_least_320": true,
+      "nulls_at_most_20": true
+    },
+    "correlated": {
+      "R1_at_least_320": true,
+      "nulls_at_most_20": true
+    }
+  },
+  "missing_R1_below_320": true,
+  "formation_twin_identical": true,
+  "execution": {
+    "command": "node analysis/round2/05/stress.mjs --score",
+    "elapsed_wall_seconds": 7.4856023,
+    "exit_code": 0,
+    "protocol_commit": "9f9bd3b",
+    "implementation_commit": "bcc50dc",
+    "score_invocations": 1
+  },
+  "analytical_support_ceiling": {
+    "scope": "population bound under independent 0.25 stencil-drop masks",
+    "one_field_scale": "189/256",
+    "discovery": "35721/65536",
+    "discovery_probability": 0.5450592041015625,
+    "guarded": "1275989841/4294967296",
+    "guarded_probability": 0.29708953597582877,
+    "expected_supported_trials_per_400": 118.8358143903315,
+    "realized_supported_trials": 125,
+    "realized_support_is_not_population_bound": true
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "status": "conditional stationary Schwarzschild model calculation; synthetic exact parameters; not astrophysical validation",
+  "input_history_bounds": {
+    "path": "analysis/round2/04/history-bounds.json",
+    "sha256_after_crlf_to_lf": "cdc3ad43bdf45a836fb5841e2060288f2224378bf3fdf7a5cec190d16a90b2b2"
+  },
+  "inputs": {
+    "a_kpc": 10,
+    "synthetic_GM_over_a_km2_per_s2": 90000,
+    "compactness_A_GM_over_ac2": 1.0013850504482567e-06,
+    "eccentricity": 0.5,
+    "conditional_duration_gyr": 9.285982418055942,
+    "slope_magnitude_dex_per_gyr": 0.04586
+  },
+  "orbit": {
+    "energy_E": 0.9999994993078508,
+    "dimensionless_angular_momentum_squared_j2": 7.51042046859397e-07,
+    "radial_period_gyr": 0.2047889392439605,
+    "proper_time_per_radial_period_gyr": 0.20478863163466543,
+    "loss_per_radial_period_years": 307.6092950244928,
+    "mean_fractional_rate_loss": 1.5020796345746227e-06,
+    "phase_primitive_range_bound_years": 65.27673436243657,
+    "phase_primitive_quad_error_years": 7.247173346151721e-13,
+    "leading_weak_rate_loss": 1.502077575672385e-06,
+    "leading_weak_kepler_period_gyr": 0.20478832402464067,
+    "quad_error_bounds_gyr": [
+      2.2736139553720725e-15,
+      2.2736105402228526e-15,
+      3.415149219249045e-21
+    ]
+  },
+  "arbitrary_initial_phase_bound": {
+    "mean_loss_prediction_years": 13948.285077179842,
+    "conservative_phase_half_width_years": 65.27673436243657,
+    "loss_interval_years": [
+      13883.008342817406,
+      14013.561811542279
+    ],
+    "ratio_error_half_width_dex": 2.993591037861341e-09
+  },
+  "eccentricity_controls": [
+    {
+      "eccentricity": 0.1,
+      "energy_E": 0.9999994993078508,
+      "dimensionless_angular_momentum_squared_j2": 9.91374218296742e-07,
+      "radial_period_gyr": 0.20478893924333166,
+      "proper_time_per_radial_period_gyr": 0.20478863163422112,
+      "loss_per_radial_period_years": 307.609110617006,
+      "mean_fractional_rate_loss": 1.502078734103421e-06,
+      "phase_primitive_range_bound_years": 13.05533306129457,
+      "phase_primitive_quad_error_years": 1.4494331358799262e-13,
+      "leading_weak_rate_loss": 1.502077575672385e-06,
+      "leading_weak_kepler_period_gyr": 0.20478832402464067,
+      "quad_error_bounds_gyr": [
+        2.273613955365091e-15,
+        2.27361054021792e-15,
+        3.4151471719146675e-21
+      ]
+    },
+    {
+      "eccentricity": 0.5,
+      "energy_E": 0.9999994993078508,
+      "dimensionless_angular_momentum_squared_j2": 7.51042046859397e-07,
+      "radial_period_gyr": 0.2047889392439605,
+      "proper_time_per_radial_period_gyr": 0.20478863163466543,
+      "loss_per_radial_period_years": 307.6092950244928,
+      "mean_fractional_rate_loss": 1.5020796345746227e-06,
+      "phase_primitive_range_bound_years": 65.27673436243657,
+      "phase_primitive_quad_error_years": 7.247173346151721e-13,
+      "leading_weak_rate_loss": 1.502077575672385e-06,
+      "leading_weak_kepler_period_gyr": 0.20478832402464067,
+      "quad_error_bounds_gyr": [
+        2.2736139553720725e-15,
+        2.2736105402228526e-15,
+        3.415149219249045e-21
+      ]
+    },
+    {
+      "eccentricity": 0.8,
+      "energy_E": 0.9999994993078508,
+      "dimensionless_angular_momentum_squared_j2": 3.605022682884803e-07,
+      "radial_period_gyr": 0.20478893924652886,
+      "proper_time_per_radial_period_gyr": 0.20478863163660302,
+      "loss_per_radial_period_years": 307.60992585182134,
+      "mean_fractional_rate_loss": 1.5020827149337134e-06,
+      "phase_primitive_range_bound_years": 104.44316236706422,
+      "phase_primitive_quad_error_years": 1.1595520362457836e-12,
+      "leading_weak_rate_loss": 1.502077575672385e-06,
+      "leading_weak_kepler_period_gyr": 0.20478832402464067,
+      "quad_error_bounds_gyr": [
+        2.273613955400587e-15,
+        2.273610540244364e-15,
+        7.201048826998221e-20
+      ]
+    }
+  ],
+  "circular_limit_control": {
+    "eccentricity": 1e-05,
+    "computed_mean_fractional_loss": 1.5020787037926013e-06,
+    "exact_circular_schwarzschild_loss": 1.502078703792601e-06
+  },
+  "limitations": [
+    "Mass, orbital constants and metric stationarity are stipulated without measured uncertainty.",
+    "A stationary Schwarzschild test-mass orbit is not a joined FLRW host or a galaxy assembly history.",
+    "Gas, scattering, mergers, dynamical friction and non-gravitational forces invalidate the conserved-orbit assumption.",
+    "The model does not make an isotope formation or production time observable.",
+    "This is an analytic information example, not a newly scored physical hypothesis."
+  ]
+}

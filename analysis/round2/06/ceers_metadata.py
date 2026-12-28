@@ -94,7 +94,31 @@ def yield_diagnostic(aperture_ids, caom_rows):
     union = set().union(*medium.values())
     archive_tokens = {g: {int(m.group(1)) for r in caom_rows if g in r["filters"]
                           and (m := re.search(r"_s([0-9]+)_", r["obs_id"]))} for g in GRATINGS}
-    return {"url": url, "raw_bytes": len(raw), "raw_sha256": hashlib.sha256(raw).hexdigest(),
+    by_id = {int(r["MSA_ID"]): r for r in rows}
+    reconciliation = []
+    for p in POINTINGS:
+        group = [r for r in caom_rows if "G140M" in r["filters"] and
+                 re.search(rf"-P{p}-MR-", r["target_name"])]
+        tokens = {int(m.group(1)) for r in group if
+                  (m := re.search(r"_s([0-9]+)_", r["obs_id"]))}
+        matched = tokens & medium[p]
+        separations = []
+        for r in group:
+            m = re.search(r"_s([0-9]+)_", r["obs_id"])
+            if not m or int(m.group(1)) not in matched:
+                continue
+            y = by_id[int(m.group(1))]
+            ra1, de1, ra2, de2 = map(math.radians, (float(r["s_ra"]), float(r["s_dec"]), float(y["ra"]), float(y["dec"])))
+            h = math.sin((de1-de2)/2)**2 + math.cos(de1)*math.cos(de2)*math.sin((ra1-ra2)/2)**2
+            separations.append(math.degrees(2*math.asin(math.sqrt(min(1,h))))*3600)
+        reconciliation.append({"pointing": p, "matched_numeric_source_ids": len(matched),
+            "yield_only_ids": len(medium[p]-tokens), "archive_only_tokens": len(tokens-medium[p]),
+            "distinct_caom_coordinates_all_row_types": len({(r["s_ra"],r["s_dec"]) for r in group}),
+            "matched_coordinate_separation_arcsec_min_max": [min(separations),max(separations)] if separations else None,
+            "matched_within_one_arcsec": sum(x <= 1 for x in separations),
+            "coordinate_pairs_examined": len(separations)})
+    return {"pointing_source_coordinate_reconciliation": reconciliation,
+            "url": url, "raw_bytes": len(raw), "raw_sha256": hashlib.sha256(raw).hexdigest(),
             "transport": "HTTP; server authenticity not established",
             "master_metadata_rows": len(rows), "medium_unique_msa_ids": len(union),
             "medium_pointing_memberships": sum(map(len, medium.values())),

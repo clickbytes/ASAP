@@ -1,0 +1,1430 @@
+{
+  "status": "exploratory algebra/software audit",
+  "synthetic": {
+    "label": "synthetic deterministic algebra controls; not a new preregistered prediction",
+    "seed": 20261228,
+    "rows": 37,
+    "nuisance_columns": 4,
+    "nuisance_rank": 3,
+    "compressed_rank": 2,
+    "maximum_profile_delta_chi2_error": 4.973799150320701e-14,
+    "wholly_nuisance_absorbed_signal_rank": 0,
+    "wholly_nuisance_absorbed_roundoff_norm": 6.871363025156647e-15,
+    "gram_max_abs_error": 1.0658141036401503e-14,
+    "new_nuisance_full_signal_norm": 0.7071067811865476,
+    "new_nuisance_old_compression_signal_norm": 0.0,
+    "changed_covariance_full_fisher": 2.7777777777777786,
+    "changed_covariance_old_compression_fisher": 1.0,
+    "rational_control": {
+      "gram": [
+        [
+          "132/61",
+          "-98/61"
+        ],
+        [
+          "-98/61",
+          "143/61"
+        ]
+      ],
+      "score": [
+        "-5/61",
+        "110/61"
+      ],
+      "amplitude_pairs": 3,
+      "identity": "exact rational equality; no floating-point tolerance"
+    },
+    "optical_depth_derivative_rank": {
+      "independent_four_depths": 4,
+      "one_shared_depth": 1
+    },
+    "checks": [
+      "correlated SPD noise",
+      "dependent nuisance columns",
+      "unit compressed covariance",
+      "nuisance annihilation",
+      "template Gram preservation",
+      "reciprocal distances",
+      "profile likelihood differences",
+      "wholly nuisance-absorbed signal",
+      "collinear rank one",
+      "omitted direction loss",
+      "expanded nuisance counterexample",
+      "augmented bank restoration",
+      "changed covariance counterexample",
+      "independent versus shared optical-depth rank"
+    ]
+  },
+  "low_rank_covariance": {
+    "label": "synthetic identity, known finite low-rank covariance modes only",
+    "seed": 2026122802,
+    "rows": 31,
+    "signal_columns": 2,
+    "nuisance_columns": 3,
+    "covariance_modes": 2,
+    "augmented_rank": 7,
+    "evaluations": 18,
+    "maximum_full_minus_compressed_nll_constant_error": 4.618527782440651e-13,
+    "discarded_noise_quadratic_constant": 17.060434779349187
+  },
+  "retrospective": {
+    "status": "retrospective previously scored design only",
+    "source_metadata_sha256": "681ce30ee958dac2e9f91021dddbb067845e8346d0bf9c2bd6b95671b89ca189",
+    "saved_score_lf_sha256": "95d17c6ddf56da29a7f5f8d31b90490877dfdf4056574b0d0f53402b0c2b54a0",
+    "pins": {
+      "protocol": "P-0086",
+      "grids": {
+        "0.1": {
+          "file": "results/radial-offcenter-dipole-refined-d01.json",
+          "sha256": "49f27a3d1615a3bf39e0caa9ad84ac93c1fb494fd9aa1018bb93295f2001388c"
+        },
+        "0.5": {
+          "file": "results/radial-offcenter-dipole-refined.json",
+          "sha256": "8da78c8b7d27d18b16fbcaa60aec4448bb6dc878a78d00fc2c3c92fcb5650da9"
+        }
+      }
+    },
+    "coverage_counts": {
+      "native_rows": 4195,
+      "unique_name_rows": 4195,
+      "eligible_spec_rows": 1586
+    },
+    "noise_assumption": "30 microkelvin independent cluster noise; fixed covariance",
+    "bank_columns": 8,
+    "banks": [
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          6.951690394454561,
+          2.632870343758342,
+          2.4508639372369565,
+          0.6036434435302553,
+          0.08479603037781357,
+          0.023820746349394725,
+          0.008784092041309326,
+          0.004314050046036749
+        ],
+        "gram_max_abs_error": 7.105427357601002e-15,
+        "nuisance_max_abs_leakage": 1.3489306893710307e-11,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.30672021513872355,
+          0.09961288405749207,
+          0.08136475424715603,
+          0.028129323664711915,
+          0.016868440740159574,
+          0.011634834003792406,
+          0.005862868671473021,
+          0.0002175295740376721
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 9.803686439204363e-17,
+            "discarded_frobenius_norm": 3.64842147494408,
+            "smallest_triangle_bound_slack": 0.002748494706794613
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.2523243192110148,
+            "maximum_reciprocal_norm_retention": 0.66600624499286,
+            "discarded_frobenius_norm": 2.525662885618538,
+            "smallest_triangle_bound_slack": 0.26529049335980415
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9562419884381775,
+            "maximum_reciprocal_norm_retention": 0.9905178514842192,
+            "discarded_frobenius_norm": 0.6101139016137327,
+            "smallest_triangle_bound_slack": 0.23966825645245043
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9999150069724145,
+            "maximum_reciprocal_norm_retention": 0.9999625281037307,
+            "discarded_frobenius_norm": 0.08862034769321994,
+            "smallest_triangle_bound_slack": 0.011433328691115158
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.9999530716079954,
+            "maximum_reciprocal_norm_retention": 0.9999852159077695,
+            "discarded_frobenius_norm": 0.025752655347208487,
+            "smallest_triangle_bound_slack": 0.010617133002634773
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999951318698914,
+            "maximum_reciprocal_norm_retention": 0.9999994447447617,
+            "discarded_frobenius_norm": 0.009786281254383758,
+            "smallest_triangle_bound_slack": 0.0024493912038061044
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999984830465609,
+            "maximum_reciprocal_norm_retention": 0.9999994904682932,
+            "discarded_frobenius_norm": 0.004314050046036721,
+            "smallest_triangle_bound_slack": 0.0016883552302833374
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 1.0,
+            "maximum_reciprocal_norm_retention": 1.0000000000000004,
+            "discarded_frobenius_norm": 4.472094444056444e-15,
+            "smallest_triangle_bound_slack": 7.382437124907627e-16
+          }
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          5.320655024848185,
+          2.053334792729922,
+          1.883469127267503,
+          0.5142586662725266,
+          0.06317813464822161,
+          0.021477309801019324,
+          0.007892556177194398,
+          0.003080039873385411
+        ],
+        "gram_max_abs_error": 2.1316282072803006e-14,
+        "nuisance_max_abs_leakage": 1.5545953413464986e-11,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.24021043603271425,
+          0.06876585963111162,
+          0.05802667516585692,
+          0.0495058431963389,
+          0.024446777632428102,
+          0.006841044792663209,
+          0.0027219911825199596,
+          0.00015604936718801915
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 1.8149165507465687e-16,
+            "discarded_frobenius_norm": 2.834188813552123,
+            "smallest_triangle_bound_slack": 0.0019270659890159303
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.2744795576645623,
+            "maximum_reciprocal_norm_retention": 0.7261415382686334,
+            "discarded_frobenius_norm": 1.9535717186294321,
+            "smallest_triangle_bound_slack": 0.2234440750140404
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9390626332399665,
+            "maximum_reciprocal_norm_retention": 0.9897278472116231,
+            "discarded_frobenius_norm": 0.5186390907547823,
+            "smallest_triangle_bound_slack": 0.19381436933442892
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9998832215009437,
+            "maximum_reciprocal_norm_retention": 0.9999622448599287,
+            "discarded_frobenius_norm": 0.06726463128977665,
+            "smallest_triangle_bound_slack": 0.011166466935249437
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.9999319639077762,
+            "maximum_reciprocal_norm_retention": 0.9999709086202705,
+            "discarded_frobenius_norm": 0.023087960605492563,
+            "smallest_triangle_bound_slack": 0.009851971660833759
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999938890143654,
+            "maximum_reciprocal_norm_retention": 0.9999994388459352,
+            "discarded_frobenius_norm": 0.008472254046699365,
+            "smallest_triangle_bound_slack": 0.002075684365518045
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999987281836858,
+            "maximum_reciprocal_norm_retention": 0.9999995192825585,
+            "discarded_frobenius_norm": 0.0030800398733854244,
+            "smallest_triangle_bound_slack": 0.0013064356039042412
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 0.9999999999999997,
+            "maximum_reciprocal_norm_retention": 1.0000000000000007,
+            "discarded_frobenius_norm": 9.485030077192483e-15,
+            "smallest_triangle_bound_slack": 7.213081955481599e-16
+          }
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          3.8556911279937305,
+          1.7763360812500137,
+          1.471191820732508,
+          0.3961567971699078,
+          0.04486498849809691,
+          0.016756602461888398,
+          0.005426772482329665,
+          0.0026211133727535503
+        ],
+        "gram_max_abs_error": 1.7763568394002505e-15,
+        "nuisance_max_abs_leakage": 1.0318690346622361e-11,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.09667110365596401,
+          0.0692325881784901,
+          0.04307870771340487,
+          0.026957082815815273,
+          0.01710517725928207,
+          0.00620459529940693,
+          0.0022924772543410415,
+          0.00021590744723834352
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 2.7835857319409437e-16,
+            "discarded_frobenius_norm": 2.3407360863409385,
+            "smallest_triangle_bound_slack": 0.011969917997426416
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.35240149591022085,
+            "maximum_reciprocal_norm_retention": 0.8135231947324825,
+            "discarded_frobenius_norm": 1.5243607028351394,
+            "smallest_triangle_bound_slack": 0.23692402485875919
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9576263472591066,
+            "maximum_reciprocal_norm_retention": 0.9877712243368989,
+            "discarded_frobenius_norm": 0.39908668100778233,
+            "smallest_triangle_bound_slack": 0.16678861496630099
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9998871494306829,
+            "maximum_reciprocal_norm_retention": 0.9999591394003509,
+            "discarded_frobenius_norm": 0.048269773294349824,
+            "smallest_triangle_bound_slack": 0.009792110302012439
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.9999479165575387,
+            "maximum_reciprocal_norm_retention": 0.9999730426392881,
+            "discarded_frobenius_norm": 0.01780740915893052,
+            "smallest_triangle_bound_slack": 0.00706875235926661
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999946367699912,
+            "maximum_reciprocal_norm_retention": 0.9999993794262472,
+            "discarded_frobenius_norm": 0.0060266155417280564,
+            "smallest_triangle_bound_slack": 0.0016175712090453279
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999988368820701,
+            "maximum_reciprocal_norm_retention": 0.9999994986677482,
+            "discarded_frobenius_norm": 0.0026211133727535607,
+            "smallest_triangle_bound_slack": 0.0010425188747092042
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 0.9999999999999991,
+            "maximum_reciprocal_norm_retention": 1.0,
+            "discarded_frobenius_norm": 2.965155383016268e-15,
+            "smallest_triangle_bound_slack": 3.2946482547740585e-16
+          }
+        ]
+      },
+      {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          6.312147433231586,
+          2.497556530400737,
+          2.2445103669498345,
+          0.6386199784988777,
+          0.069064714649214,
+          0.02766690430776158,
+          0.007243060280262035,
+          0.0055157351446022355
+        ],
+        "gram_max_abs_error": 7.993605777301127e-15,
+        "nuisance_max_abs_leakage": 4.276634602007334e-12,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.3146850949503891,
+          0.11113131426491751,
+          0.07549424436814134,
+          0.02056058848365083,
+          0.014246114933609428,
+          0.006650260019292648,
+          0.005205535846007856,
+          0.0016833644098914607
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 9.816169646154229e-17,
+            "discarded_frobenius_norm": 3.418928072435937,
+            "smallest_triangle_bound_slack": 0.006117046728711051
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.46338132357776984,
+            "maximum_reciprocal_norm_retention": 0.839234906406818,
+            "discarded_frobenius_norm": 2.334797751828441,
+            "smallest_triangle_bound_slack": 0.411362346732173
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9463101563088391,
+            "maximum_reciprocal_norm_retention": 0.9878018932746647,
+            "discarded_frobenius_norm": 0.643003697188335,
+            "smallest_triangle_bound_slack": 0.25286754105848375
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9999097144341922,
+            "maximum_reciprocal_norm_retention": 0.999940349886085,
+            "discarded_frobenius_norm": 0.07495517100214705,
+            "smallest_triangle_bound_slack": 0.012314594544456315
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.999928192290567,
+            "maximum_reciprocal_norm_retention": 0.9999749784198774,
+            "discarded_frobenius_norm": 0.02912632572748832,
+            "smallest_triangle_bound_slack": 0.01224531323512724
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999948051218789,
+            "maximum_reciprocal_norm_retention": 0.9999989865482275,
+            "discarded_frobenius_norm": 0.009104134028500944,
+            "smallest_triangle_bound_slack": 0.002557881397993848
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999970663568806,
+            "maximum_reciprocal_norm_retention": 0.9999989911300305,
+            "discarded_frobenius_norm": 0.005515735144602213,
+            "smallest_triangle_bound_slack": 0.002256999823774686
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 0.9999999999999991,
+            "maximum_reciprocal_norm_retention": 0.9999999999999999,
+            "discarded_frobenius_norm": 6.885368677049319e-15,
+            "smallest_triangle_bound_slack": 3.7086670114231186e-16
+          }
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          4.918077943229285,
+          2.0904258659296318,
+          1.7463423973301642,
+          0.5426225966128472,
+          0.05799818350581582,
+          0.024284542903192534,
+          0.006779993942889721,
+          0.0037562999841338433
+        ],
+        "gram_max_abs_error": 1.0658141036401503e-14,
+        "nuisance_max_abs_leakage": 1.7481460723445252e-11,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.21706830376636582,
+          0.06604741237704252,
+          0.05092374189913627,
+          0.03890428155697258,
+          0.017295795545724274,
+          0.015228798105963132,
+          0.002506944576953078,
+          0.0001488071843296448
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 6.44574503528104e-17,
+            "discarded_frobenius_norm": 2.778136958185615,
+            "smallest_triangle_bound_slack": 0.006710366640998222
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.22770151299868177,
+            "maximum_reciprocal_norm_retention": 0.5691999896017651,
+            "discarded_frobenius_norm": 1.8297990757154627,
+            "smallest_triangle_bound_slack": 0.17494345709852344
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9315048746010299,
+            "maximum_reciprocal_norm_retention": 0.98417971232129,
+            "discarded_frobenius_norm": 0.5463084190970304,
+            "smallest_triangle_bound_slack": 0.2137153036291797
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9998822621459511,
+            "maximum_reciprocal_norm_retention": 0.9999372940893729,
+            "discarded_frobenius_norm": 0.06335303008876299,
+            "smallest_triangle_bound_slack": 0.01163136449595566
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.9999121438047174,
+            "maximum_reciprocal_norm_retention": 0.9999593497413131,
+            "discarded_frobenius_norm": 0.025491510968426803,
+            "smallest_triangle_bound_slack": 0.010926995133573598
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999933995016804,
+            "maximum_reciprocal_norm_retention": 0.9999990180752666,
+            "discarded_frobenius_norm": 0.007751006865977156,
+            "smallest_triangle_bound_slack": 0.0021471458289635853
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999982534080338,
+            "maximum_reciprocal_norm_retention": 0.9999991339730122,
+            "discarded_frobenius_norm": 0.0037562999841338424,
+            "smallest_triangle_bound_slack": 0.001562463247913862
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 0.9999999999999996,
+            "maximum_reciprocal_norm_retention": 1.0000000000000004,
+            "discarded_frobenius_norm": 4.4724912108375455e-15,
+            "smallest_triangle_bound_slack": 7.310082296662075e-16
+          }
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "rank": 8,
+        "singular_values": [
+          4.157816306945313,
+          1.7374664925910455,
+          1.1789334133356786,
+          0.4268302117861137,
+          0.055217973231955576,
+          0.017466249528466208,
+          0.008675911938201102,
+          0.0016189101239115176
+        ],
+        "gram_max_abs_error": 7.105427357601002e-15,
+        "nuisance_max_abs_leakage": 2.3325064102408533e-11,
+        "historical_pair_ranks": {
+          "covariance": 12,
+          "nuisance": 4,
+          "residual": 8
+        },
+        "hemisphere_principal_overlaps_with_bank": [
+          0.13960255265054053,
+          0.06892050619364276,
+          0.045821012184623464,
+          0.01935233483047201,
+          0.014437782120928055,
+          0.003725359724509088,
+          0.001032492143322008,
+          0.00027177997327396824
+        ],
+        "descriptive_truncations": [
+          {
+            "rank": 1,
+            "minimum_reciprocal_norm_retention": 0.0,
+            "maximum_reciprocal_norm_retention": 0.0,
+            "discarded_frobenius_norm": 2.143429453564475,
+            "smallest_triangle_bound_slack": 0.019323454002794005
+          },
+          {
+            "rank": 2,
+            "minimum_reciprocal_norm_retention": 0.46575465378262365,
+            "maximum_reciprocal_norm_retention": 0.9899446720432236,
+            "discarded_frobenius_norm": 1.2551892325586118,
+            "smallest_triangle_bound_slack": 0.17717731278543478
+          },
+          {
+            "rank": 3,
+            "minimum_reciprocal_norm_retention": 0.9499782149746185,
+            "maximum_reciprocal_norm_retention": 0.9903874242715296,
+            "discarded_frobenius_norm": 0.43083177279741447,
+            "smallest_triangle_bound_slack": 0.16351641353483135
+          },
+          {
+            "rank": 4,
+            "minimum_reciprocal_norm_retention": 0.9997105963955932,
+            "maximum_reciprocal_norm_retention": 0.9999639636815408,
+            "discarded_frobenius_norm": 0.05858316104807203,
+            "smallest_triangle_bound_slack": 0.010326610016484349
+          },
+          {
+            "rank": 5,
+            "minimum_reciprocal_norm_retention": 0.9999386906495688,
+            "maximum_reciprocal_norm_retention": 0.9999735729508271,
+            "discarded_frobenius_norm": 0.019569419780345317,
+            "smallest_triangle_bound_slack": 0.006053817935325523
+          },
+          {
+            "rank": 6,
+            "minimum_reciprocal_norm_retention": 0.9999931530723853,
+            "maximum_reciprocal_norm_retention": 0.9999996721659229,
+            "discarded_frobenius_norm": 0.008825662465148112,
+            "smallest_triangle_bound_slack": 0.0014625842437271666
+          },
+          {
+            "rank": 7,
+            "minimum_reciprocal_norm_retention": 0.9999995489161483,
+            "maximum_reciprocal_norm_retention": 0.9999998021494497,
+            "discarded_frobenius_norm": 0.0016189101239115226,
+            "smallest_triangle_bound_slack": 0.0007155138468523173
+          },
+          {
+            "rank": 8,
+            "minimum_reciprocal_norm_retention": 0.9999999999999997,
+            "maximum_reciprocal_norm_retention": 1.0000000000000004,
+            "discarded_frobenius_norm": 3.4289015477900897e-15,
+            "smallest_triangle_bound_slack": 1.480023315047227e-16
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.590892193136635,
+          1.1375833940635844
+        ],
+        "full_reciprocal_distances": [
+          1.173104055578735,
+          2.2642155767477052
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.173104055578735,
+          2.2642155767477052
+        ],
+        "least_squares_projection_max_abs_error": 4.3298697960381105e-15,
+        "pair_gram_max_abs_error": 8.881784197001252e-16,
+        "bank_reciprocal_distances": [
+          1.1731040555787353,
+          2.2642155767477057
+        ]
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          4.542500809910374,
+          1.4123234549564279
+        ],
+        "full_reciprocal_distances": [
+          1.4858713123308849,
+          3.213037193487582
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.4858713123308849,
+          3.213037193487583
+        ],
+        "least_squares_projection_max_abs_error": 4.551914400963142e-15,
+        "pair_gram_max_abs_error": 1.0658141036401503e-14,
+        "bank_reciprocal_distances": [
+          1.485871312330885,
+          3.213037193487583
+        ]
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.575923643331627,
+          1.130196124503067
+        ],
+        "full_reciprocal_distances": [
+          1.1635435023388832,
+          2.2649092900104195
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.163543502338883,
+          2.264909290010419
+        ],
+        "least_squares_projection_max_abs_error": 3.9968028886505635e-15,
+        "pair_gram_max_abs_error": 2.6645352591003757e-15,
+        "bank_reciprocal_distances": [
+          1.1635435023388832,
+          2.2649092900104204
+        ]
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          4.590557636148967,
+          1.4195928317305146
+        ],
+        "full_reciprocal_distances": [
+          1.4950813675494046,
+          3.2224904344263408
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.4950813675494046,
+          3.222490434426342
+        ],
+        "least_squares_projection_max_abs_error": 4.551914400963142e-15,
+        "pair_gram_max_abs_error": 3.552713678800501e-15,
+        "bank_reciprocal_distances": [
+          1.4950813675494048,
+          3.222490434426342
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.8643060945540562,
+          0.8481359142556607
+        ],
+        "full_reciprocal_distances": [
+          0.8848683936704977,
+          1.5796809295849028
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.8848683936704979,
+          1.5796809295849035
+        ],
+        "least_squares_projection_max_abs_error": 1.7763568394002505e-15,
+        "pair_gram_max_abs_error": 2.220446049250313e-15,
+        "bank_reciprocal_distances": [
+          0.8848683936704979,
+          1.5796809295849035
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          3.5416573222870134,
+          1.1422103838107749
+        ],
+        "full_reciprocal_distances": [
+          1.2234425039194938,
+          2.36936806476074
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.2234425039194936,
+          2.36936806476074
+        ],
+        "least_squares_projection_max_abs_error": 1.5543122344752192e-15,
+        "pair_gram_max_abs_error": 1.7763568394002505e-15,
+        "bank_reciprocal_distances": [
+          1.2234425039194947,
+          2.3693680647607396
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.8481700241875334,
+          0.841437626412989
+        ],
+        "full_reciprocal_distances": [
+          0.8768539836567312,
+          1.572216622079374
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.876853983656731,
+          1.5722166220793732
+        ],
+        "least_squares_projection_max_abs_error": 9.992007221626409e-16,
+        "pair_gram_max_abs_error": 1.7763568394002505e-15,
+        "bank_reciprocal_distances": [
+          0.876853983656731,
+          1.5722166220793745
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          3.5854423845343018,
+          1.1488674516262862
+        ],
+        "full_reciprocal_distances": [
+          1.2334947744476483,
+          2.3690201408112985
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.233494774447648,
+          2.3690201408112985
+        ],
+        "least_squares_projection_max_abs_error": 1.9984014443252818e-15,
+        "pair_gram_max_abs_error": 1.7763568394002505e-15,
+        "bank_reciprocal_distances": [
+          1.233494774447649,
+          2.3690201408112976
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.4128792452151058,
+          0.7278220365226437
+        ],
+        "full_reciprocal_distances": [
+          0.7779332478197031,
+          1.1653804380271555
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.777933247819703,
+          1.1653804380271553
+        ],
+        "least_squares_projection_max_abs_error": 2.0573820425084932e-15,
+        "pair_gram_max_abs_error": 8.881784197001252e-16,
+        "bank_reciprocal_distances": [
+          0.7779332478197026,
+          1.1653804380271553
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.5845506638654787,
+          0.9240108584208442
+        ],
+        "full_reciprocal_distances": [
+          1.0365281824557364,
+          1.6009069255499866
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.0365281824557364,
+          1.6009069255499868
+        ],
+        "least_squares_projection_max_abs_error": 2.1267709815475655e-15,
+        "pair_gram_max_abs_error": 2.6645352591003757e-15,
+        "bank_reciprocal_distances": [
+          1.0365281824557362,
+          1.6009069255499866
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.4085358676867306,
+          0.7211704998762495
+        ],
+        "full_reciprocal_distances": [
+          0.7697833287824496,
+          1.163089516759856
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.7697833287824495,
+          1.1630895167598556
+        ],
+        "least_squares_projection_max_abs_error": 2.310651670001107e-15,
+        "pair_gram_max_abs_error": 2.220446049250313e-16,
+        "bank_reciprocal_distances": [
+          0.7697833287824494,
+          1.163089516759856
+        ]
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.6319378036703194,
+          0.9244413656759699
+        ],
+        "full_reciprocal_distances": [
+          1.041654301733798,
+          1.595385422314287
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.0416543017337978,
+          1.5953854223142871
+        ],
+        "least_squares_projection_max_abs_error": 2.157996004115148e-15,
+        "pair_gram_max_abs_error": 8.881784197001252e-16,
+        "bank_reciprocal_distances": [
+          1.0416543017337971,
+          1.5953854223142863
+        ]
+      },
+      {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.5631517794676557,
+          1.0814623861103965
+        ],
+        "full_reciprocal_distances": [
+          1.1336590653722827,
+          2.0890751616584184
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.133659065372283,
+          2.0890751616584176
+        ],
+        "least_squares_projection_max_abs_error": 2.886579864025407e-15,
+        "pair_gram_max_abs_error": 5.329070518200751e-15,
+        "bank_reciprocal_distances": [
+          1.133659065372282,
+          2.0890751616584176
+        ]
+      },
+      {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          4.027112297765192,
+          1.330569834024485
+        ],
+        "full_reciprocal_distances": [
+          1.412258107414662,
+          2.827130777532183
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.4122581074146614,
+          2.8271307775321826
+        ],
+        "least_squares_projection_max_abs_error": 2.615963001773025e-15,
+        "pair_gram_max_abs_error": 5.329070518200751e-15,
+        "bank_reciprocal_distances": [
+          1.4122581074146612,
+          2.827130777532182
+        ]
+      },
+      {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.542289315101644,
+          1.07898316981942
+        ],
+        "full_reciprocal_distances": [
+          1.1310145042777646,
+          2.0764305801582394
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.131014504277764,
+          2.076430580158239
+        ],
+        "least_squares_projection_max_abs_error": 2.55351295663786e-15,
+        "pair_gram_max_abs_error": 2.6645352591003757e-15,
+        "bank_reciprocal_distances": [
+          1.1310145042777642,
+          2.0764305801582377
+        ]
+      },
+      {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1580,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          4.0470617937402835,
+          1.3411816056632127
+        ],
+        "full_reciprocal_distances": [
+          1.4259005206682378,
+          2.826691948425018
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.4259005206682378,
+          2.8266919484250193
+        ],
+        "least_squares_projection_max_abs_error": 2.6922908347160046e-15,
+        "pair_gram_max_abs_error": 7.105427357601002e-15,
+        "bank_reciprocal_distances": [
+          1.4259005206682374,
+          2.8266919484250175
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.9002230446666322,
+          0.8267222228293755
+        ],
+        "full_reciprocal_distances": [
+          0.867304111647587,
+          1.5604793885511095
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.8673041116475873,
+          1.56047938855111
+        ],
+        "least_squares_projection_max_abs_error": 2.609024107869118e-15,
+        "pair_gram_max_abs_error": 1.3322676295501878e-15,
+        "bank_reciprocal_distances": [
+          0.8673041116475875,
+          1.5604793885511092
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          3.235628293821357,
+          1.05110478801257
+        ],
+        "full_reciprocal_distances": [
+          1.141600647178853,
+          2.070211729477986
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.141600647178853,
+          2.0702117294779865
+        ],
+        "least_squares_projection_max_abs_error": 3.2751579226442118e-15,
+        "pair_gram_max_abs_error": 3.552713678800501e-15,
+        "bank_reciprocal_distances": [
+          1.1416006471788525,
+          2.070211729477987
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          1.8821575632538097,
+          0.8216313988916594
+        ],
+        "full_reciprocal_distances": [
+          0.8612061278783965,
+          1.5517449980827749
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.8612061278783963,
+          1.5517449980827747
+        ],
+        "least_squares_projection_max_abs_error": 2.7200464103316335e-15,
+        "pair_gram_max_abs_error": 8.881784197001252e-16,
+        "bank_reciprocal_distances": [
+          0.8612061278783966,
+          1.5517449980827747
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          3.271529180053104,
+          1.056696836966856
+        ],
+        "full_reciprocal_distances": [
+          1.1509603047702646,
+          2.0667181351276724
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.1509603047702641,
+          2.066718135127672
+        ],
+        "least_squares_projection_max_abs_error": 3.1086244689504383e-15,
+        "pair_gram_max_abs_error": 5.329070518200751e-15,
+        "bank_reciprocal_distances": [
+          1.1509603047702643,
+          2.0667181351276724
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "seed": 0.01,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          0.9221987429744303,
+          0.7322582343727253
+        ],
+        "full_reciprocal_distances": [
+          0.7920929991894554,
+          0.8313252826803004
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.7920929991894554,
+          0.8313252826803006
+        ],
+        "least_squares_projection_max_abs_error": 1.4432899320127035e-15,
+        "pair_gram_max_abs_error": 5.551115123125783e-16,
+        "bank_reciprocal_distances": [
+          0.7920929991894553,
+          0.8313252826803005
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "seed": 0.01,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.8902381895671354,
+          1.018263575709903
+        ],
+        "full_reciprocal_distances": [
+          1.1380997138274473,
+          1.7899398490335998
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.1380997138274473,
+          1.7899398490336
+        ],
+        "least_squares_projection_max_abs_error": 1.7208456881689926e-15,
+        "pair_gram_max_abs_error": 1.3322676295501878e-15,
+        "bank_reciprocal_distances": [
+          1.1380997138274473,
+          1.7899398490336007
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "seed": 0.02,
+        "scenario": "fixed",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          0.9136387281544347,
+          0.7389165980263038
+        ],
+        "full_reciprocal_distances": [
+          0.7814773224242555,
+          0.8475652512262272
+        ],
+        "pair_compressed_reciprocal_distances": [
+          0.7814773224242556,
+          0.8475652512262272
+        ],
+        "least_squares_projection_max_abs_error": 1.7763568394002505e-15,
+        "pair_gram_max_abs_error": 1.1102230246251565e-16,
+        "bank_reciprocal_distances": [
+          0.7814773224242553,
+          0.8475652512262272
+        ]
+      },
+      {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "seed": 0.02,
+        "scenario": "mass_scaled",
+        "rows": 1586,
+        "pair_rank": 2,
+        "pair_singular_values": [
+          2.943910975886615,
+          1.028295104014338
+        ],
+        "full_reciprocal_distances": [
+          1.1509859823879256,
+          1.8069841567926945
+        ],
+        "pair_compressed_reciprocal_distances": [
+          1.1509859823879256,
+          1.806984156792694
+        ],
+        "least_squares_projection_max_abs_error": 2.0539125955565396e-15,
+        "pair_gram_max_abs_error": 8.881784197001252e-16,
+        "bank_reciprocal_distances": [
+          1.150985982387926,
+          1.806984156792695
+        ]
+      }
+    ],
+    "conditional_uniform_noise_rescaling": [
+      {
+        "scenario": "fixed",
+        "space": "cluster_space",
+        "per_axis_worst_seed_distance_at_30uk": [
+          1.1635435023388832,
+          0.8768539836567312,
+          0.7697833287824496,
+          1.1310145042777646,
+          0.8612061278783965,
+          0.7814773224242555
+        ],
+        "fourth_largest_axis_worst_seed_distance": 0.8612061278783965,
+        "maximum_uniform_independent_noise_uk_for_original_gate": 8.612061278783964
+      },
+      {
+        "scenario": "fixed",
+        "space": "hemisphere_pair_space",
+        "per_axis_worst_seed_distance_at_30uk": [
+          0.010532089613944022,
+          0.005165825785833926,
+          0.004374071359881983,
+          0.009227321297042042,
+          0.011120961122936916,
+          0.003196928255183026
+        ],
+        "fourth_largest_axis_worst_seed_distance": 0.005165825785833926,
+        "maximum_uniform_independent_noise_uk_for_original_gate": 0.05165825785833927
+      },
+      {
+        "scenario": "mass_scaled",
+        "space": "cluster_space",
+        "per_axis_worst_seed_distance_at_30uk": [
+          1.4858713123308849,
+          1.2234425039194938,
+          1.0365281824557364,
+          1.412258107414662,
+          1.141600647178853,
+          1.1380997138274473
+        ],
+        "fourth_largest_axis_worst_seed_distance": 1.141600647178853,
+        "maximum_uniform_independent_noise_uk_for_original_gate": 11.41600647178853
+      },
+      {
+        "scenario": "mass_scaled",
+        "space": "hemisphere_pair_space",
+        "per_axis_worst_seed_distance_at_30uk": [
+          0.08262437394938026,
+          0.026333901231296922,
+          0.017691256890439336,
+          0.05961293360094137,
+          0.02931036638501796,
+          0.018273161741489144
+        ],
+        "fourth_largest_axis_worst_seed_distance": 0.026333901231296922,
+        "maximum_uniform_independent_noise_uk_for_original_gate": 0.26333901231296925
+      }
+    ],
+    "summary": {
+      "rows": 24,
+      "pair_rank_range": [
+        2,
+        2
+      ],
+      "bank_rank_range": [
+        8,
+        8
+      ],
+      "maximum_reciprocal_absolute_error": 1.7763568394002505e-15,
+      "maximum_gram_absolute_error": 2.1316282072803006e-14,
+      "maximum_least_squares_projection_absolute_error": 4.551914400963142e-15,
+      "maximum_bank_nuisance_leakage": 2.3325064102408533e-11,
+      "full_minimum_distance_range": [
+        0.7697833287824496,
+        1.4950813675494046
+      ]
+    }
+  },
+  "runtime_seconds": 14.969160700013163
+}

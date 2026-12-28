@@ -1,0 +1,339 @@
+{
+  "instrument_request": {
+    "service": "Mast.Jwst.Filtered.Nirspec",
+    "params": {
+      "columns": "filename,program,observtn,visit_id,obslabel,grating,filter,apername,pps_aper,msametfl,msametid,msaconid,exp_type",
+      "filters": [
+        {
+          "paramName": "program",
+          "values": [
+            "01345"
+          ]
+        },
+        {
+          "paramName": "exp_type",
+          "values": [
+            "NRS_MSASPEC"
+          ]
+        },
+        {
+          "paramName": "grating",
+          "values": [
+            "G140M",
+            "G235M",
+            "G395M"
+          ]
+        }
+      ]
+    },
+    "format": "json",
+    "pagesize": 5000,
+    "page": 1
+  },
+  "caom_request": {
+    "service": "Mast.Caom.Filtered",
+    "params": {
+      "columns": "obsid,obs_id,instrument_name,filters,target_name,s_ra,s_dec,em_min,em_max,proposal_id,calib_level",
+      "filters": [
+        {
+          "paramName": "obs_collection",
+          "values": [
+            "JWST"
+          ]
+        },
+        {
+          "paramName": "proposal_id",
+          "values": [
+            "1345"
+          ]
+        },
+        {
+          "paramName": "instrument_name",
+          "values": [
+            "NIRSPEC/MSA"
+          ]
+        }
+      ]
+    },
+    "format": "json",
+    "pagesize": 5000,
+    "page": 1
+  },
+  "caom_pages": 2,
+  "yield_metadata_sha256": "1c93e60e319aaa55f85e4e62e43688e4cec1573bac6fce878101ca528e44c2fe",
+  "instrument_pages": 2,
+  "configuration_diagnostics": [
+    {
+      "pointing": 4,
+      "metadata_file": "jw01345061001_01_msa.fits",
+      "raw_sha256": "ce022355b520c90dfef581899c3b099f75a10e283f575d4e2f522f3302530f02",
+      "bytes": 601920,
+      "source_info_rows": 136,
+      "distinct_source_ids": 136,
+      "release_medium_ids": 55,
+      "release_ids_in_source_info": 55,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 81,
+      "strict_three_pixel_metadata_ceiling_rows": 4,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 4,
+        "ids_with_shutter_rows": 4,
+        "distinct_nod_count_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 2
+        }
+      },
+      "aperture_metadata_sha256": "2f6dd87fff51de5f3884c35cea7d255df18c2aad1123fd7733c11b86fe287771",
+      "release_only_shutter_support": {
+        "source_count": 2,
+        "ids_with_shutter_rows": 2,
+        "distinct_nod_count_histogram": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "caom_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_extra_tokens_in_configuration": 0,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        1.1289270982693832e-10
+      ],
+      "matched_within_one_arcsec": 55,
+      "shutter_metadata_rows": 1845,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    },
+    {
+      "pointing": 5,
+      "metadata_file": "jw01345064001_01_msa.fits",
+      "raw_sha256": "173f574b58033f294515ca0d971a024e8278c995a3e9d05f48399fb4ae1e905f",
+      "bytes": 604800,
+      "source_info_rows": 151,
+      "distinct_source_ids": 151,
+      "release_medium_ids": 52,
+      "release_ids_in_source_info": 52,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 99,
+      "strict_three_pixel_metadata_ceiling_rows": 2,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 2,
+        "ids_with_shutter_rows": 2,
+        "distinct_nod_count_histogram": {
+          "3": 2
+        }
+      },
+      "aperture_metadata_sha256": "5fd029ddead5057df2a6f197abad0e9a336a75bf45c0582f90e120476136f005",
+      "release_only_shutter_support": {
+        "source_count": 1,
+        "ids_with_shutter_rows": 1,
+        "distinct_nod_count_histogram": {
+          "2": 1
+        }
+      },
+      "caom_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_extra_tokens_in_configuration": 0,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        5.517297013406419e-11
+      ],
+      "matched_within_one_arcsec": 52,
+      "shutter_metadata_rows": 1854,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    },
+    {
+      "pointing": 7,
+      "metadata_file": "jw01345066001_01_msa.fits",
+      "raw_sha256": "a39eb3db2218a89645153b430e2f9ba59db95426ae5ded4b4ba09af8d230acba",
+      "bytes": 607680,
+      "source_info_rows": 158,
+      "distinct_source_ids": 158,
+      "release_medium_ids": 50,
+      "release_ids_in_source_info": 50,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 108,
+      "strict_three_pixel_metadata_ceiling_rows": 1,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 1,
+        "ids_with_shutter_rows": 1,
+        "distinct_nod_count_histogram": {
+          "3": 1
+        }
+      },
+      "aperture_metadata_sha256": "911c0e61afff54a460f12542e775488b1a21f740432564a24ca1fe9990de6efe",
+      "release_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_only_shutter_support": {
+        "source_count": 2,
+        "ids_with_shutter_rows": 2,
+        "distinct_nod_count_histogram": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "caom_extra_tokens_in_configuration": 2,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        5.962618409800672e-11
+      ],
+      "matched_within_one_arcsec": 50,
+      "shutter_metadata_rows": 1854,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    },
+    {
+      "pointing": 8,
+      "metadata_file": "jw01345068001_01_msa.fits",
+      "raw_sha256": "6e8e0b4a2217cea53ecd72a3c21f3374f483be595329140cffd5ba5f8a348a7d",
+      "bytes": 601920,
+      "source_info_rows": 151,
+      "distinct_source_ids": 151,
+      "release_medium_ids": 52,
+      "release_ids_in_source_info": 52,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 99,
+      "strict_three_pixel_metadata_ceiling_rows": 2,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 2,
+        "ids_with_shutter_rows": 2,
+        "distinct_nod_count_histogram": {
+          "3": 2
+        }
+      },
+      "aperture_metadata_sha256": "a04a10a478d3a19c12176ca19894fea69ba6c5df023723d0c3d3ab6075af4a54",
+      "release_only_shutter_support": {
+        "source_count": 1,
+        "ids_with_shutter_rows": 1,
+        "distinct_nod_count_histogram": {
+          "1": 1
+        }
+      },
+      "caom_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_extra_tokens_in_configuration": 0,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        4.579998741307464e-11
+      ],
+      "matched_within_one_arcsec": 52,
+      "shutter_metadata_rows": 1845,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    },
+    {
+      "pointing": 9,
+      "metadata_file": "jw01345069001_01_msa.fits",
+      "raw_sha256": "00a31ac09ac1b3fa6080fb25d383f31a42467c2be890084b8ba512f0dfe5319c",
+      "bytes": 601920,
+      "source_info_rows": 151,
+      "distinct_source_ids": 151,
+      "release_medium_ids": 52,
+      "release_ids_in_source_info": 52,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 99,
+      "strict_three_pixel_metadata_ceiling_rows": 1,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 1,
+        "ids_with_shutter_rows": 1,
+        "distinct_nod_count_histogram": {
+          "3": 1
+        }
+      },
+      "aperture_metadata_sha256": "05d9d3f2c22b723b9c600b19322f1c16c8df9c5cc78b70ba3e9902c752d46721",
+      "release_only_shutter_support": {
+        "source_count": 1,
+        "ids_with_shutter_rows": 1,
+        "distinct_nod_count_histogram": {
+          "3": 1
+        }
+      },
+      "caom_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_extra_tokens_in_configuration": 0,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        1.1041998771769817e-10
+      ],
+      "matched_within_one_arcsec": 52,
+      "shutter_metadata_rows": 1845,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    },
+    {
+      "pointing": 10,
+      "metadata_file": "jw01345071001_01_msa.fits",
+      "raw_sha256": "94a01fb14886d00eb503de87aaa69baf1c204320259b18f9d596a8bd96f10eb9",
+      "bytes": 601920,
+      "source_info_rows": 136,
+      "distinct_source_ids": 136,
+      "release_medium_ids": 55,
+      "release_ids_in_source_info": 55,
+      "release_ids_missing_from_source_info": 0,
+      "source_info_ids_without_release_medium_flag": 81,
+      "strict_three_pixel_metadata_ceiling_rows": 7,
+      "strict_three_pixel_configured_nod_support": {
+        "source_count": 7,
+        "ids_with_shutter_rows": 7,
+        "distinct_nod_count_histogram": {
+          "2": 1,
+          "3": 6
+        }
+      },
+      "aperture_metadata_sha256": "51d0e8a19c2abc1dba97b2d46a745bf0af85cd381736b7170295445ba63589a0",
+      "release_only_shutter_support": {
+        "source_count": 2,
+        "ids_with_shutter_rows": 2,
+        "distinct_nod_count_histogram": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "caom_only_shutter_support": {
+        "source_count": 0,
+        "ids_with_shutter_rows": 0,
+        "distinct_nod_count_histogram": {}
+      },
+      "caom_extra_tokens_in_configuration": 0,
+      "caom_extra_tokens_absent_configuration": 0,
+      "caom_source_tokens_absent_configuration": 0,
+      "matched_separation_arcsec_min_max": [
+        0.0,
+        1.129253393230282e-10
+      ],
+      "matched_within_one_arcsec": 55,
+      "shutter_metadata_rows": 1827,
+      "science_flux_read": false,
+      "raw_metadata_exported": false
+    }
+  ],
+  "runtime_s": 33.625766299985116,
+  "reading_level": "complete SOURCE_INFO coordinate/identifier metadata in memory; no spectra"
+}

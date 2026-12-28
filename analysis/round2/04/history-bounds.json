@@ -1,0 +1,387 @@
+{
+  "status": "exploratory analytic bounds and synthetic controls; no empirical scoring",
+  "input": {
+    "path": "results/source-proper-time-budget.json",
+    "sha256_after_crlf_to_lf": "2ce13488aeafe0aaac986cedcdda8fd204679475d35fb013a34b9fa14418c6ce",
+    "protocol": "P-0090",
+    "rows": 448
+  },
+  "reference": {
+    "observed_z": 1.5,
+    "duration_gyr": 9.285982418055942,
+    "loss_rate_cap_L": 5.563349324990026e-05,
+    "full_exposure_loss_years": 516611.64017360774,
+    "slope_magnitude_dex_per_gyr": 0.04586,
+    "escape_speed_km_s": 3000,
+    "emission_speed_km_s": 1000,
+    "los_fraction": -1
+  },
+  "smooth_monotone_pairs": [
+    {
+      "power": 1,
+      "early_integral_fraction": 0.5,
+      "late_integral_fraction": 0.5,
+      "pair_separation_years": 0.0,
+      "pair_separation_dex": 0.0,
+      "quad_absolute_error_in_fraction": 5.551115123125783e-15,
+      "maximum_algebraic_rate_error": 6.776263578034403e-21
+    },
+    {
+      "power": 2,
+      "early_integral_fraction": 0.33333333333333337,
+      "late_integral_fraction": 0.6666666666666666,
+      "pair_separation_years": 172203.88005786922,
+      "pair_separation_dex": 7.897269939453883e-06,
+      "quad_absolute_error_in_fraction": 7.401486830834376e-15,
+      "maximum_algebraic_rate_error": 6.776263578034403e-21
+    },
+    {
+      "power": 3,
+      "early_integral_fraction": 0.25,
+      "late_integral_fraction": 0.7499999999999999,
+      "pair_separation_years": 258305.8200868038,
+      "pair_separation_dex": 1.1845904909180822e-05,
+      "quad_absolute_error_in_fraction": 8.326672684688672e-15,
+      "maximum_algebraic_rate_error": 6.776263578034403e-21
+    },
+    {
+      "power": 8,
+      "early_integral_fraction": 0.11111111111111112,
+      "late_integral_fraction": 0.8888888888888891,
+      "pair_separation_years": 401809.0534683617,
+      "pair_separation_dex": 1.8426963192059066e-05,
+      "quad_absolute_error_in_fraction": 9.86864910777917e-15,
+      "maximum_algebraic_rate_error": 4.235164736271502e-22
+    },
+    {
+      "power": 32,
+      "early_integral_fraction": 0.030303030303030318,
+      "late_integral_fraction": 0.9696969696969695,
+      "pair_separation_years": 485301.8437994496,
+      "pair_separation_dex": 2.2255942556642758e-05,
+      "quad_absolute_error_in_fraction": 1.781458133441572e-13,
+      "maximum_algebraic_rate_error": 0.0
+    }
+  ],
+  "conditional_derivative_bounds": [
+    {
+      "q_KT_over_L": 1,
+      "derivative_cap_per_gyr": 5.991126274558181e-06,
+      "loss_integral_bounds_years": [
+        258305.82008680387,
+        258305.82008680387
+      ],
+      "minimax_error_years": 0.0,
+      "minimax_error_dex": 0.0
+    },
+    {
+      "q_KT_over_L": 1.5,
+      "derivative_cap_per_gyr": 8.98668941183727e-06,
+      "loss_integral_bounds_years": [
+        172203.88005786928,
+        344407.7601157385
+      ],
+      "minimax_error_years": 86101.94002893461,
+      "minimax_error_dex": 3.948634969726941e-06
+    },
+    {
+      "q_KT_over_L": 2,
+      "derivative_cap_per_gyr": 1.1982252549116361e-05,
+      "loss_integral_bounds_years": [
+        129152.91004340193,
+        387458.7301302058
+      ],
+      "minimax_error_years": 129152.9100434019,
+      "minimax_error_dex": 5.922952454590411e-06
+    },
+    {
+      "q_KT_over_L": 5,
+      "derivative_cap_per_gyr": 2.9955631372790902e-05,
+      "loss_integral_bounds_years": [
+        51661.164017360774,
+        464950.47615624696
+      ],
+      "minimax_error_years": 206644.6560694431,
+      "minimax_error_dex": 9.47672392734466e-06
+    },
+    {
+      "q_KT_over_L": 10,
+      "derivative_cap_per_gyr": 5.9911262745581805e-05,
+      "loss_integral_bounds_years": [
+        25830.582008680387,
+        490781.05816492735
+      ],
+      "minimax_error_years": 232475.23807812345,
+      "minimax_error_dex": 1.066131441826274e-05
+    }
+  ],
+  "conditional_snapshot_bounds": [
+    {
+      "equal_time_intervals": 1,
+      "exact_synthetic_rate_snapshots": 2,
+      "loss_integral_bounds_years": [
+        0.0,
+        516611.64017360774
+      ],
+      "minimax_error_dex": 1.1845904909180826e-05
+    },
+    {
+      "equal_time_intervals": 2,
+      "exact_synthetic_rate_snapshots": 3,
+      "loss_integral_bounds_years": [
+        129152.91004340193,
+        387458.7301302058
+      ],
+      "minimax_error_dex": 5.922952454590411e-06
+    },
+    {
+      "equal_time_intervals": 4,
+      "exact_synthetic_rate_snapshots": 5,
+      "loss_integral_bounds_years": [
+        193729.3650651029,
+        322882.27510850487
+      ],
+      "minimax_error_dex": 2.961476227295207e-06
+    },
+    {
+      "equal_time_intervals": 8,
+      "exact_synthetic_rate_snapshots": 9,
+      "loss_integral_bounds_years": [
+        226017.5925759534,
+        290594.04759765434
+      ],
+      "minimax_error_dex": 1.4807381136476028e-06
+    },
+    {
+      "equal_time_intervals": 16,
+      "exact_synthetic_rate_snapshots": 17,
+      "loss_integral_bounds_years": [
+        242161.70633137866,
+        274449.93384222913
+      ],
+      "minimax_error_dex": 7.403690568238017e-07
+    }
+  ],
+  "uncertain_nonmonotone_snapshot_bounds": [
+    {
+      "simultaneous_rate_error_fraction_of_L": 0,
+      "derivative_q_KT_over_L": 2,
+      "loss_integral_bounds_years": [
+        177585.25130967767,
+        339026.3888639301
+      ],
+      "minimax_error_dex": 3.7018452841190075e-06
+    },
+    {
+      "simultaneous_rate_error_fraction_of_L": 0.01,
+      "derivative_q_KT_over_L": 2,
+      "loss_integral_bounds_years": [
+        173723.57929937993,
+        342888.06087422784
+      ],
+      "minimax_error_dex": 3.878941562511262e-06
+    },
+    {
+      "simultaneous_rate_error_fraction_of_L": 0.05,
+      "derivative_q_KT_over_L": 2,
+      "loss_integral_bounds_years": [
+        158535.19707827587,
+        358076.4430953319
+      ],
+      "minimax_error_dex": 4.575480771171094e-06
+    },
+    {
+      "simultaneous_rate_error_fraction_of_L": 0.2,
+      "derivative_q_KT_over_L": 2,
+      "loss_integral_bounds_years": [
+        105259.62168537258,
+        411352.0184882352
+      ],
+      "minimax_error_dex": 7.018698658689639e-06
+    }
+  ],
+  "precision_design_conversions": [
+    {
+      "illustrative_absolute_precision_dex": 1e-05,
+      "integrated_loss_half_width_years": 218054.94984736157,
+      "minimum_equal_intervals_exact_monotone_snapshots": 2,
+      "maximum_derivative_q_for_endpoint_only_bound": 6.417397153159854,
+      "maximum_fractional_one_plus_z_error_if_assignment_alone": 3.6389367679140017e-05,
+      "equivalent_small_los_speed_error_km_s": 10.90925798159514
+    },
+    {
+      "illustrative_absolute_precision_dex": 1e-06,
+      "integrated_loss_half_width_years": 21805.494984736153,
+      "minimum_equal_intervals_exact_monotone_snapshots": 12,
+      "maximum_derivative_q_for_endpoint_only_bound": 1.092200697717119,
+      "maximum_fractional_one_plus_z_error_if_assignment_alone": 3.638936767914001e-06,
+      "equivalent_small_los_speed_error_km_s": 1.090925798159514
+    },
+    {
+      "illustrative_absolute_precision_dex": 1e-07,
+      "integrated_loss_half_width_years": 2180.5494984736156,
+      "minimum_equal_intervals_exact_monotone_snapshots": 119,
+      "maximum_derivative_q_for_endpoint_only_bound": 1.0085136054457446,
+      "maximum_fractional_one_plus_z_error_if_assignment_alone": 3.638936767914001e-07,
+      "equivalent_small_los_speed_error_km_s": 0.10909257981595138
+    }
+  ],
+  "endpoint_linearization": {
+    "inferred_cosmological_z": 1.5082274625077,
+    "inverse_H_gyr": 5.992270922925661,
+    "assignment_dex_per_fractional_one_plus_z_error": 0.2748055445253708
+  },
+  "shared_observed_redshift_jacobian": {
+    "parameter_order": [
+      "ln_one_plus_z_observed",
+      "ln_endpoint_factor",
+      "mean_rate_loss_J"
+    ],
+    "reference_parameters": [
+      0.9162907318741551,
+      0.0032855815637808927,
+      5.563349324990026e-05
+    ],
+    "correction_definition_gyr": "(1-J)*F(ln(1+z_obs)+d)-F(ln(1+z_obs))",
+    "reference_combined_correction_years": 19213791.20786071,
+    "analytic_gradient_gyr": [
+      -0.026100043939876194,
+      5.99193755196172,
+      -9.28598241805594
+    ],
+    "five_point_finite_difference_gradient_gyr": [
+      -0.026100043954239517,
+      5.991937551956815,
+      -9.285982418013223
+    ],
+    "null_gradient_for_shared_observed_redshift": 0.0,
+    "independent_copies_redshift_coefficient_gyr": 8.492354922652142,
+    "shared_measurement_redshift_coefficient_gyr": 0.026100043939876194,
+    "independent_copies_over_shared_coefficient": 325.37703546457806,
+    "interpretation": "same observed redshift is reused; endpoint and history errors need their joint covariance"
+  },
+  "historical_clock_calibration_context": {
+    "source": "results/atomic-reference-audit.json",
+    "sha256_after_crlf_to_lf": "c19aca4ccbb04305531f50f03d0ff930435ff0fd149ccf67ea7619782fe170d5",
+    "reading_level": "saved selected results and I-0027; source measurements not revalidated",
+    "linearized_half_life_rate_error_conservative_sum_dex_per_gyr": 0.0002289498867717754,
+    "same_error_budget_scaled_to_full_weak_grid_loss_dex": 1.1827817652272866e-07,
+    "rounded_P0090_slope_difference_scaled_to_full_loss_dex": 1.3200682199543048e-09,
+    "covariance": "unspecified",
+    "comparison_abundance_error_dex": 0.09,
+    "comparison_production_error_dex": 0.1,
+    "comparison_labels": {
+      "abundance_ratio_measurement": "0.09 dex, published CS 31082-001 example",
+      "production_ratio": "0.10 dex, hypothetical sensitivity input; not measured"
+    },
+    "interpretation": "linearized historical budget, not a simultaneous confidence bound or universal precision floor"
+  },
+  "minkowski_returning_worldlines": [
+    {
+      "odd_sine_power": 1,
+      "loss_years": 25830.176032444822,
+      "loss_dex": 1.1845718728479195e-06,
+      "net_displacement_over_cT": -2.8860166200458513e-20,
+      "quad_absolute_error_in_rate": 1.5246497167976141e-15,
+      "max_coordinate_acceleration_over_c_per_gyr_upper_bound": 0.0022569986971722644
+    },
+    {
+      "odd_sine_power": 3,
+      "loss_years": 16143.858757286836,
+      "loss_dex": 7.403573626091744e-07,
+      "net_displacement_over_cT": -6.911323752441149e-21,
+      "quad_absolute_error_in_rate": 1.9291327521635025e-20,
+      "max_coordinate_acceleration_over_c_per_gyr_upper_bound": 0.006770996091516793
+    },
+    {
+      "odd_sine_power": 5,
+      "loss_years": 12713.288562728669,
+      "loss_dex": 5.830314134867368e-07,
+      "net_displacement_over_cT": -2.7732517635171627e-20,
+      "quad_absolute_error_in_rate": 1.6906845456006064e-17,
+      "max_coordinate_acceleration_over_c_per_gyr_upper_bound": 0.011284993485861322
+    }
+  ],
+  "minkowski_excursion_acceleration_tradeoff": [
+    {
+      "odd_sine_power": 1,
+      "complete_cycles": 1,
+      "maximum_displacement_light_years": 9859554.260688132,
+      "coordinate_acceleration_upper_bound_m_per_s2": 2.1441148475424965e-11,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 1,
+      "complete_cycles": 1000,
+      "maximum_displacement_light_years": 9859.554260688134,
+      "coordinate_acceleration_upper_bound_m_per_s2": 2.1441148475424966e-08,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 1,
+      "complete_cycles": 100000,
+      "maximum_displacement_light_years": 98.59554260688132,
+      "coordinate_acceleration_upper_bound_m_per_s2": 2.1441148475424968e-06,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 3,
+      "complete_cycles": 1,
+      "maximum_displacement_light_years": 6573036.1737920875,
+      "coordinate_acceleration_upper_bound_m_per_s2": 6.432344542627488e-11,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 3,
+      "complete_cycles": 1000,
+      "maximum_displacement_light_years": 6573.0361737920875,
+      "coordinate_acceleration_upper_bound_m_per_s2": 6.43234454262749e-08,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 3,
+      "complete_cycles": 100000,
+      "maximum_displacement_light_years": 65.73036173792087,
+      "coordinate_acceleration_upper_bound_m_per_s2": 6.432344542627489e-06,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 5,
+      "complete_cycles": 1,
+      "maximum_displacement_light_years": 5258428.939033671,
+      "coordinate_acceleration_upper_bound_m_per_s2": 1.0720574237712483e-10,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 5,
+      "complete_cycles": 1000,
+      "maximum_displacement_light_years": 5258.428939033672,
+      "coordinate_acceleration_upper_bound_m_per_s2": 1.0720574237712481e-07,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    },
+    {
+      "odd_sine_power": 5,
+      "complete_cycles": 100000,
+      "maximum_displacement_light_years": 52.584289390336714,
+      "coordinate_acceleration_upper_bound_m_per_s2": 1.0720574237712483e-05,
+      "same_integrated_proper_time_for_all_integer_cycle_counts": true
+    }
+  ],
+  "synthetic_integral_constraint": {
+    "half_width_fraction_of_LT": 0.1,
+    "intersection_bounds_years": [
+      206644.6560694431,
+      309966.98410416464
+    ],
+    "minimax_error_dex": 2.369180981836165e-06
+  },
+  "assertion_count": 73,
+  "limitations": [
+    "No measured history constraints or covariance supplied.",
+    "L is an imposed global history cap, not inferred from an emission endpoint.",
+    "Local lapse histories do not solve a joined dynamical spacetime.",
+    "Minkowski controls are timelike accelerated test-clock worldlines, not galaxy histories.",
+    "Known duration and production slope are conditional P-0090 inputs.",
+    "Snapshots and derivative caps are synthetic constraints, not feasible observations asserted here."
+  ]
+}
