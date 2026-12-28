@@ -24,6 +24,7 @@ import json
 import math
 from pathlib import Path
 import re
+import time
 from collections import Counter
 from zipfile import ZipFile
 
@@ -42,6 +43,8 @@ WINDOW = 12.0
 CAMERAS = ("B", "R", "Z")
 FITS_BLOCK = 2880
 MAX_RANGE_BYTES = 16 * 1024 * 1024
+ZPIX_BATCH_SIZE = 10
+ZPIX_RETRY_DELAYS = (2.0, 5.0)
 
 
 def load_paired_module():
@@ -95,11 +98,16 @@ class MemoryRangeSource:
 
 
 class FakeHttpResponse:
-    def __init__(self, status_code, headers, body):
+    def __init__(self, status_code, headers, body, url="https://example.invalid/mock"):
         self.status_code = status_code
         self.headers = headers
         self.content = body
+        self.url = url
         self.closed = False
+
+    @property
+    def text(self):
+        return self.content.decode("utf-8", errors="replace")
 
     def close(self):
         self.closed = True
@@ -128,6 +136,31 @@ class FakeHttpSession:
             "ETag": '"fixture-v1"',
             "Last-Modified": "Mon, 01 Jan 2024 00:00:00 GMT",
         }, body)
+
+
+class FakeCatalogSession:
+    """Catalog fixture that forces one capacity retry, then succeeds."""
+
+    def __init__(self, capacity_failures=1):
+        self.capacity_failures = capacity_failures
+        self.query_sizes = []
+
+    def get(self, url, params, headers, timeout):
+        sql = params["sql"]
+        id_text = sql.rsplit("IN (", 1)[1].split(")", 1)[0]
+        targetids = [int(value) for value in id_text.split(",") if value]
+        self.query_sizes.append(len(targetids))
+        if self.capacity_failures > 0:
+            self.capacity_failures -= 1
+            return FakeHttpResponse(
+                400, {"Content-Type": "text/plain"},
+                b'FATAL: sorry, too many clients already', url,
+            )
+        lines = ["targetid,survey,program,healpix,zcat_primary,zwarn,spectype,z"]
+        lines.extend(f"{targetid},main,bright,100,t,0,GALAXY,0.1" for targetid in targetids)
+        return FakeHttpResponse(
+            200, {"Content-Type": "text/csv"}, "\n".join(lines).encode("utf-8"), url
+        )
 
 
 class HttpRangeSource:
@@ -464,38 +497,124 @@ def _parse_primary_rows(text, requested_ids):
     return rows
 
 
-def fetch_zpix_rows(targetids, session=None):
-    """Fetch only catalog metadata needed to resolve native coadd URLs."""
+def fetch_zpix_rows(targetids, session=None, retry_delays=ZPIX_RETRY_DELAYS):
+    """Fetch only catalog metadata needed to resolve native coadd URLs.
+
+    Use stable ten-target batches. Retry transient Data Lab connection-capacity
+    errors with bounded backoff; do not recursively split those failures,
+    because doing so amplifies load on an already busy database. Retain every
+    query hash, attempt status and response hash in the returned provenance.
+    """
     import requests
 
     requested = sorted({int(value) for value in targetids})
     if not requested:
-        return [], {"url": DATA_LAB_QUERY, "targetids": [], "sha256": hashlib.sha256(b"").hexdigest()}
+        empty_hash = hashlib.sha256(b"").hexdigest()
+        return [], {"url": DATA_LAB_QUERY, "targetids": [], "sha256": empty_hash,
+                    "query_sql_sha256": empty_hash, "batches": [], "unresolved_targetids": []}
     session = session or requests.Session()
-    sql_ids = ",".join(str(value) for value in requested)
-    sql = (
-        "SELECT targetid, survey, program, healpix, zcat_primary, zwarn, spectype, z "
-        "FROM desi_dr1.zpix WHERE targetid IN (" + sql_ids + ")"
-    )
-    response = session.get(
-        DATA_LAB_QUERY,
-        params={"sql": sql, "ofmt": "csv", "async": "false"},
-        headers={"X-DL-AuthToken": DATA_LAB_TOKEN, "Accept": "text/csv"},
-        timeout=(10, 90),
-    )
-    response.raise_for_status()
-    body = response.content
-    text = body.decode("utf-8-sig")
-    rows = _parse_primary_rows(text, set(requested))
-    return rows, {
-        "url": response.url,
-        "query_sql": sql,
-        "query_sql_sha256": hashlib.sha256(sql.encode("utf-8")).hexdigest(),
-        "sha256": hashlib.sha256(body).hexdigest(),
-        "http_status": int(response.status_code),
-        "content_type": response.headers.get("Content-Type"),
-        "bytes": len(body),
+    batches = []
+    unresolved = []
+    all_rows = []
+
+    def run_batch(batch_ids):
+        sql_ids = ",".join(str(value) for value in batch_ids)
+        sql = (
+            "SELECT targetid, survey, program, healpix, zcat_primary, zwarn, spectype, z "
+            "FROM desi_dr1.zpix WHERE targetid IN (" + sql_ids + ")"
+        )
+        record = {
+            "batch_index": len(batches) + 1,
+            "targetids": list(batch_ids),
+            "query_sql": sql,
+            "query_sql_sha256": hashlib.sha256(sql.encode("utf-8")).hexdigest(),
+            "attempts": [],
+        }
+        parsed = None
+        for attempt_index in range(len(retry_delays) + 1):
+            response = None
+            attempt = {"attempt": attempt_index + 1}
+            try:
+                response = session.get(
+                    DATA_LAB_QUERY,
+                    params={"sql": sql, "ofmt": "csv", "async": "false"},
+                    headers={"X-DL-AuthToken": DATA_LAB_TOKEN, "Accept": "text/csv"},
+                    timeout=(10, 90),
+                )
+                body = response.content
+                status = int(response.status_code)
+                attempt.update({
+                    "url": response.url,
+                    "http_status": status,
+                    "content_type": response.headers.get("Content-Type"),
+                    "response_bytes": len(body),
+                    "response_sha256": hashlib.sha256(body).hexdigest(),
+                })
+                if status == 200:
+                    try:
+                        parsed = _parse_primary_rows(body.decode("utf-8-sig"), set(batch_ids))
+                    except (UnicodeDecodeError, ValueError) as error:
+                        attempt["error"] = f"parse_error:{type(error).__name__}:{error}"
+                    else:
+                        attempt["returned_rows"] = len(parsed)
+                else:
+                    prefix = " ".join(body[:240].decode("utf-8", errors="replace").split())
+                    attempt["error"] = f"http_{status}:{prefix}"
+            except requests.RequestException as error:
+                attempt["error"] = f"request_error:{type(error).__name__}:{error}"
+            finally:
+                if response is not None:
+                    response.close()
+            record["attempts"].append(attempt)
+            if parsed is not None:
+                record["http_status"] = attempt.get("http_status")
+                record["returned_rows"] = len(parsed)
+                record["response_sha256"] = attempt.get("response_sha256")
+                record["url"] = attempt.get("url")
+                batches.append(record)
+                all_rows.extend(parsed)
+                return
+
+            error_text = str(attempt.get("error", "" )).lower()
+            is_capacity_error = (
+                "too many clients already" in error_text
+                or attempt.get("http_status") in (429, 500, 502, 503, 504)
+            )
+            if is_capacity_error and attempt_index < len(retry_delays):
+                time.sleep(float(retry_delays[attempt_index]))
+                continue
+            break
+
+        final_attempt = record["attempts"][-1]
+        record["http_status"] = final_attempt.get("http_status")
+        record["url"] = final_attempt.get("url")
+        record["error"] = final_attempt.get("error", "query_failed")
+        record["response_sha256"] = final_attempt.get("response_sha256")
+        record["response_bytes"] = final_attempt.get("response_bytes", 0)
+        batches.append(record)
+        unresolved.extend(batch_ids)
+
+    for start in range(0, len(requested), ZPIX_BATCH_SIZE):
+        run_batch(requested[start:start + ZPIX_BATCH_SIZE])
+
+    all_rows.sort(key=lambda row: (row["targetid"], row["survey"], row["program"], row["healpix"]))
+    query_hashes = "\n".join(record["query_sql_sha256"] for record in batches).encode("ascii")
+    response_hashes = "\n".join(
+        attempt.get("response_sha256", "")
+        for record in batches for attempt in record["attempts"]
+    ).encode("ascii")
+    return all_rows, {
+        "url": DATA_LAB_QUERY,
+        "batch_size": ZPIX_BATCH_SIZE,
+        "query_sql_sha256": hashlib.sha256(query_hashes).hexdigest(),
+        "sha256": hashlib.sha256(response_hashes).hexdigest(),
+        "response_bytes": sum(
+            attempt.get("response_bytes", 0)
+            for record in batches for attempt in record["attempts"]
+        ),
         "targetids": requested,
+        "batches": batches,
+        "unresolved_targetids": sorted(set(unresolved)),
     }
 
 
@@ -770,7 +889,19 @@ def self_test():
         "targetid,survey,program,healpix,zcat_primary,zwarn,spectype,z\n"
         "2002,sv3,dark,25977,t,0,GALAXY,0.1\n", {2002}
     )[0]["zcat_primary"] is True
-    return {"synthetic_checks": 12, "study_flux_opened": False, "study_scoring_run": False}
+    catalog_session = FakeCatalogSession(capacity_failures=1)
+    catalog_rows, query_provenance = fetch_zpix_rows(
+        range(100, 112), session=catalog_session, retry_delays=(0, 0)
+    )
+    assert len(catalog_rows) == 12 and not query_provenance["unresolved_targetids"]
+    assert catalog_session.query_sizes == [10, 10, 2]
+    assert len(query_provenance["batches"]) == 2
+    assert len(query_provenance["batches"][0]["attempts"]) == 2
+    assert all(
+        record["query_sql_sha256"] == hashlib.sha256(record["query_sql"].encode()).hexdigest()
+        for record in query_provenance["batches"]
+    )
+    return {"synthetic_checks": 16, "study_flux_opened": False, "study_scoring_run": False}
 
 
 def main():
