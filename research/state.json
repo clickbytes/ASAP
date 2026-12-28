@@ -12,6 +12,7 @@
     "protocols": {"rejected_draft": "protocols/P-0143.md", "preregistered_and_run": "protocols/P-0144.md"},
     "results": ["results/sdss-selection-stress.json", "results/nebular-baselines.json", "results/mixing-indicators.json", "results/aperture-term.json", "results/calibration-check.json", "results/doublet-check.json", "results/doublet-absorption.json", "results/p0144.json", "results/p0144-psf.json", "results/p0144-desi-radii.json", "results/doublet-absorption-sensitivity.json"],
     "status": "Exploratory except P-0144, which is preregistered on development data and reads undetermined. SDSS sign not identified under the selection-robust estimand; mixing sign depends on the indicator; near-versus-far GAMA transfer not feasible; DESI covariate gate passes; [O III] offset is analysis-dependent.",
+    "session_record": "docs/SESSION-2026-12-28-STRESS.md",
     "next": "docs/NEXT-STEPS.md"
   },
   "round_two_followup": {

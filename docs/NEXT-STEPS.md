@@ -1,6 +1,6 @@
 # What the 28 December stress tests leave standing, and what to do next
 
-Short navigation note for I-0133 to I-0141. All work reuses development data or covariates; only [I-0141](../iterations/I-0141.md) was preregistered, and none of it is an independent validation. No status of H0–H6 changes.
+Short navigation note for I-0133 to I-0141. The [session record](SESSION-2026-12-28-STRESS.md) has the method, reviews, errors and checks. All work reuses development data or covariates; only [I-0141](../iterations/I-0141.md) was preregistered, and none of it is an independent validation. No status of H0–H6 changes.
 
 ## Where the headline results stand
 

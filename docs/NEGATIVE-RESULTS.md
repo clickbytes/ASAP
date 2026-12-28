@@ -1,5 +1,14 @@
 # Negative results and scope of exclusions
 
+## 2026-12-28 · Indicator, aperture, line-spacing and calibration checks
+
+- [I-0136](../iterations/I-0136.md): the negative gas-mixing difference does not carry over between abundance indicators; with N2 it is positive by construction.
+- [P-0144](../protocols/P-0144.md), [I-0141](../iterations/I-0141.md): the aperture share reads undetermined. The O3N2 prediction of a minor share was missed.
+- [I-0137](../iterations/I-0137.md): the exploratory MaNGA maps cannot be reweighted to the SDSS classes.
+- [P-0143](../protocols/P-0143.md): a DESI design was rejected before registration; at the expected effect it could almost never return support.
+- [I-0139](../iterations/I-0139.md): the −1,875 ppm [O III] spacing offset is not a usable physical measurement. In the continuum-subtraction test one of the stated expectations failed.
+- [I-0140](../iterations/I-0140.md): the calibration result is agreement between pipelines from one constant offset, not accuracy.
+
 ## 2026-12-28 · Transfer, selection and tooling checks
 
 - [I-0134](../iterations/I-0134.md): GAMA DR4 spectra cannot support the near-versus-far oxygen comparison; 0 of 13 classes have enough galaxies on both sides with AAOmega spectra alone.

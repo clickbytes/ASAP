@@ -2,6 +2,7 @@
 
 ## 2026-12-28 — Stress tests of the headline results, I-0133 through I-0141
 
+- [Session record](docs/SESSION-2026-12-28-STRESS.md), [script index](analysis/p0143/README.md), and dated entries in the master, negative-results, roadmap and source registers.
 - [What stands and what to do next](docs/NEXT-STEPS.md). The SDSS contrast and the gas-mixing sign depend on the abundance indicator; a preregistered MaNGA aperture test ([P-0144](protocols/P-0144.md), [I-0141](iterations/I-0141.md)) reads undetermined.
 - GAMA DR4 fails and DESI DR1 passes a covariate-only gate. A DESI design was rejected and kept as a draft.
 - [Input guide](docs/DATA-INPUTS.md), [licence table](docs/DATA-LICENCES.md), fetch and verify tools, and an unrun CI draft.

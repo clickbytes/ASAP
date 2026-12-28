@@ -70,6 +70,8 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
+**[Stress tests of the headline results](docs/NEXT-STEPS.md)** (28 December 2026) · [Session record](docs/SESSION-2026-12-28-STRESS.md) · [Scripts and replay](analysis/p0143/README.md) · [Input data](docs/DATA-INPUTS.md)
+
 **[Latest assessment across all six directions](docs/ROUND2-ASSESSMENT.md)** · [Interactive report and isotope calculator](docs/round2/report.html) · [Numerical follow-up](iterations/I-0132.md) · [Error comparison](docs/round2/redshift-grid.svg) · [Reproduction guide](docs/ROUND2-REPLAY.md)
 
 In 32 new synthetic light paths, a correction common to every direction reduced raw velocity interpolation error by about 95%. It canceled completely when comparing directions at fixed redshift. On a real quasar footprint with simulated signals, three apparent threshold crossings disappeared when the fit allowed for the same redshift dependence. Run `python -B tools/check-followup.py` to verify the saved comparisons.
