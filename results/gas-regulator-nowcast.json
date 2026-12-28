@@ -1,0 +1,172 @@
+{
+  "schema": "asap-gas-regulator-nowcast/1",
+  "mode": "synthetic analytical identifiability fixture",
+  "scope": "fixed standard gas-regulator chemistry; no observational data or empirical descendant claim",
+  "abundance": "oxygen mass fraction, proportional to linear O/H at fixed hydrogen fraction",
+  "units": {
+    "gasMass": "arbitrary gas-mass units",
+    "oxygenMass": "same mass units",
+    "time": "Gyr"
+  },
+  "parameters": {
+    "starFormationEfficiencyPerGyr": 0.4,
+    "returnedFraction": 0.4,
+    "outflowLoading": 0.5,
+    "oxygenYieldPerLockedMass": 0.02,
+    "inflowOxygenMassFraction": 0,
+    "horizonGyr": 3
+  },
+  "derivedRates": {
+    "removalPerGyr": 0.44000000000000006,
+    "oxygenProductionPerGyrPerGasMass": 0.0048
+  },
+  "histories": [
+    {
+      "id": "A",
+      "initialGasMass": 1,
+      "inflowMassPerGyr": 0.08,
+      "initialOxygenMass": 0.005,
+      "initialOxygenMassFraction": 0.005,
+      "forecast": {
+        "initial": {
+          "timeGyr": 0,
+          "gasMass": 1,
+          "oxygenMass": 0.005,
+          "oxygenMassFraction": 0.005,
+          "originalOxygen": 0.005,
+          "producedOxygen": 0,
+          "inflowOxygen": 0
+        },
+        "final": {
+          "timeGyr": 3,
+          "gasMass": 0.4003834288811502,
+          "oxygenMass": 0.005936631997521086,
+          "oxygenMassFraction": 0.014827366892058151,
+          "originalOxygen": 0.0013356765098292513,
+          "producedOxygen": 0.004600955487691834,
+          "inflowOxygen": 0
+        },
+        "balance": {
+          "gasResidual": -2.220446049250313e-16,
+          "oxygenResidual": -1.734723475976807e-18,
+          "lockedStars": 0.4579726751557362,
+          "outflow": 0.38164389596311354,
+          "oxygenProduced": 0.009159453503114725,
+          "oxygenInflow": 0
+        },
+        "midpoint": {
+          "gasMass": 0.4003834291932823,
+          "oxygenMass": 0.005936631992951134
+        }
+      }
+    },
+    {
+      "id": "B",
+      "initialGasMass": 2,
+      "inflowMassPerGyr": 0.08,
+      "initialOxygenMass": 0.01,
+      "initialOxygenMassFraction": 0.005,
+      "forecast": {
+        "initial": {
+          "timeGyr": 0,
+          "gasMass": 2,
+          "oxygenMass": 0.01,
+          "oxygenMassFraction": 0.005,
+          "originalOxygen": 0.01,
+          "producedOxygen": 0,
+          "inflowOxygen": 0
+        },
+        "final": {
+          "timeGyr": 3,
+          "gasMass": 0.6675187308470004,
+          "oxygenMass": 0.011119056855658581,
+          "oxygenMassFraction": 0.01665729565603327,
+          "originalOxygen": 0.0026713530196585027,
+          "producedOxygen": 0.008447703836000077,
+          "inflowOxygen": 0
+        },
+        "balance": {
+          "gasResidual": -4.440892098500626e-16,
+          "oxygenResidual": -3.469446951953614e-18,
+          "lockedStars": 0.8577170559016359,
+          "outflow": 0.7147642132513634,
+          "oxygenProduced": 0.01715434111803272,
+          "oxygenInflow": 0
+        },
+        "midpoint": {
+          "gasMass": 0.6675187315406341,
+          "oxygenMass": 0.011119056846004156
+        }
+      }
+    },
+    {
+      "id": "C",
+      "initialGasMass": 1,
+      "inflowMassPerGyr": 0,
+      "initialOxygenMass": 0.005,
+      "initialOxygenMassFraction": 0.005,
+      "forecast": {
+        "initial": {
+          "timeGyr": 0,
+          "gasMass": 1,
+          "oxygenMass": 0.005,
+          "oxygenMassFraction": 0.005,
+          "originalOxygen": 0.005,
+          "producedOxygen": 0,
+          "inflowOxygen": 0
+        },
+        "final": {
+          "timeGyr": 3,
+          "gasMass": 0.2671353019658503,
+          "oxygenMass": 0.005182424858137495,
+          "oxygenMassFraction": 0.019399999999999997,
+          "originalOxygen": 0.0013356765098292513,
+          "producedOxygen": 0.003846748348308244,
+          "inflowOxygen": 0
+        },
+        "balance": {
+          "gasResidual": -1.1102230246251565e-16,
+          "oxygenResidual": 0,
+          "lockedStars": 0.3997443807458998,
+          "outflow": 0.33312031728824987,
+          "oxygenProduced": 0.007994887614917996,
+          "oxygenInflow": 0
+        },
+        "midpoint": {
+          "gasMass": 0.26713530234734667,
+          "oxygenMass": 0.0051824248530529925
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "equalOxygenAbundanceDifferentGasMass": {
+      "histories": [
+        "A",
+        "B"
+      ],
+      "gasMassMeasurementSeparatesInitialInventories": true,
+      "initialOxygenInventoryRatio": 2,
+      "forecastOxygenMassFractionDifference": 0.0018299287639751173
+    },
+    "equalOxygenAbundanceAndGasMassDifferentInflow": {
+      "histories": [
+        "A",
+        "C"
+      ],
+      "gasMassMeasurementAloneSeparatesHistories": false,
+      "forecastOxygenMassFractionDifference": -0.004572633107941846,
+      "remainingRequirement": "independent inflow history or a joint source/sink constraint"
+    }
+  },
+  "bookkeeping": "gas: dG/dt=I−[(1−R)+η]εG; oxygen: dM_O/dt=y_O(1−R)εG+Z_in I−[(1−R)+η]εM_O",
+  "checks": {
+    "zeroElapsedIdentity": true,
+    "midpointBins": 16384,
+    "maximumAbsoluteGasBalanceResidual": 4.440892098500626e-16,
+    "maximumAbsoluteOxygenBalanceResidual": 3.469446951953614e-18,
+    "midpointAnalyticTolerance": 1e-8,
+    "allPassed": true
+  },
+  "interpretation": "A gas-mass measurement breaks the paired inventory ambiguity in A/B. It does not generally identify future O/H: A/C share gas mass and initial O/H but differ in inflow. The fixture fixes chemistry and inflow within each history; real source/sink, yield, calibration, phase and descendant uncertainties remain."
+}

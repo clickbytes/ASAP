@@ -4,11 +4,14 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0015",
+  "latest_iteration": "I-0016",
   "session_plan": {
     "document": "docs/SIX-HOUR-RESEARCH-FLOW.md",
-    "status": "planned",
-    "duration_hours": 6
+    "status": "in progress",
+    "duration_hours": 6,
+    "started_utc": "2026-12-28T03:17:10Z",
+    "target_end_utc": "2026-12-28T09:17:10Z",
+    "log": "docs/SESSION-2026-12-28.md"
   },
   "scientific_model_assertions": {
     "screen": 28,
