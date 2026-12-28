@@ -8,3 +8,5 @@ results/nebulae/feedback/legacy-fields.json  text eol=crlf
 analysis/p0143/aperture/aperture.py          text eol=lf
 analysis/p0143/aperture/p0144.py             text eol=lf
 analysis/p0143/aperture/roster.json          text eol=lf
+# power.py rewrites this table with LF endings.
+analysis/p0143/transfer/power_table.csv      text eol=lf
