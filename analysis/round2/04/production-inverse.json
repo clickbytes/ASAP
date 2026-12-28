@@ -1,0 +1,45 @@
+{
+  "status": "synthetic analytical inversion, no measured ratio",
+  "half_lives_gyr": [
+    4.468,
+    0.704
+  ],
+  "initial_ratio": 0.1,
+  "maximum_injected_slow_parent": 1,
+  "five_gyr_envelope": [
+    0.0015807973101163234,
+    0.06897316881592398
+  ],
+  "pulse_controls": 2412,
+  "synthetic_ratio": 0.08,
+  "lower_bound_minimum_duration_gyr": 0.26902651659977195,
+  "upper_bound_excluded_open_duration_interval_gyr": [
+    0.6599868601640333,
+    8.931111734607361
+  ],
+  "allowed_duration_intervals_gyr": [
+    [
+      0.26902651659977195,
+      0.6599868601640333
+    ],
+    [
+      8.931111734607361,
+      null
+    ]
+  ],
+  "coordinate_duration_gyr": 5,
+  "stipulated_global_rate_loss_cap": 5.563349324990026e-05,
+  "proper_duration_interval_gyr": [
+    4.9997218325337505,
+    5
+  ],
+  "union_ratio_envelope": [
+    0.0015807973101163234,
+    0.06897316881592398
+  ],
+  "limits": [
+    "No removal, fixed initial and injected yield, fixed state-dependent rates.",
+    "Unbounded late injection makes the upper ratio approach the injected yield.",
+    "Duration inversion is conditional; common rate changes preserve ratios when rates are equal."
+  ]
+}
