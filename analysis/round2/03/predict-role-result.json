@@ -1,0 +1,196 @@
+{
+  "protocol": "P-0133",
+  "outcomes_accessed": true,
+  "synthetic_controls": {
+    "known_role_advantage": true,
+    "exact_null": true,
+    "unseen_stratum_rejected": true,
+    "held_target_invariance": true
+  },
+  "rows": 79572,
+  "folds": 101,
+  "complete_prediction_coverage": true,
+  "rows_predicted_once": 79572,
+  "model_slope_counts": {
+    "baseline": 4,
+    "binary": 5,
+    "role": 6
+  },
+  "unsupported_folds": [],
+  "shared_plate_counts_per_fold": [
+    9,
+    11,
+    4,
+    7,
+    8,
+    27,
+    26,
+    22,
+    14,
+    1,
+    3,
+    8,
+    10,
+    10,
+    11,
+    11,
+    13,
+    10,
+    6,
+    6,
+    13,
+    26,
+    26,
+    19,
+    15,
+    16,
+    12,
+    1,
+    13,
+    25,
+    29,
+    27,
+    27,
+    25,
+    25,
+    27,
+    16,
+    4,
+    12,
+    17,
+    18,
+    2,
+    2,
+    1,
+    10,
+    26,
+    24,
+    26,
+    26,
+    27,
+    27,
+    32,
+    28,
+    18,
+    2,
+    4,
+    2,
+    2,
+    12,
+    30,
+    26,
+    22,
+    23,
+    24,
+    23,
+    28,
+    30,
+    27,
+    9,
+    14,
+    30,
+    27,
+    25,
+    26,
+    26,
+    22,
+    24,
+    27,
+    27,
+    12,
+    11,
+    28,
+    25,
+    22,
+    30,
+    29,
+    25,
+    26,
+    23,
+    12,
+    2,
+    7,
+    12,
+    14,
+    21,
+    20,
+    16,
+    13,
+    8,
+    2,
+    4
+  ],
+  "shared_plate_count_range": [
+    1,
+    32
+  ],
+  "groups_disjoint_in_every_fold": true,
+  "models": {
+    "baseline": {
+      "RMSE_dex": 0.04583529948543689,
+      "MAE_dex": 0.035414375216754994
+    },
+    "binary": {
+      "RMSE_dex": 0.0458302805993953,
+      "MAE_dex": 0.03541216697974798
+    },
+    "role": {
+      "RMSE_dex": 0.045821639024058655,
+      "MAE_dex": 0.035411306827477125
+    }
+  },
+  "gains": {
+    "binary": {
+      "baseline_minus_alternative_MSE_dex2": 4.6005910038239786e-07,
+      "relative_MSE_gain": 0.00021898455200524802,
+      "equal_block_mean_gain_dex2": 1.0257164910122157e-06,
+      "block_gain_range_dex2": [
+        -1.4148800108800084e-05,
+        3.751735307455366e-05
+      ],
+      "block_gain_median_dex2": 4.442764471874276e-07,
+      "blocks_improved": 56,
+      "paired_squared_error_change_by_role": {
+        "other": {
+          "rows": 8663,
+          "sum_baseline_minus_alternative_squared_error_dex2": 0.06568974860474522
+        },
+        "reference": {
+          "rows": 2805,
+          "sum_baseline_minus_alternative_squared_error_dex2": -0.033408669706947745
+        },
+        "singleton": {
+          "rows": 68104,
+          "sum_baseline_minus_alternative_squared_error_dex2": 0.004326743837830691
+        }
+      }
+    },
+    "role": {
+      "baseline_minus_alternative_MSE_dex2": 1.252076068556032e-06,
+      "relative_MSE_gain": 0.0005959784660738892,
+      "equal_block_mean_gain_dex2": 2.1785627564847673e-06,
+      "block_gain_range_dex2": [
+        -2.1622431506851034e-05,
+        3.529055193060665e-05
+      ],
+      "block_gain_median_dex2": 1.2497530890728623e-06,
+      "blocks_improved": 67,
+      "paired_squared_error_change_by_role": {
+        "other": {
+          "rows": 8663,
+          "sum_baseline_minus_alternative_squared_error_dex2": 0.07778491690387375
+        },
+        "reference": {
+          "rows": 2805,
+          "sum_baseline_minus_alternative_squared_error_dex2": 0.01525416621145595
+        },
+        "singleton": {
+          "rows": 68104,
+          "sum_baseline_minus_alternative_squared_error_dex2": 0.006591113811810871
+        }
+      }
+    }
+  },
+  "binary_minus_role_MSE_dex2": 7.920169681737213e-07,
+  "primary_diagnostic_positive": true
+}
