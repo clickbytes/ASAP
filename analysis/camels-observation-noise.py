@@ -97,9 +97,9 @@ def sha256_file(path: Path) -> str:
 
 
 def input_specs(data_dir: Path, tng_manifest: Path,
-                astrid_manifest: Path) -> list[dict[str, Any]]:
+                astrid_manifest: Path, *, evaluation_boxes=EVALUATION_BOXES) -> list[dict[str, Any]]:
     tng_names = tuple(f"camels-tng-cv{box}-tree.hdf5" for box in TNG_BOXES)
-    astrid_boxes = (*EVALUATION_BOXES, *CALIBRATION_BOXES)
+    astrid_boxes = (*evaluation_boxes, *CALIBRATION_BOXES)
     astrid_names = tuple(f"camels-astrid-cv{box}-tree.hdf5" for box in astrid_boxes)
     tng_hashes = CAMELS.read_required_hashes(tng_manifest, tng_names)
     astrid_hashes = CAMELS.read_required_hashes(astrid_manifest, astrid_names)
@@ -115,9 +115,10 @@ def input_specs(data_dir: Path, tng_manifest: Path,
 
 
 def load_cases(data_dir: Path, tng_manifest: Path,
-               astrid_manifest: Path) -> tuple[dict[int, dict[str, list[dict[str, Any]]]], dict[str, Any]]:
+               astrid_manifest: Path, *, evaluation_boxes=EVALUATION_BOXES
+               ) -> tuple[dict[int, dict[str, list[dict[str, Any]]]], dict[str, Any]]:
     """Use P-0065 alignment/mask helpers with the P-0070 fresh box split."""
-    specs = input_specs(data_dir, tng_manifest, astrid_manifest)
+    specs = input_specs(data_dir, tng_manifest, astrid_manifest, evaluation_boxes=evaluation_boxes)
     for item in specs:
         actual = sha256_file(item["path"])
         if actual != item["hash"]:
@@ -169,7 +170,7 @@ def load_cases(data_dir: Path, tng_manifest: Path,
         ],
         "training_boxes": list(TNG_BOXES),
         "calibration_boxes": list(CALIBRATION_BOXES),
-        "evaluation_boxes": list(EVALUATION_BOXES),
+        "evaluation_boxes": list(evaluation_boxes),
         "tng_manifest_sha256": sha256_file(tng_manifest),
         "astrid_manifest_sha256": sha256_file(astrid_manifest),
         "code_provenance": {
@@ -191,13 +192,14 @@ def load_cases(data_dir: Path, tng_manifest: Path,
     return grouped, metadata
 
 
-def validate_split_items(horizon_items: dict[str, list[dict[str, Any]]]) -> dict[str, dict[str, int]]:
+def validate_split_items(horizon_items: dict[str, list[dict[str, Any]]], *,
+                         evaluation_boxes=EVALUATION_BOXES) -> dict[str, dict[str, int]]:
     if len(horizon_items["training"]) != 3 or len(horizon_items["calibration"]) != 3 or len(horizon_items["evaluation"]) != 3:
         raise ValueError("P-0070 requires three boxes in each split")
     support = {}
     for phase in ("training", "calibration", "evaluation"):
         expected = {"training": TNG_BOXES, "calibration": CALIBRATION_BOXES,
-                    "evaluation": EVALUATION_BOXES}[phase]
+                    "evaluation": evaluation_boxes}[phase]
         observed = tuple(int(item["box"]) for item in horizon_items[phase])
         if set(observed) != set(expected) or len(observed) != len(set(observed)):
             raise ValueError(f"{phase} boxes do not match the frozen P-0070 split")
