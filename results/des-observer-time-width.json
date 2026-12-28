@@ -1,0 +1,81 @@
+{
+  "protocol": "P-0046",
+  "source_hashes": {
+    "des-sn5yr-HEAD.fits.gz": "4396d427c1a1f064be4f9cb81669d0179bbbbaacca0b009391ab2e0aaccdbfb5",
+    "des-sn5yr-PHOT.fits.gz": "10248f0364e90f88626ef19cf5ecf052500bbcbfd27f14f8b94cf8ffbc7dd01c"
+  },
+  "exclusions": {
+    "event_type_or_duplicate": 19353,
+    "band_insufficient_peak_bracketing": 46,
+    "band_invalid_fit_or_bound": 77,
+    "band_outside_rest_window": 771,
+    "event_no_supported_bands": 79,
+    "event_multiple_or_empty_fields": 15,
+    "band_low_observed_support": 58,
+    "redshift_or_peak_metadata": 8
+  },
+  "result": {
+    "events": 251,
+    "field_counts": {
+      "C2": 17,
+      "X1": 25,
+      "E2": 35,
+      "C1": 23,
+      "S1": 15,
+      "C3": 27,
+      "S2": 27,
+      "X2": 32,
+      "X3": 23,
+      "E1": 27
+    },
+    "training_multiband_events_by_held_field": {
+      "C1": 99,
+      "C2": 108,
+      "C3": 104,
+      "E1": 95,
+      "E2": 99,
+      "S1": 104,
+      "S2": 98,
+      "X1": 102,
+      "X2": 102,
+      "X3": 106
+    },
+    "field_wavelength_slopes": {
+      "C1": 0.8035150811026545,
+      "C2": 0.7772913102507848,
+      "C3": 0.7740143064715668,
+      "E1": 0.699224304104423,
+      "E2": 0.7495724873664422,
+      "S1": 0.7913687054109261,
+      "S2": 0.7679030449861877,
+      "X1": 0.8115916706132092,
+      "X2": 0.7899821629525287,
+      "X3": 0.7573566026266538
+    },
+    "support_met": true,
+    "observed_redshift_range": [
+      0.10525000095367432,
+      0.8500000238418579
+    ],
+    "slope_raw": 1.2418607314640788,
+    "slope_wavelength_corrected": 1.2235457600163022,
+    "recalibrated_leave_one_field_out": {
+      "C2": 1.2252624981268327,
+      "X1": 1.284504735268398,
+      "E2": 1.2605143013845608,
+      "C1": 1.2371245482766735,
+      "S1": 1.245920753468278,
+      "C3": 1.1722217400651957,
+      "S2": 1.2598732038975418,
+      "X2": 1.1855990350327643,
+      "X3": 1.1732050632622857,
+      "E1": 1.179979250333921
+    },
+    "jackknife_95_interval": [
+      0.9556391279313653,
+      1.4914523921012393
+    ],
+    "positive_width_trend": true,
+    "interval_contains_one": true
+  }
+}

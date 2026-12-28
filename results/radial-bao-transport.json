@@ -1,0 +1,425 @@
+{
+  "protocol": "P-0045",
+  "scope": "covariance-only geometric ruler-transport sensitivity in one fixed central fixture; no DESI observed means used",
+  "input_sha256": {
+    "desi-dr2-bao-mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi-dr2-bao-cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "mean_values_used": false,
+  "row_selection": {
+    "redshift_cut_inclusive": 1.5,
+    "retained_original_covariance_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "retained_rows": [
+      {
+        "source_index": 0,
+        "redshift": 0.295,
+        "quantity": "DV_over_rs"
+      },
+      {
+        "source_index": 1,
+        "redshift": 0.51,
+        "quantity": "DM_over_rs"
+      },
+      {
+        "source_index": 2,
+        "redshift": 0.51,
+        "quantity": "DH_over_rs"
+      },
+      {
+        "source_index": 3,
+        "redshift": 0.706,
+        "quantity": "DM_over_rs"
+      },
+      {
+        "source_index": 4,
+        "redshift": 0.706,
+        "quantity": "DH_over_rs"
+      },
+      {
+        "source_index": 5,
+        "redshift": 0.934,
+        "quantity": "DM_over_rs"
+      },
+      {
+        "source_index": 6,
+        "redshift": 0.934,
+        "quantity": "DH_over_rs"
+      },
+      {
+        "source_index": 7,
+        "redshift": 1.321,
+        "quantity": "DM_over_rs"
+      },
+      {
+        "source_index": 8,
+        "redshift": 1.321,
+        "quantity": "DH_over_rs"
+      },
+      {
+        "source_index": 9,
+        "redshift": 1.484,
+        "quantity": "DM_over_rs"
+      },
+      {
+        "source_index": 10,
+        "redshift": 1.484,
+        "quantity": "DH_over_rs"
+      }
+    ],
+    "covariance_subset_preserves_original_indices": true
+  },
+  "ruler_assumptions": {
+    "sound_horizon_Mpc": 147.09,
+    "H0_km_s_Mpc": 70.0,
+    "c_km_s": 299792.458,
+    "sound_horizon_in_c_over_H0_units": 0.03434475993388734,
+    "seeding_scale_factors": [
+      0.01,
+      0.02
+    ],
+    "locally_isotropic_proper_length": "ell_i=a_i*r_d",
+    "radial_initial_coordinate_separation": "ell_i/A_i",
+    "transverse_initial_coordinate_separation": "ell_i/R_i",
+    "infinitesimal_transport": [
+      "Delta_z=(1+z)*A_t(em)*ell_i/A_i",
+      "Delta_theta=ell_i/R_i"
+    ],
+    "equivalent_summaries": {
+      "transverse": "1/Delta_theta",
+      "radial": "1/Delta_z",
+      "angle_averaged": "[z/(Delta_theta^2*Delta_z)]^(1/3)"
+    }
+  },
+  "omega_m_derivative_check": {
+    "half_steps": [
+      0.0001,
+      5e-05
+    ],
+    "relative_disagreement": 2.1790909393041552e-08,
+    "gate_below": 1e-05,
+    "used_half_step": 5e-05
+  },
+  "covariance_shape": [
+    11,
+    11
+  ],
+  "covariance_positive_definite": true,
+  "homogeneity_gate_fractional_error_below": 1e-08,
+  "noise_unit_threshold": 3.0,
+  "seeding_slices": [
+    {
+      "seeding_scale_factor": 0.01,
+      "curvature_fixture": "P-0023 simultaneous-bang curvature profile, Omega_m=0.3",
+      "homogeneous_max_fractional_error_by_quantity": {
+        "DM_over_rs": 8.94129215112116e-12,
+        "DH_over_rs": 2.8705926524708048e-12,
+        "DV_over_rs": 3.6415315207705135e-14
+      },
+      "curvature_fixture_ray_diagnostics": {
+        "minimum_R_r": 0.3522177078005435,
+        "minimum_metric": 1.0,
+        "minimum_A_t": 0.9001488661942544
+      },
+      "homogeneous_ray_diagnostics": {
+        "minimum_R_r": 0.3878758930108974,
+        "minimum_metric": 1.0,
+        "minimum_A_t": 0.8671833637203556
+      },
+      "relative_ruler_dilation_changes": [
+        {
+          "redshift": 0.295,
+          "transverse_relative_dilation_change": -0.006162421862952239,
+          "radial_relative_dilation_change": -0.017237235014670227
+        },
+        {
+          "redshift": 0.51,
+          "transverse_relative_dilation_change": -0.013443178158550118,
+          "radial_relative_dilation_change": -0.033774796644164495
+        },
+        {
+          "redshift": 0.706,
+          "transverse_relative_dilation_change": -0.01860542126437259,
+          "radial_relative_dilation_change": -0.04132562455126254
+        },
+        {
+          "redshift": 0.934,
+          "transverse_relative_dilation_change": -0.021842871966631816,
+          "radial_relative_dilation_change": -0.04075388289555504
+        },
+        {
+          "redshift": 1.321,
+          "transverse_relative_dilation_change": -0.02178591967849086,
+          "radial_relative_dilation_change": -0.026652220176019314
+        },
+        {
+          "redshift": 1.484,
+          "transverse_relative_dilation_change": -0.020455074245064542,
+          "radial_relative_dilation_change": -0.019089313957436516
+        }
+      ],
+      "curvature_equivalent_summaries_by_retained_row": [
+        7.710689623226031,
+        12.886179171483608,
+        21.371399744726578,
+        16.834321439489713,
+        18.863926488506745,
+        20.882255836170295,
+        16.486061791718843,
+        26.7175794109268,
+        13.433182775780331,
+        28.863642426348388,
+        12.408232975197622
+      ],
+      "homogeneous_equivalent_summaries_by_retained_row": [
+        7.787535656179228,
+        13.061770884550787,
+        22.118445752088345,
+        17.153468955553116,
+        19.67709471704289,
+        21.348569915505365,
+        17.18647748242467,
+        27.312609732775,
+        13.801010342068665,
+        29.466379404806954,
+        12.649707207552234
+      ],
+      "paired_ap_ratio_curvature": [
+        {
+          "redshift": 0.51,
+          "AP_ratio_DM_over_DH": 0.6029637424503882
+        },
+        {
+          "redshift": 0.706,
+          "AP_ratio_DM_over_DH": 0.8924081341043386
+        },
+        {
+          "redshift": 0.934,
+          "AP_ratio_DM_over_DH": 1.2666612621007958
+        },
+        {
+          "redshift": 1.321,
+          "AP_ratio_DM_over_DH": 1.9889239845003732
+        },
+        {
+          "redshift": 1.484,
+          "AP_ratio_DM_over_DH": 2.3261686401313466
+        }
+      ],
+      "paired_ap_ratio_homogeneous": [
+        {
+          "redshift": 0.51,
+          "AP_ratio_DM_over_DH": 0.5905374650167834
+        },
+        {
+          "redshift": 0.706,
+          "AP_ratio_DM_over_DH": 0.8717480503201467
+        },
+        {
+          "redshift": 0.934,
+          "AP_ratio_DM_over_DH": 1.242172512508062
+        },
+        {
+          "redshift": 1.321,
+          "AP_ratio_DM_over_DH": 1.979029727229084
+        },
+        {
+          "redshift": 1.484,
+          "AP_ratio_DM_over_DH": 2.329411971493122
+        }
+      ],
+      "ap_ratio_is_descriptive_only_not_projected_again": true,
+      "omega_m_derivative": {
+        "central_value": 0.3,
+        "half_steps": [
+          0.0001,
+          5e-05
+        ],
+        "used_half_step": 5e-05,
+        "relative_half_step_disagreement": 2.1790909393041552e-08
+      },
+      "fixed_curvature_minus_homogeneous_projection": {
+        "raw_noise_norm": 8.115606025110445,
+        "after_common_distance_normalization_noise_norm": 2.4602741594729296,
+        "after_normalization_and_first_order_omega_m_noise_norm": 1.698635552269191,
+        "common_normalization_nuisance_rank": 1,
+        "normalization_plus_omega_m_nuisance_rank": 2,
+        "common_normalization_singular_values": [
+          323.8473295091825
+        ],
+        "joint_nuisance_singular_values": [
+          393.24118393327683,
+          65.09158040145505
+        ],
+        "common_normalization_svd_tolerance": 7.909940757058214e-13,
+        "joint_nuisance_svd_tolerance": 9.604879165938763e-13
+      },
+      "at_least_three_noise_units_after_both_nuisances": false
+    },
+    {
+      "seeding_scale_factor": 0.02,
+      "curvature_fixture": "P-0023 simultaneous-bang curvature profile, Omega_m=0.3",
+      "homogeneous_max_fractional_error_by_quantity": {
+        "DM_over_rs": 8.934852857578335e-12,
+        "DH_over_rs": 2.8770319460136307e-12,
+        "DV_over_rs": 2.9753977059954195e-14
+      },
+      "curvature_fixture_ray_diagnostics": {
+        "minimum_R_r": 0.3522177078005435,
+        "minimum_metric": 1.0,
+        "minimum_A_t": 0.9001488661942544
+      },
+      "homogeneous_ray_diagnostics": {
+        "minimum_R_r": 0.3878758930108974,
+        "minimum_metric": 1.0,
+        "minimum_A_t": 0.8671833637203556
+      },
+      "relative_ruler_dilation_changes": [
+        {
+          "redshift": 0.295,
+          "transverse_relative_dilation_change": -0.006107472564549132,
+          "radial_relative_dilation_change": -0.017082339547027203
+        },
+        {
+          "redshift": 0.51,
+          "transverse_relative_dilation_change": -0.013316151371296048,
+          "radial_relative_dilation_change": -0.03345039370692626
+        },
+        {
+          "redshift": 0.706,
+          "transverse_relative_dilation_change": -0.01841767733048183,
+          "radial_relative_dilation_change": -0.0408981668847771
+        },
+        {
+          "redshift": 0.934,
+          "transverse_relative_dilation_change": -0.021602415944951603,
+          "radial_relative_dilation_change": -0.04028910984224898
+        },
+        {
+          "redshift": 1.321,
+          "transverse_relative_dilation_change": -0.021502238895868775,
+          "radial_relative_dilation_change": -0.02628054861602247
+        },
+        {
+          "redshift": 1.484,
+          "transverse_relative_dilation_change": -0.0201670328550293,
+          "radial_relative_dilation_change": -0.01879056740745766
+        }
+      ],
+      "curvature_equivalent_summaries_by_retained_row": [
+        7.711378930131425,
+        12.887838366274922,
+        21.3785750334957,
+        16.8375418992313,
+        18.872337613497706,
+        20.88738922836074,
+        16.494049603333924,
+        26.725327473431243,
+        13.4383122188237,
+        28.872129963231455,
+        12.412012031584121
+      ],
+      "homogeneous_equivalent_summaries_by_retained_row": [
+        7.787535656179228,
+        13.061770884550787,
+        22.118445752088345,
+        17.153468955553116,
+        19.67709471704289,
+        21.348569915505365,
+        17.18647748242467,
+        27.312609732775,
+        13.801010342068665,
+        29.466379404806954,
+        12.649707207552234
+      ],
+      "paired_ap_ratio_curvature": [
+        {
+          "redshift": 0.51,
+          "AP_ratio_DM_over_DH": 0.6028389799639315
+        },
+        {
+          "redshift": 0.706,
+          "AP_ratio_DM_over_DH": 0.8921810452982202
+        },
+        {
+          "redshift": 0.934,
+          "AP_ratio_DM_over_DH": 1.2663590646737715
+        },
+        {
+          "redshift": 1.321,
+          "AP_ratio_DM_over_DH": 1.9887413715537707
+        },
+        {
+          "redshift": 1.484,
+          "AP_ratio_DM_over_DH": 2.326144213344479
+        }
+      ],
+      "paired_ap_ratio_homogeneous": [
+        {
+          "redshift": 0.51,
+          "AP_ratio_DM_over_DH": 0.5905374650167833
+        },
+        {
+          "redshift": 0.706,
+          "AP_ratio_DM_over_DH": 0.8717480503201466
+        },
+        {
+          "redshift": 0.934,
+          "AP_ratio_DM_over_DH": 1.2421725125080618
+        },
+        {
+          "redshift": 1.321,
+          "AP_ratio_DM_over_DH": 1.9790297272290842
+        },
+        {
+          "redshift": 1.484,
+          "AP_ratio_DM_over_DH": 2.3294119714931223
+        }
+      ],
+      "ap_ratio_is_descriptive_only_not_projected_again": true,
+      "omega_m_derivative": {
+        "central_value": 0.3,
+        "half_steps": [
+          0.0001,
+          5e-05
+        ],
+        "used_half_step": 5e-05,
+        "relative_half_step_disagreement": 2.1790909393041552e-08
+      },
+      "fixed_curvature_minus_homogeneous_projection": {
+        "raw_noise_norm": 8.024635269281712,
+        "after_common_distance_normalization_noise_norm": 2.4318433914178357,
+        "after_normalization_and_first_order_omega_m_noise_norm": 1.6860817903223075,
+        "common_normalization_nuisance_rank": 1,
+        "normalization_plus_omega_m_nuisance_rank": 2,
+        "common_normalization_singular_values": [
+          323.8473295091825
+        ],
+        "joint_nuisance_singular_values": [
+          393.24118393327683,
+          65.09158040145505
+        ],
+        "common_normalization_svd_tolerance": 7.909940757058214e-13,
+        "joint_nuisance_svd_tolerance": 9.604879165938763e-13
+      },
+      "at_least_three_noise_units_after_both_nuisances": false
+    }
+  ],
+  "at_least_three_noise_units_after_both_nuisances_at_both_slices": false,
+  "limits": [
+    "The mean BAO values and actual BAO signal are excluded; growth, scale, velocities, selection, and reconstruction are not modeled.",
+    "The early locally isotropic ruler is an explicit assumption, not an inference from early dust homogeneity.",
+    "The projected norms describe this bounded geometric fixture and do not infer an observer displacement or survey-level center."
+  ]
+}
