@@ -461,7 +461,10 @@ def load_and_score(path: Path = INPUT_DIR / FITS_FILE) -> dict[str, Any]:
     from astropy.io import fits
 
     with fits.open(path, mode="readonly", memmap=True) as hdus:
-        tables = {name: hdus[name].data for name in RELEVANT_EXTENSIONS}
+        tables = {
+            name: {column: hdus[name].data[column] for column in columns}
+            for name, columns in expected_columns().items()
+        }
         rows, counts = assemble_eligible_rows(tables)
     result = analyze_rows(rows, counts)
     result["source_schema_header_only_preflight"] = schema
