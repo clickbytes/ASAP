@@ -1,0 +1,653 @@
+{
+  "protocol": "P-0127",
+  "seed_first": 2026123600,
+  "seed_last": 2026123999,
+  "results": {
+    "N0": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 0
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "N1": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 0
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "N2": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 0
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "N3": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 0
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "F-shared": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 215,
+            "rate": 0.5375,
+            "wilson95": [
+              0.4885138311983594,
+              0.5857727467265683
+            ]
+          },
+          "guarded": {
+            "count": 118,
+            "rate": 0.295,
+            "wilson95": [
+              0.25242899167233757,
+              0.341471049004724
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 185
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 282
+        }
+      }
+    },
+    "F-independent": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 215,
+            "rate": 0.5375,
+            "wilson95": [
+              0.4885138311983594,
+              0.5857727467265683
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 185
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "R1": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 215,
+            "rate": 0.5375,
+            "wilson95": [
+              0.4885138311983594,
+              0.5857727467265683
+            ]
+          },
+          "guarded": {
+            "count": 118,
+            "rate": 0.295,
+            "wilson95": [
+              0.25242899167233757,
+              0.341471049004724
+            ]
+          },
+          "R1_position_error_Gly": {
+            "n": 118,
+            "median": 0.086682735508558,
+            "p90": 0.1525551765776829
+          }
+        },
+        "available": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "R1_position_error_Gly": {
+            "n": 400,
+            "median": 0.07906797861338652,
+            "p90": 0.1421063001277093
+          }
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 185
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 282
+        }
+      }
+    },
+    "R2": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 18,
+            "rate": 0.045,
+            "wilson95": [
+              0.028651458653886006,
+              0.07000472919032381
+            ]
+          },
+          "guarded": {
+            "count": 7,
+            "rate": 0.0175,
+            "wilson95": [
+              0.008502291107038103,
+              0.03567707292555804
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 70,
+            "rate": 0.175,
+            "wilson95": [
+              0.1409042015930453,
+              0.2152787897242474
+            ]
+          },
+          "guarded": {
+            "count": 66,
+            "rate": 0.165,
+            "wilson95": [
+              0.13184503236772813,
+              0.2045282048362506
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 1,
+          "available_only": 53
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 59
+        }
+      }
+    },
+    "Rweak": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035E-19,
+              0.009512294334296508
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 0
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 0
+        }
+      }
+    },
+    "N0-uncorrected": {
+      "arms": {
+        "complete": {
+          "discovery": {
+            "count": 215,
+            "rate": 0.5375,
+            "wilson95": [
+              0.4885138311983594,
+              0.5857727467265683
+            ]
+          },
+          "guarded": {
+            "count": 118,
+            "rate": 0.295,
+            "wilson95": [
+              0.25242899167233757,
+              0.341471049004724
+            ]
+          },
+          "R1_position_error_Gly": null
+        },
+        "available": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "R1_position_error_Gly": null
+        }
+      },
+      "complete_supported_discovery_trials": 215,
+      "complete_supported_guarded_trials": 118,
+      "full_rank_available_trials": 400,
+      "rank_failures": 0,
+      "complete_stencil_rows": 4778,
+      "full_rank_available_rows": 6400,
+      "paired_discordances": {
+        "discovery": {
+          "complete_only": 0,
+          "available_only": 185
+        },
+        "guarded": {
+          "complete_only": 0,
+          "available_only": 282
+        }
+      }
+    }
+  },
+  "gates": {
+    "R1_at_least_320": true,
+    "strictly_more_than_complete": true,
+    "nulls_at_most_20": true,
+    "formation_twin_identical": true
+  },
+  "advancement_allowed": true,
+  "execution": {
+    "command": "node analysis/round2/05/incomplete.mjs --score",
+    "elapsed_wall_seconds": 10.6247696,
+    "exit_code": 0,
+    "protocol_commit": "91489cc",
+    "implementation_commit": "6a67c9d",
+    "score_invocations": 1
+  },
+  "deterministic_cubic_check": {
+    "scope": "exact rational local cubic alias; base center (3,0,0) Gly; no campaign",
+    "rows": [
+      {
+        "design": "complete",
+        "coefficients": [
+          "0",
+          "49/250",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "gradient_x_per_cubic": "49/250",
+        "transverse_curvature_per_cubic": "0",
+        "center_x_derivative_per_cubic": "49/6",
+        "center_x_derivative_numeric": 8.166666666666666
+      },
+      {
+        "design": "omit-positive-x",
+        "coefficients": [
+          "343/9000",
+          "539/2400",
+          "0",
+          "0",
+          "7/360",
+          "-7/60",
+          "-7/60",
+          "0",
+          "0",
+          "0"
+        ],
+        "gradient_x_per_cubic": "539/2400",
+        "transverse_curvature_per_cubic": "-7/60",
+        "center_x_derivative_per_cubic": "-1505/288",
+        "center_x_derivative_numeric": -5.225694444444445
+      }
+    ]
+  }
+}

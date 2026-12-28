@@ -1,0 +1,230 @@
+{
+  "scope": "exact arithmetic conditional on approximate nominal ranges and rounded labels; zero source rows read",
+  "line_labels_angstrom": {
+    "O2_3727": 3727,
+    "Hbeta_4861": 4861,
+    "O3_5007": 5007,
+    "Halpha_6563": 6563,
+    "N2_6584": 6584,
+    "S2_6718": 6718,
+    "S2_6732": 6732
+  },
+  "nominal_ranges_angstrom": {
+    "G140M_F100LP": [
+      9700,
+      18900
+    ],
+    "G235M_F170LP": [
+      16600,
+      31700
+    ],
+    "G395M_F290LP": [
+      28700,
+      52700
+    ]
+  },
+  "individual_line_windows": {
+    "G140M_F100LP": {
+      "O2_3727": {
+        "lower_exact": "5973/3727",
+        "upper_exact": "15173/3727",
+        "lower": 1.6026294606922458,
+        "upper": 4.07110276361685
+      },
+      "Hbeta_4861": {
+        "lower_exact": "4839/4861",
+        "upper_exact": "14039/4861",
+        "lower": 0.9954741822670232,
+        "upper": 2.8880888706027568
+      },
+      "O3_5007": {
+        "lower_exact": "4693/5007",
+        "upper_exact": "4631/1669",
+        "lower": 0.9372877970840823,
+        "upper": 2.774715398442181
+      },
+      "Halpha_6563": {
+        "lower_exact": "3137/6563",
+        "upper_exact": "12337/6563",
+        "lower": 0.4779826298948652,
+        "upper": 1.879780588145665
+      },
+      "N2_6584": {
+        "lower_exact": "779/1646",
+        "upper_exact": "3079/1646",
+        "lower": 0.4732685297691373,
+        "upper": 1.870595382746051
+      },
+      "S2_6718": {
+        "lower_exact": "1491/3359",
+        "upper_exact": "6091/3359",
+        "lower": 0.4438821077701697,
+        "upper": 1.8133373027686812
+      },
+      "S2_6732": {
+        "lower_exact": "742/1683",
+        "upper_exact": "338/187",
+        "lower": 0.44087938205585264,
+        "upper": 1.8074866310160427
+      }
+    },
+    "G235M_F170LP": {
+      "O2_3727": {
+        "lower_exact": "12873/3727",
+        "upper_exact": "27973/3727",
+        "lower": 3.453984437885699,
+        "upper": 7.505500402468473
+      },
+      "Hbeta_4861": {
+        "lower_exact": "11739/4861",
+        "upper_exact": "26839/4861",
+        "lower": 2.4149351985188234,
+        "upper": 5.521291915243777
+      },
+      "O3_5007": {
+        "lower_exact": "11593/5007",
+        "upper_exact": "26693/5007",
+        "lower": 2.3153584981026563,
+        "upper": 5.331136409027362
+      },
+      "Halpha_6563": {
+        "lower_exact": "10037/6563",
+        "upper_exact": "25137/6563",
+        "lower": 1.5293310985829651,
+        "upper": 3.8301081822337344
+      },
+      "N2_6584": {
+        "lower_exact": "1252/823",
+        "upper_exact": "6279/1646",
+        "lower": 1.5212636695018227,
+        "upper": 3.8147023086269747
+      },
+      "S2_6718": {
+        "lower_exact": "4941/3359",
+        "upper_exact": "12491/3359",
+        "lower": 1.4709735040190532,
+        "upper": 3.718666269723132
+      },
+      "S2_6732": {
+        "lower_exact": "2467/1683",
+        "upper_exact": "6242/1683",
+        "lower": 1.4658348187759953,
+        "upper": 3.708853238265003
+      }
+    },
+    "G395M_F290LP": {
+      "O2_3727": {
+        "lower_exact": "24973/3727",
+        "upper_exact": "48973/3727",
+        "lower": 6.700563455862624,
+        "upper": 13.140059028709418
+      },
+      "Hbeta_4861": {
+        "lower_exact": "23839/4861",
+        "upper_exact": "47839/4861",
+        "lower": 4.9041349516560375,
+        "upper": 9.84139066035795
+      },
+      "O3_5007": {
+        "lower_exact": "23693/5007",
+        "upper_exact": "47693/5007",
+        "lower": 4.73197523467146,
+        "upper": 9.525264629518674
+      },
+      "Halpha_6563": {
+        "lower_exact": "22137/6563",
+        "upper_exact": "46137/6563",
+        "lower": 3.373000152369343,
+        "upper": 7.029864391284473
+      },
+      "N2_6584": {
+        "lower_exact": "5529/1646",
+        "upper_exact": "11529/1646",
+        "lower": 3.359052247873633,
+        "upper": 7.004252733900365
+      },
+      "S2_6718": {
+        "lower_exact": "10991/3359",
+        "upper_exact": "22991/3359",
+        "lower": 3.2721047930931824,
+        "upper": 6.844596606132778
+      },
+      "S2_6732": {
+        "lower_exact": "5492/1683",
+        "upper_exact": "676/99",
+        "lower": 3.263220439691028,
+        "upper": 6.828282828282828
+      }
+    }
+  },
+  "simultaneous_windows": {
+    "G140M_F100LP": {
+      "all_needed": {
+        "lower_exact": "5973/3727",
+        "upper_exact": "338/187",
+        "lower": 1.6026294606922458,
+        "upper": 1.8074866310160427
+      },
+      "blue": {
+        "lower_exact": "5973/3727",
+        "upper_exact": "4631/1669",
+        "lower": 1.6026294606922458,
+        "upper": 2.774715398442181
+      },
+      "red": {
+        "lower_exact": "3137/6563",
+        "upper_exact": "338/187",
+        "lower": 0.4779826298948652,
+        "upper": 1.8074866310160427
+      }
+    },
+    "G235M_F170LP": {
+      "all_needed": {
+        "lower_exact": "12873/3727",
+        "upper_exact": "6242/1683",
+        "lower": 3.453984437885699,
+        "upper": 3.708853238265003
+      },
+      "blue": {
+        "lower_exact": "12873/3727",
+        "upper_exact": "26693/5007",
+        "lower": 3.453984437885699,
+        "upper": 5.331136409027362
+      },
+      "red": {
+        "lower_exact": "10037/6563",
+        "upper_exact": "6242/1683",
+        "lower": 1.5293310985829651,
+        "upper": 3.708853238265003
+      }
+    },
+    "G395M_F290LP": {
+      "all_needed": {
+        "lower_exact": "24973/3727",
+        "upper_exact": "676/99",
+        "lower": 6.700563455862624,
+        "upper": 6.828282828282828
+      },
+      "blue": {
+        "lower_exact": "24973/3727",
+        "upper_exact": "47693/5007",
+        "lower": 6.700563455862624,
+        "upper": 9.525264629518674
+      },
+      "red": {
+        "lower_exact": "22137/6563",
+        "upper_exact": "676/99",
+        "lower": 3.373000152369343,
+        "upper": 6.828282828282828
+      }
+    }
+  },
+  "all_three_gratings_nominal_union_all_lines": {
+    "lower_exact": "5973/3727",
+    "upper_exact": "676/99",
+    "lower": 1.6026294606922458,
+    "upper": 6.828282828282828
+  },
+  "gap_aware_source_windows": "unknown; source/shutter-specific wavelength masks required",
+  "runtime_s": 0.000680800003465265
+}
