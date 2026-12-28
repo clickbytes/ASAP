@@ -9,7 +9,14 @@
     "record": "docs/ROUND2.md",
     "start_utc": "2026-12-28T10:24:31Z",
     "target_end_utc": "2026-12-28T12:24:31Z",
-    "status": "in progress",
+    "status": "six direction analyses completed; exploratory, no empirical discovery",
+    "protocol_range": ["P-0125", "P-0140"],
+    "findings": {
+      "catalogue": "Initial SDSS size prediction failed. Plate-disjoint internal role MSE gain 0.05907 percent.",
+      "clock": "Synthetic admissible proper durations can be disconnected under bounded replenishment.",
+      "geometry": "No axis reached the paired design threshold. Directional interpolation improved on two ray sets in one model."
+    },
+    "limitations": "Shared samples and synthetic controls do not establish an independent measurement, a cosmic centre or a biological signal.",
     "sdss_audit": "iterations/I-0129.md",
     "inventory_and_prediction": "iterations/I-0130.md",
     "drift_and_interpolation": "iterations/I-0131.md",
