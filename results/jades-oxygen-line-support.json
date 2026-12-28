@@ -1,0 +1,1254 @@
+{
+  "protocol": "P-0097",
+  "scope": "line support and propagated measurement precision; no oxygen abundance recovery or line covariance",
+  "source_pin": {
+    "file": "jades-dr4-combined.fits",
+    "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    "bytes": 94124160,
+    "url": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+    "schema_document": "https://jades.herts.ac.uk/DR4/Readme_DR4_catalogues.md",
+    "reference": "https://arxiv.org/abs/2510.01034"
+  },
+  "identity_join_counts": {
+    "rows_per_extension": {
+      "Obs_info": 5190,
+      "R1000_3pix": 5190,
+      "R1000_5pix": 5190
+    },
+    "unique_ids_duplicated_in_any_relevant_extension": 0,
+    "unique_ids_common_to_all_relevant_extensions_after_duplicate_exclusion": 5190,
+    "counterpart_missing_or_nonpositive": 147,
+    "counterpart_duplicated_within_field": 190,
+    "counterpart_id_misalignment": 0,
+    "quality_field_or_nonfinite_redshift_rejected": 2147,
+    "outside_declared_redshift_bins_including_gap": 880,
+    "eligible_by_field_and_bin": {
+      "GN": {
+        "low": 382,
+        "middle": 227,
+        "high": 52
+      },
+      "GS": {
+        "low": 622,
+        "middle": 381,
+        "high": 162
+      }
+    },
+    "eligible_targets": 1826
+  },
+  "line_definition": {
+    "strong_lines": [
+      "HBaB_4861",
+      "HBaA_6563",
+      "O3_5007",
+      "N2_6584",
+      "O2_3727",
+      "S2_6718",
+      "S2_6732"
+    ],
+    "weak_lines": [
+      "O3_4363",
+      "Ne3_3869"
+    ],
+    "strong_sigma_log10_flux_threshold_dex": 0.035,
+    "weak_sigma_log10_flux_threshold_dex": {
+      "O3_4363": 0.1,
+      "Ne3_3869": 0.06
+    },
+    "error_propagation": "sigma_log10_flux = flux_error / (flux * ln(10)); no covariance assumed or recovered",
+    "o2_3727_definition": "released blended doublet proxy; no external doublet fit",
+    "four_line_detection": "Hbeta, Halpha, OIII5007, NII6584 each have finite positive flux/error and S/N >= 5",
+    "uniform_snr5": "descriptive all-nine-line S/N >= 5 configuration only"
+  },
+  "cell_results": [
+    {
+      "field": "GN",
+      "redshift_bin": "low",
+      "redshift_bounds_inclusive_exclusive": [
+        2.05,
+        3.5
+      ],
+      "eligible_targets": 382,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 382,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 280,
+              "fraction_of_same_eligible_denominator": 0.7329842931937173
+            },
+            "o3n2_four_line_snr5": {
+              "count": 71,
+              "fraction_of_same_eligible_denominator": 0.18586387434554974
+            },
+            "seven_strong_precision": {
+              "count": 10,
+              "fraction_of_same_eligible_denominator": 0.02617801047120419
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 280,
+              "fraction_of_same_eligible_denominator": 0.7329842931937173
+            },
+            "o3n2_four_line_snr5": {
+              "count": 67,
+              "fraction_of_same_eligible_denominator": 0.17539267015706805
+            },
+            "seven_strong_precision": {
+              "count": 9,
+              "fraction_of_same_eligible_denominator": 0.02356020942408377
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 280,
+            "fraction_of_same_eligible_denominator": 0.7329842931937173
+          },
+          "o3n2_four_line_snr5": {
+            "count": 63,
+            "fraction_of_same_eligible_denominator": 0.1649214659685864
+          },
+          "seven_strong_precision": {
+            "count": 9,
+            "fraction_of_same_eligible_denominator": 0.02356020942408377
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 10,
+              "lack_of_valid_positive_finite_flux_or_error": 1,
+              "valid_flux_error_but_precision_above_threshold": 9,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 10,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 5,
+              "passes_precision_threshold": 5,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 9,
+              "lack_of_valid_positive_finite_flux_or_error": 1,
+              "valid_flux_error_but_precision_above_threshold": 8,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 9,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 4,
+              "passes_precision_threshold": 5,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 9,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 1,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 8,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 9,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 4,
+            "passes_precision_threshold_in_both_apertures": 5,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GN",
+        "redshift_bin": "low",
+        "gate_applies": true,
+        "eligible_targets": 382,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      }
+    },
+    {
+      "field": "GN",
+      "redshift_bin": "middle",
+      "redshift_bounds_inclusive_exclusive": [
+        3.5,
+        5.25
+      ],
+      "eligible_targets": 227,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 227,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 195,
+              "fraction_of_same_eligible_denominator": 0.8590308370044053
+            },
+            "o3n2_four_line_snr5": {
+              "count": 31,
+              "fraction_of_same_eligible_denominator": 0.13656387665198239
+            },
+            "seven_strong_precision": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.004405286343612335
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.004405286343612335
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 195,
+              "fraction_of_same_eligible_denominator": 0.8590308370044053
+            },
+            "o3n2_four_line_snr5": {
+              "count": 28,
+              "fraction_of_same_eligible_denominator": 0.12334801762114538
+            },
+            "seven_strong_precision": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.004405286343612335
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 195,
+            "fraction_of_same_eligible_denominator": 0.8590308370044053
+          },
+          "o3n2_four_line_snr5": {
+            "count": 27,
+            "fraction_of_same_eligible_denominator": 0.11894273127753303
+          },
+          "seven_strong_precision": {
+            "count": 1,
+            "fraction_of_same_eligible_denominator": 0.004405286343612335
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 1,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 1,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 1,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 1,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 1,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 1,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 1,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 1,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GN",
+        "redshift_bin": "middle",
+        "gate_applies": true,
+        "eligible_targets": 227,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      }
+    },
+    {
+      "field": "GN",
+      "redshift_bin": "high",
+      "redshift_bounds_inclusive_exclusive": [
+        5.4,
+        6.7
+      ],
+      "eligible_targets": 52,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 52,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 28,
+              "fraction_of_same_eligible_denominator": 0.5384615384615384
+            },
+            "o3n2_four_line_snr5": {
+              "count": 8,
+              "fraction_of_same_eligible_denominator": 0.15384615384615385
+            },
+            "seven_strong_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 28,
+              "fraction_of_same_eligible_denominator": 0.5384615384615384
+            },
+            "o3n2_four_line_snr5": {
+              "count": 7,
+              "fraction_of_same_eligible_denominator": 0.1346153846153846
+            },
+            "seven_strong_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 28,
+            "fraction_of_same_eligible_denominator": 0.5384615384615384
+          },
+          "o3n2_four_line_snr5": {
+            "count": 7,
+            "fraction_of_same_eligible_denominator": 0.1346153846153846
+          },
+          "seven_strong_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 0,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 0,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GN",
+        "redshift_bin": "high",
+        "gate_applies": false,
+        "eligible_targets": 52,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": null
+      }
+    },
+    {
+      "field": "GS",
+      "redshift_bin": "low",
+      "redshift_bounds_inclusive_exclusive": [
+        2.05,
+        3.5
+      ],
+      "eligible_targets": 622,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 622,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 443,
+              "fraction_of_same_eligible_denominator": 0.7122186495176849
+            },
+            "o3n2_four_line_snr5": {
+              "count": 87,
+              "fraction_of_same_eligible_denominator": 0.13987138263665594
+            },
+            "seven_strong_precision": {
+              "count": 10,
+              "fraction_of_same_eligible_denominator": 0.01607717041800643
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.001607717041800643
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 443,
+              "fraction_of_same_eligible_denominator": 0.7122186495176849
+            },
+            "o3n2_four_line_snr5": {
+              "count": 82,
+              "fraction_of_same_eligible_denominator": 0.13183279742765272
+            },
+            "seven_strong_precision": {
+              "count": 12,
+              "fraction_of_same_eligible_denominator": 0.01929260450160772
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.001607717041800643
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 443,
+            "fraction_of_same_eligible_denominator": 0.7122186495176849
+          },
+          "o3n2_four_line_snr5": {
+            "count": 78,
+            "fraction_of_same_eligible_denominator": 0.12540192926045016
+          },
+          "seven_strong_precision": {
+            "count": 10,
+            "fraction_of_same_eligible_denominator": 0.01607717041800643
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 1,
+            "fraction_of_same_eligible_denominator": 0.001607717041800643
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 10,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 10,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 10,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 2,
+              "passes_precision_threshold": 8,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 12,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 12,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 12,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 2,
+              "passes_precision_threshold": 10,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 10,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 10,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 10,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 2,
+            "passes_precision_threshold_in_both_apertures": 8,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GS",
+        "redshift_bin": "low",
+        "gate_applies": true,
+        "eligible_targets": 622,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      }
+    },
+    {
+      "field": "GS",
+      "redshift_bin": "middle",
+      "redshift_bounds_inclusive_exclusive": [
+        3.5,
+        5.25
+      ],
+      "eligible_targets": 381,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 381,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 274,
+              "fraction_of_same_eligible_denominator": 0.7191601049868767
+            },
+            "o3n2_four_line_snr5": {
+              "count": 41,
+              "fraction_of_same_eligible_denominator": 0.10761154855643044
+            },
+            "seven_strong_precision": {
+              "count": 2,
+              "fraction_of_same_eligible_denominator": 0.005249343832020997
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 2,
+              "fraction_of_same_eligible_denominator": 0.005249343832020997
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 274,
+              "fraction_of_same_eligible_denominator": 0.7191601049868767
+            },
+            "o3n2_four_line_snr5": {
+              "count": 42,
+              "fraction_of_same_eligible_denominator": 0.11023622047244094
+            },
+            "seven_strong_precision": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.0026246719160104987
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 1,
+              "fraction_of_same_eligible_denominator": 0.0026246719160104987
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 274,
+            "fraction_of_same_eligible_denominator": 0.7191601049868767
+          },
+          "o3n2_four_line_snr5": {
+            "count": 37,
+            "fraction_of_same_eligible_denominator": 0.09711286089238845
+          },
+          "seven_strong_precision": {
+            "count": 1,
+            "fraction_of_same_eligible_denominator": 0.0026246719160104987
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 1,
+            "fraction_of_same_eligible_denominator": 0.0026246719160104987
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 2,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 2,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 2,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 2,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 1,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 1,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 1,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 1,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 1,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 1,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 1,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GS",
+        "redshift_bin": "middle",
+        "gate_applies": true,
+        "eligible_targets": 381,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      }
+    },
+    {
+      "field": "GS",
+      "redshift_bin": "high",
+      "redshift_bounds_inclusive_exclusive": [
+        5.4,
+        6.7
+      ],
+      "eligible_targets": 162,
+      "support_counts_same_eligible_denominator": {
+        "eligible_denominator": 162,
+        "apertures": {
+          "R1000_3pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 104,
+              "fraction_of_same_eligible_denominator": 0.6419753086419753
+            },
+            "o3n2_four_line_snr5": {
+              "count": 4,
+              "fraction_of_same_eligible_denominator": 0.024691358024691357
+            },
+            "seven_strong_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          },
+          "R1000_5pix": {
+            "finite_positive_errors_all_nine": {
+              "count": 104,
+              "fraction_of_same_eligible_denominator": 0.6419753086419753
+            },
+            "o3n2_four_line_snr5": {
+              "count": 4,
+              "fraction_of_same_eligible_denominator": 0.024691358024691357
+            },
+            "seven_strong_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "nine_full_precision": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            },
+            "uniform_snr5_nine_line": {
+              "count": 0,
+              "fraction_of_same_eligible_denominator": 0.0
+            }
+          }
+        },
+        "both_apertures": {
+          "finite_positive_errors_all_nine": {
+            "count": 104,
+            "fraction_of_same_eligible_denominator": 0.6419753086419753
+          },
+          "o3n2_four_line_snr5": {
+            "count": 4,
+            "fraction_of_same_eligible_denominator": 0.024691358024691357
+          },
+          "seven_strong_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "nine_full_precision": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          },
+          "uniform_snr5_nine_line": {
+            "count": 0,
+            "fraction_of_same_eligible_denominator": 0.0
+          }
+        }
+      },
+      "weak_line_attrition_after_strong_support": {
+        "per_aperture": {
+          "R1000_3pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          },
+          "R1000_5pix": {
+            "O3_4363": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.1
+            },
+            "Ne3_3869": {
+              "starting_rows_with_all_seven_strong_lines": 0,
+              "lack_of_valid_positive_finite_flux_or_error": 0,
+              "valid_flux_error_but_precision_above_threshold": 0,
+              "passes_precision_threshold": 0,
+              "threshold_sigma_log10_flux_dex": 0.06
+            }
+          }
+        },
+        "both_apertures": {
+          "O3_4363": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 0,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.1
+          },
+          "Ne3_3869": {
+            "starting_rows_with_all_seven_strong_lines_in_both_apertures": 0,
+            "lack_of_valid_positive_finite_flux_or_error_in_either_aperture": 0,
+            "valid_flux_error_but_precision_above_threshold_in_either_aperture": 0,
+            "passes_precision_threshold_in_both_apertures": 0,
+            "threshold_sigma_log10_flux_dex": 0.06
+          }
+        }
+      },
+      "paired_ratio_change": {
+        "paired_complete_nine_line_targets_both_apertures": 0,
+        "per_ratio_pooled_across_target_median_absolute_change": {
+          "HBaB_4861_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "HBaA_6563_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_5007_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "N2_6584_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O2_3727_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6718_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "S2_6732_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "O3_4363_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          },
+          "Ne3_3869_over_HBaB_4861": {
+            "paired_complete_targets": 0,
+            "median_absolute_3pix_minus_5pix_dex": null
+          }
+        },
+        "individual_target_values_reported": false,
+        "apertures_share_exposures_no_independence_claim": true
+      },
+      "advance_gate": {
+        "field": "GS",
+        "redshift_bin": "high",
+        "gate_applies": false,
+        "eligible_targets": 162,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": null
+      }
+    }
+  ],
+  "broad_comparison_support_gate": {
+    "minimum_eligible_per_low_or_middle_field_cell": 30,
+    "minimum_both_aperture_nine_line_targets_per_low_or_middle_field_cell": 15,
+    "four_required_cells": [
+      {
+        "field": "GN",
+        "redshift_bin": "low",
+        "gate_applies": true,
+        "eligible_targets": 382,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      },
+      {
+        "field": "GN",
+        "redshift_bin": "middle",
+        "gate_applies": true,
+        "eligible_targets": 227,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      },
+      {
+        "field": "GS",
+        "redshift_bin": "low",
+        "gate_applies": true,
+        "eligible_targets": 622,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      },
+      {
+        "field": "GS",
+        "redshift_bin": "middle",
+        "gate_applies": true,
+        "eligible_targets": 381,
+        "minimum_eligible_targets": 30,
+        "both_aperture_nine_line_supported_targets": 0,
+        "minimum_both_aperture_nine_line_supported_targets": 15,
+        "passed": false
+      }
+    ],
+    "passed": false,
+    "high_bin_is_descriptive_only": true
+  },
+  "interpretation_limit": "Unavailable errors can reflect spectral coverage or fit failures. Positive flux/precision thresholds select the measured-line population and are not an unbiased census. Paired apertures share exposures.",
+  "source_schema_header_only_preflight": {
+    "status": "schema_valid",
+    "source": {
+      "file": "jades-dr4-combined.fits",
+      "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      "bytes": 94124160
+    },
+    "extensions": {
+      "Obs_info": {
+        "header_row_count": 5190,
+        "header_column_count": 61,
+        "required_columns_present": true,
+        "required_column_count": 5
+      },
+      "R1000_3pix": {
+        "header_row_count": 5190,
+        "header_column_count": 120,
+        "required_columns_present": true,
+        "required_column_count": 20
+      },
+      "R1000_5pix": {
+        "header_row_count": 5190,
+        "header_column_count": 120,
+        "required_columns_present": true,
+        "required_column_count": 20
+      }
+    },
+    "table_values_accessed": false
+  },
+  "status": "scored"
+}

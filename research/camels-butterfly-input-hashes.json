@@ -1,0 +1,33 @@
+{
+  "protocol": "P-0100",
+  "files": {
+    "camels-tng-be0-tree.hdf5": "6d31568ad52aa86ee2fb3b585f3874ae89a4bddae947fdcaded5faaef9dc9838",
+    "camels-tng-be1-tree.hdf5": "2ea96534077ae8ae4b4de377c9978f85e35ff91e455a36f59f06ee7a1d6d33b8",
+    "camels-tng-be2-tree.hdf5": "296fbb8b68a2d9585c56ac85e186771331141b75b5b7d8f3438dc0e95d1a67ac",
+    "camels-tng-be3-tree.hdf5": "df040bb61b254f7e7ca23441a88f86741c9e570511f5e1846e08f25c5cf33826",
+    "camels-tng-be4-tree.hdf5": "dfc608be1162d6fb3685a552820b543b4bdc7dad4e15ac469a7eea37f48add88",
+    "camels-tng-be5-tree.hdf5": "e50fb85cc4aa0026b12af8164b13de6eef839aa076ee8d925079994296ae816e"
+  },
+  "native_header_metadata": {
+    "24": {
+      "file": "camels-tng-be0-groups-072.hdf5",
+      "sha256": "88530097aea59b6cb0055ee50e67755548f58c7573123f1abf4d8d38656faa8e",
+      "archive_snapshot": 72,
+      "box_ckpc_over_h": 25000.0,
+      "scale_factor": 0.6505079852691187,
+      "redshift": 0.5372601453713048,
+      "hubble_param": 0.6711
+    },
+    "33": {
+      "file": "camels-tng-be0-groups-090.hdf5",
+      "sha256": "4398be44922fa9efb598a4d8dd4537d46d9712805bd2a73fe5db8ad750487c99",
+      "archive_snapshot": 90,
+      "box_ckpc_over_h": 25000.0,
+      "scale_factor": 0.9999999999999998,
+      "redshift": 2.220446049250313e-16,
+      "hubble_param": 0.6711
+    }
+  },
+  "source_template": "https://users.flatironinstitute.org/~camels/SubLink_gal/IllustrisTNG/BE/BE_{n}/tree_extended.hdf5",
+  "native_header_source_template": "https://users.flatironinstitute.org/~camels/FOF_Subfind/IllustrisTNG/L25n256/BE/BE_0/groups_{snapshot:03d}.hdf5"
+}
