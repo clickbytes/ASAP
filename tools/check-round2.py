@@ -1,5 +1,8 @@
 """Offline control runs for the two-hour programme. Never opens held-out fluxes."""
 import json
+import hashlib
+import math
+from itertools import product
 import argparse
 from pathlib import Path
 import subprocess
@@ -12,6 +15,45 @@ root = Path(__file__).resolve().parents[1]
 
 def saved(name):
     return json.loads((root / "analysis/round2" / (name + ".json")).read_text(encoding="utf-8"))
+
+
+def verify_drift():
+    primary = saved("05/paired-drift")
+    other = saved("02/paired-drift-verification")
+    # Hash the actual historical input. The original catalogue is not needed here.
+    fixture = root / "results/radial-fixed-worldline-drift.json"
+    # P-0083 pinned the Windows checkout bytes, while Git stores LF.
+    lf = fixture.read_bytes().replace(b"\r\n", b"\n")
+    assert hashlib.sha256(lf).hexdigest() == "ef7ae255960fa69ec21fdbb499ed226f38ce27726f9d5acd4096960ca22b3471"
+    digest = hashlib.sha256(lf.replace(b"\n", b"\r\n")).hexdigest()
+    assert digest == primary["source_sha256"] == other["input_sha256"]
+    fields = ("offset", "angular_sd_uas_yr", "velocity_sd_cm_s_decade", "rho", "calibration")
+    def keyed(record):
+        table = {tuple(c[k] for k in fields): c for c in record["cases"]}
+        assert len(table) == len(record["cases"]) == 108
+        return table
+    a, b = keyed(primary), keyed(other)
+    maximum = 0.0
+    grid = product((.1, .5), (100, 1, .01), (10, 1, .01), (-.5, 0, .5), (False, True))
+    for key in grid:
+        c, v = a[key], b[key]
+        for label in ("angular_norm", "velocity_norm", "linked_norm", "split_norm"):
+            assert c[label] > 0 and math.isfinite(v[label])
+            maximum = max(maximum, abs(c[label]-v[label])/c[label])
+            if key[-1]:
+                assert c[label] <= a[key[:-1]+(False,)][label]+1e-10
+        assert c["linked_norm"] + 1e-10 >= c["split_norm"]
+        if not key[-2]:
+            assert math.isclose(c["split_norm"], math.hypot(c["angular_norm"], c["velocity_norm"]), rel_tol=1e-9)
+        for method in ("linked", "split"):
+            norm = c[method+"_norm"]
+            assert math.isclose(norm/3, c[method+"_error_multiplier_for_norm3"])
+            if key[1:4] == (1, 1, 0):
+                assert norm < 3
+    # Numerical regression tolerance only. The mixed-unit eigen solver has
+    # covariance scale ratios up to 1e8 before the additional offsets.
+    assert maximum < 5e-8
+    print(f"P-0136 paired grid verified, max relative solver difference {maximum:.3g}")
 
 
 def check_records():
@@ -136,6 +178,12 @@ if __name__ == "__main__":
     parser.add_argument("--act", action="store_true", help="also require the separately staged ACT catalogue")
     args = parser.parse_args()
     check_records()
+    verify_drift()
+    assert check("drift-precision.py")["maximum_relative_error_vs_primary"] < 1e-9
+    assert check("02/verify-mask-drift.py")["paired_grid_scored"] is False
+    assert check("05/paired-drift.py")["historical_rows_read"] is False
+    assert check("02/verify-paired-drift.py")["historical_grid_scored"] is False
+    check("05/paired-drift-span.py")
     forward = check("01/now_population.py")
     inverse = check("04/production_inverse.py")
     for a, b in zip(forward["ratio_envelope_arbitrary_source_timing"], inverse["five_gyr_envelope"], strict=True):

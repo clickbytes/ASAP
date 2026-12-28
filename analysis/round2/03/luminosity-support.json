@@ -1,0 +1,70 @@
+{
+  "kind": "outcome-blind luminosity role support",
+  "rows": 79572,
+  "outcomes_accessed": false,
+  "multirow_rows": 11468,
+  "reference_equals_full_group_unique_brightest_in_multirow_roster": true,
+  "role_profiles": {
+    "singleton": {
+      "rows": 68104,
+      "logL_quantiles_0p05_0p5_0p95": [
+        8.99917996265422,
+        9.691679981372863,
+        10.189837441783638
+      ]
+    },
+    "other": {
+      "rows": 8663,
+      "logL_quantiles_0p05_0p5_0p95": [
+        8.97823877930764,
+        9.668360659774347,
+        10.151748964359287
+      ]
+    },
+    "reference": {
+      "rows": 2805,
+      "logL_quantiles_0p05_0p5_0p95": [
+        9.328619698427092,
+        9.912035913221732,
+        10.28872655218326
+      ]
+    }
+  },
+  "residual_indicator_order": [
+    "reference",
+    "other"
+  ],
+  "residual_norm2_before_logL": [
+    2583.3195420091606,
+    7669.006231394851
+  ],
+  "residual_norm2_after_logL": [
+    2561.7636151039874,
+    7658.888397587635
+  ],
+  "residual_information_fraction_after_logL": [
+    0.9916557256837037,
+    0.9986806851498182
+  ],
+  "joint_information_retention_eigenvalues": [
+    0.9907446575106604,
+    1.0000000000000002
+  ],
+  "retained_stratum_by_quarter_dex_luminosity_cells": 1255,
+  "cells_with_reference_and_other": 637,
+  "rows_by_single_reference_other_in_both_role_cells": [
+    55697,
+    2661,
+    7045
+  ],
+  "cells_at_least10_each_three_roles": 48,
+  "rows_by_single_reference_other_in_ten_per_role_cells": [
+    11373,
+    695,
+    1467
+  ],
+  "luminosity_binning_is_descriptive_not_new_inclusion_rule": true,
+  "synthetic_exact_rank_alias_rejected": true,
+  "brightest_indicator_control_within_multirow_roster_aliases_role": true,
+  "luminosity_units": "log10 r-band Lgal in solar luminosity/h^2 as documented by vendor"
+}

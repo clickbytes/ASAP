@@ -1,0 +1,63 @@
+{
+  "cases": 108,
+  "maximum_absolute_norm_error": 1.0658854776579574e-07,
+  "maximum_error_divided_by_max_one_norm": 1.930066553356972e-08,
+  "exploratory_1e_9_comparison_passed": false,
+  "benchmark_cases": [
+    {
+      "offset": 0.1,
+      "angular_sd_uas_yr": 1,
+      "velocity_sd_cm_s_decade": 1,
+      "rho": 0,
+      "calibration": false,
+      "linked_norm": 0.05974660426568572,
+      "split_norm": 0.052056562563964,
+      "angular_norm": 0.020555187780347192,
+      "velocity_norm": 0.04782645670850557,
+      "linked_error_multiplier_for_norm3": 0.019915534755228573,
+      "split_error_multiplier_for_norm3": 0.017352187521321335
+    },
+    {
+      "offset": 0.1,
+      "angular_sd_uas_yr": 1,
+      "velocity_sd_cm_s_decade": 1,
+      "rho": 0,
+      "calibration": true,
+      "linked_norm": 0.05335074406175998,
+      "split_norm": 0.051990448379736126,
+      "angular_norm": 0.020387399935933366,
+      "velocity_norm": 0.04782635932807704,
+      "linked_error_multiplier_for_norm3": 0.017783581353919994,
+      "split_error_multiplier_for_norm3": 0.017330149459912042
+    },
+    {
+      "offset": 0.5,
+      "angular_sd_uas_yr": 1,
+      "velocity_sd_cm_s_decade": 1,
+      "rho": 0,
+      "calibration": false,
+      "linked_norm": 0.17875244875619875,
+      "split_norm": 0.13881186489489025,
+      "angular_norm": 0.08967090777121844,
+      "velocity_norm": 0.10596160689175488,
+      "linked_error_multiplier_for_norm3": 0.059584149585399586,
+      "split_error_multiplier_for_norm3": 0.046270621631630086
+    },
+    {
+      "offset": 0.5,
+      "angular_sd_uas_yr": 1,
+      "velocity_sd_cm_s_decade": 1,
+      "rho": 0,
+      "calibration": true,
+      "linked_norm": 0.14192950356645856,
+      "split_norm": 0.13427595949820914,
+      "angular_norm": 0.0830143473555241,
+      "velocity_norm": 0.10553980970373708,
+      "linked_error_multiplier_for_norm3": 0.04730983452215285,
+      "split_error_multiplier_for_norm3": 0.044758653166069716
+    }
+  ],
+  "wall_seconds": 0.1947826,
+  "all_calibration_contraction_checks_pass": true,
+  "source_hash_matches": true
+}

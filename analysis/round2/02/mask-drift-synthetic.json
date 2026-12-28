@@ -1,0 +1,15 @@
+{
+  "protocol": "P-0137",
+  "paired_grid_scored": false,
+  "synthetic": {
+    "linked_acceleration_null": true,
+    "velocity_monopole_null": true,
+    "split_channel_identity": true,
+    "linked_dominance": true,
+    "dense_whitening": true,
+    "matrix_operator_equivalence": true,
+    "injected_nuisance_null": true
+  },
+  "solver": "within-cell mean square-root shrink and normalized SVD",
+  "runtime_seconds": 0.0014001000090502203
+}

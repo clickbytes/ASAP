@@ -1,0 +1,7 @@
+{
+  "protocol": "P-0136",
+  "scope": "same-design numerical audit",
+  "joint_norms": 216,
+  "maximum_relative_error_vs_primary": 4.1041220991030893e-14,
+  "runtime_seconds": 0.046536199981346726
+}
