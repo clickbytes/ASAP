@@ -1,5 +1,7 @@
 # Two-hour research log
 
+The [frozen archive](ROUND2-ARCHIVE.md) closes at 4786060. The [literature assessment](ROUND2-ASSESSMENT.md) and [I-0132](../iterations/I-0132.md) were completed afterwards and are excluded from the two-hour record.
+
 2026-12-28 · 10:24:31–12:24:31 UTC research window. Starting point [I-0128](../iterations/I-0128.md), revision 467ba24. Six GPT-6.1 Sol specialists rotated through three worker slots. The lead coordinated, integrated, tested and performed additional calculations. Reanalyses remain exploratory. A separate implementation is software verification. Shared data and model assumptions count once.
 
 ## Read the results

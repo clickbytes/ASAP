@@ -1,5 +1,7 @@
 # Research graph and decision gates
 
+**After [I-0132](../iterations/I-0132.md).** The [six-direction review](ROUND2-ASSESSMENT.md) prioritizes a matched GAMA transfer audit. First remove or account for overlapping SDSS objects, align apertures and group definitions, and assess support without reading target outcomes. If support is adequate, commit a prediction and a failure criterion before testing. Otherwise document what cannot be compared. For sky tests, verify the background fit against redshift-only controls before spending computation on denser angular grids.
+
 The [first six-direction review](../iterations/I-0128.md) identifies a sensitivity ceiling for the local multiscale estimator and tests how much two forecast comparisons depend on sample composition. The next observational dependency is compatible external-field coverage, alongside group membership and survey completeness for B0.
 
 The [six research flows](DISTORTION-FLOWS.md) organize proposed work after I-0127. Start by checking measurement transfer and the support for a comparison of galaxy environments. Develop clock and gravity controls in parallel before interpreting sky patterns across scales.

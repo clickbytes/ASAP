@@ -1,5 +1,10 @@
 # Negative results and scope of exclusions
 
+## 2026-12-28 · After the two-hour session
+
+- [P-0141](../iterations/I-0132.md) reduced raw velocity errors with a reference common to all angles. Its contribution to centered velocities vanishes. Adding a redshift knot separately increased centered RMS by 3.39% at scale 1 and redshift 0.45.
+- [P-0142](../results/monopole-mask.json) retains zero passing directions for both offsets once the known redshift-only correction is represented in the fit. Three apparent crossings at the larger offset were sensitive to omitting that column. The pure background never crossed the threshold. No sky drift was measured.
+
 ## 2026-12-28 · Two-hour follow-up
 
 - [P-0128](../iterations/I-0129.md) missed the 0.005 dex SDSS size gate. Splitting catalogue roles changed the estimand. The [small predictive improvement](../iterations/I-0130.md) does not reverse the failure.

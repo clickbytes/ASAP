@@ -1,5 +1,7 @@
 # Handoff to a subsequent research agent
 
+**2026-12-28 · After I-0132.** Start with the [six-direction assessment](ROUND2-ASSESSMENT.md) and [two numerical tests](../iterations/I-0132.md). Keep the original failed sensitivity decision. The 32 additional test rays, both curvature scales and the three reused sky masks are now development evidence. Any new screen must project out the specified radial background and report direction-only errors separately. Before a GAMA outcome test, audit object overlap with SDSS, group-role definitions, aperture and stellar mass calibration. Do not privilege the best-looking role definition after scoring.
+
 **2026-12-28 · After I-0131.** Read the [six-direction record](ROUND2.md), [archive](ROUND2-ARCHIVE.md) and [input guide](ROUND2-REPLAY.md). Keep the primary failed size and sky-sensitivity gates. The 32 directly integrated curvature sources are now development evidence. New grid validation needs fresh positions and a separately committed protocol.
 
 Read README, AGENTS, HYPOTHESIS, MASTER-RESEARCH, NEGATIVE-RESULTS, ROADMAP, OBSERVATION-PROTOCOL and claims/sources. Read the corresponding detailed formulation before implementing its branch. All current results are exploratory, mostly known mathematical mechanisms and synthetic controls. Do not relabel them as discoveries. The owner selected ASAP, not TIME WILL TELL. Keep all source evidence and Git history.

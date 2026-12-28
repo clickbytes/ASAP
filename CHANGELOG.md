@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — Archive, literature review and numerical follow-up
+
+- The [archive](docs/ROUND2-ARCHIVE.md) maps 48 commits, 251 paths and 16 protocol chains. The [replay guide](docs/ROUND2-REPLAY.md) separates offline checks from catalogue-dependent work.
+- The [six-direction assessment](docs/ROUND2-ASSESSMENT.md) reviews sources S59–S69 and specifies the requirements for an external galaxy comparison.
+- [I-0132](iterations/I-0132.md) compares 32 fresh synthetic rays and examines a redshift-only correction on three existing sky masks. The apparent sensitivity gain disappears after the background fit is expanded. No empirical status changed.
+
 ## 2026-12-28 — Two-hour follow-up, I-0129 through I-0131
 
 - [Six-direction log](docs/ROUND2.md) and P-0125 through P-0140 separate existing evidence, predictions, negative results and numerical verification.

@@ -91,3 +91,17 @@ Retrospective ledger for [the archived session](../docs/ROUND2-ARCHIVE.md). Each
 | C-0064 | Numerical artifact. The original interpolation of a unit axial acceleration leaves projected norm 0.82281–0.99571 on these masks. | [P-0138](../analysis/round2/05/mask-interpolation.json). A pure acceleration that cancels on the same mask with the original interpolation would contradict this result. |
 | C-0065 | Synthetic comparison. The cosine rule reduced both directional RMS errors at all four tested redshifts. | [I-0131](../iterations/I-0131.md). Check each of eight inequalities separately. Both ray sets use the same physical solver. |
 | C-0066 | Counterexample. At redshift 0.3 raw velocity RMS rose 1.78%, from 0.00061849 to 0.00062952 cm/s per decade. | [Transfer arithmetic](../analysis/round2/04/transfer-review.json). Reproduce without subtracting the angle mean. Time-step diagnostics do not bound all model errors. |
+
+## 2026-12-28 · Post-session tests
+
+[I-0132](../iterations/I-0132.md) describes the assumptions, units and resolution checks. The recorded ranges span deterministic cases. Opposite orientations use the same positions. All drift signals are synthetic. The background equation follows S69 as identified in the [source ledger](../sources/README.md).
+
+| ID | Status and statement | Evidence and challenge |
+|---|---|---|
+| C-0067 | Synthetic interpolation. With a fixed homogeneous reference the coarse-grid raw velocity RMS decreases by 94.75–95.50% across four cases. | [P-0141 results](../results/redshift-grid.json). Recompute in cm/s per decade against each fresh direct ray and retain all four scale and redshift combinations. |
+| C-0068 | Algebraic identity. The reference correction cancels after centering at each fixed redshift and displacement. | [Explicit cell weights](../analysis/verify-redshift-grid.py). Any angular dependence in the additive correction breaks the argument. Numeric tolerance 1e−11 cm/s per decade. |
+| C-0069 | Synthetic counterexample. Adding the midpoint knot increases centered velocity RMS by 3.39% at scale 1, z=0.45. | [Arithmetic review](../results/redshift-grid-review.json). Recompute both centered errors over the same eight direct rays. |
+| C-0070 | Synthetic background control. The original fit leaves a pure-background norm of 2.346–2.668 error units across three masks. | [P-0142 table](../results/monopole-mask.json). Replay with the pinned metadata and covariance. A value reaching 3 would reverse the threshold decision for that mask. |
+| C-0071 | Synthetic design diagnostic. At the larger offset three of six restored templates reach norm 3 under the original fit. | [P-0142 procedure](../protocols/P-0142.md). Count signed axes without selecting a preferred direction. The design required four. |
+| C-0072 | Negative sensitivity result. After adding the common correction to the fit, none of the twelve templates reaches 3. | [Projection results](../results/monopole-mask.json). Test both reduction methods and require agreement of the two adjusted templates to 1e−8 error units. |
+| C-0073 | Synthetic response. Absolute projection of the background residual along each unit template direction is below 0.028 error units. | [Covariance reduction](../analysis/monopole-mask.py). Recompute the signed inner product divided by the template norm before taking its absolute value. |

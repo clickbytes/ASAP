@@ -56,3 +56,12 @@ Do not overwrite a published result to compare a replay. Use a separate output d
 ### What must not be silently promoted
 
 The 14 CEERS pointing/source rows are a conditional metadata ceiling, not 14 verified spectra. The 162,377 GAMA metadata matches precede scientific cuts. A discrepancy in the prevalence of a stellar tag is not an abundance difference in dex or a measure of life. Atmospheric or astrophysical systematics, source acceleration and past production can be degenerate with a desired signal. Preserve the sub-threshold size result, the failed sky design and the raw-velocity counterexample in any subsequent summary.
+
+## After the archive · I-0132 and the English report
+
+[The assessment](ROUND2-ASSESSMENT.md) follows the archived session. [I-0132](../iterations/I-0132.md) gives the later protocols, recorded execution times and failure history. Its tables and the [interactive report](round2/report.html) use the saved results. The historical session did not have these two follow-up scores.
+
+- Run `python -B tools/check-followup.py` from the repository root with assertions enabled. It checks the stored interpolation, scalar endpoint reductions, figure, projection identities, report links and all 24 displayed sky scores. It does not integrate new photon paths or read the original quasar file.
+- Open `docs/round2/report.html` in a browser with the two adjacent SVGs. Alternatively, run `python -B tools/round2-report.py --out <external-report.html>` with a path in the chosen build directory. This [bundler](../tools/round2-report.py) embeds both figures. Use `--revision` with the full published commit to pin the outbound evidence links. The calculator runs offline. Its five-Gyr example uses the fixed laboratory inputs and conditional supply model in [I-0130](../iterations/I-0130.md).
+- To repeat the expensive calculations, run `python -B analysis/redshift-grid.py --score --workers 6` and `python -B analysis/monopole-mask.py --score`. Store standard output in separate external JSON files. The first command reuses P-0077 nodes. The second needs the [pinned metadata](../research/quasar-astrometric-drift-inputs.json) and original fixtures. Compare numerical values and row identities, excluding run times. Keep all existing scored files intact.
+- A separate numerical reduction can expose arithmetic errors. Shared solutions, masks and modelling choices still limit independence. The quasar calculation provides no measured drift or fitted distance to a centre.

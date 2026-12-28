@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASAP | What can we infer from distant light?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#153447;background:#f1f5f5;font:17px/1.55 system-ui,sans-serif}
+main{max-width:1090px;margin:auto;padding:20px}
+header{background:#12354c;color:white;padding:clamp(20px,4vw,48px);border-radius:16px}
+h1{font-size:clamp(30px,5vw,51px);line-height:1.13;letter-spacing:-.03em;max-width:24ch;margin:22px 0}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.23;margin:10px 0}
+h3{font-size:21px;margin:6px 0;line-height:1.28}
+p{max-width:85ch}
+small{font-size:13px;font-weight:700;letter-spacing:.07em;color:#146953}
+header small,header a{color:#97edd3}
+a{color:#125d78;text-underline-offset:3px}
+section,article{background:white;border-radius:14px;padding:clamp(17px,3vw,34px);margin-top:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+figure{overflow:auto;margin:20px 0}
+img,svg{display:block;width:100%;height:auto;min-width:800px}
+figcaption{font-size:15px;color:#42596b}
+footer{padding:24px 12px;font-size:15px}
+.note,output{background:#e8f6f1;border-left:4px solid #197861;padding:16px;display:block;margin:18px 0}
+label{display:block;font-weight:550}
+label b{color:#14755e;float:right;margin-left:12px}
+input[type=range]{width:100%;margin:12px 0 22px;accent-color:#147d64}
+button{background:#12354c;color:white;border:0;border-radius:8px;font:inherit;padding:9px 16px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:16px;text-align:right}
+td,th{border-bottom:1px solid #d5e0df;padding:8px 6px}
+td:first-child,th:first-child{text-align:left}
+td strong{color:#9e3f13}
+caption{text-align:left;font-weight:bold;margin:10px 0}
+@media(max-width:720px){main{padding:10px}.cards{grid-template-columns:1fr}td,th{font-size:14px;padding:7px 3px}figure{margin:12px 0}}
+@media(max-width:380px){td,th{font-size:12px;padding:7px 2px}th{overflow-wrap:anywhere}table{table-layout:fixed}th:first-child{width:12%}th:nth-child(2){width:27%}}
+@media print{img,svg{min-width:0}body{font-size:10pt}header{background:white;color:#12354c}header small,header a{color:#146953}figure,article,table{break-inside:avoid}main{padding:0}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<small>ASAP &nbsp; / &nbsp; 28 DECEMBER 2026 &nbsp; / &nbsp; SIX RESEARCH DIRECTIONS</small>
+<h1>What can we infer from distant light?</h1>
+<p>Our simulations predicted a change in velocity much more accurately once we corrected an interpolation error. The correction was the same in every direction at a given redshift. It tells us how to improve the calculation and leaves our position in the Universe unresolved.</p>
+<nav><a href="#sky">Sky tests</a><a href="#galaxies">Galaxy data</a><a href="#clock">Isotope calculator</a><a href="#next">Six next steps</a><a href="#records">Records</a></nav>
+</header>
+<section id="sky">
+<small>01 / SIMULATED LIGHT PATHS</small>
+<h2>How can a 95% improvement tell us nothing new about direction?</h2>
+<p>Imagine adding the same number to every velocity at one redshift. Individual predictions can come much closer to the correct values while every difference between two directions stays exactly the same.</p>
+<p>We tested this on 32 new simulated sources at two redshifts, using two curvature profiles from the same family. We subtracted a known homogeneous expansion curve at the grid points, interpolated the remainder and restored the curve at the target. Raw root-mean-square error fell by <strong>94.75–95.50%</strong> on the coarse grid. The right panel shows what survived after removing the average over angles.</p>
+<figure><img src="redshift-grid.svg" alt="The reference lowers raw RMS by about 95 percent. Within each grid, directional errors do not change."></figure>
+<p>Adding a redshift point improved the raw calculation separately. At one of the four settings it increased the directional velocity error by 3.39%. Both numerical checks use the same physical solver.</p>
+<h2>What happens on the real quasar footprint?</h2>
+<p>We used measured positions and redshifts for 19,345 to 25,264 quasars per mask. We simulated their motion and redshift drift. The score is a template norm in assumed error units. The design required at least four of six orientations to reach 3. Opposite orientations use the same objects.</p>
+<table>
+<caption>Larger assumed observer offset, 0.5 c/H₀</caption>
+<thead><tr><th>Axis</th><th>Background<br>alone</th><th>Original</th><th>Corrected<br>template</th><th>Updated<br>fit</th></tr></thead>
+<tbody>
+<tr><td>+X</td><td>2.346</td><td>1.392</td><td>2.734</td><td>1.392</td></tr>
+<tr><td>−X</td><td>2.346</td><td>1.212</td><td>2.649</td><td>1.212</td></tr>
+<tr><td>+Y</td><td>2.668</td><td>1.933</td><td><strong>3.283</strong></td><td>1.933</td></tr>
+<tr><td>−Y</td><td>2.668</td><td>1.887</td><td><strong>3.284</strong></td><td>1.887</td></tr>
+<tr><td>+Z</td><td>2.626</td><td>0.632</td><td>2.701</td><td>0.632</td></tr>
+<tr><td>−Z</td><td>2.626</td><td>1.749</td><td><strong>3.141</strong></td><td>1.749</td></tr>
+</tbody>
+</table>
+<p class="note"><strong>Three apparent crossings disappeared.</strong> When we corrected the template alone, the original fit could not absorb the common curve. Allowing that curve in the fit brought every score below 3 at both offsets. The background alone stayed below 3 throughout.</p>
+<p>The background’s projection along any fixed direction template was below 0.028 error units. Most of the extra score came from a common residual. We have no measured drift here and no estimate of the distance to a cosmic centre.</p>
+<p>Earlier tests found a separate problem. Linear interpolation in angle distorted a known observer acceleration pattern. Preserving its sine and cosine dependence removed that artifact in the control. That change improved directional errors on 32 earlier rays but raised raw velocity error at redshift 0.3 by 1.78%.</p>
+<a href="../../iterations/I-0132.md">Both new tests and verification</a> · <a href="../../iterations/I-0131.md">Original design and controls</a>
+</section>
+<section id="galaxies">
+<small>02 / OBSERVED GALAXY SPECTRA</small>
+<h2>A small difference between groups barely helped individual predictions</h2>
+<p>The SDSS comparison used four emission lines to estimate gas oxygen abundance. Group entries and single entries differed by <strong>+0.00303 dex</strong> after standardizing comparison classes. The initial benchmark was +0.005 dex. Nitrogen, ionization and the portion of a galaxy captured by the instrument can all affect this indicator.</p>
+<figure><img src="oxygen.svg" alt="The oxygen proxy difference falls below the original benchmark after matching. The two catalogue roles show opposite associations with single entries."></figure>
+<p>The group catalogue names its brightest member as the reference. Only 32 of 9,182 groups had both roles within the same comparison class. Most comparisons therefore cross group boundaries. The role difference could partly reflect luminosity.</p>
+<p>For 79,572 galaxies, adding catalogue role reduced mean squared prediction error by 0.05960%. After excluding shared spectroscopic plates from training it fell by <strong>0.05907%</strong>. Root-mean-square error changed from 0.045839 to 0.045825 dex. The model improved in 67 of 101 spatial blocks. Overlapping training sets limit their independence.</p>
+<p><strong>Next observation.</strong> Check for common objects and compatible apertures, stellar masses and group membership in GAMA. Fix the role definitions before comparing outcomes. A loss of the association would help identify how much the original catalogue mattered.</p>
+<a href="../../iterations/I-0129.md">Group comparisons</a> · <a href="../../iterations/I-0130.md">Prediction tests</a>
+</section>
+<section id="clock">
+<small>03 / SYNTHETIC ISOTOPE CALCULATOR</small>
+<h2>What could be there today?</h2>
+<p>Suppose the ²³⁵U to ²³⁸U number ratio was 0.1 when the light left a population. We use fixed half-lives of 0.704 and 4.468 billion years. New material has the same initial ratio and no material escapes. One Gyr is a billion years of elapsed time in the population’s own frame.</p>
+<p>We choose this elapsed time. Converting a measured redshift into a later local state would require a cosmological model and the intervening history of this specific population.</p>
+<label for="age">Elapsed proper time since emission (Gyr) <b id="years"></b></label><input id="age" type="range" min="0" max="14" step=".01" value="5">
+<label for="cap">Maximum incoming ²³⁸U relative to the starting inventory <b id="yieldValue"></b></label><input id="cap" type="range" min="0" max="1" step=".01" value="1">
+<label for="pause">Final interval without additions (Gyr) <b id="gap"></b></label><input id="pause" type="range" min="0" max="2" step=".01" value="0">
+<figure style="overflow:visible"><svg id="rangeChart" style="min-width:0" viewBox="0 0 640 280" role="img" aria-label="Allowed uranium isotope ratios over time. The orange line marks the example ratio of 0.08.">
+<path d="M66 20V232H618 M66 126H618 M66 20H618" stroke="#bfd1d9" fill="none"/>
+<path id="band" fill="#abe1ce"/><path id="topedge" stroke="#0f785b" stroke-width="3" fill="none"/><path id="bottomedge" stroke="#173c57" stroke-width="3" fill="none"/>
+<path d="M66 62.4H618" stroke="#ba5110" stroke-dasharray="7 4" stroke-width="2"/>
+<path id="cursor" stroke="#263542" stroke-width="2"/>
+<g font-size="18" fill="#153447" text-anchor="end"><text x="58" y="26">0.10</text><text x="58" y="68" fill="#ba5110">0.08</text><text x="58" y="132">0.05</text><text x="58" y="237">0</text></g>
+<g font-size="17" text-anchor="middle" fill="#153447"><text x="66" y="256">0</text><text x="263" y="256">5</text><text x="460" y="256">10</text><text x="578" y="256">13</text><text x="337" y="276">Proper time (Gyr)</text></g></svg></figure>
+<output id="result" style="display:block;padding:14px;background:#edf6f3" aria-live="polite"></output>
+
+<p>The lower edge describes closed decay. The upper edge puts all allowed additions at the last possible moment. The orange line marks a final ratio of 0.08. Under the starting assumptions it fits <strong>0.269–0.660 Gyr or at least 8.931 Gyr</strong>. The curve shows only the first 14 Gyr. Set the final interval without additions to 0.27 Gyr to remove the older solution.</p>
+<button type="button" id="reset">Reset example</button>
+<p>Another measurement could help. With the default supply assumptions and a final ratio of 0.08, a remaining ²³⁸U inventory of 80% of its starting amount requires at least 11.812 Gyr. An inventory of 170% allows only 0.269–0.559 Gyr. At 115%, two histories still fit. A conserved reference, the initial composition and the assumed replenishment ratio have yet to be established for a real target.</p>
+<a href="../../iterations/I-0130.md">Mathematical bounds, supply assumptions and limitations</a>
+</section>
+<script>
+const el=id=>document.getElementById(id);
+function bounds(t,q,h){
+const slow=x=>2**(-x/4.468), fast=x=>2**(-x/.704), lower=.1*fast(t)/slow(t);
+return [lower,t<h?lower:.1*(fast(t)+q*fast(h))/(slow(t)+q*slow(h))];
+}
+const fmt=(x,n)=>x.toFixed(n);
+function draw(){
+const [t,q,h]=["age","cap","pause"].map(id=>Number(el(id).value));
+["years","yieldValue","gap"].forEach((id,i)=>el(id).textContent=fmt([t,q,h][i],2));
+const x=u=>66+552*u/14, y=r=>232-2120*r;
+const points=Array.from({length:701},(_,i)=>i/50);
+const paths=[0,1].map(k=>points.map(u=>x(u)+","+y(bounds(u,q,h)[k])));
+el("band").setAttribute("d","M"+paths[1].join(" L")+" L"+paths[0].slice().reverse().join(" L")+"Z");
+["bottomedge","topedge"].forEach((id,i)=>el(id).setAttribute("d","M"+paths[i].join(" L")));
+el("cursor").setAttribute("d","M"+x(t)+" 20V232");
+const [lo,hi]=bounds(t,q,h);
+el("result").textContent="After "+fmt(t,2)+" Gyr, the allowed ratio is "+fmt(lo,6)+" to "+fmt(hi,6)+". A ratio of 0.08 "+(lo<=.08&&hi>=.08?"is possible.":"falls outside these model bounds.");
+}
+["age","cap","pause"].forEach(id=>el(id).oninput=draw);
+el("reset").onclick=()=>{el("age").value=5;el("cap").value=1;el("pause").value=0;draw()};draw();
+</script>
+<section id="next">
+<small>04 / RESEARCH PRIORITIES</small>
+<h2>What would change the conclusion?</h2>
+<p>The first observational priority is a comparison with another galaxy catalogue. A separate experimental question is whether chemical similarity to our neighbourhood survives a change of survey. Shared chemistry alone cannot establish habitability or life.</p>
+</section>
+<div class="cards">
+<article><small>01 / CLOCKS</small><h3>Separate composition from motion</h3><p>Two carbon transitions from a common lower level could help constrain isotope mixtures. First check whether both lines trace the same gas and share a reliable wavelength calibration.</p><a href="01.md">Clock evidence</a></article>
+<article><small>02 / SKY PATTERNS</small><h3>Measure calibration errors</h3><p>Subtracting a separate offset for each spectroscopic plate removes much of some angular patterns. Measure those offsets independently and retain the full covariance.</p><a href="02.md">Angular controls</a></article>
+<article><small>03 / GALAXY ENVIRONMENTS</small><h3>Test another catalogue</h3><p>Check whether GAMA has enough comparable galaxies for the same contrast. Record the brightest-member and iterative group definitions before measuring their outcomes.</p><a href="03.md">Galaxy selection</a></article>
+<article><small>04 / LOCAL TIME</small><h3>Constrain the missing history</h3><p>Two endpoints leave the intervening path uncertain. Test the impact of independently bounded motion and supply histories on later population predictions.</p><a href="04.md">Conditional histories</a></article>
+<article><small>05 / CHEMICAL ANALOGUES</small><h3>Verify the same ranking twice</h3><p>Use overlapping stars to align abundance scales. Reserve separate sky fields to test whether rare elements help identify chemically similar environments across surveys.</p><a href="05.md">Tracer and survey controls</a></article>
+<article><small>06 / SPECTROSCOPY</small><h3>Verify repeated observations</h3><p>Fourteen CEERS configurations survived a strict metadata screen. The usable count could still be zero. Check the actual wavelengths, detector pixels and extraction apertures.</p><a href="06.md">Measurement requirements</a></article>
+</div>
+<footer id="records"><strong>Research record</strong>
+<p>The two-hour session covered 48 commits and 16 protocols. The literature assessment and tests P-0141 and P-0142 followed that session. The calculator and charts work offline. Evidence links open the research records.</p>
+<nav><a href="../ROUND2-ARCHIVE.md">Archive</a><a href="../ROUND2-ASSESSMENT.md">Literature and decisions</a><a href="../ROUND2-REPLAY.md">Reproduction guide</a><a href="../../claims/README.md">Claims and challenges</a><a href="../../sources/README.md">Sources</a></nav>
+</footer>
+</main>
+</body>
+</html>

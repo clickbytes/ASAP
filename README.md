@@ -62,6 +62,10 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
+**[Latest assessment across all six directions](docs/ROUND2-ASSESSMENT.md)** · [Interactive report and isotope calculator](docs/round2/report.html) · [Numerical follow-up](iterations/I-0132.md) · [Error comparison](docs/round2/redshift-grid.svg) · [Reproduction guide](docs/ROUND2-REPLAY.md)
+
+In 32 new synthetic light paths, a correction common to every direction reduced raw velocity interpolation error by about 95%. It canceled completely when comparing directions at fixed redshift. On a real quasar footprint with simulated signals, three apparent threshold crossings disappeared when the fit allowed for the same redshift dependence. Run `python -B tools/check-followup.py` to verify the saved comparisons.
+
 **[Six-direction follow-up](docs/ROUND2.md)** · [SDSS group comparison](iterations/I-0129.md) · [Isotope histories and prediction](iterations/I-0130.md) · [Sky interpolation and new light cones](iterations/I-0131.md) · [Full archive](docs/ROUND2-ARCHIVE.md) · [Replay guide](docs/ROUND2-REPLAY.md).
 
 The SDSS group contrast missed its size benchmark. Catalogue role reduced squared prediction error by 0.059% after excluding shared plates. A synthetic isotope ratio admits two disjoint histories. A dipole-preserving interpolation reduced directional errors on two sets of simulated rays. Neither sky design met the sensitivity criterion. Run `python -B tools/check-round2.py` for offline controls and saved-result verification.

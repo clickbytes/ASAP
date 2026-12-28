@@ -115,3 +115,21 @@ This index preserves the original reading levels from the branch records. The [a
 | S56 | [Levshakov et al.](https://www.aanda.org/articles/aa/pdf/2006/08/aahi202.pdf), [Haris and Kramida](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923195) | Selected transition, structure and isotope-data passages, [line-pair note](../analysis/round2/01/real-carbon-pair.md). Laboratory and exposure calibration remains unresolved. |
 | S57 | [SDSS DR7 quasar catalogue](https://classic.sdss.org/dr7/products/value_added/qsocat_dr7.php) | Historical [P-0083 metadata and digest](../research/quasar-astrometric-drift-inputs.json) reused with synthetic drift. Measurement forecasts are conditional on that selected sky coverage. |
 | S58 | [ESPRESSO SB2](https://arxiv.org/html/2603.02318v1), [Darling 2012](https://arxiv.org/abs/1211.4585) | Selected methods and results, radio abstract and table excerpts, [unit audit](../docs/round2/06.md). Differentiate slope uncertainty per sightline, stacked constraints, instrument stability and forecasts. |
+
+## 2026-12-28 · Post-archive research review
+
+Targeted primary-source reading for [the six-direction assessment](../docs/ROUND2-ASSESSMENT.md). No measurement or numerical dataset from these papers was added to the test sample. Reading levels identify the inspected material. The review does not establish priority for a new algorithm.
+
+| ID | Source | Reading level and relevance |
+|---|---|---|
+| S59 | [Quercellini, Quartin & Amendola, cosmic parallax](https://arxiv.org/abs/0809.3675) | Abstract. Off-centre LTB constraints from changing angular separations are prior work. Feasibility depends on model and experiment. |
+| S60 | [Heinesen, redshift drift cosmography](https://arxiv.org/abs/2107.08674) | Abstract. Relationship of position and redshift drifts in nearby-source cosmography. No transfer of its approximation to the entire ASAP mask. |
+| S61 | [Koksbang & Heinesen, drift at arbitrary entry angle](https://arxiv.org/abs/2205.11907) | Abstract. Null paths, emitter identification and drift in an inhomogeneous model. Not a validation of the present radial profile. |
+| S62 | [Gaia Collaboration, Solar System acceleration](https://arxiv.org/abs/2012.02036) | Abstract, results and projection discussion. Measured proper-motion dipole amplitude 5.05 ± 0.35 µas/yr. This foreground measurement is not a calibration of the synthetic template amplitude. |
+| S63 | [Mignard & Klioner, vector spherical harmonics](https://arxiv.org/abs/1207.0025) | Abstract. Vector-field decomposition and catalogue systematics. No claim that a partially sampled sky preserves full-sky orthogonality. |
+| S64 | [Cooke, ACCELERATION programme](https://arxiv.org/abs/1912.04983) | Abstract. Simulated source accelerations differ between dense neutral gas and lower-density absorption systems. Tracer choice changes contamination. |
+| S65 | [Pasquali, Gallazzi & van den Bosch, SDSS gas-phase metallicity](https://arxiv.org/abs/1206.3458) | Abstract. A similar ordering by role has been reported at matched stellar mass in another SDSS grouping analysis. Sample definitions and estimators differ. |
+| S66 | [Otsuki et al., actinide cosmochronology](https://arxiv.org/abs/astro-ph/0207596) | Abstract. Different initial actinide yields can coexist with similar lighter-element abundances. Uranium/thorium production theory is distinct from the stipulated uranium isotope example. |
+| S67 | [Ness et al., chemical similarity of field stars](https://arxiv.org/abs/1701.07829) and [Manea et al., GALAH DR3](https://arxiv.org/abs/2310.15257) | Abstracts. Field-star overlap and the added discrimination from heavy elements in one restricted sample. Not a stellar habitability measurement. |
+| S68 | [Krissansen-Totton et al., oxygen false positives](https://arxiv.org/abs/2104.06463) | Abstract. Coupled planetary models admit abiotic oxygen accumulation. This is planetary atmosphere modelling, unlike nebular O3N2. |
+| S69 | [ESPRESSO SB2, equation 1 and sections on velocity fits](https://arxiv.org/html/2603.02318v1) | Equation, slope results and discussion excerpts revisited after S58. FLRW reference term for P-0141 and per-sightline measurement scale. The illustrative survey assumptions remain synthetic. |

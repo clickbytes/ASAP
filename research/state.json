@@ -4,7 +4,19 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0131",
+  "latest_iteration": "I-0132",
+  "round_two_followup": {
+    "date": "2026-12-28",
+    "iteration": "iterations/I-0132.md",
+    "assessment": "docs/ROUND2-ASSESSMENT.md",
+    "interactive_report": "docs/round2/report.html",
+    "protocols": ["protocols/P-0141.md", "protocols/P-0142.md"],
+    "results": ["results/redshift-grid.json", "results/redshift-grid-review.json", "results/monopole-mask.json"],
+    "figure": "docs/round2/redshift-grid.svg",
+    "check": "python -B tools/check-followup.py",
+    "status": "Synthetic drift only. Fixed-redshift angular differences unchanged by the analytic reference. Zero adjusted threshold crossings.",
+    "next": "Audit external group definitions, object overlap and aperture support before a GAMA prediction."
+  },
   "round_two": {
     "record": "docs/ROUND2.md",
     "archive": "docs/ROUND2-ARCHIVE.md",
