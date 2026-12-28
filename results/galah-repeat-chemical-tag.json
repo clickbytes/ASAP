@@ -1,0 +1,1063 @@
+{
+  "protocol": "P-0092",
+  "scope": "same-pipeline repeat stability for the selected high-quality dwarf spectra; not probability of true composition and not a population law",
+  "abundance_coordinate_order": [
+    "fe_h",
+    "mg_fe",
+    "si_fe",
+    "ca_fe",
+    "ni_fe"
+  ],
+  "solar_tag_half_widths_dex": [
+    0.15,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "input_metadata": {
+    "file": "galah_dr4_allspec_240705.fits",
+    "sha256": "cbb4a51c3eaae39c56c8959a93209f2faa9a57b23c7fb16e1769f3c06cd4b7bd",
+    "rows_from_header": 1085520,
+    "selected_columns": [
+      "gaiadr3_source_id",
+      "sobject_id",
+      "flag_sp",
+      "snr_px_ccd3",
+      "teff",
+      "logg",
+      "fe_h",
+      "e_fe_h",
+      "mg_fe",
+      "e_mg_fe",
+      "flag_mg_fe",
+      "si_fe",
+      "e_si_fe",
+      "flag_si_fe",
+      "ca_fe",
+      "e_ca_fe",
+      "flag_ca_fe",
+      "ni_fe",
+      "e_ni_fe",
+      "flag_ni_fe"
+    ],
+    "preparation_counts": {
+      "input_rows_from_header": 1085520,
+      "positive_spectrum_id_rows": 1085520,
+      "duplicated_spectrum_ids_removed_all_copies": 0,
+      "rows_removed_for_duplicate_spectrum_id": 0,
+      "unique_positive_spectrum_id_rows": 1085520,
+      "invalid_or_nonpositive_source_id_after_spectrum_dedup": 4324,
+      "rows_passing_both_visit_quality_and_abundance_finiteness": 243406,
+      "invalid_encoded_date_rows_after_quality": 0,
+      "quality_visits_by_valid_source_id": 243406,
+      "stars_with_fewer_than_two_eligible_visits": 202472,
+      "stars_with_two_or_more_visits_but_earliest_latest_same_utc_night": 960,
+      "stars_rejected_for_nonpositive_or_nonfinite_first_visit_errors": 0,
+      "paired_stars": 17363,
+      "paired_stars_with_two_or_more_eligible_visits": 17363,
+      "spectrum_ids_reused_in_pairs": 0,
+      "source_ids_printed": false
+    },
+    "actual_abundance_values_read_only_after_pinned_score": true
+  },
+  "sample_support": {
+    "paired_stars": 17363,
+    "fold_counts": {
+      "0": 3124,
+      "1": 3517,
+      "2": 2514,
+      "3": 4176,
+      "4": 4032
+    },
+    "repeat_positive_counts_by_fold": {
+      "0": 1182,
+      "1": 1274,
+      "2": 960,
+      "3": 1567,
+      "4": 1475
+    },
+    "first_visit_positive_count": 6324,
+    "latest_visit_positive_count": 6458,
+    "first_visit_positive_fraction": 0.3642227725623452,
+    "latest_visit_positive_fraction": 0.37194033289178136,
+    "first_visit_date_min": "2013-12-16",
+    "first_visit_date_max": "2023-08-05",
+    "latest_visit_date_min": "2014-01-11",
+    "latest_visit_date_max": "2023-08-06",
+    "distinct_observing_nights_in_pairs": 421,
+    "dates_reported_as_aggregates_only": true
+  },
+  "effective_parent_tile_counts": {
+    "unique_level2_parent_tiles": 88,
+    "effective_parent_tile_count": 24.516506574451643,
+    "by_fold": {
+      "0": {
+        "paired_stars": 3124,
+        "unique_level2_parent_tiles": 17,
+        "effective_parent_tile_count": 3.7860761251688517
+      },
+      "1": {
+        "paired_stars": 3517,
+        "unique_level2_parent_tiles": 19,
+        "effective_parent_tile_count": 10.853823845563234
+      },
+      "2": {
+        "paired_stars": 2514,
+        "unique_level2_parent_tiles": 16,
+        "effective_parent_tile_count": 8.133011797648706
+      },
+      "3": {
+        "paired_stars": 4176,
+        "unique_level2_parent_tiles": 16,
+        "effective_parent_tile_count": 4.807129082302662
+      },
+      "4": {
+        "paired_stars": 4032,
+        "unique_level2_parent_tiles": 20,
+        "effective_parent_tile_count": 3.894267336494671
+      }
+    }
+  },
+  "repeat_tag_evaluation": {
+    "pair_count": 17363,
+    "support_gate": {
+      "at_least_500_pairs": true,
+      "all_five_folds_present": true,
+      "at_least_50_repeat_positives_each_fold": true,
+      "minimum_total_pairs": 500,
+      "minimum_repeat_positives_per_heldout_fold": 50,
+      "passed": true
+    },
+    "equal_fold_brier": {
+      "hard_first": 0.19878327120687012,
+      "training_prevalence": 0.23382544950615608,
+      "common": 0.16403879616889055,
+      "heteroscedastic": 0.16357123925241898
+    },
+    "per_fold": [
+      {
+        "fold": 0,
+        "training_pairs": 14239,
+        "heldout_pairs": 3124,
+        "heldout_repeat_positives": 1182,
+        "heldout_first_visit_positives": 1097,
+        "training_repeat_prevalence": 0.3705316384577569,
+        "brier_by_arm": {
+          "hard_first": 0.19174135723431499,
+          "training_prevalence": 0.23526527214232007,
+          "common": 0.16523695542739558,
+          "heteroscedastic": 0.16525046237329516
+        },
+        "common_minus_heteroscedastic_brier_gain": -1.350694589957735e-05,
+        "hard_first_equals_binary_probability": true,
+        "same_heldout_objects_in_all_arms": true,
+        "training_fit": {
+          "median_late_minus_early_bias_dex": [
+            0.007782310247421265,
+            -0.0027649998664855957,
+            -0.002320283791050315,
+            0.0033619850873947144,
+            -0.0005697440356016159
+          ],
+          "common_scale68_dex": [
+            0.05081966288387775,
+            0.055629989504814154,
+            0.04118842993862927,
+            0.0710033556073904,
+            0.030629006875678898
+          ],
+          "first_error_tertile_edges": [
+            [
+              0.055082257837057114,
+              0.05847989022731781
+            ],
+            [
+              0.028042461723089218,
+              0.039980728179216385
+            ],
+            [
+              0.019617944955825806,
+              0.02794557996094227
+            ],
+            [
+              0.03481359779834747,
+              0.047890760004520416
+            ],
+            [
+              0.015004158951342106,
+              0.02089003659784794
+            ]
+          ],
+          "heteroscedastic_scale68_dex_by_error_bin": [
+            [
+              0.04227877855300903,
+              0.05040808208286762,
+              0.059875882863998406
+            ],
+            [
+              0.04327211752533912,
+              0.055984080210328094,
+              0.06871506422758103
+            ],
+            [
+              0.03314153058454394,
+              0.04016876714304089,
+              0.05185451164841652
+            ],
+            [
+              0.05959769710898398,
+              0.07154606394469737,
+              0.08494690850377082
+            ],
+            [
+              0.024153119232505557,
+              0.03060172782279551,
+              0.03862881116569042
+            ]
+          ],
+          "error_bin_counts": [
+            [
+              4746,
+              4746,
+              4747
+            ],
+            [
+              4746,
+              4746,
+              4747
+            ],
+            [
+              4746,
+              4746,
+              4747
+            ],
+            [
+              4746,
+              4746,
+              4747
+            ],
+            [
+              4746,
+              4746,
+              4747
+            ]
+          ],
+          "coordinates_falling_back_to_common_scale": [],
+          "training_repeat_values_used_for_fit": true,
+          "heldout_repeat_abundances_or_errors_used_as_predictors": false
+        }
+      },
+      {
+        "fold": 1,
+        "training_pairs": 13846,
+        "heldout_pairs": 3517,
+        "heldout_repeat_positives": 1274,
+        "heldout_first_visit_positives": 1274,
+        "training_repeat_prevalence": 0.37440416004622273,
+        "brier_by_arm": {
+          "hard_first": 0.18879727040090988,
+          "training_prevalence": 0.23117028632014633,
+          "common": 0.1568623892644143,
+          "heteroscedastic": 0.15418359938059095
+        },
+        "common_minus_heteroscedastic_brier_gain": 0.002678789883823335,
+        "hard_first_equals_binary_probability": true,
+        "same_heldout_objects_in_all_arms": true,
+        "training_fit": {
+          "median_late_minus_early_bias_dex": [
+            0.00808381661772728,
+            -0.0033315233886241913,
+            -0.0024580322206020355,
+            0.003478351980447769,
+            -0.0010996703058481216
+          ],
+          "common_scale68_dex": [
+            0.04958522357046603,
+            0.055163592845201476,
+            0.04074515756219625,
+            0.07080857641994952,
+            0.030285718291997905
+          ],
+          "first_error_tertile_edges": [
+            [
+              0.05522551387548447,
+              0.05875037983059883
+            ],
+            [
+              0.028515810146927834,
+              0.04081733897328377
+            ],
+            [
+              0.019958386197686195,
+              0.02843799628317356
+            ],
+            [
+              0.0353686697781086,
+              0.04864635318517685
+            ],
+            [
+              0.015273845754563808,
+              0.021228786557912827
+            ]
+          ],
+          "heteroscedastic_scale68_dex_by_error_bin": [
+            [
+              0.04094122931361197,
+              0.04928656697273254,
+              0.059418351948261255
+            ],
+            [
+              0.04297293797135353,
+              0.05568217575550079,
+              0.06771253980696201
+            ],
+            [
+              0.032544976517092435,
+              0.04012985289096832,
+              0.050941871013492346
+            ],
+            [
+              0.057716477438807486,
+              0.07137348048388956,
+              0.08570765499025583
+            ],
+            [
+              0.02357313519343733,
+              0.02990971188992262,
+              0.03870542589575052
+            ]
+          ],
+          "error_bin_counts": [
+            [
+              4615,
+              4615,
+              4616
+            ],
+            [
+              4615,
+              4615,
+              4616
+            ],
+            [
+              4615,
+              4615,
+              4616
+            ],
+            [
+              4615,
+              4615,
+              4616
+            ],
+            [
+              4615,
+              4615,
+              4616
+            ]
+          ],
+          "coordinates_falling_back_to_common_scale": [],
+          "training_repeat_values_used_for_fit": true,
+          "heldout_repeat_abundances_or_errors_used_as_predictors": false
+        }
+      },
+      {
+        "fold": 2,
+        "training_pairs": 14849,
+        "heldout_pairs": 2514,
+        "heldout_repeat_positives": 960,
+        "heldout_first_visit_positives": 977,
+        "training_repeat_prevalence": 0.3702606236110176,
+        "brier_by_arm": {
+          "hard_first": 0.20485282418456643,
+          "training_prevalence": 0.23617789465809502,
+          "common": 0.1676451783933453,
+          "heteroscedastic": 0.1681582633747777
+        },
+        "common_minus_heteroscedastic_brier_gain": -0.0005130849814324046,
+        "hard_first_equals_binary_probability": true,
+        "same_heldout_objects_in_all_arms": true,
+        "training_fit": {
+          "median_late_minus_early_bias_dex": [
+            0.00906100869178772,
+            -0.0033096373081207275,
+            -0.0023761801421642303,
+            0.0033660903573036194,
+            -0.000834152102470398
+          ],
+          "common_scale68_dex": [
+            0.05073785990476608,
+            0.05548272281885147,
+            0.040922326236031946,
+            0.07078264191746711,
+            0.030514501482248307
+          ],
+          "first_error_tertile_edges": [
+            [
+              0.05513110260168711,
+              0.058550771325826645
+            ],
+            [
+              0.028199358532826107,
+              0.040174788484970726
+            ],
+            [
+              0.019768788168827694,
+              0.028144473830858868
+            ],
+            [
+              0.03499729434649149,
+              0.04783309126893679
+            ],
+            [
+              0.015112870683272678,
+              0.020964148143927257
+            ]
+          ],
+          "heteroscedastic_scale68_dex_by_error_bin": [
+            [
+              0.04225374244153499,
+              0.05050592899322509,
+              0.06022614121437071
+            ],
+            [
+              0.04318914473056793,
+              0.05593813270330428,
+              0.06854231640696526
+            ],
+            [
+              0.03256779044866562,
+              0.04033166997134685,
+              0.051570843160152424
+            ],
+            [
+              0.05810321509838103,
+              0.07170175231993195,
+              0.08503772504627703
+            ],
+            [
+              0.023821212723851203,
+              0.030301958927884697,
+              0.03879872660152614
+            ]
+          ],
+          "error_bin_counts": [
+            [
+              4950,
+              4949,
+              4950
+            ],
+            [
+              4950,
+              4949,
+              4950
+            ],
+            [
+              4950,
+              4949,
+              4950
+            ],
+            [
+              4950,
+              4949,
+              4950
+            ],
+            [
+              4950,
+              4949,
+              4950
+            ]
+          ],
+          "coordinates_falling_back_to_common_scale": [],
+          "training_repeat_values_used_for_fit": true,
+          "heldout_repeat_abundances_or_errors_used_as_predictors": false
+        }
+      },
+      {
+        "fold": 3,
+        "training_pairs": 13187,
+        "heldout_pairs": 4176,
+        "heldout_repeat_positives": 1567,
+        "heldout_first_visit_positives": 1509,
+        "training_repeat_prevalence": 0.3708955789792978,
+        "brier_by_arm": {
+          "hard_first": 0.21408045977011494,
+          "training_prevalence": 0.234453677891178,
+          "common": 0.17169792737081882,
+          "heteroscedastic": 0.17284660059586235
+        },
+        "common_minus_heteroscedastic_brier_gain": -0.0011486732250435283,
+        "hard_first_equals_binary_probability": true,
+        "same_heldout_objects_in_all_arms": true,
+        "training_fit": {
+          "median_late_minus_early_bias_dex": [
+            0.0067986249923706055,
+            -0.0017792955040931702,
+            -0.0012784600257873535,
+            0.0041043758392333984,
+            -0.0009765364229679108
+          ],
+          "common_scale68_dex": [
+            0.050185434222221374,
+            0.05418052896857261,
+            0.0406271205144003,
+            0.06977421045303345,
+            0.0303558209631592
+          ],
+          "first_error_tertile_edges": [
+            [
+              0.05496953551967939,
+              0.058248226841290794
+            ],
+            [
+              0.027528341859579083,
+              0.03942749152580897
+            ],
+            [
+              0.01927613653242588,
+              0.027562097335855164
+            ],
+            [
+              0.03412161270777384,
+              0.04702098543445269
+            ],
+            [
+              0.014750140408674875,
+              0.020527695616086323
+            ]
+          ],
+          "heteroscedastic_scale68_dex_by_error_bin": [
+            [
+              0.041263513267040225,
+              0.049620999097824095,
+              0.0587580680847168
+            ],
+            [
+              0.04230898655951022,
+              0.05431572839617729,
+              0.06806278750300407
+            ],
+            [
+              0.03315996276214716,
+              0.03913797689601779,
+              0.05052426531910895
+            ],
+            [
+              0.058740400895476344,
+              0.06989885851740837,
+              0.08441680558025835
+            ],
+            [
+              0.023614658229053016,
+              0.029970014393329622,
+              0.038606666913256045
+            ]
+          ],
+          "error_bin_counts": [
+            [
+              4396,
+              4395,
+              4396
+            ],
+            [
+              4396,
+              4395,
+              4396
+            ],
+            [
+              4396,
+              4395,
+              4396
+            ],
+            [
+              4396,
+              4395,
+              4396
+            ],
+            [
+              4396,
+              4395,
+              4396
+            ]
+          ],
+          "coordinates_falling_back_to_common_scale": [],
+          "training_repeat_values_used_for_fit": true,
+          "heldout_repeat_abundances_or_errors_used_as_predictors": false
+        }
+      },
+      {
+        "fold": 4,
+        "training_pairs": 13331,
+        "heldout_pairs": 4032,
+        "heldout_repeat_positives": 1475,
+        "heldout_first_visit_positives": 1467,
+        "training_repeat_prevalence": 0.3737904133223314,
+        "brier_by_arm": {
+          "hard_first": 0.19444444444444445,
+          "training_prevalence": 0.23206011651904102,
+          "common": 0.15875153038847867,
+          "heteroscedastic": 0.15741727053756888
+        },
+        "common_minus_heteroscedastic_brier_gain": 0.0013342598509097914,
+        "hard_first_equals_binary_probability": true,
+        "same_heldout_objects_in_all_arms": true,
+        "training_fit": {
+          "median_late_minus_early_bias_dex": [
+            0.00816604495048523,
+            -0.002958521246910095,
+            -0.0021617282181978226,
+            0.0027654021978378296,
+            -0.000571664422750473
+          ],
+          "common_scale68_dex": [
+            0.05128858163952826,
+            0.05556610077619552,
+            0.04151962753385305,
+            0.07160135023295877,
+            0.03066214453428983
+          ],
+          "first_error_tertile_edges": [
+            [
+              0.055182863026857376,
+              0.05874593059221903
+            ],
+            [
+              0.02828062263627847,
+              0.040353797376155846
+            ],
+            [
+              0.019862225279211998,
+              0.028396951655546822
+            ],
+            [
+              0.03509761765599251,
+              0.048279207199811935
+            ],
+            [
+              0.015127478477855522,
+              0.021138714005549748
+            ]
+          ],
+          "heteroscedastic_scale68_dex_by_error_bin": [
+            [
+              0.04351936161518097,
+              0.051288870573043814,
+              0.059474846459925165
+            ],
+            [
+              0.043364358022809024,
+              0.05660222560167312,
+              0.06867725066840648
+            ],
+            [
+              0.032467665411531926,
+              0.04133258409798145,
+              0.05140917975455522
+            ],
+            [
+              0.05929791316390037,
+              0.07143124587833882,
+              0.08631038971245289
+            ],
+            [
+              0.023691208790987732,
+              0.030823160810396072,
+              0.039189520450308914
+            ]
+          ],
+          "error_bin_counts": [
+            [
+              4444,
+              4443,
+              4444
+            ],
+            [
+              4444,
+              4443,
+              4444
+            ],
+            [
+              4444,
+              4443,
+              4444
+            ],
+            [
+              4443,
+              4444,
+              4444
+            ],
+            [
+              4444,
+              4443,
+              4444
+            ]
+          ],
+          "coordinates_falling_back_to_common_scale": [],
+          "training_repeat_values_used_for_fit": true,
+          "heldout_repeat_abundances_or_errors_used_as_predictors": false
+        }
+      }
+    ],
+    "gain_heteroscedastic_over_common": {
+      "improved_arm": "heteroscedastic",
+      "baseline_arm": "common",
+      "equal_fold_brier_gain": 0.0004675569164715232,
+      "per_fold_brier_gains": [
+        -1.350694589957735e-05,
+        0.002678789883823335,
+        -0.0005130849814324046,
+        -0.0011486732250435283,
+        0.0013342598509097914
+      ],
+      "folds_with_positive_gain": 2,
+      "required_positive_folds": 4,
+      "mean_gain_threshold": 0.002,
+      "beats_direct_first_visit_binary_label": true,
+      "gate_passed": false
+    },
+    "gain_common_over_hard": {
+      "improved_arm": "common",
+      "baseline_arm": "hard_first",
+      "equal_fold_brier_gain": 0.0347444750379796,
+      "per_fold_brier_gains": [
+        0.026504401806919403,
+        0.03193488113649559,
+        0.03720764579122113,
+        0.042382532399296124,
+        0.03569291405596578
+      ],
+      "folds_with_positive_gain": 5,
+      "required_positive_folds": 4,
+      "mean_gain_threshold": 0.002,
+      "beats_direct_first_visit_binary_label": true,
+      "gate_passed": true
+    },
+    "out_of_fold_reliability_fixed_deciles": {
+      "hard_first": [
+        {
+          "decile": 0,
+          "count": 11039,
+          "mean_predicted_probability": 0.0,
+          "observed_repeat_positive_fraction": 0.16260530845185253
+        },
+        {
+          "decile": 1,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 2,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 3,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 4,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 5,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 6,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 7,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 8,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 9,
+          "count": 6324,
+          "mean_predicted_probability": 1.0,
+          "observed_repeat_positive_fraction": 0.7373497786211258
+        }
+      ],
+      "training_prevalence": [
+        {
+          "decile": 0,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 1,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 2,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 3,
+          "count": 17363,
+          "mean_predicted_probability": 0.37212108284950096,
+          "observed_repeat_positive_fraction": 0.37194033289178136
+        },
+        {
+          "decile": 4,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 5,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 6,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 7,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 8,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 9,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        }
+      ],
+      "common": [
+        {
+          "decile": 0,
+          "count": 8425,
+          "mean_predicted_probability": 0.01361574285766359,
+          "observed_repeat_positive_fraction": 0.07347181008902078
+        },
+        {
+          "decile": 1,
+          "count": 1396,
+          "mean_predicted_probability": 0.148293735736895,
+          "observed_repeat_positive_fraction": 0.35888252148997135
+        },
+        {
+          "decile": 2,
+          "count": 1283,
+          "mean_predicted_probability": 0.25010808199238094,
+          "observed_repeat_positive_fraction": 0.5183164458300857
+        },
+        {
+          "decile": 3,
+          "count": 1350,
+          "mean_predicted_probability": 0.3496530525638381,
+          "observed_repeat_positive_fraction": 0.6192592592592593
+        },
+        {
+          "decile": 4,
+          "count": 1401,
+          "mean_predicted_probability": 0.4519356901154434,
+          "observed_repeat_positive_fraction": 0.7123483226266952
+        },
+        {
+          "decile": 5,
+          "count": 1548,
+          "mean_predicted_probability": 0.549992815504632,
+          "observed_repeat_positive_fraction": 0.7822997416020672
+        },
+        {
+          "decile": 6,
+          "count": 1458,
+          "mean_predicted_probability": 0.648701584282554,
+          "observed_repeat_positive_fraction": 0.823045267489712
+        },
+        {
+          "decile": 7,
+          "count": 502,
+          "mean_predicted_probability": 0.7251207819514146,
+          "observed_repeat_positive_fraction": 0.852589641434263
+        },
+        {
+          "decile": 8,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        },
+        {
+          "decile": 9,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        }
+      ],
+      "heteroscedastic": [
+        {
+          "decile": 0,
+          "count": 8454,
+          "mean_predicted_probability": 0.013448967923236159,
+          "observed_repeat_positive_fraction": 0.07298320321741188
+        },
+        {
+          "decile": 1,
+          "count": 1431,
+          "mean_predicted_probability": 0.14740663551225314,
+          "observed_repeat_positive_fraction": 0.3857442348008386
+        },
+        {
+          "decile": 2,
+          "count": 1329,
+          "mean_predicted_probability": 0.24887119091683085,
+          "observed_repeat_positive_fraction": 0.5319789315274642
+        },
+        {
+          "decile": 3,
+          "count": 1331,
+          "mean_predicted_probability": 0.3502593929903048,
+          "observed_repeat_positive_fraction": 0.6326070623591284
+        },
+        {
+          "decile": 4,
+          "count": 1374,
+          "mean_predicted_probability": 0.44976996049304147,
+          "observed_repeat_positive_fraction": 0.6935953420669578
+        },
+        {
+          "decile": 5,
+          "count": 1213,
+          "mean_predicted_probability": 0.5494009618213724,
+          "observed_repeat_positive_fraction": 0.7675185490519374
+        },
+        {
+          "decile": 6,
+          "count": 1032,
+          "mean_predicted_probability": 0.6493111699636487,
+          "observed_repeat_positive_fraction": 0.8187984496124031
+        },
+        {
+          "decile": 7,
+          "count": 802,
+          "mean_predicted_probability": 0.745279667689556,
+          "observed_repeat_positive_fraction": 0.8329177057356608
+        },
+        {
+          "decile": 8,
+          "count": 397,
+          "mean_predicted_probability": 0.8361479462734718,
+          "observed_repeat_positive_fraction": 0.8639798488664987
+        },
+        {
+          "decile": 9,
+          "count": 0,
+          "mean_predicted_probability": null,
+          "observed_repeat_positive_fraction": null
+        }
+      ]
+    },
+    "out_of_fold_auc_descriptive_only": {
+      "hard_first": 0.7848673593518392,
+      "training_prevalence": 0.4914156282849901,
+      "common": 0.8832313588639407,
+      "heteroscedastic": 0.8833075681485233
+    },
+    "repeat_positive_count": 6458,
+    "repeat_positive_fraction": 0.37194033289178136,
+    "fold_assignments_are_spatial_nested_healpix_level2_modulo5": true,
+    "heldout_repeat_abundances_or_errors_used_as_predictors": false
+  },
+  "fe_only_repeat_stability_secondary": {
+    "pair_count": 17363,
+    "first_visit_positive_count": 8673,
+    "latest_visit_positive_count": 8809,
+    "positive_jaccard": 0.8028256161699495,
+    "binary_agreement_fraction": 0.8898807809710304
+  },
+  "grouped_late_minus_early_residual_dependence_secondary": {
+    "pair_count": 17363,
+    "mean_late_minus_early_dex": [
+      0.010613214272636907,
+      -0.0026598028207418453,
+      -0.0019503253103253023,
+      0.0036830217859922915,
+      -0.0006075933635597857
+    ],
+    "median_late_minus_early_dex": [
+      0.008010998368263245,
+      -0.0028164833784103394,
+      -0.0020863786339759827,
+      0.003464341163635254,
+      -0.0008111197967082262
+    ],
+    "correlation": [
+      [
+        1.0,
+        -0.3829212238428744,
+        -0.6120899978316295,
+        -0.15623679619903375,
+        -0.051032318858329755
+      ],
+      [
+        -0.3829212238428744,
+        1.0,
+        0.29775463562650445,
+        0.06555059203696557,
+        0.1046712772804824
+      ],
+      [
+        -0.6120899978316294,
+        0.29775463562650445,
+        0.9999999999999999,
+        0.08069727674088951,
+        0.15020821443940233
+      ],
+      [
+        -0.15623679619903375,
+        0.06555059203696557,
+        0.0806972767408895,
+        1.0,
+        0.0023466550048689846
+      ],
+      [
+        -0.05103231885832976,
+        0.1046712772804824,
+        0.15020821443940233,
+        0.0023466550048689846,
+        0.9999999999999998
+      ]
+    ]
+  },
+  "interpretation_limits": [
+    "First-visit predictions use only first-visit abundances and quoted errors; repeat abundances define the outcome.",
+    "Both visits share GALAH's instrument, model and calibration lineage.",
+    "The product of marginal normal probabilities ignores correlated abundance errors and calibration drift.",
+    "The probability describes repeat measurement under these sample cuts, not the probability that true composition is inside the box."
+  ],
+  "source_star_ids_or_rows_written": false
+}

@@ -808,7 +808,7 @@ def self_test() -> dict:
         gc.collect()
 
     return {
-        "synthetic_assertions": 32,
+        "synthetic_assertions": 37,
         "real_allspec_abundance_values_read": False,
         "real_allspec_rows_read": False,
         "no_fold_leakage": True,
