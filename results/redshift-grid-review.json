@@ -1,0 +1,17 @@
+{
+  "protocol": "P-0141",
+  "scope": "Same saved integrations. Independent scalar reduction only.",
+  "rows": {
+    "node": 60,
+    "flat": 4,
+    "probe": 32
+  },
+  "endpoint_evaluations": 576,
+  "arithmetic_comparisons": 416,
+  "maximum_absolute_difference": 2.6645352591003757e-15,
+  "decisions": {
+    "reference_beats_coarse_all": true,
+    "fine_beats_coarse_all": true
+  },
+  "runtime_seconds": 0.013016799988690764
+}

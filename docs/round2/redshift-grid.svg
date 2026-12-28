@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="676" viewBox="0 0 1030 676" role="img" aria-labelledby="heading detail">
+<title id="heading">Redshift drift interpolation errors</title>
+<desc id="detail">The analytic reference lowers raw RMS by about 95 percent. Within each grid, directional errors do not change.</desc>
+<rect width="1030" height="676" rx="14" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" font-size="16">
+<text x="30" y="34" text-anchor="start" font-size="14" fill="#007868" font-weight="700">P-0141   /   SYNTHETIC LIGHT CONES</text>
+<text x="30" y="72" text-anchor="start" font-size="28" fill="#18364a" font-weight="700">The reference removes a common interpolation error</text>
+<text x="30" y="102" text-anchor="start" font-size="17" fill="#4b6475" font-weight="400">Velocity RMS in cm/s per decade  ·  32 test sources  ·  The two panels have different scales.</text>
+<rect x="32" y="128" width="22" height="10" rx="2" fill="#ad4e23"/>
+<text x="63" y="139" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">Direct interpolation</text>
+<rect x="293" y="128" width="22" height="10" rx="2" fill="#007868"/>
+<text x="324" y="139" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">With analytic reference</text>
+<text x="30" y="189" text-anchor="start" font-size="15" fill="#4b6475" font-weight="400">Scale</text>
+<text x="114" y="189" text-anchor="start" font-size="15" fill="#4b6475" font-weight="400">z</text>
+<text x="208" y="189" text-anchor="start" font-size="17" fill="#18364a" font-weight="700">Raw error</text>
+<text x="208" y="213" text-anchor="start" font-size="13" fill="#4b6475" font-weight="400">0</text>
+<text x="468" y="213" text-anchor="end" font-size="13" fill="#4b6475" font-weight="400">0.05</text>
+<path d="M208 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<path d="M338 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<path d="M468 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<text x="635" y="189" text-anchor="start" font-size="17" fill="#18364a" font-weight="700">After removing angle means</text>
+<text x="635" y="213" text-anchor="start" font-size="13" fill="#4b6475" font-weight="400">0</text>
+<text x="895" y="213" text-anchor="end" font-size="13" fill="#4b6475" font-weight="400">0.002</text>
+<path d="M635 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<path d="M765 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<path d="M895 221V552" stroke="#d7e3e7" stroke-width="1"/>
+<text x="30" y="257" text-anchor="start" font-size="16" fill="#18364a" font-weight="700">1.00</text>
+<text x="114" y="257" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">0.35</text>
+<rect x="208" y="234" width="254.154" height="12" rx="2" fill="#ad4e23"/>
+<text x="481" y="245" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.04888</text>
+<rect x="208" y="258" width="11.439" height="12" rx="2" fill="#007868"/>
+<text x="481" y="269" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.00220</text>
+<rect x="635" y="234" width="55.627" height="12" rx="2" fill="#ad4e23"/>
+<text x="908" y="245" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.000428</text>
+<rect x="635" y="258" width="55.627" height="12" rx="2" fill="#007868"/>
+<text x="908" y="269" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.000428</text>
+<path d="M30 294H994" stroke="#e1e9ed"/>
+<text x="30" y="342" text-anchor="start" font-size="16" fill="#18364a" font-weight="700">1.00</text>
+<text x="114" y="342" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">0.45</text>
+<rect x="208" y="319" width="233.023" height="12" rx="2" fill="#ad4e23"/>
+<text x="481" y="330" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.04481</text>
+<rect x="208" y="343" width="11.366" height="12" rx="2" fill="#007868"/>
+<text x="481" y="354" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.00219</text>
+<rect x="635" y="319" width="75.811" height="12" rx="2" fill="#ad4e23"/>
+<text x="908" y="330" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.000583</text>
+<rect x="635" y="343" width="75.811" height="12" rx="2" fill="#007868"/>
+<text x="908" y="354" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.000583</text>
+<path d="M30 379H994" stroke="#e1e9ed"/>
+<text x="30" y="427" text-anchor="start" font-size="16" fill="#18364a" font-weight="700">0.65</text>
+<text x="114" y="427" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">0.35</text>
+<rect x="208" y="404" width="258.709" height="12" rx="2" fill="#ad4e23"/>
+<text x="481" y="415" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.04975</text>
+<rect x="208" y="428" width="12.36" height="12" rx="2" fill="#007868"/>
+<text x="481" y="439" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.00238</text>
+<rect x="635" y="404" width="197.274" height="12" rx="2" fill="#ad4e23"/>
+<text x="908" y="415" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.001517</text>
+<rect x="635" y="428" width="197.274" height="12" rx="2" fill="#007868"/>
+<text x="908" y="439" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.001517</text>
+<path d="M30 464H994" stroke="#e1e9ed"/>
+<text x="30" y="512" text-anchor="start" font-size="16" fill="#18364a" font-weight="700">0.65</text>
+<text x="114" y="512" text-anchor="start" font-size="16" fill="#18364a" font-weight="400">0.45</text>
+<rect x="208" y="489" width="240.389" height="12" rx="2" fill="#ad4e23"/>
+<text x="481" y="500" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.04623</text>
+<rect x="208" y="513" width="12.614" height="12" rx="2" fill="#007868"/>
+<text x="481" y="524" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.00243</text>
+<rect x="635" y="489" width="236.282" height="12" rx="2" fill="#ad4e23"/>
+<text x="908" y="500" text-anchor="start" font-size="15" fill="#ad4e23" font-weight="700">0.001818</text>
+<rect x="635" y="513" width="236.282" height="12" rx="2" fill="#007868"/>
+<text x="908" y="524" text-anchor="start" font-size="15" fill="#007868" font-weight="700">0.001818</text>
+<rect x="24" y="569" width="982" height="85" rx="10" fill="#eaf4f2"/>
+<text x="40" y="598" text-anchor="start" font-size="16" fill="#18364a" font-weight="700">Same coarse grid in both methods. A shift common to all angles cancels after centering.</text>
+<text x="40" y="628" text-anchor="start" font-size="16" fill="#4b6475" font-weight="400">Scale sets the radial curvature profile. Each row combines two offsets and four angles at one redshift.</text>
+</g></svg>
