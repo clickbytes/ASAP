@@ -1,0 +1,249 @@
+{
+  "title": "Synthetic age–metallicity interaction and dust degeneracy control",
+  "status": "exploratory synthetic sensitivity grid; no empirical outcome evaluated",
+  "question": "Can a nonlinear integrated age×[Fe/H] response preserve the covariance contrast, and does an unconstrained dust nuisance absorb it when the two responses align?",
+  "settings": {
+    "seed": 20261229,
+    "replicatesPerGridPoint": 300,
+    "starsPerPopulation": 256,
+    "interactionStrengthGrid": [
+      0,
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "dustCoefficientSigma": 0.25,
+    "channelNoiseSigma": [
+      0.015,
+      0.015,
+      0.05,
+      0.05
+    ],
+    "analogueDetectionLowerBound": 0.8,
+    "wilsonZ95": 1.959963984540054
+  },
+  "model": {
+    "reference_and_analogue": "Equal mixture of young/metal-rich and old/metal-poor components.",
+    "hard_negative": "Same exact age and [Fe/H] marginals as its paired analogue, but the age–[Fe/H] assignments are reversed.",
+    "interaction_channel": "Strength multiplied by mean(((age−6)/3)×(([Fe/H]+0.15)/0.3)); expected sign follows the age–[Fe/H] covariance.",
+    "dust": "Independent Gaussian dust coefficients with the configured sigma; relative dust is profiled without a prior for each candidate/reference comparison.",
+    "noise": "Independent Gaussian noise per synthetic channel using the frozen channel-specific scales.",
+    "scoring": "Noise-standardized squared residual after least-squares projection of candidate-minus-reference onto the dust-response vector.",
+    "target_unit": "One independently generated matched reference/analogue/hard-negative set per replicate and grid point."
+  },
+  "response_geometry": {
+    "interaction_response": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "nonaligned_dust_response": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "aligned_dust_response": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "nonaligned": {
+      "cosine_similarity": 0,
+      "unabsorbed_interaction_response_norm": 1
+    },
+    "aligned": {
+      "cosine_similarity": 1,
+      "unabsorbed_interaction_response_norm": 0
+    }
+  },
+  "metric_definition": "Hard-negative share is the fraction of replicates where the hard negative scores closer to the reference than the true analogue; exact ties count as 0.5. Wilson intervals are across replicate-level binary outcomes.",
+  "proposed_detection_boundary": {
+    "rule": "Smallest tested interaction strength with analogue top-1 share ≥ 0.8 and the Wilson lower bound for analogue share also ≥ 0.8.",
+    "nonaligned_dust": 0.1,
+    "aligned_dust": null,
+    "interpretation": "Grid values are illustrative model units, not calibrated astrophysical amplitudes."
+  },
+  "results": [
+    {
+      "interaction_strength": 0,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0.49,
+      "analogue_top1_share": 0.51,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4339,
+        0.5463
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0568
+    },
+    {
+      "interaction_strength": 0,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.5,
+      "analogue_top1_share": 0.5,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4438,
+        0.5562
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0578
+    },
+    {
+      "interaction_strength": 0.025,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0.4033,
+      "analogue_top1_share": 0.5967,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.3494,
+        0.4597
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0518
+    },
+    {
+      "interaction_strength": 0.025,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.6033,
+      "analogue_top1_share": 0.3967,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.547,
+        0.657
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0515
+    },
+    {
+      "interaction_strength": 0.05,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0.3667,
+      "analogue_top1_share": 0.6333,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.3141,
+        0.4226
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0559
+    },
+    {
+      "interaction_strength": 0.05,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.5233,
+      "analogue_top1_share": 0.4767,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4669,
+        0.5792
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0547
+    },
+    {
+      "interaction_strength": 0.1,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0.1167,
+      "analogue_top1_share": 0.8833,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.0851,
+        0.1579
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0571
+    },
+    {
+      "interaction_strength": 0.1,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.5067,
+      "analogue_top1_share": 0.4933,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4504,
+        0.5628
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0546
+    },
+    {
+      "interaction_strength": 0.2,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0,
+      "analogue_top1_share": 1,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0,
+        0.0126
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0567
+    },
+    {
+      "interaction_strength": 0.2,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.47,
+      "analogue_top1_share": 0.53,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4143,
+        0.5265
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0579
+    },
+    {
+      "interaction_strength": 0.4,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0,
+      "analogue_top1_share": 1,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0,
+        0.0126
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.054
+    },
+    {
+      "interaction_strength": 0.4,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.4933,
+      "analogue_top1_share": 0.5067,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4372,
+        0.5496
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0591
+    },
+    {
+      "interaction_strength": 0.8,
+      "dust_response": "nonaligned",
+      "hard_negative_top1_share": 0,
+      "analogue_top1_share": 1,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0,
+        0.0126
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0579
+    },
+    {
+      "interaction_strength": 0.8,
+      "dust_response": "aligned",
+      "hard_negative_top1_share": 0.4867,
+      "analogue_top1_share": 0.5133,
+      "paired_replicates": 300,
+      "wilson_95_interval_for_hard_negative_share": [
+        0.4306,
+        0.543
+      ],
+      "mean_absolute_fitted_relative_dust_coefficient": 0.0598
+    }
+  ],
+  "limits": [
+    "This is a constructed identifiability exercise, not a population-synthesis calculation or an empirical survey simulation.",
+    "The aligned case is structurally non-identifiable under this scoring rule: the unconstrained dust fit projects out the entire interaction response.",
+    "The nonaligned case supplies a deliberately independent channel; it does not demonstrate that real dust and age/metallicity responses are separable.",
+    "No prior or independent dust calibration is used. Constraining dust could change the boundary and would require its own frozen sensitivity analysis.",
+    "The detection boundary applies only to this generator, noise, grid, sample size and scoring rule; it has no direct physical units or empirical interpretation."
+  ]
+}

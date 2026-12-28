@@ -1,0 +1,122 @@
+{
+  "schema": "asap-clock-identifiability-control/1",
+  "scope": "synthetic local Gaussian control; no empirical fit",
+  "model": {
+    "equation": "ln(R_obs)=ln(R0)-(lambda_A-lambda_B)A-(lambda_A*K_A-lambda_B*K_B)A*theta+noise",
+    "local_uncertainty": "sigma_theta^2=[sigma_line^2+Var(p-d*A)]/(A0*(lambda_A*K_A-lambda_B*K_B))^2",
+    "approximation": "Linearized at theta=0; Gaussian ratio, age and production errors; the synthetic age and production priors are independent."
+  },
+  "inputs": {
+    "scope": "synthetic local Gaussian control; no empirical fit",
+    "rate_A_per_Gyr": 0.2,
+    "rate_B_per_Gyr": 0.05,
+    "response_A": 1,
+    "response_B": -1,
+    "reference_age_Gyr": 8,
+    "reference_production_ratio": 2,
+    "probe_perturbation": 0.1,
+    "line_sigma_A_dex": 0.04,
+    "line_sigma_B_dex": 0.03,
+    "line_correlation": 0.5,
+    "independent_prior_correlation_age_production": 0,
+    "delta_rate_per_Gyr": 0.15000000000000002,
+    "response_rate_per_Gyr": 0.25,
+    "theta_sensitivity": 2,
+    "observed_ratio_sigma_dex": 0.0360555127546399,
+    "observed_ratio_sigma_ln": 0.08302088618909051
+  },
+  "exact_degeneracy": {
+    "observation_count": 1,
+    "local_parameter_count": 3,
+    "local_design_rank_without_priors": 1,
+    "age_prior_only": "unbounded theta: free initial production can absorb any theta",
+    "production_prior_only": "unbounded theta: free age can absorb any theta",
+    "both_priors": "finite local uncertainty; rank is full when sensitivity is nonzero"
+  },
+  "synthetic_observation": {
+    "theta": 0.1,
+    "null_expected_log_ratio": -0.5068528194400549,
+    "probe_expected_log_ratio": -0.706852819440055,
+    "shift_from_null_ln_ratio": -0.20000000000000007
+  },
+  "scenarios": [
+    {
+      "name": "reference priors",
+      "age_prior_sigma_Gyr": 0.8,
+      "production_prior_sigma_dex": 0.1,
+      "marginalized_log_ratio_variance": 0.07431144864840593,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.1363006315543016,
+      "theta_95_half_width_local": 0.26714923784643113,
+      "expected_probe_snr": 0.7336723158187306,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "tighter independent age",
+      "age_prior_sigma_Gyr": 0.25,
+      "production_prior_sigma_dex": 0.1,
+      "marginalized_log_ratio_variance": 0.061317698648405916,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.12381205378355324,
+      "theta_95_half_width_local": 0.24267162541576434,
+      "expected_probe_snr": 0.8076758033173314,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "tighter production ratio",
+      "age_prior_sigma_Gyr": 0.8,
+      "production_prior_sigma_dex": 0.03,
+      "marginalized_log_ratio_variance": 0.026064175843052484,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.0807220165801321,
+      "theta_95_half_width_local": 0.15821515249705892,
+      "expected_probe_snr": 1.2388193981840234,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "both tightened",
+      "age_prior_sigma_Gyr": 0.25,
+      "production_prior_sigma_dex": 0.03,
+      "marginalized_log_ratio_variance": 0.013070425843052479,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.057162981559424626,
+      "theta_95_half_width_local": 0.11203944385647227,
+      "expected_probe_snr": 1.7493839067166839,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "exact age, finite production",
+      "age_prior_sigma_Gyr": 0,
+      "production_prior_sigma_dex": 0.1,
+      "marginalized_log_ratio_variance": 0.05991144864840592,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.12238407642377941,
+      "theta_95_half_width_local": 0.23987278979060764,
+      "expected_probe_snr": 0.817099764300463,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "finite age, exact production",
+      "age_prior_sigma_Gyr": 0.8,
+      "production_prior_sigma_dex": 0,
+      "marginalized_log_ratio_variance": 0.021292467543621928,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.07295969357052894,
+      "theta_95_half_width_local": 0.1430009993982367,
+      "expected_probe_snr": 1.370619791643336,
+      "local_95_interval_contains_zero": true
+    },
+    {
+      "name": "both exact; line noise only",
+      "age_prior_sigma_Gyr": 0,
+      "production_prior_sigma_dex": 0,
+      "marginalized_log_ratio_variance": 0.006892467543621919,
+      "theta_estimate_from_noiseless_mock": 0.10000000000000003,
+      "theta_sigma_local": 0.041510443094545255,
+      "theta_95_half_width_local": 0.0813604684653087,
+      "expected_probe_snr": 2.40903234331268,
+      "local_95_interval_contains_zero": false
+    }
+  ],
+  "tests_passed": 16
+}
