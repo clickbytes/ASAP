@@ -22,9 +22,9 @@ ref=multi&(nyu==group);other=multi&(nyu!=group);assert not np.any(ref&other);ass
 X=np.column_stack((ref,other,r.z,r.lgm_tot_p50,r.d4000,r.log2radius));s=r.stratum.to_numpy();p=r.plate.to_numpy();block=r.block.to_numpy()
 # Independently eliminate plate intercepts and solve the stratum Schur system.
 source=(root/'analysis/round2/06/verify_plate_schur.py').read_text();body=source[source.index('def fit('):source.index(' xx,yy=R[:,:5]')]+ ' return R\n';ns=dict(np=np,eigh=eigh,coo_matrix=coo_matrix);exec(body,ns);residual=ns['fit']
-with ZipFile(root/'results/sdss-sky/sdss-replay.zip') as ar:f=pd.read_csv(ar.open('galaktyki.csv.gz'),compression='gzip',usecols=['oxygen','oiii_5007_flux','h_beta_flux','nii_6584_flux','h_alpha_flux']).loc[r.index]
-Y=np.column_stack((f.oxygen,np.log10(f.oiii_5007_flux/f.h_beta_flux),np.log10(f.nii_6584_flux/f.h_alpha_flux)))
-assert np.max(np.abs(Y[:,0]-(8.533-.214*Y[:,1]+.214*Y[:,2])))<=.0001
+with ZipFile(root/'results/sdss-sky/sdss-replay.zip') as ar:f=pd.read_csv(ar.open('galaktyki.csv.gz'),compression='gzip',usecols=['oxygen'] if nonlinear_mode else ['oxygen','oiii_5007_flux','h_beta_flux','nii_6584_flux','h_alpha_flux']).loc[r.index]
+Y=f.oxygen.to_numpy()[:,None] if nonlinear_mode else np.column_stack((f.oxygen,np.log10(f.oiii_5007_flux/f.h_beta_flux),np.log10(f.nii_6584_flux/f.h_alpha_flux)))
+if not nonlinear_mode:assert np.max(np.abs(Y[:,0]-(8.533-.214*Y[:,1]+.214*Y[:,2])))<=.0001
 if nonlinear_mode:
  keep=[]
  for ss in np.unique(s):
@@ -39,7 +39,7 @@ if nonlinear_mode:
   beta=np.linalg.lstsq(xx/norm,yy,rcond=1e-10)[0]/norm[:,None]
   gram=(xx/norm).T@(xx/norm);contrast=np.zeros(n);contrast[:2]=[-1,1];factor=(contrast/norm)@np.linalg.solve(gram,contrast/norm)
   roles=xx[:,:2]-xx[:,2:]@np.linalg.lstsq(xx[:,2:],xx[:,:2],rcond=1e-10)[0];total=roles.sum(1);weights=total@roles/(total@total)
-  assert abs(weights.sum()-1)<1e-10;assert abs(float(weights@beta[:2])-float(total@yy/(total@total)))<1e-8
+  assert abs(weights.sum()-1)<1e-10;assert abs((weights@beta[:2]).item()-(total@yy/(total@total)).item())<1e-8
   return np.array([beta[0,0],beta[1,0],beta[1,0]-beta[0,0]]),float(factor),weights
  def pair(k):
   for role in (ref,other):assert (role&k).sum()>=500 and len(np.unique(block[role&k]))>=20

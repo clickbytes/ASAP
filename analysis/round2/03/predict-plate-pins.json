@@ -1,0 +1,7 @@
+{
+  "protocols/P-0134.md": "ace2c272f6712e46c30362635269a7ca2550d8568b08e0c7c3c53b0ab1244039",
+  "analysis/round2/03/predict-plate.py": "462011db38a32c5a25d32866378830e75311365d99fedb42f59657b03048f853",
+  "analysis/round2/03/predict-role.py": "776f0fa3c3d8a6c2528d2cea24e9c25f7e76652cccd9dce084734d3ee17ffa45",
+  "analysis/round2/03/predict-role-pins.json": "b0f96acc1f0c55f2c983d17856bbc6b381532f2b425ef2ab7a96efb4957fa078",
+  "analysis/round2/03/predict-role-result.json": "13452a3e05991ff1ea207abb4741f88e572ceccbb2f3f88ca31ee13853b5a1a7"
+}
