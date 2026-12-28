@@ -1,0 +1,11 @@
+{
+  "protocol": "P-0094",
+  "source": "https://arxiv.org/pdf/1302.6530",
+  "pdf_sha256": "6c75be514f1f2781730fea4a2a3faf26ee9298021faeffa19543455d35fed4a1",
+  "local_extraction": {
+    "file": "bauswein-actinide-table2.csv",
+    "sha256": "62944a1d9fdb37b6596983e57ace9c9463178b2b775c709c7675c838dfb99d46",
+    "rows": 8,
+    "method": "pdftotext -layout, Table 2, columns 1, 5 and 6; each model and ratio pair crosschecked against the layout"
+  }
+}
