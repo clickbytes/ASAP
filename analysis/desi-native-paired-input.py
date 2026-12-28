@@ -915,7 +915,14 @@ def main():
                         help="local JSON destination used only with --score")
     args = parser.parse_args()
     if args.score:
-        report = score_native(args.metadata, args.output)
+        full_report = score_native(args.metadata, args.output)
+        report = {
+            "local_report": str(args.output),
+            "metadata_rows": full_report["metadata_rows"],
+            "selection_counts": full_report["selection_counts"],
+            "matched_spectra_retrieved": full_report["matched_spectra_retrieved"],
+            "summary": full_report["summary"],
+        }
     else:
         report = self_test()
     print(json.dumps(report, indent=2, allow_nan=False))
