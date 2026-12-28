@@ -1,0 +1,1270 @@
+{
+  "protocol": "P-0087",
+  "scope": "synthetic weak line with a free blend, no survey signal",
+  "rest_uranium_wavelength_angstrom": 3859.57,
+  "reference_rest_EW_angstrom": 0.002,
+  "reference_blend_rest_separation_angstrom": 0.33,
+  "relative_proxy_contrast_undiluted_EW_angstrom": 0.0012482040259939636,
+  "relative_proxy_shift_dex": -0.42493,
+  "relative_proxy_elapsed_gyr": 9.266,
+  "scenarios": [
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 0.0010596911590175907,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0009612446221937057,
+          "dimensionless_relative_proxy_change_norm": 0.000599914703693615,
+          "fraction_raw_norm_retained": 0.8847717514029839,
+          "continuum_SNR_for_5sigma_line": 5201.58956893745,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 8334.518172692715
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00023725549207748113,
+          "dimensionless_relative_proxy_change_norm": 0.00014807163020014543,
+          "fraction_raw_norm_retained": 0.218380371040524,
+          "continuum_SNR_for_5sigma_line": 21074.327747773008,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 33767.44075311119
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 0.00010596911590175908,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 9.612446221937058e-05,
+          "dimensionless_relative_proxy_change_norm": 5.9991470369361505e-05,
+          "fraction_raw_norm_retained": 0.8847717514029837,
+          "continuum_SNR_for_5sigma_line": 52015.8956893745,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 83345.18172692716
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.3725549207748124e-05,
+          "dimensionless_relative_proxy_change_norm": 1.480716302001455e-05,
+          "fraction_raw_norm_retained": 0.21838037104052402,
+          "continuum_SNR_for_5sigma_line": 210743.27747773,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 337674.40753111173
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 1.0596911590175908e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 9.61244622193706e-06,
+          "dimensionless_relative_proxy_change_norm": 5.999147036936151e-06,
+          "fraction_raw_norm_retained": 0.8847717514029839,
+          "continuum_SNR_for_5sigma_line": 520158.95689374494,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 833451.8172692715
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.372554920774812e-06,
+          "dimensionless_relative_proxy_change_norm": 1.4807163020014547e-06,
+          "fraction_raw_norm_retained": 0.218380371040524,
+          "continuum_SNR_for_5sigma_line": 2107432.7747773007,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 3376744.075311118
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 0.0006859615908551593,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0008347241247747445,
+          "dimensionless_relative_proxy_change_norm": 0.0005209530065690618,
+          "fraction_raw_norm_retained": 0.860286045260121,
+          "continuum_SNR_for_5sigma_line": 5990.002986135427,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 9597.794689638977
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00034599277914731285,
+          "dimensionless_relative_proxy_change_norm": 0.00021593478994825807,
+          "fraction_raw_norm_retained": 0.35658818384040797,
+          "continuum_SNR_for_5sigma_line": 14451.168640924605,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 23155.138647172564
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 6.859615908551594e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 8.347241247747446e-05,
+          "dimensionless_relative_proxy_change_norm": 5.2095300656906186e-05,
+          "fraction_raw_norm_retained": 0.8602860452601211,
+          "continuum_SNR_for_5sigma_line": 59900.029861354255,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 95977.94689638975
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.4599277914731286e-05,
+          "dimensionless_relative_proxy_change_norm": 2.159347899482581e-05,
+          "fraction_raw_norm_retained": 0.35658818384040797,
+          "continuum_SNR_for_5sigma_line": 144511.68640924603,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 231551.3864717256
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.611664165397294,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 8,
+      "peak_dimensionless_line_depth": 6.859615908551594e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 8.347241247747444e-06,
+          "dimensionless_relative_proxy_change_norm": 5.209530065690618e-06,
+          "fraction_raw_norm_retained": 0.8602860452601209,
+          "continuum_SNR_for_5sigma_line": 599000.2986135427,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 959779.4689638976
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.4599277914731283e-06,
+          "dimensionless_relative_proxy_change_norm": 2.1593478994825805e-06,
+          "fraction_raw_norm_retained": 0.3565881838404079,
+          "continuum_SNR_for_5sigma_line": 1445116.8640924606,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 2315513.8647172567
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 0.0007453751992958671,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0007600493309461618,
+          "dimensionless_relative_proxy_change_norm": 0.00047434831742050875,
+          "fraction_raw_norm_retained": 0.8810277537092727,
+          "continuum_SNR_for_5sigma_line": 6578.520362323923,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 10540.777349416654
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0001786574392221041,
+          "dimensionless_relative_proxy_change_norm": 0.00011150046745540109,
+          "fraction_raw_norm_retained": 0.20709466603352733,
+          "continuum_SNR_for_5sigma_line": 27986.520022735127,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 44842.8613270159
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 7.453751992958671e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 7.60049330946162e-05,
+          "dimensionless_relative_proxy_change_norm": 4.7434831742050884e-05,
+          "fraction_raw_norm_retained": 0.8810277537092728,
+          "continuum_SNR_for_5sigma_line": 65785.20362323923,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 105407.77349416653
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.7865743922210416e-05,
+          "dimensionless_relative_proxy_change_norm": 1.1150046745540114e-05,
+          "fraction_raw_norm_retained": 0.2070946660335274,
+          "continuum_SNR_for_5sigma_line": 279865.20022735116,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 448428.61327015876
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 7.453751992958671e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 7.600493309461619e-06,
+          "dimensionless_relative_proxy_change_norm": 4.743483174205088e-06,
+          "fraction_raw_norm_retained": 0.8810277537092727,
+          "continuum_SNR_for_5sigma_line": 657852.0362323923,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1054077.7349416653
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.7865743922210418e-06,
+          "dimensionless_relative_proxy_change_norm": 1.1150046745540114e-06,
+          "fraction_raw_norm_retained": 0.2070946660335274,
+          "continuum_SNR_for_5sigma_line": 2798652.002273511,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 4484286.132701588
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 0.0005974437932684815,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0007553750025151905,
+          "dimensionless_relative_proxy_change_norm": 0.0004714310596373306,
+          "fraction_raw_norm_retained": 0.8818558867628161,
+          "continuum_SNR_for_5sigma_line": 6619.228837797622,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 10606.004627371123
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00018741001431119947,
+          "dimensionless_relative_proxy_change_norm": 0.00011696296718741274,
+          "fraction_raw_norm_retained": 0.21879016886756367,
+          "continuum_SNR_for_5sigma_line": 26679.470776291404,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 42748.573503512205
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 5.9744379326848153e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 7.553750025151905e-05,
+          "dimensionless_relative_proxy_change_norm": 4.7143105963733054e-05,
+          "fraction_raw_norm_retained": 0.881855886762816,
+          "continuum_SNR_for_5sigma_line": 66192.28837797622,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 106060.04627371124
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.874100143111995e-05,
+          "dimensionless_relative_proxy_change_norm": 1.1696296718741277e-05,
+          "fraction_raw_norm_retained": 0.2187901688675637,
+          "continuum_SNR_for_5sigma_line": 266794.70776291395,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 427485.73503512196
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.983191726864238,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 12,
+      "peak_dimensionless_line_depth": 5.974437932684816e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 7.553750025151904e-06,
+          "dimensionless_relative_proxy_change_norm": 4.714310596373305e-06,
+          "fraction_raw_norm_retained": 0.8818558867628159,
+          "continuum_SNR_for_5sigma_line": 661922.8837797622,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1060600.4627371125
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.8741001431119949e-06,
+          "dimensionless_relative_proxy_change_norm": 1.1696296718741276e-06,
+          "fraction_raw_norm_retained": 0.21879016886756367,
+          "continuum_SNR_for_5sigma_line": 2667947.07762914,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 4274857.35035122
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 0.00038605029305860335,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0005323208932316959,
+          "dimensionless_relative_proxy_change_norm": 0.00033222254102625284,
+          "fraction_raw_norm_retained": 0.8612995215939281,
+          "continuum_SNR_for_5sigma_line": 9392.830647028013,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 15050.1527817912
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.843631671031765e-05,
+          "dimensionless_relative_proxy_change_norm": 4.271124302100822e-05,
+          "fraction_raw_norm_retained": 0.11073051535587826,
+          "continuum_SNR_for_5sigma_line": 73060.62395444766,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 117065.1951651388
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 3.860502930586034e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 5.3232089323169596e-05,
+          "dimensionless_relative_proxy_change_norm": 3.322225410262529e-05,
+          "fraction_raw_norm_retained": 0.8612995215939282,
+          "continuum_SNR_for_5sigma_line": 93928.30647028012,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 150501.52781791196
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.843631671031765e-06,
+          "dimensionless_relative_proxy_change_norm": 4.271124302100822e-06,
+          "fraction_raw_norm_retained": 0.11073051535587826,
+          "continuum_SNR_for_5sigma_line": 730606.2395444766,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1170651.951651388
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 3.860502930586033e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 5.323208932316959e-06,
+          "dimensionless_relative_proxy_change_norm": 3.322225410262528e-06,
+          "fraction_raw_norm_retained": 0.861299521593928,
+          "continuum_SNR_for_5sigma_line": 939283.0647028013,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1505015.27817912
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.843631671031765e-07,
+          "dimensionless_relative_proxy_change_norm": 4.2711243021008227e-07,
+          "fraction_raw_norm_retained": 0.11073051535587826,
+          "continuum_SNR_for_5sigma_line": 7306062.395444765,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 11706519.516513878
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 0.00036365360250138344,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0005330116766868523,
+          "dimensionless_relative_proxy_change_norm": 0.00033265366037116094,
+          "fraction_raw_norm_retained": 0.8624172165583605,
+          "continuum_SNR_for_5sigma_line": 9380.657532832121,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 15030.647774689178
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.84000714465792e-05,
+          "dimensionless_relative_proxy_change_norm": 4.2688622278947455e-05,
+          "fraction_raw_norm_retained": 0.1106718704476121,
+          "continuum_SNR_for_5sigma_line": 73099.33884944879,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 117127.22812480706
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 3.636536025013835e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 5.330116766868524e-05,
+          "dimensionless_relative_proxy_change_norm": 3.32653660371161e-05,
+          "fraction_raw_norm_retained": 0.8624172165583605,
+          "continuum_SNR_for_5sigma_line": 93806.5753283212,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 150306.47774689176
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.840007144657921e-06,
+          "dimensionless_relative_proxy_change_norm": 4.268862227894746e-06,
+          "fraction_raw_norm_retained": 0.11067187044761208,
+          "continuum_SNR_for_5sigma_line": 730993.3884944879,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1171272.2812480705
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 2.0246524728023307,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 20,
+      "peak_dimensionless_line_depth": 3.636536025013835e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 5.330116766868524e-06,
+          "dimensionless_relative_proxy_change_norm": 3.32653660371161e-06,
+          "fraction_raw_norm_retained": 0.8624172165583605,
+          "continuum_SNR_for_5sigma_line": 938065.753283212,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1503064.7774689177
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 6.84000714465792e-07,
+          "dimensionless_relative_proxy_change_norm": 4.268862227894745e-07,
+          "fraction_raw_norm_retained": 0.11067187044761208,
+          "continuum_SNR_for_5sigma_line": 7309933.884944879,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 11712722.812480709
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 0.00020293963721117683,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0003824572547366164,
+          "dimensionless_relative_proxy_change_norm": 0.00023869234256642175,
+          "fraction_raw_norm_retained": 0.8535471874250541,
+          "continuum_SNR_for_5sigma_line": 13073.356402778416,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 20947.467129611134
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.6062701919120475e-05,
+          "dimensionless_relative_proxy_change_norm": 1.6265784731863387e-05,
+          "fraction_raw_norm_retained": 0.05816531297094268,
+          "continuum_SNR_for_5sigma_line": 191845.03646307797,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 307393.7152386749
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 2.0293963721117683e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 3.824572547366164e-05,
+          "dimensionless_relative_proxy_change_norm": 2.3869234256642172e-05,
+          "fraction_raw_norm_retained": 0.8535471874250541,
+          "continuum_SNR_for_5sigma_line": 130733.56402778417,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 209474.67129611137
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.606270191912048e-06,
+          "dimensionless_relative_proxy_change_norm": 1.6265784731863392e-06,
+          "fraction_raw_norm_retained": 0.05816531297094269,
+          "continuum_SNR_for_5sigma_line": 1918450.3646307793,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 3073937.152386748
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 2.0293963721117685e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 3.824572547366163e-06,
+          "dimensionless_relative_proxy_change_norm": 2.3869234256642167e-06,
+          "fraction_raw_norm_retained": 0.8535471874250539,
+          "continuum_SNR_for_5sigma_line": 1307335.6402778418,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 2094746.712961114
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.606270191912049e-07,
+          "dimensionless_relative_proxy_change_norm": 1.6265784731863397e-07,
+          "fraction_raw_norm_retained": 0.0581653129709427,
+          "continuum_SNR_for_5sigma_line": 19184503.64630779,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 30739371.523867473
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 0.00019961394680872448,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0003826219011498898,
+          "dimensionless_relative_proxy_change_norm": 0.0002387950987243784,
+          "fraction_raw_norm_retained": 0.85391463628693,
+          "continuum_SNR_for_5sigma_line": 13067.730793698816,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 20938.453204062997
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.605818352068087e-05,
+          "dimensionless_relative_proxy_change_norm": 1.6262964790301708e-05,
+          "fraction_raw_norm_retained": 0.05815522905638222,
+          "continuum_SNR_for_5sigma_line": 191878.3017255132,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 307447.01624034205
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 1.996139468087245e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 3.826219011498898e-05,
+          "dimensionless_relative_proxy_change_norm": 2.387950987243784e-05,
+          "fraction_raw_norm_retained": 0.8539146362869299,
+          "continuum_SNR_for_5sigma_line": 130677.30793698819,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 209384.53204062994
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.605818352068089e-06,
+          "dimensionless_relative_proxy_change_norm": 1.626296479030172e-06,
+          "fraction_raw_norm_retained": 0.058155229056382256,
+          "continuum_SNR_for_5sigma_line": 1918783.0172551307,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 3074470.162403418
+        }
+      }
+    },
+    {
+      "resolving_power": 2700,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 3.9098468191702467,
+      "resolution_element_angstrom": 1.4294703703703704,
+      "profile_elements": 36,
+      "peak_dimensionless_line_depth": 1.996139468087245e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 3.8262190114988985e-06,
+          "dimensionless_relative_proxy_change_norm": 2.387950987243784e-06,
+          "fraction_raw_norm_retained": 0.85391463628693,
+          "continuum_SNR_for_5sigma_line": 1306773.0793698817,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 2093845.3204062993
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 2.605818352068088e-07,
+          "dimensionless_relative_proxy_change_norm": 1.6262964790301715e-07,
+          "fraction_raw_norm_retained": 0.05815522905638224,
+          "continuum_SNR_for_5sigma_line": 19187830.17255131,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 30744701.624034192
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 0.009724601621869175,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.012634782901869453,
+          "dimensionless_relative_proxy_change_norm": 0.007885393442836572,
+          "fraction_raw_norm_retained": 0.8640165610952788,
+          "continuum_SNR_for_5sigma_line": 395.73295709419716,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 634.0837697251762
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.011328146813068634,
+          "dimensionless_relative_proxy_change_norm": 0.007069919229561478,
+          "fraction_raw_norm_retained": 0.7746636035639208,
+          "continuum_SNR_for_5sigma_line": 441.3784604408363,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 707.2216580768677
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 0.0009724601621869175,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0012634782901869454,
+          "dimensionless_relative_proxy_change_norm": 0.0007885393442836572,
+          "fraction_raw_norm_retained": 0.8640165610952789,
+          "continuum_SNR_for_5sigma_line": 3957.3295709419713,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 6340.837697251763
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0011328146813068634,
+          "dimensionless_relative_proxy_change_norm": 0.0007069919229561478,
+          "fraction_raw_norm_retained": 0.7746636035639208,
+          "continuum_SNR_for_5sigma_line": 4413.7846044083635,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 7072.216580768677
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 9.724601621869175e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.00012634782901869453,
+          "dimensionless_relative_proxy_change_norm": 7.885393442836572e-05,
+          "fraction_raw_norm_retained": 0.8640165610952787,
+          "continuum_SNR_for_5sigma_line": 39573.29570941972,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 63408.376972517624
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00011328146813068633,
+          "dimensionless_relative_proxy_change_norm": 7.069919229561477e-05,
+          "fraction_raw_norm_retained": 0.7746636035639207,
+          "continuum_SNR_for_5sigma_line": 44137.846044083635,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 70722.16580768679
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 0.00900598229197361,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.012654503578782358,
+          "dimensionless_relative_proxy_change_norm": 0.00789770115699558,
+          "fraction_raw_norm_retained": 0.8653653076163422,
+          "continuum_SNR_for_5sigma_line": 395.11625002686276,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 633.0956186625432
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.011706278494061667,
+          "dimensionless_relative_proxy_change_norm": 0.007305911972847162,
+          "fraction_raw_norm_retained": 0.8005219032883623,
+          "continuum_SNR_for_5sigma_line": 427.1212240966579,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 684.3772575665823
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 0.0009005982291973609,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.001265450357878236,
+          "dimensionless_relative_proxy_change_norm": 0.000789770115699558,
+          "fraction_raw_norm_retained": 0.8653653076163422,
+          "continuum_SNR_for_5sigma_line": 3951.1625002686274,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 6330.956186625433
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0011706278494061665,
+          "dimensionless_relative_proxy_change_norm": 0.0007305911972847162,
+          "fraction_raw_norm_retained": 0.8005219032883621,
+          "continuum_SNR_for_5sigma_line": 4271.212240966579,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 6843.772575665824
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 5,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.07988420442104993,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 18,
+      "peak_dimensionless_line_depth": 9.00598229197361e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0001265450357878236,
+          "dimensionless_relative_proxy_change_norm": 7.897701156995581e-05,
+          "fraction_raw_norm_retained": 0.8653653076163422,
+          "continuum_SNR_for_5sigma_line": 39511.625002686276,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 63309.56186625431
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00011706278494061668,
+          "dimensionless_relative_proxy_change_norm": 7.305911972847164e-05,
+          "fraction_raw_norm_retained": 0.8005219032883624,
+          "continuum_SNR_for_5sigma_line": 42712.12240966578,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 68437.72575665823
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 0.0010307009460768513,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.004015900958363346,
+          "dimensionless_relative_proxy_change_norm": 0.0025063318721110727,
+          "fraction_raw_norm_retained": 0.8436318892717877,
+          "continuum_SNR_for_5sigma_line": 1245.0506254610714,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1994.9472995324124
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0013666619179648848,
+          "dimensionless_relative_proxy_change_norm": 0.0008529364540882005,
+          "fraction_raw_norm_retained": 0.2870986082083064,
+          "continuum_SNR_for_5sigma_line": 3658.549297580172,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 5862.101421547354
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 0.00010307009460768513,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.00040159009583633465,
+          "dimensionless_relative_proxy_change_norm": 0.0002506331872111073,
+          "fraction_raw_norm_retained": 0.8436318892717876,
+          "continuum_SNR_for_5sigma_line": 12450.506254610713,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 19949.472995324122
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0001366661917964885,
+          "dimensionless_relative_proxy_change_norm": 8.529364540882007e-05,
+          "fraction_raw_norm_retained": 0.2870986082083064,
+          "continuum_SNR_for_5sigma_line": 36585.49297580172,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 58621.01421547353
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 1.0307009460768513e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 4.015900958363346e-05,
+          "dimensionless_relative_proxy_change_norm": 2.5063318721110726e-05,
+          "fraction_raw_norm_retained": 0.8436318892717874,
+          "continuum_SNR_for_5sigma_line": 124505.06254610713,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 199494.72995324124
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.366661917964885e-05,
+          "dimensionless_relative_proxy_change_norm": 8.529364540882008e-06,
+          "fraction_raw_norm_retained": 0.2870986082083064,
+          "continuum_SNR_for_5sigma_line": 365854.9297580171,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 586210.1421547353
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 0.001029811712600668,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.004016012341996791,
+          "dimensionless_relative_proxy_change_norm": 0.0025064013868609206,
+          "fraction_raw_norm_retained": 0.8436552879527042,
+          "continuum_SNR_for_5sigma_line": 1245.016094127331,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 1994.8919699019655
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.0013663040384671588,
+          "dimensionless_relative_proxy_change_norm": 0.0008527131007732594,
+          "fraction_raw_norm_retained": 0.2870234274307104,
+          "continuum_SNR_for_5sigma_line": 3659.507590718567,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 5863.636896707565
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 0.0001029811712600668,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.00040160123419967915,
+          "dimensionless_relative_proxy_change_norm": 0.00025064013868609207,
+          "fraction_raw_norm_retained": 0.8436552879527042,
+          "continuum_SNR_for_5sigma_line": 12450.160941273309,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 19948.919699019654
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00013663040384671586,
+          "dimensionless_relative_proxy_change_norm": 8.527131007732592e-05,
+          "fraction_raw_norm_retained": 0.2870234274307104,
+          "continuum_SNR_for_5sigma_line": 36595.075907185674,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 58636.368967075665
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 60,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 0.7738956044965614,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 148,
+      "peak_dimensionless_line_depth": 1.0298117126006682e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 4.016012341996791e-05,
+          "dimensionless_relative_proxy_change_norm": 2.5064013868609206e-05,
+          "fraction_raw_norm_retained": 0.8436552879527042,
+          "continuum_SNR_for_5sigma_line": 124501.6094127331,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 199489.19699019653
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.3663040384671587e-05,
+          "dimensionless_relative_proxy_change_norm": 8.527131007732594e-06,
+          "fraction_raw_norm_retained": 0.2870234274307104,
+          "continuum_SNR_for_5sigma_line": 365950.7590718567,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 586363.6896707565
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 0.00041302871576574113,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0025346929017340037,
+          "dimensionless_relative_proxy_change_norm": 0.0015819069423013525,
+          "fraction_raw_norm_retained": 0.8411463445160628,
+          "continuum_SNR_for_5sigma_line": 1972.625558141367,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 3160.7421816646292
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00035374427178770553,
+          "dimensionless_relative_proxy_change_norm": 0.00022077251210885846,
+          "fraction_raw_norm_retained": 0.11739122356959626,
+          "continuum_SNR_for_5sigma_line": 14134.504495950332,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 22647.7470054542
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 4.1302871576574115e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.00025346929017340037,
+          "dimensionless_relative_proxy_change_norm": 0.00015819069423013527,
+          "fraction_raw_norm_retained": 0.8411463445160628,
+          "continuum_SNR_for_5sigma_line": 19726.25558141367,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 31607.421816646292
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.5374427178770564e-05,
+          "dimensionless_relative_proxy_change_norm": 2.2077251210885853e-05,
+          "fraction_raw_norm_retained": 0.1173912235695963,
+          "continuum_SNR_for_5sigma_line": 141345.04495950328,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 226477.47005454192
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 4.130287157657412e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 2.5346929017340037e-05,
+          "dimensionless_relative_proxy_change_norm": 1.5819069423013527e-05,
+          "fraction_raw_norm_retained": 0.8411463445160628,
+          "continuum_SNR_for_5sigma_line": 197262.5558141367,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 316074.2181664629
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.5374427178770557e-06,
+          "dimensionless_relative_proxy_change_norm": 2.207725121088585e-06,
+          "fraction_raw_norm_retained": 0.11739122356959628,
+          "continuum_SNR_for_5sigma_line": 1413450.449595033,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 2264774.7005454195
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 0.00041297147362374145,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0025347047634726723,
+          "dimensionless_relative_proxy_change_norm": 0.0015819143452363332,
+          "fraction_raw_norm_retained": 0.8411502808738417,
+          "continuum_SNR_for_5sigma_line": 1972.6163267826703,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 3160.7273902387014
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00035372829455266415,
+          "dimensionless_relative_proxy_change_norm": 0.000220762540684307,
+          "fraction_raw_norm_retained": 0.11738592147053671,
+          "continuum_SNR_for_5sigma_line": 14135.14292466526,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 22648.76996115957
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 4.129714736237414e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0002534704763472672,
+          "dimensionless_relative_proxy_change_norm": 0.0001581914345236333,
+          "fraction_raw_norm_retained": 0.8411502808738415,
+          "continuum_SNR_for_5sigma_line": 19726.163267826705,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 31607.273902387024
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.537282945526641e-05,
+          "dimensionless_relative_proxy_change_norm": 2.20762540684307e-05,
+          "fraction_raw_norm_retained": 0.11738592147053671,
+          "continuum_SNR_for_5sigma_line": 141351.4292466526,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 226487.69961159572
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 150,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 1.9317003055622806,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 364,
+      "peak_dimensionless_line_depth": 4.1297147362374146e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 2.5347047634726726e-05,
+          "dimensionless_relative_proxy_change_norm": 1.5819143452363336e-05,
+          "fraction_raw_norm_retained": 0.8411502808738417,
+          "continuum_SNR_for_5sigma_line": 197261.63267826702,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 316072.7390238701
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 3.5372829455266417e-06,
+          "dimensionless_relative_proxy_change_norm": 2.20762540684307e-06,
+          "fraction_raw_norm_retained": 0.11738592147053671,
+          "continuum_SNR_for_5sigma_line": 1413514.292466526,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 2264876.996115957
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 0.0002065679758607002,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0017905862194478122,
+          "dimensionless_relative_proxy_change_norm": 0.0011175084640020348,
+          "fraction_raw_norm_retained": 0.8402336642771208,
+          "continuum_SNR_for_5sigma_line": 2792.381593075099,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 4474.239042533905
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00012544965656731337,
+          "dimensionless_relative_proxy_change_norm": 7.829338319344031e-05,
+          "fraction_raw_norm_retained": 0.05886732706586221,
+          "continuum_SNR_for_5sigma_line": 39856.625652196315,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 63862.35715023894
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 2.065679758607002e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.0001790586219447812,
+          "dimensionless_relative_proxy_change_norm": 0.00011175084640020347,
+          "fraction_raw_norm_retained": 0.8402336642771207,
+          "continuum_SNR_for_5sigma_line": 27923.815930750992,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 44742.390425339065
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.2544965656731341e-05,
+          "dimensionless_relative_proxy_change_norm": 7.829338319344034e-06,
+          "fraction_raw_norm_retained": 0.05886732706586223,
+          "continuum_SNR_for_5sigma_line": 398566.25652196305,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 638623.5715023892
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.0,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 2.065679758607002e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 1.7905862194478125e-05,
+          "dimensionless_relative_proxy_change_norm": 1.117508464002035e-05,
+          "fraction_raw_norm_retained": 0.8402336642771208,
+          "continuum_SNR_for_5sigma_line": 279238.15930750984,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 447423.9042533905
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.2544965656731343e-06,
+          "dimensionless_relative_proxy_change_norm": 7.829338319344034e-07,
+          "fraction_raw_norm_retained": 0.05886732706586223,
+          "continuum_SNR_for_5sigma_line": 3985662.5652196296,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 6386235.715023891
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 1.0,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 0.0002065608146461258,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.001790588353304071,
+          "dimensionless_relative_proxy_change_norm": 0.0011175097957460214,
+          "fraction_raw_norm_retained": 0.840234665590458,
+          "continuum_SNR_for_5sigma_line": 2792.3782653750563,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 4474.233710552959
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 0.00012544821017359035,
+          "dimensionless_relative_proxy_change_norm": 7.829248049620618e-05,
+          "fraction_raw_norm_retained": 0.058866648344734616,
+          "continuum_SNR_for_5sigma_line": 39857.08519142039,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 63863.09347092771
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.1,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 2.0656081464612583e-05,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 0.00017905883533040712,
+          "dimensionless_relative_proxy_change_norm": 0.00011175097957460216,
+          "fraction_raw_norm_retained": 0.8402346655904582,
+          "continuum_SNR_for_5sigma_line": 27923.782653750557,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 44742.33710552958
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.2544821017359032e-05,
+          "dimensionless_relative_proxy_change_norm": 7.829248049620617e-06,
+          "fraction_raw_norm_retained": 0.05886664834473461,
+          "continuum_SNR_for_5sigma_line": 398570.85191420396,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 638630.9347092771
+        }
+      }
+    },
+    {
+      "resolving_power": 60000,
+      "sigma_stellar_km_s": 300,
+      "bin_phase": 0.5,
+      "continuum_stellar_light_fraction": 0.01,
+      "effective_sigma_angstrom": 3.862531628900987,
+      "resolution_element_angstrom": 0.06432616666666667,
+      "profile_elements": 724,
+      "peak_dimensionless_line_depth": 2.065608146461258e-06,
+      "projections": {
+        "continuum_only": {
+          "dimensionless_line_norm": 1.790588353304071e-05,
+          "dimensionless_relative_proxy_change_norm": 1.1175097957460215e-05,
+          "fraction_raw_norm_retained": 0.8402346655904581,
+          "continuum_SNR_for_5sigma_line": 279237.8265375056,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 447423.3710552958
+        },
+        "continuum_and_free_Fe": {
+          "dimensionless_line_norm": 1.2544821017359033e-06,
+          "dimensionless_relative_proxy_change_norm": 7.829248049620618e-07,
+          "fraction_raw_norm_retained": 0.058866648344734616,
+          "continuum_SNR_for_5sigma_line": 3985708.519142039,
+          "continuum_SNR_for_5sigma_relative_proxy_change": 6386309.347092772
+        }
+      }
+    }
+  ],
+  "nominal_1000_SNR_viability": {
+    "2700": {
+      "continuum_SNR_for_5sigma_line": false,
+      "continuum_SNR_for_5sigma_relative_proxy_change": false
+    },
+    "60000": {
+      "continuum_SNR_for_5sigma_line": false,
+      "continuum_SNR_for_5sigma_relative_proxy_change": false
+    }
+  }
+}
