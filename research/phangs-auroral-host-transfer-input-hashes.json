@@ -1,0 +1,8 @@
+{
+  "protocol": "P-0093",
+  "file": "phangs-brazzini-auroral-catalog.tsv",
+  "sha256": "f5ff9eb185be7ad92819089c20176627c3e660cebde181d1557ca71131b46c7f",
+  "rows_metadata": 95,
+  "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "source_table": "J/A+A/691/A173/catalog"
+}
