@@ -130,11 +130,28 @@ def parse_tsv(text: str) -> tuple[list[dict], dict]:
 
     records: list[dict] = []
     skipped_after_header = 0
-    for line_number, line in enumerate(lines[header_index + 1 :], start=header_index + 2):
+    units_row_skipped = False
+    for row_index in range(header_index + 1, len(lines)):
+        line_number = row_index + 1
+        line = lines[row_index]
         if not line.strip() or line.lstrip().startswith("#") or _is_divider(line):
             skipped_after_header += 1
             continue
         tokens = next(csv.reader([line], delimiter="\t"))
+        if (
+            row_index == header_index + 1
+            and len(tokens) == len(INPUT_FIELDS)
+            and not tokens[0].strip()
+            and not tokens[1].strip()
+            and row_index + 1 < len(lines)
+            and _is_divider(lines[row_index + 1])
+        ):
+            # VizieR emits one unlabeled units row directly after this header.
+            # Its blank identity fields are accepted only in this exact slot,
+            # followed immediately by the export divider.
+            units_row_skipped = True
+            skipped_after_header += 1
+            continue
         if len(tokens) != len(INPUT_FIELDS):
             if "\t" not in line:
                 skipped_after_header += 1
@@ -157,7 +174,11 @@ def parse_tsv(text: str) -> tuple[list[dict], dict]:
             for field, token in zip(NUMERIC_FIELDS, tokens[2:], strict=True)
         )
         records.append(record)
-    return records, {"header_line_1based": header_index + 1, "metadata_or_divider_lines_after_header": skipped_after_header}
+    return records, {
+        "header_line_1based": header_index + 1,
+        "units_row_skipped": units_row_skipped,
+        "metadata_or_divider_lines_after_header": skipped_after_header,
+    }
 
 
 def remove_all_duplicate_keys(records: list[dict]) -> tuple[list[dict], int, int]:
@@ -431,10 +452,12 @@ def score(input_path: Path, manifest_path: Path) -> dict:
 
 
 def synthetic_tsv() -> str:
+    unit_fields = ["", ""] + ["10^-17 erg/s/cm2"] * 14 + ["dex", "dex"]
     lines = [
         "# VizieR metadata: synthetic parser fixture",
         "#Table: J/A+A/691/A173/catalog (synthetic only)",
         "\t".join(INPUT_FIELDS),
+        "\t".join(unit_fields),
         "-\t-\t" + "\t".join(["-"] * (len(INPUT_FIELDS) - 2)),
     ]
     source_rows = []
@@ -500,15 +523,24 @@ def synthetic_tsv() -> str:
 
 def self_test() -> dict:
     start = time.perf_counter()
-    records, parse_audit = parse_tsv(synthetic_tsv())
+    fixture = synthetic_tsv()
+    records, parse_audit = parse_tsv(fixture)
     selected, selection_audit = selection_filter(records)
     counts = Counter(row["Galaxy"] for row in selected)
     assert parse_audit["header_line_1based"] == 3
+    assert parse_audit["units_row_skipped"] is True
     assert selection_audit["duplicate_key_count_removed_entirely"] == 1
     assert selection_audit["duplicate_rows_removed"] == 2
     assert selection_audit["rows_removed_for_snr_below_5"] == 1
     assert len(selected) == 50
     assert sum(counts[h] for h in counts if counts[h] >= MIN_REGIONS_PER_EVAL_HOST) == 47
+    malformed_late_identity = fixture + "\t\t" + "\t".join(["1"] * (len(INPUT_FIELDS) - 2)) + "\n"
+    empty_identity_rejected = False
+    try:
+        parse_tsv(malformed_late_identity)
+    except ValueError as error:
+        empty_identity_rejected = "empty Galaxy identity" in str(error)
+    assert empty_identity_rejected
 
     ratio_row = {
         "FOIII5007": 2.0,
@@ -556,6 +588,7 @@ def self_test() -> dict:
         "passed": True,
         "checks": {
             "VizieR_metadata_and_exact_allowlist_header": True,
+            "single_adjacent_unlabeled_units_row_only": True,
             "all_copies_of_duplicate_keys_removed": True,
             "positive_flux_errors_and_snr_cut": True,
             "pairwise_flux_ratios": True,
