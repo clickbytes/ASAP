@@ -133,3 +133,24 @@ Targeted primary-source reading for [the six-direction assessment](../docs/ROUND
 | S67 | [Ness et al., chemical similarity of field stars](https://arxiv.org/abs/1701.07829) and [Manea et al., GALAH DR3](https://arxiv.org/abs/2310.15257) | Abstracts. Field-star overlap and the added discrimination from heavy elements in one restricted sample. Not a stellar habitability measurement. |
 | S68 | [Krissansen-Totton et al., oxygen false positives](https://arxiv.org/abs/2104.06463) | Abstract. Coupled planetary models admit abiotic oxygen accumulation. This is planetary atmosphere modelling, unlike nebular O3N2. |
 | S69 | [ESPRESSO SB2, equation 1 and sections on velocity fits](https://arxiv.org/html/2603.02318v1) | Equation, slope results and discussion excerpts revisited after S58. FLRW reference term for P-0141 and per-sightline measurement scale. The illustrative survey assumptions remain synthetic. |
+
+## Added 28 December 2026 (stress tests I-0133 to I-0141)
+
+Accessed 2026-12-28 by agents of one model. These are not independent literature reviews.
+
+| ID | Source | Read | Supported use |
+|---|---|---|---|
+| S70 | [Pettini & Pagel 2004](https://arxiv.org/abs/astro-ph/0401128) | Preprint text: calibration constants and stated ranges, checked by a second agent | N2 and O3N2 forms in I-0136. The linear N2 range is not stated there. |
+| S71 | [Dopita et al. 2016](https://arxiv.org/abs/1601.01337) | Preprint text: equation 3 and constants, checked by a second agent | N2S2Hα form in I-0136. The range used is assumed. |
+| S72 | [Pilyugin & Grebel 2016](https://arxiv.org/abs/1601.08217) | Preprint text: equations 6 and 7, branches and line definitions, checked by a second agent | S calibration in I-0136. Range and dust correction are not taken from the paper. |
+| S73 | [Iglesias-Páramo et al. 2016](https://arxiv.org/abs/1605.03490) | Sections 3.1.3 to 4.1, conclusions and tables 15, 19, 25; figures not read | Published aperture expectation compared in I-0137. The radius conversion is ours. |
+| S74 | [Belfiore et al. 2017](https://arxiv.org/abs/1703.03813) | Abstract | Metallicity gradients used only in a toy aperture conversion. |
+| S75 | [Kewley, Jansen & Geller 2005](https://arxiv.org/abs/astro-ph/0501229) | Abstract | Prior work on fibre aperture bias; not convertible to the radii used here. |
+| S76 | [Bahcall, Steinhardt & Schlegel 2004](https://arxiv.org/abs/astro-ph/0301507) | Abstract | Published limit on a change of the fine-structure constant from [O III] spacing, scale comparison in I-0139. |
+| S77 | [Albareti et al. 2015](https://arxiv.org/abs/1501.00560) | Abstract | Later limit from the same method on SDSS quasars, same use. |
+| S78 | [NIST Atomic Spectra Database](https://physics.nist.gov/PhysRefData/ASD/lines_form.html) | Two [O III] Ritz vacuum wavelengths | Laboratory spacing check in I-0139. |
+| S79 | [SDSS DR7 spectral templates](https://classic.sdss.org/dr7/algorithms/spectemplates/) | Resource page; 23 stellar templates downloaded, not redistributed | Stellar continuum fit in I-0139. |
+| S80 | [Liske et al. 2015, GAMA DR2](https://arxiv.org/abs/1506.08222) | Sections 2.7 and 2.8 | GAMA target priority and fibre-magnitude limit in I-0134. |
+| S81 | [DESI DR1 release paper](https://arxiv.org/abs/2503.14745) | Excerpt: flux-calibration figure | Scope note for a DESI comparison. |
+| S82 | [DESI Bright Galaxy Survey selection](https://arxiv.org/abs/2208.08512) | Excerpt: selection magnitude windows | Coverage note for a DESI comparison. |
+| S83 | [FastSpecFit Iron v4.0 data model and known issues](https://fastspecfit.readthedocs.io/en/latest/iron.html) | Documentation pages | Column names and known defects behind the DESI pins. |

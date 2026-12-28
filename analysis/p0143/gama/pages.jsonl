@@ -1,0 +1,12 @@
+{"utc": "2026-12-28T13:02:45.929413+00:00", "url": "https://www.gama-survey.org/dr4/schema/dmu.php?id=91", "sha256": "ef6afee35e0b0e584637d3c84247f53030e0476b4101fb1b6be065af5d4ec71b"}
+{"utc": "2026-12-28T13:02:46.052223+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=467", "sha256": "2c9cb8c92c46e36f6a6904cc09d2c0ce3822394827ae30a8335f56a55b7abfc0"}
+{"utc": "2026-12-28T13:02:46.187988+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=518", "sha256": "2c6db242b744bb13526149224c913ba1fbc6cb2962215c8e31b6af4ea60544fa"}
+{"utc": "2026-12-28T13:02:46.316606+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=558", "sha256": "142201b0f66c9f3152b91294b1ad85a0dc6f2f4e125c2cc24caa1c5d802f4763"}
+{"utc": "2026-12-28T13:02:46.436462+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=468", "sha256": "a39545a3325b63dac55b1ebbc270ada6def6de342ce21f24ae3f0dd3c3645c22"}
+{"utc": "2026-12-28T13:02:46.558327+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=588", "sha256": "cf785d73e4e7fec3c39a002a2f63c8cad88a1cc979287801750b4d07b4c92981"}
+{"utc": "2026-12-28T13:02:46.680604+00:00", "url": "https://www.gama-survey.org/dr4/schema/", "sha256": "25b53f222ac01e21a889f2c6b326372dc17870a15f2166eb7e6e7a6446c3dfc5"}
+{"utc": "2026-12-28T13:02:46.805152+00:00", "url": "https://www.gama-survey.org/dr4/schema/dmu.php?id=104", "sha256": "92e3aa70636d69fe395875a4ae3eeffc5673ca717dc5477c14ee32d9395d4a93"}
+{"utc": "2026-12-28T13:03:25.245042+00:00", "url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch?cmd=select%20name,description%20from%20DBColumns%20where%20tablename%3D%27galSpecIndx%27%20and%20name%20like%20%27d4000%25%27&format=json", "sha256": "800b0f0dc2edde0898db38d7661b511589fd9e0691d54c5959fbaf1fffe982a1"}
+{"utc": "2026-12-28T13:06:40.000426+00:00", "url": "https://www.gama-survey.org/dr4/schema/dmu.php?id=1210", "sha256": "99d49d9823852dfeeb16e9b9de54e49e8ed38d0ca491fa37d53ab8f896fa0907"}
+{"utc": "2026-12-28T13:06:43.605033+00:00", "url": "https://www.gama-survey.org/dr4/schema/dmu.php?id=1010", "sha256": "8083eabf457887ca96ddaeabf2dbd2358d424f7f4f4bf3bbce108fdfc8f0eae2"}
+{"utc": "2026-12-28T13:06:50.103019+00:00", "url": "https://www.gama-survey.org/dr4/schema/table.php?id=690", "sha256": "6998af43f44ed9d5ab12130307cec79c434f2713bac40f2559471ca520339cc5"}

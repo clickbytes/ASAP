@@ -1,0 +1,727 @@
+[
+ {
+  "file": "gama-overlap.json",
+  "name": "group_structure",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "204110",
+    "unique_objects": "204110",
+    "positive_groups": "26194",
+    "ungrouped_rows": "121017"
+   }
+  ],
+  "replay": [
+   {
+    "n": "204110",
+    "unique_objects": "204110",
+    "positive_groups": "26194",
+    "ungrouped_rows": "121017"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-overlap.json",
+  "name": "spectrum_structure",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "344905",
+    "unique_objects": "344905",
+    "unique_spectra": "344905"
+   }
+  ],
+  "replay": [
+   {
+    "n": "344905",
+    "unique_objects": "344905",
+    "unique_spectra": "344905"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-overlap.json",
+  "name": "line_structure",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "427829",
+    "unique_objects": "305532",
+    "unique_spectra": "427829"
+   }
+  ],
+  "replay": [
+   {
+    "n": "427829",
+    "unique_objects": "305532",
+    "unique_spectra": "427829"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-overlap.json",
+  "name": "overlap_by_spectrum_origin",
+  "truncatable": false,
+  "saved": [
+   {
+    "SURVEY": "2dFGRS",
+    "SURVEY_CODE": "2",
+    "joined_rows": "2063",
+    "unique_objects": "2063",
+    "ungrouped_rows": "1153",
+    "grouped_rows": "910"
+   },
+   {
+    "SURVEY": "2QZ",
+    "SURVEY_CODE": "8",
+    "joined_rows": "35",
+    "unique_objects": "35",
+    "ungrouped_rows": "27",
+    "grouped_rows": "8"
+   },
+   {
+    "SURVEY": "2SLAQ-LRG",
+    "SURVEY_CODE": "4",
+    "joined_rows": "17",
+    "unique_objects": "17",
+    "ungrouped_rows": "12",
+    "grouped_rows": "5"
+   },
+   {
+    "SURVEY": "2SLAQ-QSO",
+    "SURVEY_CODE": "9",
+    "joined_rows": "3",
+    "unique_objects": "3",
+    "ungrouped_rows": "2",
+    "grouped_rows": "1"
+   },
+   {
+    "SURVEY": "6dFGS",
+    "SURVEY_CODE": "6",
+    "joined_rows": "89",
+    "unique_objects": "89",
+    "ungrouped_rows": "26",
+    "grouped_rows": "63"
+   },
+   {
+    "SURVEY": "GAMA",
+    "SURVEY_CODE": "5",
+    "joined_rows": "181345",
+    "unique_objects": "181345",
+    "ungrouped_rows": "111343",
+    "grouped_rows": "70002"
+   },
+   {
+    "SURVEY": "MGC",
+    "SURVEY_CODE": "3",
+    "joined_rows": "716",
+    "unique_objects": "716",
+    "ungrouped_rows": "404",
+    "grouped_rows": "312"
+   },
+   {
+    "SURVEY": "SDSS",
+    "SURVEY_CODE": "1",
+    "joined_rows": "19810",
+    "unique_objects": "19810",
+    "ungrouped_rows": "8037",
+    "grouped_rows": "11773"
+   },
+   {
+    "SURVEY": "WiggleZ",
+    "SURVEY_CODE": "12",
+    "joined_rows": "14",
+    "unique_objects": "14",
+    "ungrouped_rows": "9",
+    "grouped_rows": "5"
+   }
+  ],
+  "replay": [
+   {
+    "SURVEY": "2dFGRS",
+    "SURVEY_CODE": "2",
+    "joined_rows": "2063",
+    "unique_objects": "2063",
+    "ungrouped_rows": "1153",
+    "grouped_rows": "910"
+   },
+   {
+    "SURVEY": "2QZ",
+    "SURVEY_CODE": "8",
+    "joined_rows": "35",
+    "unique_objects": "35",
+    "ungrouped_rows": "27",
+    "grouped_rows": "8"
+   },
+   {
+    "SURVEY": "2SLAQ-LRG",
+    "SURVEY_CODE": "4",
+    "joined_rows": "17",
+    "unique_objects": "17",
+    "ungrouped_rows": "12",
+    "grouped_rows": "5"
+   },
+   {
+    "SURVEY": "2SLAQ-QSO",
+    "SURVEY_CODE": "9",
+    "joined_rows": "3",
+    "unique_objects": "3",
+    "ungrouped_rows": "2",
+    "grouped_rows": "1"
+   },
+   {
+    "SURVEY": "6dFGS",
+    "SURVEY_CODE": "6",
+    "joined_rows": "89",
+    "unique_objects": "89",
+    "ungrouped_rows": "26",
+    "grouped_rows": "63"
+   },
+   {
+    "SURVEY": "GAMA",
+    "SURVEY_CODE": "5",
+    "joined_rows": "181345",
+    "unique_objects": "181345",
+    "ungrouped_rows": "111343",
+    "grouped_rows": "70002"
+   },
+   {
+    "SURVEY": "MGC",
+    "SURVEY_CODE": "3",
+    "joined_rows": "716",
+    "unique_objects": "716",
+    "ungrouped_rows": "404",
+    "grouped_rows": "312"
+   },
+   {
+    "SURVEY": "SDSS",
+    "SURVEY_CODE": "1",
+    "joined_rows": "19810",
+    "unique_objects": "19810",
+    "ungrouped_rows": "8037",
+    "grouped_rows": "11773"
+   },
+   {
+    "SURVEY": "WiggleZ",
+    "SURVEY_CODE": "12",
+    "joined_rows": "14",
+    "unique_objects": "14",
+    "ungrouped_rows": "9",
+    "grouped_rows": "5"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-overlap.json",
+  "name": "nominal_four_line_support",
+  "truncatable": true,
+  "saved": null,
+  "replay": null,
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-envelope.json",
+  "name": "gama_nq_redshift",
+  "truncatable": true,
+  "saved": [
+   {
+    "n": "178590"
+   }
+  ],
+  "replay": [
+   {
+    "n": "178590"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-envelope.json",
+  "name": "gama_nominal_envelope",
+  "truncatable": true,
+  "saved": [
+   {
+    "n": "178590"
+   }
+  ],
+  "replay": [
+   {
+    "n": "178590"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-gate.json",
+  "name": "mass_redshift_lineage",
+  "truncatable": false,
+  "saved": [
+   {
+    "SURVEY_CODE": "5",
+    "n": "162377"
+   }
+  ],
+  "replay": [
+   {
+    "SURVEY_CODE": "5",
+    "n": "162377"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-gate.json",
+  "name": "d4000_lineage",
+  "truncatable": false,
+  "saved": [
+   {
+    "SURVEY_CODE": "5",
+    "n": "162377"
+   }
+  ],
+  "replay": [
+   {
+    "SURVEY_CODE": "5",
+    "n": "162377"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-gate.json",
+  "name": "positive_radius_support",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "162339",
+    "ungrouped_rows": "99727",
+    "grouped_rows": "62612"
+   }
+  ],
+  "replay": [
+   {
+    "n": "162339",
+    "ungrouped_rows": "99727",
+    "grouped_rows": "62612"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-gate.json",
+  "name": "positive_radius_aperture_scale",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "162046"
+   }
+  ],
+  "replay": [
+   {
+    "n": "162046"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-petro.json",
+  "name": "positive_petrosian_radius",
+  "truncatable": false,
+  "saved": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "replay": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-petro-intersection.json",
+  "name": "photometric_petrosian_covariate_intersection",
+  "truncatable": false,
+  "saved": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "replay": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-lineage.json",
+  "name": "instrument",
+  "truncatable": false,
+  "saved": [
+   {
+    "joined_rows": "181345",
+    "unique_objects": "181345"
+   }
+  ],
+  "replay": [
+   {
+    "joined_rows": "181345",
+    "unique_objects": "181345"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-lineage.json",
+  "name": "prior_sdss_lineage",
+  "truncatable": false,
+  "saved": [
+   {
+    "objects_with_sdss_spectrum": "1682"
+   }
+  ],
+  "replay": [
+   {
+    "objects_with_sdss_spectrum": "1682"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-lineage.json",
+  "name": "covariate_records",
+  "truncatable": false,
+  "saved": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "replay": [
+   {
+    "joined_rows": "162377",
+    "unique_objects": "162377"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-matrix.json",
+  "name": "parent_count",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "26194"
+   }
+  ],
+  "replay": [
+   {
+    "n": "26194"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-matrix.json",
+  "name": "parent_iter_bcg_different",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "972"
+   }
+  ],
+  "replay": [
+   {
+    "n": "972"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-matrix.json",
+  "name": "selected_role_matrix",
+  "truncatable": false,
+  "saved": [
+   {
+    "iterative": "0",
+    "brightest": "0",
+    "light": "0",
+    "n": "47001"
+   },
+   {
+    "iterative": "1",
+    "brightest": "1",
+    "light": "1",
+    "n": "15145"
+   },
+   {
+    "iterative": "1",
+    "brightest": "1",
+    "light": "0",
+    "n": "2210"
+   },
+   {
+    "iterative": "0",
+    "brightest": "0",
+    "light": "1",
+    "n": "4199"
+   },
+   {
+    "iterative": "1",
+    "brightest": "0",
+    "light": "0",
+    "n": "530"
+   },
+   {
+    "iterative": "0",
+    "brightest": "1",
+    "light": "0",
+    "n": "624"
+   },
+   {
+    "iterative": "1",
+    "brightest": "0",
+    "light": "1",
+    "n": "235"
+   },
+   {
+    "iterative": "0",
+    "brightest": "1",
+    "light": "1",
+    "n": "58"
+   }
+  ],
+  "replay": [
+   {
+    "iterative": "0",
+    "brightest": "0",
+    "light": "0",
+    "n": "47001"
+   },
+   {
+    "iterative": "1",
+    "brightest": "1",
+    "light": "1",
+    "n": "15145"
+   },
+   {
+    "iterative": "1",
+    "brightest": "1",
+    "light": "0",
+    "n": "2210"
+   },
+   {
+    "iterative": "0",
+    "brightest": "0",
+    "light": "1",
+    "n": "4199"
+   },
+   {
+    "iterative": "1",
+    "brightest": "0",
+    "light": "0",
+    "n": "530"
+   },
+   {
+    "iterative": "0",
+    "brightest": "1",
+    "light": "0",
+    "n": "624"
+   },
+   {
+    "iterative": "1",
+    "brightest": "0",
+    "light": "1",
+    "n": "235"
+   },
+   {
+    "iterative": "0",
+    "brightest": "1",
+    "light": "1",
+    "n": "58"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-matrix.json",
+  "name": "represented_groups",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "25674"
+   }
+  ],
+  "replay": [
+   {
+    "n": "25674"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-support.json",
+  "name": "represented_disagreeing_groups",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "969",
+    "selected_members": "5386"
+   }
+  ],
+  "replay": [
+   {
+    "n": "969",
+    "selected_members": "5386"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-support.json",
+  "name": "central_unique_groups",
+  "truncatable": false,
+  "saved": [
+   {
+    "iterative": "18120",
+    "brightest": "18037",
+    "light": "19637"
+   }
+  ],
+  "replay": [
+   {
+    "iterative": "18120",
+    "brightest": "18037",
+    "light": "19637"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "file": "gama-role-support.json",
+  "name": "role_validity",
+  "truncatable": false,
+  "saved": [
+   {
+    "n": "70002"
+   }
+  ],
+  "replay": [
+   {
+    "n": "70002"
+   }
+  ],
+  "same_response_sha256": true
+ },
+ {
+  "name": "corrected:gama_nq_redshift",
+  "query": "SELECT COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND s.NQ>2 AND s.Z>0.02 AND 0.22>s.Z",
+  "replay": [
+   {
+    "n": "86674"
+   }
+  ],
+  "response_sha256": "997c524524a1d0d50ca2a2310a7555704d076d0aa281075e9fbbfc0a8e071174"
+ },
+ {
+  "name": "corrected:gama_nominal_envelope",
+  "query": "SELECT COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND s.NQ>2 AND s.Z>0.02 AND 0.22>s.Z AND 4861*(1+s.Z)>=s.WMIN AND s.WMAX>=6584*(1+s.Z)",
+  "replay": [
+   {
+    "n": "86674"
+   }
+  ],
+  "response_sha256": "997c524524a1d0d50ca2a2310a7555704d076d0aa281075e9fbbfc0a8e071174"
+ },
+ {
+  "name": "corrected:nominal_four_line_support",
+  "query": "SELECT s.SURVEY, s.SURVEY_CODE, COUNT(*) AS joined_rows, SUM(s.NQ>2) AS good_redshift, SUM(s.NQ>2 AND s.Z>0.02 AND 0.22>s.Z AND 4861*(1+s.Z)>=s.WMIN AND s.WMAX>=6584*(1+s.Z)) AS nominal_four_line_envelope FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID GROUP BY s.SURVEY,s.SURVEY_CODE",
+  "replay": [
+   {
+    "SURVEY": "2dFGRS",
+    "SURVEY_CODE": "2",
+    "joined_rows": "2063",
+    "good_redshift": "2062",
+    "nominal_four_line_envelope": "1980"
+   },
+   {
+    "SURVEY": "2QZ",
+    "SURVEY_CODE": "8",
+    "joined_rows": "35",
+    "good_redshift": "35",
+    "nominal_four_line_envelope": "3"
+   },
+   {
+    "SURVEY": "2SLAQ-LRG",
+    "SURVEY_CODE": "4",
+    "joined_rows": "17",
+    "good_redshift": "17",
+    "nominal_four_line_envelope": "0"
+   },
+   {
+    "SURVEY": "2SLAQ-QSO",
+    "SURVEY_CODE": "9",
+    "joined_rows": "3",
+    "good_redshift": "3",
+    "nominal_four_line_envelope": "0"
+   },
+   {
+    "SURVEY": "6dFGS",
+    "SURVEY_CODE": "6",
+    "joined_rows": "89",
+    "good_redshift": "89",
+    "nominal_four_line_envelope": "79"
+   },
+   {
+    "SURVEY": "GAMA",
+    "SURVEY_CODE": "5",
+    "joined_rows": "181345",
+    "good_redshift": "179056",
+    "nominal_four_line_envelope": "86674"
+   },
+   {
+    "SURVEY": "MGC",
+    "SURVEY_CODE": "3",
+    "joined_rows": "716",
+    "good_redshift": "716",
+    "nominal_four_line_envelope": "633"
+   },
+   {
+    "SURVEY": "SDSS",
+    "SURVEY_CODE": "1",
+    "joined_rows": "19810",
+    "good_redshift": "19794",
+    "nominal_four_line_envelope": "13405"
+   },
+   {
+    "SURVEY": "WiggleZ",
+    "SURVEY_CODE": "12",
+    "joined_rows": "14",
+    "good_redshift": "14",
+    "nominal_four_line_envelope": "2"
+   }
+  ],
+  "response_sha256": "f243985046d48c7432d189d98853a97bdab7e42929d759dae5052853da4139c0"
+ },
+ {
+  "name": "prior_overlap",
+  "replay": {
+   "gama_position_rows": 181345,
+   "prior_rows": 143414,
+   "gama_rows_with_prior_candidate": 8,
+   "candidate_pairs": 8,
+   "one_degree_RA_shift_candidate_pairs": 2,
+   "same_response_sha256": true
+  }
+ }
+]

@@ -1,0 +1,13 @@
+# results/nebular-baselines.json records SHA-256 of these four inputs as CRLF bytes.
+# Check them out with CRLF on every platform so the recorded hashes reproduce.
+results/nebulae/holdout/legacy.json          text eol=crlf
+results/nebulae/holdout/legacy-fields.json   text eol=crlf
+results/nebulae/feedback/legacy.json         text eol=crlf
+results/nebulae/feedback/legacy-fields.json  text eol=crlf
+# P-0144 records SHA-256 of these three files as LF bytes.
+analysis/p0143/aperture/aperture.py          text eol=lf
+analysis/p0143/aperture/p0144.py             text eol=lf
+analysis/p0143/aperture/roster.json          text eol=lf
+# power.py rewrites this table with LF endings.
+analysis/p0143/transfer/power_table.csv      text eol=lf
+analysis/p0143/transfer/power_at_a2_counts.csv text eol=lf
