@@ -1,0 +1,38 @@
+{
+  "protocol": "P-0089",
+  "roster": {
+    "file": "kepler-matched-candidate-yield-roster.json",
+    "canonical_sha256": "052e4d575cccb5529484a0e89809165b6d622f0156038057f7a9d4426c1c3f89",
+    "envelope_sha256": "66d3d014b375f18e749daa344b35fe93ee35e20b80743d8cea895017c8339cbd",
+    "pair_count": 4115
+  },
+  "sources": {
+    "injection": {
+      "file": "kepler-dr25-inj1-plti.txt",
+      "sha256": "6b9f2d8b597902aa4037b4a05d4dfd255f281f8f25f6b970e5a88fc8f0652979"
+    },
+    "kepler_dr25_stellar": {
+      "file": "kepler-dr25-design-stellar.csv",
+      "sha256": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18",
+      "source_url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&format=csv&select=kepid,teff,mass,radius,dutycycle,dataspan,rrmscdpp01p5,rrmscdpp03p0,rrmscdpp06p0,rrmscdpp09p0,rrmscdpp12p0,rrmscdpp15p0",
+      "permitted_columns": [
+        "kepid",
+        "teff",
+        "mass",
+        "radius",
+        "dutycycle",
+        "dataspan",
+        "rrmscdpp01p5",
+        "rrmscdpp03p0",
+        "rrmscdpp06p0",
+        "rrmscdpp09p0",
+        "rrmscdpp12p0",
+        "rrmscdpp15p0"
+      ]
+    }
+  },
+  "implementation": {
+    "file": "kepler-matched-injection-audit.py",
+    "sha256": "6345ee96ba2ae743305798b1f4bf5736b9d79136b149b850cf44ff4e02b6df9c"
+  }
+}
