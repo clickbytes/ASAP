@@ -68,13 +68,20 @@ def offaxis_radial_state(radius, coordinate_time, omega_m, nonuniform):
     R_t = radius * adot
     if not np.isfinite(R_rr) or not np.isfinite(R_t):
         raise CENTRAL.InvalidTrajectory(f"nonfinite second radial state at r={radius}")
-    return {**base, "R_rr": R_rr, "R_t": R_t}
+    return {
+        **base,
+        "R_rr": R_rr,
+        "R_t": R_t,
+        "A": base["R_r"],
+        "A_r": R_rr,
+        "A_t": base["R_tr"],
+    }
 
 
 def normalized_null_residual(state, local, angular_momentum):
     _, radius, _, radial_momentum, frequency = state
     areal_radius = local["areal_radius"]
-    radial_term = (radial_momentum / local["R_r"]) ** 2
+    radial_term = (radial_momentum / local["A"]) ** 2
     angular_term = (angular_momentum / areal_radius) ** 2
     return abs(frequency * frequency - radial_term - angular_term) / max(frequency * frequency, 1e-300)
 
@@ -89,6 +96,7 @@ def integrate_offaxis_ray(
     atol,
     target_redshifts=None,
     final_affine=None,
+    state_provider=None,
 ):
     """Integrate one non-axial geodesic; target rays stop by z, neighbors by affine v."""
     displacement = float(displacement)
@@ -116,15 +124,17 @@ def integrate_offaxis_ray(
             raise ValueError("final affine parameter must be finite and positive")
 
     t0 = CENTRAL.age_at_scale_factor_one(omega_m)
-    initial_local = offaxis_radial_state(displacement, t0, omega_m, nonuniform)
+    provider = state_provider or offaxis_radial_state
+    initial_local = provider(displacement, t0, omega_m, nonuniform)
     areal_initial = initial_local["areal_radius"]
-    radial_momentum_initial = initial_local["R_r"] * np.cos(angle_radians)
+    radial_momentum_initial = initial_local["A"] * np.cos(angle_radians)
     angular_momentum = areal_initial * np.sin(angle_radians)
     initial = (t0, displacement, 0.0, radial_momentum_initial, 1.0)
     diagnostics = {
         "max_normalized_null_constraint_residual": normalized_null_residual(initial, initial_local, angular_momentum),
         "minimum_proper_age": initial_local["proper_age"],
         "minimum_R_r": initial_local["R_r"],
+        "minimum_A": initial_local["A"],
         "minimum_scaled_density_8piG": initial_local["scaled_density_8piG"],
         "minimum_dz_dv": np.inf,
         "minimum_radius": displacement,
@@ -132,7 +142,7 @@ def integrate_offaxis_ray(
 
     def rhs(affine, state):
         coordinate_time, radius, _phi, radial_momentum, frequency = state
-        local = offaxis_radial_state(float(radius), float(coordinate_time), omega_m, nonuniform)
+        local = provider(float(radius), float(coordinate_time), omega_m, nonuniform)
         if not np.isfinite(frequency) or frequency <= 0.0:
             raise CENTRAL.InvalidTrajectory(f"nonpositive photon frequency at v={affine}")
         areal_radius = local["areal_radius"]
@@ -142,13 +152,14 @@ def integrate_offaxis_ray(
         # trajectory, so evaluate the conserved null constraint below on the
         # accepted mesh and requested dense-output points instead.
         redshift_derivative = (
-            radial_momentum * radial_momentum * local["R_tr"] / local["R_r"] ** 3
+            radial_momentum * radial_momentum * local["A_t"] / local["A"] ** 3
             + angular_momentum * angular_momentum * local["R_t"] / areal_radius ** 3
         )
         if not np.isfinite(redshift_derivative) or redshift_derivative <= 0.0:
             raise CENTRAL.InvalidTrajectory(f"nonmonotone redshift at v={affine}: W'={redshift_derivative}")
         diagnostics["minimum_proper_age"] = min(diagnostics["minimum_proper_age"], local["proper_age"])
         diagnostics["minimum_R_r"] = min(diagnostics["minimum_R_r"], local["R_r"])
+        diagnostics["minimum_A"] = min(diagnostics["minimum_A"], local["A"])
         diagnostics["minimum_scaled_density_8piG"] = min(
             diagnostics["minimum_scaled_density_8piG"], local["scaled_density_8piG"]
         )
@@ -156,11 +167,14 @@ def integrate_offaxis_ray(
         diagnostics["minimum_radius"] = min(diagnostics["minimum_radius"], float(radius))
         return [
             -frequency,
-            radial_momentum / local["R_r"] ** 2,
+            radial_momentum / local["A"] ** 2,
             angular_momentum / areal_radius ** 2,
-            radial_momentum ** 2 * local["R_rr"] / local["R_r"] ** 3
+            radial_momentum ** 2 * local["A_r"] / local["A"] ** 3
+            # The angular contribution is d(R^2)/dr, so it retains R_r even
+            # when the radial metric coefficient is A^2 rather than R_r^2.
             + angular_momentum ** 2 * local["R_r"] / areal_radius ** 3,
-            redshift_derivative,
+            radial_momentum ** 2 * local["A_t"] / local["A"] ** 3
+            + angular_momentum ** 2 * local["R_t"] / areal_radius ** 3,
         ]
 
     events = None
@@ -203,7 +217,7 @@ def integrate_offaxis_ray(
 
     for column in range(solution.y.shape[1]):
         state = solution.y[:, column]
-        local = offaxis_radial_state(float(state[1]), float(state[0]), omega_m, nonuniform)
+        local = provider(float(state[1]), float(state[0]), omega_m, nonuniform)
         diagnostics["max_normalized_null_constraint_residual"] = max(
             diagnostics["max_normalized_null_constraint_residual"],
             normalized_null_residual(state, local, angular_momentum),
@@ -211,7 +225,7 @@ def integrate_offaxis_ray(
     # Include the exact dense-output endpoint for fixed-affine neighbors and
     # target-redshift rays, which can differ slightly from the final mesh row.
     endpoint_state = solution.sol(affine_end)
-    endpoint_local = offaxis_radial_state(float(endpoint_state[1]), float(endpoint_state[0]), omega_m, nonuniform)
+    endpoint_local = provider(float(endpoint_state[1]), float(endpoint_state[0]), omega_m, nonuniform)
     diagnostics["max_normalized_null_constraint_residual"] = max(
         diagnostics["max_normalized_null_constraint_residual"],
         normalized_null_residual(endpoint_state, endpoint_local, angular_momentum),
@@ -222,6 +236,7 @@ def integrate_offaxis_ray(
         "target_redshifts": target_redshifts,
         "angle_radians": angle_radians,
         "angular_momentum": angular_momentum,
+        "state_provider": provider,
         "diagnostics": diagnostics,
         "steps": int(solution.t.size),
         "rhs_evaluations": int(solution.nfev),
@@ -240,19 +255,20 @@ def affine_at_redshift(ray, target_redshift):
     )
 
 
-def screen_factors(base_ray, plus_ray, minus_ray, affine, angle_radians, half_step, omega_m, nonuniform):
+def screen_factors(base_ray, plus_ray, minus_ray, affine, angle_radians, half_step, omega_m, nonuniform, state_provider=None):
     base_state = base_ray["solution"].sol(affine)
     plus_state = plus_ray["solution"].sol(affine)
     minus_state = minus_ray["solution"].sol(affine)
+    provider = state_provider or base_ray.get("state_provider", offaxis_radial_state)
     for ray, state in ((base_ray, base_state), (plus_ray, plus_state), (minus_ray, minus_state)):
-        local_state = offaxis_radial_state(float(state[1]), float(state[0]), omega_m, nonuniform)
+        local_state = provider(float(state[1]), float(state[0]), omega_m, nonuniform)
         residual = normalized_null_residual(state, local_state, ray["angular_momentum"])
         ray["diagnostics"]["max_normalized_null_constraint_residual"] = max(
             ray["diagnostics"]["max_normalized_null_constraint_residual"], residual
         )
     coordinate_time, radius, phi, radial_momentum, frequency = base_state
-    local = offaxis_radial_state(float(radius), float(coordinate_time), omega_m, nonuniform)
-    radial_derivative = local["R_r"]
+    local = provider(float(radius), float(coordinate_time), omega_m, nonuniform)
+    radial_derivative = local["A"]
     areal_radius = local["areal_radius"]
     delta_r_dalpha = float((plus_state[1] - minus_state[1]) / (2.0 * half_step))
     delta_phi_dalpha = float((plus_state[2] - minus_state[2]) / (2.0 * half_step))
@@ -281,7 +297,7 @@ def screen_factors(base_ray, plus_ray, minus_ray, affine, angle_radians, half_st
     }
 
 
-def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target_redshifts=TARGET_REDSHIFTS):
+def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target_redshifts=TARGET_REDSHIFTS, state_provider=None):
     angle = np.deg2rad(angle_degrees)
     base = integrate_offaxis_ray(
         displacement,
@@ -290,6 +306,7 @@ def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target
         nonuniform,
         **TOLERANCE,
         target_redshifts=target_redshifts,
+        state_provider=state_provider,
     )
     adjacent = {}
     for half_step in ANGULAR_HALF_STEPS:
@@ -301,6 +318,7 @@ def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target
                 nonuniform,
                 **TOLERANCE,
                 final_affine=base["affine_end"],
+                state_provider=state_provider,
             )
             for sign in (-1.0, 1.0)
         ]
@@ -311,7 +329,7 @@ def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target
     for half_step in ANGULAR_HALF_STEPS:
         minus_ray, plus_ray = adjacent[half_step]
         for affine in sample_affines:
-            screen_factors(base, plus_ray, minus_ray, float(affine), angle, half_step, omega_m, nonuniform)
+            screen_factors(base, plus_ray, minus_ray, float(affine), angle, half_step, omega_m, nonuniform, state_provider)
 
     distance_rows = []
     max_null_residual = base["diagnostics"]["max_normalized_null_constraint_residual"]
@@ -327,7 +345,7 @@ def evaluate_angle_grid(displacement, angle_degrees, omega_m, nonuniform, target
         distance_by_step = {}
         for half_step in ANGULAR_HALF_STEPS:
             minus_ray, plus_ray = adjacent[half_step]
-            factors = screen_factors(base, plus_ray, minus_ray, affine, angle, half_step, omega_m, nonuniform)
+            factors = screen_factors(base, plus_ray, minus_ray, affine, angle, half_step, omega_m, nonuniform, state_provider)
             distance_by_step[f"{half_step:.1e}"] = {
                 **factors,
                 "D_L": float(base_state[4] ** 2 * factors["D_A"]),
