@@ -132,7 +132,7 @@ def redshift_slope(events, corrected):
     return numerator / denominator
 
 
-def measure(events):
+def measure(events, include_jackknife=True):
     fields = Counter(event["field"] for event in events)
     redshifts = [event["z"] for event in events]
     corrected, training_counts, slopes = corrected_event_widths(events)
@@ -145,6 +145,8 @@ def measure(events):
     result["observed_redshift_range"] = [min(redshifts), max(redshifts)]
     result["slope_raw"] = redshift_slope(events, [event["widths"][:, 1].mean() for event in events])
     slope = redshift_slope(events, corrected)
+    if not include_jackknife:
+        return result | {"slope_wavelength_corrected": slope}
     loo = {}
     for field in fields:
         subset = [event for event in events if event["field"] != field]
