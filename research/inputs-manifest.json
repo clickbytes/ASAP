@@ -9023,7 +9023,7 @@
    "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
    "group": "jades",
    "kind": "external-input",
-   "licence_status": "file header states CC BY 4.0",
+   "licence_status": "unclear: no licence string found in the file headers (corrected 2026-12-28)",
    "retrieval": {
     "method": "http",
     "url": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",

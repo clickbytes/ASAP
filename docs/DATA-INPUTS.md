@@ -59,3 +59,7 @@ The CAMELS SIMBA addresses follow the public CAMELS directory layout; earlier re
 ## Licences
 
 Most entries are `unverified`: public access is not permission to redistribute. Do not commit or republish third-party data. Exceptions are recorded in `licence_status`; the sMILES archive is declared non-commercial (CC BY-NC 4.0).
+
+## Licence check (2026-12-28)
+
+Terms were read for the main third-party sources; see [the table](DATA-LICENCES.md). Redistribution grants were found for SDSS (public domain), DESI (CC BY 4.0), Gaia and sMILES (non-commercial only), aMIST (CC BY 4.0), CALIFA DR3 (with conditions), NebulaBayes, numpy and h5py, among others listed there. Where no grant was found, keep treating the data as unverified and do not republish it. The manifest entry for `jades-dr4-combined.fits` claimed a CC BY 4.0 file header that is not there; it was corrected.
