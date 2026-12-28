@@ -317,8 +317,9 @@ def build_selected_id_sets(
     dm_sub = np.asarray(sub_len[:, 1], dtype=np.int64)
     if np.any(dm_group < 0) or np.any(dm_sub < 0) or np.any(nsubs < 0):
         raise ValueError("negative native group or subhalo membership length")
-    if int(np.sum(dm_group, dtype=np.int64)) != len(ids):
-        raise ValueError("cumulative FOF dark-matter length disagrees with PartType1 ID count")
+    grouped_dm_count = int(np.sum(dm_group, dtype=np.int64))
+    if grouped_dm_count <= 0 or grouped_dm_count > len(ids):
+        raise ValueError("cumulative FOF dark-matter length must be positive and no greater than PartType1 ID count")
 
     group_prefix = np.zeros(len(dm_group), dtype=np.int64)
     if len(dm_group) > 1:
@@ -345,10 +346,18 @@ def build_selected_id_sets(
         assigned[rows] = True
     if not np.all(assigned):
         raise ValueError("some native subhalos have no exact parent FOF offset block")
+    group_ends = group_prefix + dm_group
+    if np.any(group_ends > grouped_dm_count):
+        raise ValueError("a native FOF block leaves the grouped PartType1 ID prefix")
     if np.any(group_subtotal > dm_group):
         raise ValueError("subhalo dark-matter membership exceeds its parent FOF length")
-    if np.any(offsets < 0) or np.any(offsets + dm_sub > len(ids)):
-        raise ValueError("computed dark-matter subhalo particle offsets leave the ID array")
+    subhalo_ends = offsets + dm_sub
+    if np.any(offsets < 0) or np.any(subhalo_ends > grouped_dm_count):
+        raise ValueError("computed dark-matter subhalo particle offsets leave the grouped ID prefix")
+    for group_index in range(len(dm_group)):
+        rows = np.flatnonzero(sub_grnr == group_index)
+        if np.any(offsets[rows] < group_prefix[group_index]) or np.any(subhalo_ends[rows] > group_ends[group_index]):
+            raise ValueError("computed dark-matter subhalo particle offsets leave their parent FOF block")
 
     selected: dict[int, np.ndarray] = {}
     length_eligible = 0
@@ -392,6 +401,8 @@ def build_selected_id_sets(
         "subhalos_with_fewer_than_64_unique_ids_after_length_gate": int(insufficient_unique),
         "selected_id_intersections_between_subhalos": int(duplicate_selected),
         "particle_id_array_length": int(len(ids)),
+        "grouped_dm_particle_count": grouped_dm_count,
+        "ungrouped_trailing_dm_particle_count": int(len(ids) - grouped_dm_count),
         "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF",
     }
 
@@ -883,6 +894,27 @@ def self_test() -> dict[str, Any]:
           "FOF and prior-subhalo cumulative offsets or archived order are wrong")
     check(selection_counts["selected_id_intersections_between_subhalos"] == 0,
           "synthetic disjoint particle sets were not preserved")
+    ids_with_trailing_ungrouped = np.concatenate((
+        ids,
+        np.arange(10_330, 10_338, dtype=np.uint64),
+    ))
+    trailing_selected, trailing_counts = build_selected_id_sets(group, ids_with_trailing_ungrouped)
+    check(
+        set(trailing_selected) == set(selected)
+        and all(np.array_equal(trailing_selected[row], selected[row]) for row in selected)
+        and trailing_counts["grouped_dm_particle_count"] == len(ids)
+        and trailing_counts["ungrouped_trailing_dm_particle_count"] == 8
+        and trailing_counts["particle_id_array_length"] == len(ids_with_trailing_ungrouped),
+        "trailing ungrouped DM particles were not retained outside the FOF prefix",
+    )
+    oversized_group = {key: value.copy() for key, value in group.items()}
+    oversized_group["group_len_type"][0, 1] += 1
+    try:
+        build_selected_id_sets(oversized_group, ids)
+        grouped_prefix_overflow_failed = False
+    except ValueError:
+        grouped_prefix_overflow_failed = True
+    check(grouped_prefix_overflow_failed, "grouped FOF prefix longer than PartType1 IDs was accepted")
     misaligned_group = {key: value.copy() for key, value in group.items()}
     misaligned_group["subhalo_grnr"][1] = 1
     try:
@@ -1021,7 +1053,8 @@ def self_test() -> dict[str, Any]:
         "real_oxygen_values_accessed": False,
         "real_score_computed": False,
         "categories_checked": [
-            "cumulative FOF and subgroup offsets", "first 64 unique IDs in archived order",
+            "cumulative FOF and subgroup offsets", "trailing ungrouped DM particle handling",
+            "first 64 unique IDs in archived order",
             "within-file ID set disjointness", "exact Subfind row and most-bound anchor",
             "periodic anchor position", "same-catalog round trip", "Jaccard threshold",
             "Jaccard tie rejection", "subthreshold overlap rejection", "periodic wraparound",
