@@ -1,0 +1,256 @@
+{
+  "kind": "external_metadata_only",
+  "accessed_utc": "2026-12-28T10:47:45.136695+00:00",
+  "reader_code_commit": "260e136be064708e1238719880ce18844027422e",
+  "sn_rows_read": 0,
+  "lightcurves_read": 0,
+  "observing_log_row_groups_read": 0,
+  "reader_source": {
+    "url": "https://raw.githubusercontent.com/ZwickyTransientFacility/ztfcosmo/260e136be064708e1238719880ce18844027422e/ztfcosmo/io.py",
+    "sha256": "27284501b94526b9ceb29ca43407ee5cbe5b191623146fe5320e7de04f03ace3"
+  },
+  "sn_table": {
+    "url": "https://ztfcosmo.in2p3.fr/download/tables__snia_data.csv",
+    "header_sha256": "57b7060c653a2f10c3d884a929f61e284e9bca77de987e4ae0efde9dea8f2a2d",
+    "columns": [
+      "",
+      "ztfname",
+      "redshift",
+      "redshift_err",
+      "source",
+      "t0",
+      "x0",
+      "x1",
+      "c",
+      "t0_err",
+      "x0_err",
+      "x1_err",
+      "c_err",
+      "cov_t0_x0",
+      "cov_t0_x1",
+      "cov_t0_c",
+      "cov_x0_x1",
+      "cov_x0_c",
+      "cov_x1_c",
+      "mwebv",
+      "mwr_v",
+      "mwebv_err",
+      "fitprob",
+      "ra",
+      "dec",
+      "sn_type",
+      "sub_type",
+      "lccoverage_flag",
+      "fitquality_flag",
+      "iau_name",
+      "frac_fitted"
+    ],
+    "bytes_consumed_by_application": 240,
+    "range_response": "bytes 0-239/1544020"
+  },
+  "observing_logs": {
+    "url": "https://ztfcosmo.in2p3.fr/download/tables__observing_logs.parquet",
+    "http_content_length": 499000125,
+    "last_modified": "Mon, 10 Feb 2025 10:07:46 GMT",
+    "etag": "\"1739182066.0-499000125-2589397484\"",
+    "footer_sha256": "7d923801ab00fb673e6595faabb4e7b39c3d8222b55b133ead571fb833baae7e",
+    "footer_bytes": 44310,
+    "schema": [
+      {
+        "name": "schema",
+        "physical_type": null,
+        "repetition": 0,
+        "children": 13
+      },
+      {
+        "name": "mjd",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "band",
+        "physical_type": 6,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "fieldid",
+        "physical_type": 1,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "fieldra",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "fielddec",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "rcid",
+        "physical_type": 1,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "maglimit",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "zp",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "gain",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "expid",
+        "physical_type": 1,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "infobits",
+        "physical_type": 1,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "skynoise",
+        "physical_type": 4,
+        "repetition": 1,
+        "children": null
+      },
+      {
+        "name": "__index_level_0__",
+        "physical_type": 2,
+        "repetition": 1,
+        "children": null
+      }
+    ],
+    "footer_summary": {
+      "declared_rows": 32808495,
+      "row_group_count": 32,
+      "row_group_row_count_sum": 32808495,
+      "mjd_epoch_calendar_labels": [
+        "2018-06-19 04:07:30",
+        "2021-02-28 13:24:22.500000"
+      ],
+      "mjd_float32_spacing_seconds_at_bounds": [
+        337.5,
+        337.5
+      ],
+      "footer_statistics_only": {
+        "expid": {
+          "minimum": 53417042,
+          "maximum": 151955745,
+          "groups_with_statistics": 32
+        },
+        "fieldid": {
+          "minimum": 199,
+          "maximum": 1893,
+          "groups_with_statistics": 32
+        },
+        "gain": {
+          "minimum": 5.800000190734863,
+          "maximum": 6.5,
+          "groups_with_statistics": 32
+        },
+        "infobits": {
+          "minimum": 0,
+          "maximum": 39847936,
+          "groups_with_statistics": 32
+        },
+        "maglimit": {
+          "minimum": 11.028456687927246,
+          "maximum": 27.174890518188477,
+          "groups_with_statistics": 32
+        },
+        "mjd": {
+          "minimum": 58288.171875,
+          "maximum": 59273.55859375,
+          "groups_with_statistics": 32
+        },
+        "rcid": {
+          "minimum": 0,
+          "maximum": 63,
+          "groups_with_statistics": 32
+        },
+        "skynoise": {
+          "minimum": 0.00714216660708189,
+          "maximum": 38603.8203125,
+          "groups_with_statistics": 32
+        },
+        "zp": {
+          "minimum": 15.631415367126465,
+          "maximum": 36.27363586425781,
+          "groups_with_statistics": 32
+        }
+      },
+      "limits": "Min/max do not establish cadence, unique counts, completeness or quality"
+    },
+    "range_responses": [
+      "bytes 499000117-499000124/499000125",
+      "bytes 498955807-499000116/499000125"
+    ]
+  },
+  "filters": {
+    "g": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=Palomar/ZTF.g",
+      "response_sha256": "93f3058382cab11609579f999178a527916a9f63f8be01dbca9ff1e46a9c0100",
+      "metadata": {
+        "WavelengthUnit": "Angstrom",
+        "Description": "ZTF g filter (+ccd)",
+        "ProfileReference": "https://github.com/ZwickyTransientFacility/ztf_information/tree/master/filter_transmission",
+        "WavelengthEff": "4746.4797383749",
+        "WavelengthMin": "3676",
+        "WavelengthMax": "5613.8219318022"
+      }
+    },
+    "r": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=Palomar/ZTF.r",
+      "response_sha256": "754e2be11327a57dc7c3b04b264fad2209b31e3e2e6fff9789f9459836c13380",
+      "metadata": {
+        "WavelengthUnit": "Angstrom",
+        "Description": "ZTF r filter (+ccd)",
+        "ProfileReference": "https://github.com/ZwickyTransientFacility/ztf_information/tree/master/filter_transmission",
+        "WavelengthEff": "6366.3845902697",
+        "WavelengthMin": "5497.6",
+        "WavelengthMax": "7394.4"
+      }
+    },
+    "i": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=Palomar/ZTF.i",
+      "response_sha256": "ca4fe9beb908fd4118edd2a327c419affe6e58ee5e35ed303cf7498a41f1ab64",
+      "metadata": {
+        "WavelengthUnit": "Angstrom",
+        "Description": "ZTF i filter (+ccd)",
+        "ProfileReference": "https://github.com/ZwickyTransientFacility/ztf_information/tree/master/filter_transmission",
+        "WavelengthEff": "7829.026403243",
+        "WavelengthMin": "6870.9730628655",
+        "WavelengthMax": "8964.6092153721"
+      }
+    }
+  },
+  "limits": [
+    "No survey completeness or event support measured",
+    "A schema is not proof of usable rows or quality semantics",
+    "Source code Apache-2.0 does not establish remote data license",
+    "SVO min/max are 1%-of-maximum transmission boundaries",
+    "No third-party table rows or throughput arrays exported"
+  ],
+  "runtime_seconds": 2.9759419999900274
+}

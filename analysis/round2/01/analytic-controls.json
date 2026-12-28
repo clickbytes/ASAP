@@ -1,0 +1,139 @@
+{
+  "kind": "analytic_metadata_support_and_synthetic_identities",
+  "historical_rest_wavelength_window_angstrom": [
+    3800,
+    5700
+  ],
+  "illustrative_redshift_domain": [
+    0.015,
+    0.3
+  ],
+  "domain_source": "ZTF DR2 overview bounds; no event values used",
+  "filter_support": {
+    "g": {
+      "effective_wavelength_redshift_interval": [
+        0.015,
+        0.24907361536181583
+      ],
+      "one_percent_response_containment_interval": null,
+      "unclipped_center_interval": [
+        -0.16728425642545608,
+        0.24907361536181583
+      ],
+      "unclipped_containment_interval": [
+        -0.01511895933294738,
+        -0.032631578947368456
+      ]
+    },
+    "r": {
+      "effective_wavelength_redshift_interval": [
+        0.11690957724029838,
+        0.3
+      ],
+      "one_percent_response_containment_interval": [
+        0.2972631578947367,
+        0.3
+      ],
+      "unclipped_center_interval": [
+        0.11690957724029838,
+        0.6753643658604473
+      ],
+      "unclipped_containment_interval": [
+        0.2972631578947367,
+        0.4467368421052633
+      ]
+    },
+    "i": {
+      "effective_wavelength_redshift_interval": null,
+      "one_percent_response_containment_interval": null,
+      "unclipped_center_interval": [
+        0.37351340407771927,
+        1.0602701061165787
+      ],
+      "unclipped_containment_interval": [
+        0.5727384588372106,
+        0.8081508060172369
+      ]
+    }
+  },
+  "g_r_center_overlap_redshift_interval": [
+    0.11690957724029838,
+    0.24907361536181583
+  ],
+  "counterexamples": {
+    "synthetic_single_band_wavelength_shape_slope": -0.29999999999999954,
+    "oracle_wavelength_corrected_shape_slope": 5.692070923175495e-16,
+    "synthetic_selection_population_shape_slope": 0.0,
+    "synthetic_selection_retained_shape_slope": -1.967139678998077,
+    "selection_population_events": 4,
+    "selection_retained_events": 2,
+    "cadence_support_rows": [
+      {
+        "synthetic_z": 0.02,
+        "true_shape_offset": -0.2,
+        "true_peak_offset_observer_days": -2.0,
+        "visits_before_true_peak": 2,
+        "visits_after_true_peak": 5,
+        "eligible": false
+      },
+      {
+        "synthetic_z": 0.02,
+        "true_shape_offset": 0.2,
+        "true_peak_offset_observer_days": 2.0,
+        "visits_before_true_peak": 4,
+        "visits_after_true_peak": 3,
+        "eligible": true
+      },
+      {
+        "synthetic_z": 0.25,
+        "true_shape_offset": -0.2,
+        "true_peak_offset_observer_days": -2.0,
+        "visits_before_true_peak": 3,
+        "visits_after_true_peak": 4,
+        "eligible": true
+      },
+      {
+        "synthetic_z": 0.25,
+        "true_shape_offset": 0.2,
+        "true_peak_offset_observer_days": 2.0,
+        "visits_before_true_peak": 5,
+        "visits_after_true_peak": 2,
+        "eligible": false
+      }
+    ],
+    "synthetic_observer_day_schedules": [
+      [
+        -5,
+        -3,
+        -1,
+        1,
+        3,
+        5,
+        7
+      ],
+      [
+        -7,
+        -5,
+        -3,
+        -1,
+        1,
+        3,
+        5
+      ]
+    ],
+    "cadence_model_limits": "Peak-error/shape correlation is stipulated; no survey measurement",
+    "null_mapped_four_observer_day_gaps_source_days": {
+      "0.02": 3.9215686274509802,
+      "0.25": 3.2
+    },
+    "scope": "Exact counterexamples; no bias estimate for any real survey"
+  },
+  "assertions": 9,
+  "limits": [
+    "Effective wavelengths are source-spectrum dependent",
+    "1% filter boundaries do not bound all detected photons",
+    "Intervals do not measure cadence, counts or completeness",
+    "Null phase mapping is not used to fit a time-dilation exponent"
+  ],
+  "runtime_seconds": 0.00043629997526295483
+}

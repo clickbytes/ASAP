@@ -1,0 +1,46 @@
+{
+  "kind": "exploratory outcome-blind public bridge coverage",
+  "local_ids_uploaded": false,
+  "partition_rows": [
+    358459,
+    401911
+  ],
+  "server_preflight_rows": 760370,
+  "partition_sha256": {
+    "bridge-0.csv": "74a5016062956fa94c331b69cbde8cc784bb6ffd33efb236e4b92cafcb8ec378",
+    "bridge-1.csv": "1439e842f652c54d98f1e6b70f60f83b91dfd52033cd1c4c2d251ba48fc5b5b6"
+  },
+  "unique_public_dr8_ids": 760345,
+  "nyu_imaging_tuple_unique": true,
+  "shells": {
+    "1": {
+      "b0_rows": 55005,
+      "no_bridge": 515,
+      "ambiguous_bridge": 0,
+      "unique_bridge": 54490,
+      "bridge_without_nyu_row": 54490
+    },
+    "2": {
+      "b0_rows": 55124,
+      "no_bridge": 364,
+      "ambiguous_bridge": 0,
+      "unique_bridge": 54760,
+      "bridge_without_nyu_row": 54760
+    },
+    "3": {
+      "b0_rows": 24216,
+      "no_bridge": 285,
+      "ambiguous_bridge": 0,
+      "unique_bridge": 23931,
+      "bridge_without_nyu_row": 23931
+    },
+    "4": {
+      "b0_rows": 9069,
+      "no_bridge": 266,
+      "ambiguous_bridge": 0,
+      "unique_bridge": 8803,
+      "bridge_without_nyu_row": 8803
+    }
+  },
+  "identification_is_not_isolation_or_completeness": true
+}

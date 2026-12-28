@@ -1,0 +1,593 @@
+{
+  "protocol": "P-0125",
+  "scope": "synthetic recovery pilot; no geometry identification",
+  "seed_first": 2026122800,
+  "seed_last": 2026123199,
+  "source_sha256": "117977fd148bdd9593f5becea74538a38336345194b58c3ecb9969069bf7f9f2",
+  "config": {
+    "seed": 2026122800,
+    "trials": 400,
+    "noise": 0.001,
+    "scales": [
+      0.7,
+      1.4
+    ],
+    "centers": [
+      3,
+      5
+    ],
+    "b": [
+      0.012,
+      0.018
+    ],
+    "base": [
+      12.5,
+      12.1
+    ],
+    "maxD": 10,
+    "minSNR": 5,
+    "maxSymmetry": 0.2,
+    "coherence": 1.5,
+    "minPerScale": 3,
+    "H0": 67.4,
+    "Om": 0.315,
+    "Or": 9.2e-05,
+    "dz": 0.0005,
+    "zmax": 2
+  },
+  "results": {
+    "N0": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "N1": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "N2": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "N3": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "F-shared": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 83,
+            "rate": 0.2075,
+            "wilson95": [
+              0.17063415822479097,
+              0.2499305339607725
+            ]
+          },
+          "guarded": {
+            "count": 82,
+            "rate": 0.205,
+            "wilson95": [
+              0.16833283817780625,
+              0.24727941547942867
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 317
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 318
+        }
+      }
+    },
+    "F-independent": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 83,
+            "rate": 0.2075,
+            "wilson95": [
+              0.17063415822479097,
+              0.2499305339607725
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 317
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "R1": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 83,
+            "rate": 0.2075,
+            "wilson95": [
+              0.17063415822479097,
+              0.2499305339607725
+            ]
+          },
+          "guarded": {
+            "count": 82,
+            "rate": 0.205,
+            "wilson95": [
+              0.16833283817780625,
+              0.24727941547942867
+            ]
+          },
+          "accepted_R1_position_error_Gly": {
+            "n": 82,
+            "median": 0.22055826360450986,
+            "p90": 0.3293248335435965
+          }
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "accepted_R1_position_error_Gly": {
+            "n": 400,
+            "median": 0.08299979418992436,
+            "p90": 0.1472698856837431
+          }
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 317
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 318
+        }
+      }
+    },
+    "R2": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 67,
+            "rate": 0.1675,
+            "wilson95": [
+              0.1341055740674824,
+              0.2072201016648248
+            ]
+          },
+          "guarded": {
+            "count": 60,
+            "rate": 0.15,
+            "wilson95": [
+              0.11834499530337544,
+              0.18831361073063213
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 67
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 60
+        }
+      }
+    },
+    "Rweak": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "guarded": {
+            "count": 0,
+            "rate": 0,
+            "wilson95": [
+              8.673617379884035e-19,
+              0.009512294334296508
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    },
+    "N0-uncorrected": {
+      "n": 400,
+      "arms": {
+        "control": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        },
+        "polynomial": {
+          "discovery": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "guarded": {
+            "count": 400,
+            "rate": 1,
+            "wilson95": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "accepted_R1_position_error_Gly": null
+        }
+      },
+      "paired_discordances": {
+        "discovery": {
+          "control_only": 0,
+          "polynomial_only": 0
+        },
+        "guarded": {
+          "control_only": 0,
+          "polynomial_only": 0
+        }
+      }
+    }
+  },
+  "gates": {
+    "R1_at_least_320": true,
+    "R1_strictly_more_than_control": true,
+    "corrected_nulls_at_most_20": true,
+    "shared_formation_identical": true
+  },
+  "advancement_allowed": true,
+  "execution": {
+    "command": "node analysis/round2/05/pilot.mjs --score",
+    "elapsed_wall_seconds": 3.4183624,
+    "exit_code": 0,
+    "protocol_commit": "50149fc",
+    "implementation_commit": "7c7cad0",
+    "score_invocations": 1
+  }
+}
