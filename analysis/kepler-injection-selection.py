@@ -36,9 +36,9 @@ INJECTION_COLUMNS = (
 )
 PAST_NUMERIC = ("kmag", "Teff", "logg", "Fe/H", "a/Fe", "TD/D")
 INJECTION_NUMERIC = (
-    "i_period", "i_depth", "i_dur", "Expected_MES",
+    "i_period", "i_depth", "i_dur", "Expected_MES", "N_Transit",
 )
-INJECTION_INTEGER = ("Sky_Group", "N_Transit", "EB_injection", "Offset_from_source")
+INJECTION_INTEGER = ("Sky_Group", "EB_injection", "Offset_from_source")
 
 
 def fail(message: str) -> None:
