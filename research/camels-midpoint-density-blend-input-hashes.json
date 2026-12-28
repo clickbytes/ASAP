@@ -1,0 +1,10 @@
+{
+  "protocol": "P-0115",
+  "inputs": {
+    "analysis/camels-selective-midpoint.py": "9ce82d24f6bd23a44dfe0e528ef97c15f1f1ff7d9e5805f2dda2da355ef414a9",
+    "analysis/camels-midpoint-photoionization.py": "b6a0d680de689e78754e3ae6aa4ec46fcf8553da813a14e669a07226f7af8d87",
+    "analysis/camels-midpoint-oxygen-noise.py": "1f737bc505f7f755bf6188470ef867c43df7e0b2beafd509926b059f79c374f0",
+    "research/nebula-bayes-hii-input-hashes.json": "21184c0ae1b2418af700325a1669e26995a6679cf55124c2d569b06f8836ab48",
+    "results/camels-midpoint-worldline-update.json": "2b6d8e600c2301a895872b9969ceb774061c7f175cbc1f1afe09ec1fb41c5e7e"
+  }
+}
