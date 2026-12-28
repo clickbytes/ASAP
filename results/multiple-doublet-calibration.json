@@ -1,0 +1,996 @@
+{
+  "protocol": "P-0041",
+  "scope": "Synthetic common log-doublet-separation signal",
+  "vacuum_reference_wavelengths_A": {
+    "NeIII": [
+      3869.86,
+      3968.59
+    ],
+    "OIII": [
+      4960.295,
+      5008.239
+    ],
+    "OI": [
+      6302.046,
+      6365.535
+    ],
+    "NII": [
+      6549.86,
+      6585.271
+    ]
+  },
+  "arc_wavelengths_A": [
+    4000,
+    5500,
+    8000
+  ],
+  "equal_error_A": 0.02,
+  "unequal_errors_A": {
+    "NeIII": [
+      0.03,
+      0.1
+    ],
+    "OIII": [
+      0.04,
+      0.02
+    ],
+    "OI": [
+      0.05,
+      0.12
+    ],
+    "NII": [
+      0.08,
+      0.03
+    ]
+  },
+  "designs": [
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0005783830804238047,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9998612822294679,
+          "one_sigma_ln_q": 0.0005784232006036043
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9965435629983371,
+          "one_sigma_ln_q": 0.0005793852514693758
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0009171390920110424,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999448266776807,
+          "one_sigma_ln_q": 0.0009171643938634051
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9986224909839958,
+          "one_sigma_ln_q": 0.0009177714290576612
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0004652405363789172,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999205780508044,
+          "one_sigma_ln_q": 0.00046525901263461177
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9980195231022673,
+          "one_sigma_ln_q": 0.0004657019208802376
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0008553432296206753,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999558546123126,
+          "one_sigma_ln_q": 0.0008553621099750266
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.998897809578634,
+          "one_sigma_ln_q": 0.0008558149951954719
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.00024045972288315253,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00012525097118503773,
+        "one_sigma_ln_q": 0.0214858129845951
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9973363177760453,
+          "one_sigma_ln_q": 0.00024078061824280288
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9383382526134879,
+          "one_sigma_ln_q": 0.00024823478086356403
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0006569451886046197,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00019841948702291017,
+        "one_sigma_ln_q": 0.0466376839489797
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9997842293094691,
+          "one_sigma_ln_q": 0.0006570160748346971
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.994643043118063,
+          "one_sigma_ln_q": 0.0006587119034679322
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.00021064639534485585,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00010209787341452438,
+        "one_sigma_ln_q": 0.020847101628777284
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9981503194684819,
+          "one_sigma_ln_q": 0.00021084148028847855
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9571004266379715,
+          "one_sigma_ln_q": 0.0002153154911466903
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.02,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.1546319803046323e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0006241485639053799,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00021870795766367097,
+        "one_sigma_ln_q": 0.042204201031620876
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.999812733079137,
+          "one_sigma_ln_q": 0.0006242070133045992
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9953503308654266,
+          "one_sigma_ln_q": 0.0006256046858981038
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.000536318856392986,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999269593773894,
+          "one_sigma_ln_q": 0.000536338443997605
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9981771797928812,
+          "one_sigma_ln_q": 0.0005368083320888146
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0008504380671375174,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999709501213826,
+          "one_sigma_ln_q": 0.0008504504199679652
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9992742590190645,
+          "one_sigma_ln_q": 0.0008507468340898431
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.00043140486100591086,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999233220617747,
+          "one_sigma_ln_q": 0.0004314214015747806
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9980870323125164,
+          "one_sigma_ln_q": 0.00043181808574435535
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0007931364492846333,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999758733796376,
+          "one_sigma_ln_q": 0.0007931460173087704
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.999397221526556,
+          "one_sigma_ln_q": 0.0007933756001953976
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0002229717430371058,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00012525097118517577,
+        "one_sigma_ln_q": 0.019923208403886363
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9981768259440772,
+          "one_sigma_ln_q": 0.00022317527953983666
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.957031912656476,
+          "one_sigma_ln_q": 0.00022792219514614518
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0006091673567061051,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00019841948702313018,
+        "one_sigma_ln_q": 0.04324585238903016
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9998699642540235,
+          "one_sigma_ln_q": 0.000609206967335072
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9967647410867824,
+          "one_sigma_ln_q": 0.0006101551612661987
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.00019532665750159384,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00010209787341463022,
+        "one_sigma_ln_q": 0.019330948783038034
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9989255328095912,
+          "one_sigma_ln_q": 0.00019543167818258158
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9745652001070529,
+          "one_sigma_ln_q": 0.00019785911791148493
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.1,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 1.2434497875801753e-10,
+      "fixed_calibration_one_sigma_ln_q": 0.0005787559410759002,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0002187079576639035,
+        "one_sigma_ln_q": 0.039134804592936896
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9998940083350494,
+          "one_sigma_ln_q": 0.0005787866151672175
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9973623790331627,
+          "one_sigma_ln_q": 0.000579520723716356
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.00048356618199367604,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999378551280079,
+          "one_sigma_ln_q": 0.00048358120827327413
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9984486919403694,
+          "one_sigma_ln_q": 0.00048394169901488324
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "OIII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.000766788421189565,
+      "free_calibration": {
+        "nuisance_rank": 1,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.99997528376572,
+          "one_sigma_ln_q": 0.0007667978974263586
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9993824604610428,
+          "one_sigma_ln_q": 0.0007670252919870743
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 4,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.0003889715959889334,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9997426218246921,
+          "one_sigma_ln_q": 0.00038902166205338605
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.993623143508107,
+          "one_sigma_ln_q": 0.0003902177671809031
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.0007151230280435201,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0,
+        "one_sigma_ln_q": null
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999606722839242,
+          "one_sigma_ln_q": 0.0007151370905360088
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9990179540727846,
+          "one_sigma_ln_q": 0.0007154744287119819
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 5,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.00020104009618099664,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00012525097118527376,
+        "one_sigma_ln_q": 0.017963548560874083
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9991325148669362,
+          "one_sigma_ln_q": 0.00020112735260263212
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.979059430282302,
+          "one_sigma_ln_q": 0.0002031786900197645
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 7.204002672178689e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.0005492492560464872,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0001984194870232965,
+        "one_sigma_ln_q": 0.03899216199009275
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999448071106404,
+          "one_sigma_ln_q": 0.0005492644140006585
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.998622772640706,
+          "one_sigma_ln_q": 0.0005496278677184159
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 6,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "equal",
+      "max_derivative_error_per_A": 8.367970205647168e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.00017611419938668243,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.00010209787341471477,
+        "one_sigma_ln_q": 0.01742954398469915
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9995200048177549,
+          "one_sigma_ln_q": 0.00017615648159234796
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9881857272643733,
+          "one_sigma_ln_q": 0.00017716383974294818
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    },
+    {
+      "redshift": 0.22,
+      "pairs": [
+        "NeIII",
+        "OIII",
+        "OI",
+        "NII"
+      ],
+      "centroid_error_regime": "unequal",
+      "max_derivative_error_per_A": 8.367970205647168e-11,
+      "fixed_calibration_one_sigma_ln_q": 0.000521829127199581,
+      "free_calibration": {
+        "nuisance_rank": 2,
+        "fraction_of_fixed_calibration_information": 0.0002187079576640871,
+        "one_sigma_ln_q": 0.035285479550993794
+      },
+      "arc_constrained_calibration": {
+        "0.01": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9999492597210955,
+          "one_sigma_ln_q": 0.0005218423665811378
+        },
+        "0.05": {
+          "nuisance_rank": 3,
+          "fraction_of_fixed_calibration_information": 0.9987331639644494,
+          "one_sigma_ln_q": 0.0005221599775540195
+        }
+      },
+      "free_ion_offsets_with_arcs": {
+        "0.01": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        },
+        "0.05": {
+          "nuisance_rank": 7,
+          "fraction_of_fixed_calibration_information": 0.0,
+          "one_sigma_ln_q": null
+        }
+      }
+    }
+  ]
+}
