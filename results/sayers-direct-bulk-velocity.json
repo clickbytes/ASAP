@@ -1,0 +1,208 @@
+{
+  "protocol": "P-0063",
+  "input_sha256": {
+    "original_pdf": "b74c9e392c4f5f662cf0555de5c45421f01e73004afd3731470e722ee1afb93b",
+    "local_transcription": "adc04c2dd4e92097c8786d0a031a0e3cd151f5904150655aae60cee4702fcb5f",
+    "fixture": "66514a578ec9b46418643f61366481613576b428b7ff44e54b7552c5d2846b70"
+  },
+  "table_rows": 10,
+  "eligible_rows": 10,
+  "support_met": true,
+  "redshift_range": [
+    0.253,
+    0.888
+  ],
+  "median_symmetrized_uncertainty_km_s": 692.5,
+  "positive_away_sign_basis": "Sayers 2019 comparison to the optically receding component in Sayers 2013",
+  "results": [
+    {
+      "seeding_scale_factor": 0.01,
+      "by_added_dispersion_km_s": {
+        "0": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 26.78339678735048,
+              "zero": 9.591543760686472
+            },
+            "delta_chi2_fixture_minus_zero": 17.191853026664006,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 16.044827504261274,
+              "zero": 5.542372520703504
+            },
+            "delta_chi2_fixture_minus_zero": 10.50245498355777,
+            "offset_km_s": {
+              "fixture": -699.6823365930368,
+              "zero": 429.6459975209532
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.43250186040814825,
+            "error_one_sigma": 0.42139990847216335
+          }
+        },
+        "300": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 20.259192498772688,
+              "zero": 8.23593679274087
+            },
+            "delta_chi2_fixture_minus_zero": 12.023255706031817,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 12.861380060941876,
+              "zero": 4.684633666264745
+            },
+            "delta_chi2_fixture_minus_zero": 8.176746394677131,
+            "offset_km_s": {
+              "fixture": -647.7689737013152,
+              "zero": 448.8098259173966
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.41920563025471286,
+            "error_one_sigma": 0.4741667226972269
+          }
+        },
+        "500": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 14.353932913362337,
+              "zero": 6.667706671364294
+            },
+            "delta_chi2_fixture_minus_zero": 7.686226241998043,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 9.696809341702073,
+              "zero": 3.7339807898377892
+            },
+            "delta_chi2_fixture_minus_zero": 5.962828551864284,
+            "offset_km_s": {
+              "fixture": -592.1893496097243,
+              "zero": 470.01473979836265
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.4055547448820958,
+            "error_one_sigma": 0.5511200256033512
+          }
+        }
+      },
+      "leave_one_free_offset_delta_chi2_range": [
+        3.5705931001659366,
+        8.631591323079629
+      ],
+      "decision_pass": false
+    },
+    {
+      "seeding_scale_factor": 0.02,
+      "by_added_dispersion_km_s": {
+        "0": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 28.187737668391833,
+              "zero": 9.591543760686472
+            },
+            "delta_chi2_fixture_minus_zero": 18.596193907705363,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 16.221536063167015,
+              "zero": 5.542372520703504
+            },
+            "delta_chi2_fixture_minus_zero": 10.679163542463511,
+            "offset_km_s": {
+              "fixture": -738.5941378180005,
+              "zero": 429.6459975209532
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.42525949115457956,
+            "error_one_sigma": 0.4162729142838539
+          }
+        },
+        "300": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 21.30881565043256,
+              "zero": 8.23593679274087
+            },
+            "delta_chi2_fixture_minus_zero": 13.07287885769169,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 13.005936893285321,
+              "zero": 4.684633666264745
+            },
+            "delta_chi2_fixture_minus_zero": 8.321303227020575,
+            "offset_km_s": {
+              "fixture": -686.2507509871585,
+              "zero": 448.8098259173966
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.411683982319136,
+            "error_one_sigma": 0.46810306651230643
+          }
+        },
+        "500": {
+          "fixed_zero_point": {
+            "chi2": {
+              "fixture": 15.082469379634677,
+              "zero": 6.667706671364294
+            },
+            "delta_chi2_fixture_minus_zero": 8.414762708270384,
+            "offset_km_s": {
+              "fixture": 0.0,
+              "zero": 0.0
+            }
+          },
+          "free_common_zero_point": {
+            "chi2": {
+              "fixture": 9.808771342496067,
+              "zero": 3.7339807898377892
+            },
+            "delta_chi2_fixture_minus_zero": 6.074790552658278,
+            "offset_km_s": {
+              "fixture": -630.172346330415,
+              "zero": 470.01473979836265
+            }
+          },
+          "free_amplitude_sensitivity": {
+            "amplitude": -0.39772791348924386,
+            "error_one_sigma": 0.5436528986630444
+          }
+        }
+      },
+      "leave_one_free_offset_delta_chi2_range": [
+        3.6541933246471734,
+        8.774424696317194
+      ],
+      "decision_pass": false
+    }
+  ],
+  "both_slices_pass": false
+}

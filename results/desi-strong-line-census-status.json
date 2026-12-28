@@ -1,0 +1,13 @@
+{
+  "error": "http_400",
+  "provenance": {
+    "content_type": "text/html; charset=utf-8",
+    "http_status": 400,
+    "query_sql_sha256": "df18f75e2e5da17b1c3ea92d17a235fda23ca02e176f4c16bdddf312d5b83f8c",
+    "query_url": "https://datalab.noirlab.edu/query/query",
+    "response_bytes": 157,
+    "response_sha256": "7b2b7c863a0f27d5cf608766650064c8e29cd6a281292a6e3323e0812970dd77",
+    "retrieved_utc": "2026-12-28T06:25:43.348790+00:00"
+  },
+  "status": "blocked_service_failure"
+}
