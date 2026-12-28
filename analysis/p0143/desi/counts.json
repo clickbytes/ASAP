@@ -1,0 +1,3651 @@
+{
+ "started": "2026-12-28T13:24:14Z",
+ "development_galaxies": 143414,
+ "development_cells": 8484,
+ "files": [
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+   "bytes_downloaded": 856452202,
+   "download_seconds": 77.3,
+   "finished": "2026-12-28T13:25:32Z",
+   "rows": 1017041,
+   "bgs_bright_good_galaxies": 708494,
+   "with_quality_covariates": 461363,
+   "near_good": 30969,
+   "near_used": 23018,
+   "far_good": 207996,
+   "far_used": 139906,
+   "near_matched_development": 3572,
+   "far_matched_development": 620,
+   "occupied_cells": 2448,
+   "occupied_cells_outside": 650,
+   "near_used_outside_footprint": 6400,
+   "far_used_outside_footprint": 38829,
+   "z_partition_check": [
+    708494,
+    708494
+   ],
+   "all": {
+    "n_classes_ge30_both": 70,
+    "gate_pass": true,
+    "near_in_kept": 12278,
+    "far_in_kept": 124410,
+    "classes": [
+     {
+      "mass_bin": 35,
+      "d_bin": 10,
+      "near": 183,
+      "far": 34
+     },
+     {
+      "mass_bin": 35,
+      "d_bin": 11,
+      "near": 588,
+      "far": 49
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 10,
+      "near": 125,
+      "far": 102
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 11,
+      "near": 408,
+      "far": 243
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 12,
+      "near": 651,
+      "far": 109
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 13,
+      "near": 398,
+      "far": 32
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 10,
+      "near": 59,
+      "far": 497
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 328,
+      "far": 1155
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 613,
+      "far": 931
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 393,
+      "far": 371
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 14,
+      "near": 213,
+      "far": 127
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 11,
+      "near": 191,
+      "far": 2856
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 470,
+      "far": 3116
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 366,
+      "far": 1694
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 207,
+      "far": 629
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 15,
+      "near": 142,
+      "far": 200
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 16,
+      "near": 97,
+      "far": 54
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 11,
+      "near": 123,
+      "far": 3760
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 298,
+      "far": 5193
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 311,
+      "far": 3580
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 212,
+      "far": 1793
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 15,
+      "near": 116,
+      "far": 810
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 16,
+      "near": 109,
+      "far": 378
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 17,
+      "near": 115,
+      "far": 196
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 18,
+      "near": 133,
+      "far": 87
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 11,
+      "near": 69,
+      "far": 3168
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 197,
+      "far": 5480
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 243,
+      "far": 5046
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 214,
+      "far": 3179
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 154,
+      "far": 1963
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 16,
+      "near": 120,
+      "far": 1318
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 17,
+      "near": 130,
+      "far": 932
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 18,
+      "near": 159,
+      "far": 567
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 19,
+      "near": 155,
+      "far": 273
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 20,
+      "near": 76,
+      "far": 93
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 11,
+      "near": 32,
+      "far": 2082
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 12,
+      "near": 114,
+      "far": 4452
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 13,
+      "near": 154,
+      "far": 4833
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 14,
+      "near": 167,
+      "far": 3969
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 15,
+      "near": 150,
+      "far": 2874
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 16,
+      "near": 145,
+      "far": 2368
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 17,
+      "near": 136,
+      "far": 2059
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 18,
+      "near": 169,
+      "far": 1602
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 217,
+      "far": 1108
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 20,
+      "near": 150,
+      "far": 500
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 21,
+      "near": 37,
+      "far": 154
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 12,
+      "near": 60,
+      "far": 2490
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 13,
+      "near": 116,
+      "far": 3512
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 14,
+      "near": 113,
+      "far": 3277
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 15,
+      "near": 131,
+      "far": 2962
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 16,
+      "near": 118,
+      "far": 2726
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 17,
+      "near": 111,
+      "far": 2819
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 18,
+      "near": 148,
+      "far": 2607
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 239,
+      "far": 2021
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 20,
+      "near": 193,
+      "far": 1184
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 21,
+      "near": 53,
+      "far": 493
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 13,
+      "near": 49,
+      "far": 1686
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 14,
+      "near": 81,
+      "far": 2081
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 15,
+      "near": 74,
+      "far": 2015
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 16,
+      "near": 80,
+      "far": 2051
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 17,
+      "near": 82,
+      "far": 2342
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 18,
+      "near": 100,
+      "far": 2594
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 19,
+      "near": 162,
+      "far": 2499
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 177,
+      "far": 1509
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 21,
+      "near": 64,
+      "far": 823
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 16,
+      "near": 35,
+      "far": 1014
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 17,
+      "near": 45,
+      "far": 1236
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 18,
+      "near": 42,
+      "far": 1549
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 19,
+      "near": 72,
+      "far": 1677
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 20,
+      "near": 96,
+      "far": 1227
+     }
+    ]
+   },
+   "unmatched": {
+    "n_classes_ge30_both": 69,
+    "gate_pass": true,
+    "near_in_kept": 9266,
+    "far_in_kept": 121955,
+    "classes": [
+     {
+      "mass_bin": 35,
+      "d_bin": 10,
+      "near": 165,
+      "far": 34
+     },
+     {
+      "mass_bin": 35,
+      "d_bin": 11,
+      "near": 510,
+      "far": 49
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 10,
+      "near": 99,
+      "far": 102
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 11,
+      "near": 305,
+      "far": 243
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 12,
+      "near": 488,
+      "far": 109
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 13,
+      "near": 295,
+      "far": 32
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 10,
+      "near": 43,
+      "far": 497
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 209,
+      "far": 1154
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 351,
+      "far": 931
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 223,
+      "far": 371
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 14,
+      "near": 154,
+      "far": 127
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 11,
+      "near": 107,
+      "far": 2856
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 247,
+      "far": 3116
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 203,
+      "far": 1694
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 135,
+      "far": 629
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 15,
+      "near": 120,
+      "far": 200
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 16,
+      "near": 89,
+      "far": 54
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 11,
+      "near": 78,
+      "far": 3758
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 158,
+      "far": 5193
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 160,
+      "far": 3580
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 128,
+      "far": 1793
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 15,
+      "near": 91,
+      "far": 810
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 16,
+      "near": 97,
+      "far": 378
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 17,
+      "near": 113,
+      "far": 196
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 18,
+      "near": 131,
+      "far": 87
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 11,
+      "near": 44,
+      "far": 3162
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 104,
+      "far": 5472
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 140,
+      "far": 5046
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 137,
+      "far": 3179
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 123,
+      "far": 1962
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 16,
+      "near": 102,
+      "far": 1318
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 17,
+      "near": 122,
+      "far": 932
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 18,
+      "near": 159,
+      "far": 567
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 19,
+      "near": 154,
+      "far": 273
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 20,
+      "near": 76,
+      "far": 93
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 12,
+      "near": 72,
+      "far": 4417
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 13,
+      "near": 85,
+      "far": 4815
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 14,
+      "near": 106,
+      "far": 3957
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 15,
+      "near": 120,
+      "far": 2874
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 16,
+      "near": 123,
+      "far": 2367
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 17,
+      "near": 130,
+      "far": 2059
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 18,
+      "near": 167,
+      "far": 1602
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 217,
+      "far": 1108
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 20,
+      "near": 150,
+      "far": 500
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 21,
+      "near": 37,
+      "far": 154
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 12,
+      "near": 32,
+      "far": 2428
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 13,
+      "near": 64,
+      "far": 3466
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 14,
+      "near": 80,
+      "far": 3246
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 15,
+      "near": 102,
+      "far": 2955
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 16,
+      "near": 100,
+      "far": 2723
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 17,
+      "near": 109,
+      "far": 2818
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 18,
+      "near": 146,
+      "far": 2607
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 239,
+      "far": 2021
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 20,
+      "near": 193,
+      "far": 1184
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 21,
+      "near": 53,
+      "far": 493
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 13,
+      "near": 34,
+      "far": 1620
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 14,
+      "near": 56,
+      "far": 2040
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 15,
+      "near": 62,
+      "far": 2002
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 16,
+      "near": 70,
+      "far": 2045
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 17,
+      "near": 78,
+      "far": 2341
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 18,
+      "near": 99,
+      "far": 2593
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 19,
+      "near": 162,
+      "far": 2499
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 175,
+      "far": 1509
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 21,
+      "near": 64,
+      "far": 823
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 16,
+      "near": 32,
+      "far": 1007
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 17,
+      "near": 41,
+      "far": 1233
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 18,
+      "near": 42,
+      "far": 1548
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 19,
+      "near": 71,
+      "far": 1677
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 20,
+      "near": 95,
+      "far": 1227
+     }
+    ]
+   },
+   "outside_footprint": {
+    "n_classes_ge30_both": 42,
+    "gate_pass": true,
+    "near_in_kept": 2462,
+    "far_in_kept": 24823,
+    "classes": [
+     {
+      "mass_bin": 36,
+      "d_bin": 11,
+      "near": 110,
+      "far": 66
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 100,
+      "far": 291
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 163,
+      "far": 228
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 109,
+      "far": 116
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 14,
+      "near": 60,
+      "far": 38
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 11,
+      "near": 55,
+      "far": 734
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 146,
+      "far": 763
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 109,
+      "far": 448
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 65,
+      "far": 176
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 15,
+      "near": 39,
+      "far": 47
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 11,
+      "near": 39,
+      "far": 1005
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 91,
+      "far": 1373
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 78,
+      "far": 949
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 55,
+      "far": 509
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 16,
+      "near": 30,
+      "far": 116
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 57,
+      "far": 1510
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 58,
+      "far": 1408
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 58,
+      "far": 866
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 48,
+      "far": 552
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 16,
+      "near": 31,
+      "far": 344
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 17,
+      "near": 30,
+      "far": 211
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 18,
+      "near": 49,
+      "far": 119
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 19,
+      "near": 36,
+      "far": 45
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 12,
+      "near": 34,
+      "far": 1290
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 13,
+      "near": 43,
+      "far": 1336
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 14,
+      "near": 50,
+      "far": 1131
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 15,
+      "near": 41,
+      "far": 839
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 16,
+      "near": 41,
+      "far": 634
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 17,
+      "near": 40,
+      "far": 510
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 18,
+      "near": 55,
+      "far": 381
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 67,
+      "far": 214
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 20,
+      "near": 37,
+      "far": 116
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 14,
+      "near": 31,
+      "far": 938
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 15,
+      "near": 38,
+      "far": 856
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 16,
+      "near": 33,
+      "far": 780
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 17,
+      "near": 44,
+      "far": 745
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 18,
+      "near": 41,
+      "far": 638
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 69,
+      "far": 469
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 20,
+      "near": 59,
+      "far": 307
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 16,
+      "near": 30,
+      "far": 604
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 19,
+      "near": 44,
+      "far": 694
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 49,
+      "far": 427
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+   "bytes_downloaded": 1144067614,
+   "download_seconds": 100.9,
+   "finished": "2026-12-28T13:27:14Z",
+   "rows": 1358627,
+   "bgs_bright_good_galaxies": 933849,
+   "with_quality_covariates": 640884,
+   "near_good": 44383,
+   "near_used": 34143,
+   "far_good": 268065,
+   "far_used": 190988,
+   "near_matched_development": 6612,
+   "far_matched_development": 1056,
+   "occupied_cells": 2523,
+   "occupied_cells_outside": 364,
+   "near_used_outside_footprint": 3790,
+   "far_used_outside_footprint": 18085,
+   "z_partition_check": [
+    933849,
+    933849
+   ],
+   "all": {
+    "n_classes_ge30_both": 76,
+    "gate_pass": true,
+    "near_in_kept": 18120,
+    "far_in_kept": 176844,
+    "classes": [
+     {
+      "mass_bin": 35,
+      "d_bin": 10,
+      "near": 228,
+      "far": 56
+     },
+     {
+      "mass_bin": 35,
+      "d_bin": 11,
+      "near": 902,
+      "far": 46
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 10,
+      "near": 160,
+      "far": 162
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 11,
+      "near": 668,
+      "far": 286
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 12,
+      "near": 952,
+      "far": 149
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 13,
+      "near": 661,
+      "far": 40
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 10,
+      "near": 66,
+      "far": 667
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 396,
+      "far": 1532
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 829,
+      "far": 1252
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 641,
+      "far": 524
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 14,
+      "near": 315,
+      "far": 154
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 11,
+      "near": 238,
+      "far": 4016
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 641,
+      "far": 4329
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 599,
+      "far": 2344
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 286,
+      "far": 857
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 15,
+      "near": 189,
+      "far": 253
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 16,
+      "near": 144,
+      "far": 88
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 11,
+      "near": 152,
+      "far": 5160
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 471,
+      "far": 7179
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 453,
+      "far": 4927
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 335,
+      "far": 2483
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 15,
+      "near": 195,
+      "far": 1160
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 16,
+      "near": 158,
+      "far": 577
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 17,
+      "near": 182,
+      "far": 273
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 18,
+      "near": 177,
+      "far": 120
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 19,
+      "near": 143,
+      "far": 41
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 11,
+      "near": 66,
+      "far": 4142
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 273,
+      "far": 7760
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 392,
+      "far": 6791
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 343,
+      "far": 4369
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 259,
+      "far": 2748
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 16,
+      "near": 165,
+      "far": 1863
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 17,
+      "near": 177,
+      "far": 1298
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 18,
+      "near": 251,
+      "far": 819
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 19,
+      "near": 233,
+      "far": 397
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 20,
+      "near": 127,
+      "far": 133
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 11,
+      "near": 40,
+      "far": 2516
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 12,
+      "near": 145,
+      "far": 5984
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 13,
+      "near": 232,
+      "far": 6790
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 14,
+      "near": 244,
+      "far": 5479
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 15,
+      "near": 222,
+      "far": 4039
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 16,
+      "near": 193,
+      "far": 3386
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 17,
+      "near": 150,
+      "far": 2988
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 18,
+      "near": 232,
+      "far": 2506
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 344,
+      "far": 1575
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 20,
+      "near": 214,
+      "far": 694
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 21,
+      "near": 43,
+      "far": 238
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 12,
+      "near": 79,
+      "far": 3237
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 13,
+      "near": 150,
+      "far": 4622
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 14,
+      "near": 175,
+      "far": 4645
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 15,
+      "near": 176,
+      "far": 4016
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 16,
+      "near": 151,
+      "far": 3625
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 17,
+      "near": 146,
+      "far": 3960
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 18,
+      "near": 196,
+      "far": 3799
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 343,
+      "far": 3088
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 20,
+      "near": 304,
+      "far": 1667
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 21,
+      "near": 72,
+      "far": 730
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 12,
+      "near": 42,
+      "far": 1285
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 13,
+      "near": 65,
+      "far": 2313
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 14,
+      "near": 88,
+      "far": 2730
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 15,
+      "near": 99,
+      "far": 2688
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 16,
+      "near": 113,
+      "far": 2897
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 17,
+      "near": 111,
+      "far": 3095
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 18,
+      "near": 129,
+      "far": 3735
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 19,
+      "near": 252,
+      "far": 3487
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 269,
+      "far": 2181
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 21,
+      "near": 61,
+      "far": 1003
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 14,
+      "near": 35,
+      "far": 1043
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 15,
+      "near": 40,
+      "far": 1171
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 16,
+      "near": 36,
+      "far": 1449
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 17,
+      "near": 53,
+      "far": 1646
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 18,
+      "near": 49,
+      "far": 2138
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 19,
+      "near": 105,
+      "far": 2271
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 20,
+      "near": 157,
+      "far": 1700
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 21,
+      "near": 53,
+      "far": 751
+     },
+     {
+      "mass_bin": 45,
+      "d_bin": 20,
+      "near": 45,
+      "far": 682
+     }
+    ]
+   },
+   "unmatched": {
+    "n_classes_ge30_both": 72,
+    "gate_pass": true,
+    "near_in_kept": 12374,
+    "far_in_kept": 170200,
+    "classes": [
+     {
+      "mass_bin": 35,
+      "d_bin": 10,
+      "near": 201,
+      "far": 56
+     },
+     {
+      "mass_bin": 35,
+      "d_bin": 11,
+      "near": 738,
+      "far": 46
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 10,
+      "near": 127,
+      "far": 162
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 11,
+      "near": 434,
+      "far": 286
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 12,
+      "near": 573,
+      "far": 149
+     },
+     {
+      "mass_bin": 36,
+      "d_bin": 13,
+      "near": 429,
+      "far": 40
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 10,
+      "near": 43,
+      "far": 667
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 203,
+      "far": 1532
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 361,
+      "far": 1252
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 313,
+      "far": 524
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 14,
+      "near": 208,
+      "far": 154
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 11,
+      "near": 113,
+      "far": 4015
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 240,
+      "far": 4329
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 241,
+      "far": 2344
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 175,
+      "far": 857
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 15,
+      "near": 155,
+      "far": 253
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 16,
+      "near": 129,
+      "far": 88
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 11,
+      "near": 73,
+      "far": 5159
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 203,
+      "far": 7178
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 197,
+      "far": 4927
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 178,
+      "far": 2483
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 15,
+      "near": 144,
+      "far": 1160
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 16,
+      "near": 141,
+      "far": 577
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 17,
+      "near": 175,
+      "far": 273
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 18,
+      "near": 174,
+      "far": 120
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 19,
+      "near": 142,
+      "far": 41
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 11,
+      "near": 39,
+      "far": 4133
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 117,
+      "far": 7751
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 156,
+      "far": 6789
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 186,
+      "far": 4368
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 181,
+      "far": 2748
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 16,
+      "near": 152,
+      "far": 1863
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 17,
+      "near": 169,
+      "far": 1298
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 18,
+      "near": 249,
+      "far": 819
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 19,
+      "near": 233,
+      "far": 397
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 20,
+      "near": 127,
+      "far": 133
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 12,
+      "near": 62,
+      "far": 5926
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 13,
+      "near": 101,
+      "far": 6749
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 14,
+      "near": 137,
+      "far": 5472
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 15,
+      "near": 163,
+      "far": 4036
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 16,
+      "near": 170,
+      "far": 3386
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 17,
+      "near": 135,
+      "far": 2988
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 18,
+      "near": 230,
+      "far": 2506
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 343,
+      "far": 1575
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 20,
+      "near": 213,
+      "far": 694
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 21,
+      "near": 43,
+      "far": 238
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 12,
+      "near": 35,
+      "far": 3141
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 13,
+      "near": 77,
+      "far": 4526
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 14,
+      "near": 90,
+      "far": 4606
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 15,
+      "near": 131,
+      "far": 4008
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 16,
+      "near": 131,
+      "far": 3619
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 17,
+      "near": 134,
+      "far": 3959
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 18,
+      "near": 194,
+      "far": 3799
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 343,
+      "far": 3088
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 20,
+      "near": 304,
+      "far": 1667
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 21,
+      "near": 72,
+      "far": 730
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 13,
+      "near": 32,
+      "far": 2179
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 14,
+      "near": 51,
+      "far": 2661
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 15,
+      "near": 70,
+      "far": 2665
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 16,
+      "near": 98,
+      "far": 2885
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 17,
+      "near": 104,
+      "far": 3091
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 18,
+      "near": 127,
+      "far": 3735
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 19,
+      "near": 251,
+      "far": 3487
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 269,
+      "far": 2181
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 21,
+      "near": 61,
+      "far": 1003
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 16,
+      "near": 31,
+      "far": 1445
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 17,
+      "near": 46,
+      "far": 1644
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 18,
+      "near": 47,
+      "far": 2136
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 19,
+      "near": 105,
+      "far": 2271
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 20,
+      "near": 157,
+      "far": 1700
+     },
+     {
+      "mass_bin": 44,
+      "d_bin": 21,
+      "near": 53,
+      "far": 751
+     },
+     {
+      "mass_bin": 45,
+      "d_bin": 20,
+      "near": 45,
+      "far": 682
+     }
+    ]
+   },
+   "outside_footprint": {
+    "n_classes_ge30_both": 16,
+    "gate_pass": true,
+    "near_in_kept": 845,
+    "far_in_kept": 5044,
+    "classes": [
+     {
+      "mass_bin": 37,
+      "d_bin": 11,
+      "near": 50,
+      "far": 105
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 12,
+      "near": 108,
+      "far": 111
+     },
+     {
+      "mass_bin": 37,
+      "d_bin": 13,
+      "near": 74,
+      "far": 44
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 12,
+      "near": 82,
+      "far": 392
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 13,
+      "near": 62,
+      "far": 205
+     },
+     {
+      "mass_bin": 38,
+      "d_bin": 14,
+      "near": 44,
+      "far": 81
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 12,
+      "near": 66,
+      "far": 679
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 13,
+      "near": 50,
+      "far": 468
+     },
+     {
+      "mass_bin": 39,
+      "d_bin": 14,
+      "near": 40,
+      "far": 250
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 12,
+      "near": 36,
+      "far": 752
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 13,
+      "near": 49,
+      "far": 681
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 14,
+      "near": 39,
+      "far": 422
+     },
+     {
+      "mass_bin": 40,
+      "d_bin": 15,
+      "near": 35,
+      "far": 254
+     },
+     {
+      "mass_bin": 41,
+      "d_bin": 19,
+      "near": 44,
+      "far": 111
+     },
+     {
+      "mass_bin": 42,
+      "d_bin": 19,
+      "near": 32,
+      "far": 285
+     },
+     {
+      "mass_bin": 43,
+      "d_bin": 20,
+      "near": 34,
+      "far": 204
+     }
+    ]
+   }
+  }
+ ],
+ "duplicate_targetids_across_files": 0,
+ "pooled": {
+  "all": {
+   "n_classes_ge30_both": 86,
+   "gate_pass": true,
+   "near_in_kept": 35522,
+   "far_in_kept": 312617,
+   "classes": [
+    {
+     "mass_bin": 34,
+     "d_bin": 10,
+     "near": 652,
+     "far": 32
+    },
+    {
+     "mass_bin": 34,
+     "d_bin": 11,
+     "near": 1717,
+     "far": 37
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 10,
+     "near": 411,
+     "far": 90
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 11,
+     "near": 1490,
+     "far": 95
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 12,
+     "near": 1978,
+     "far": 36
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 9,
+     "near": 63,
+     "far": 46
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 10,
+     "near": 285,
+     "far": 264
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 11,
+     "near": 1076,
+     "far": 529
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 12,
+     "near": 1603,
+     "far": 258
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 13,
+     "near": 1059,
+     "far": 72
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 10,
+     "near": 125,
+     "far": 1164
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 11,
+     "near": 724,
+     "far": 2687
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 12,
+     "near": 1442,
+     "far": 2183
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 13,
+     "near": 1034,
+     "far": 895
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 14,
+     "near": 528,
+     "far": 281
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 15,
+     "near": 285,
+     "far": 47
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 10,
+     "near": 51,
+     "far": 2369
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 11,
+     "near": 429,
+     "far": 6872
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 12,
+     "near": 1111,
+     "far": 7445
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 13,
+     "near": 965,
+     "far": 4038
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 14,
+     "near": 493,
+     "far": 1486
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 15,
+     "near": 331,
+     "far": 453
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 16,
+     "near": 241,
+     "far": 142
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 11,
+     "near": 275,
+     "far": 8920
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 12,
+     "near": 769,
+     "far": 12372
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 13,
+     "near": 764,
+     "far": 8507
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 14,
+     "near": 547,
+     "far": 4276
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 15,
+     "near": 311,
+     "far": 1970
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 16,
+     "near": 267,
+     "far": 955
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 17,
+     "near": 297,
+     "far": 469
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 18,
+     "near": 310,
+     "far": 207
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 19,
+     "near": 224,
+     "far": 63
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 11,
+     "near": 135,
+     "far": 7310
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 12,
+     "near": 470,
+     "far": 13240
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 13,
+     "near": 635,
+     "far": 11837
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 14,
+     "near": 557,
+     "far": 7548
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 15,
+     "near": 413,
+     "far": 4711
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 16,
+     "near": 285,
+     "far": 3181
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 17,
+     "near": 307,
+     "far": 2230
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 18,
+     "near": 410,
+     "far": 1386
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 19,
+     "near": 388,
+     "far": 670
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 20,
+     "near": 203,
+     "far": 226
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 21,
+     "near": 46,
+     "far": 53
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 11,
+     "near": 72,
+     "far": 4598
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 12,
+     "near": 259,
+     "far": 10436
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 13,
+     "near": 386,
+     "far": 11623
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 14,
+     "near": 411,
+     "far": 9448
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 15,
+     "near": 372,
+     "far": 6913
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 16,
+     "near": 338,
+     "far": 5754
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 17,
+     "near": 286,
+     "far": 5047
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 18,
+     "near": 401,
+     "far": 4108
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 19,
+     "near": 561,
+     "far": 2683
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 20,
+     "near": 364,
+     "far": 1194
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 21,
+     "near": 80,
+     "far": 392
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 11,
+     "near": 35,
+     "far": 2091
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 12,
+     "near": 139,
+     "far": 5727
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 13,
+     "near": 266,
+     "far": 8134
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 14,
+     "near": 288,
+     "far": 7922
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 15,
+     "near": 307,
+     "far": 6978
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 16,
+     "near": 269,
+     "far": 6351
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 17,
+     "near": 257,
+     "far": 6779
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 18,
+     "near": 344,
+     "far": 6406
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 19,
+     "near": 582,
+     "far": 5109
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 20,
+     "near": 497,
+     "far": 2851
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 21,
+     "near": 125,
+     "far": 1223
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 12,
+     "near": 69,
+     "far": 2329
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 13,
+     "near": 114,
+     "far": 3999
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 14,
+     "near": 169,
+     "far": 4811
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 15,
+     "near": 173,
+     "far": 4703
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 16,
+     "near": 193,
+     "far": 4948
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 17,
+     "near": 193,
+     "far": 5437
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 18,
+     "near": 229,
+     "far": 6329
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 19,
+     "near": 414,
+     "far": 5986
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 20,
+     "near": 446,
+     "far": 3690
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 21,
+     "near": 125,
+     "far": 1826
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 13,
+     "near": 39,
+     "far": 1209
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 14,
+     "near": 62,
+     "far": 1840
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 15,
+     "near": 63,
+     "far": 2124
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 16,
+     "near": 71,
+     "far": 2463
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 17,
+     "near": 98,
+     "far": 2882
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 18,
+     "near": 91,
+     "far": 3687
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 19,
+     "near": 177,
+     "far": 3948
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 20,
+     "near": 253,
+     "far": 2927
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 21,
+     "near": 80,
+     "far": 1355
+    },
+    {
+     "mass_bin": 45,
+     "d_bin": 19,
+     "near": 45,
+     "far": 1466
+    },
+    {
+     "mass_bin": 45,
+     "d_bin": 20,
+     "near": 73,
+     "far": 1239
+    }
+   ]
+  },
+  "unmatched": {
+   "n_classes_ge30_both": 86,
+   "gate_pass": true,
+   "near_in_kept": 26252,
+   "far_in_kept": 311132,
+   "classes": [
+    {
+     "mass_bin": 34,
+     "d_bin": 10,
+     "near": 618,
+     "far": 32
+    },
+    {
+     "mass_bin": 34,
+     "d_bin": 11,
+     "near": 1595,
+     "far": 37
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 10,
+     "near": 366,
+     "far": 90
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 11,
+     "near": 1248,
+     "far": 95
+    },
+    {
+     "mass_bin": 35,
+     "d_bin": 12,
+     "near": 1607,
+     "far": 36
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 9,
+     "near": 56,
+     "far": 46
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 10,
+     "near": 226,
+     "far": 264
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 11,
+     "near": 739,
+     "far": 529
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 12,
+     "near": 1061,
+     "far": 258
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 13,
+     "near": 724,
+     "far": 72
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 10,
+     "near": 86,
+     "far": 1164
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 11,
+     "near": 412,
+     "far": 2686
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 12,
+     "near": 712,
+     "far": 2183
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 13,
+     "near": 536,
+     "far": 895
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 14,
+     "near": 362,
+     "far": 281
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 15,
+     "near": 232,
+     "far": 47
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 10,
+     "near": 31,
+     "far": 2369
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 11,
+     "near": 220,
+     "far": 6871
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 12,
+     "near": 487,
+     "far": 7445
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 13,
+     "near": 444,
+     "far": 4038
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 14,
+     "near": 310,
+     "far": 1486
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 15,
+     "near": 275,
+     "far": 453
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 16,
+     "near": 218,
+     "far": 142
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 11,
+     "near": 151,
+     "far": 8917
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 12,
+     "near": 361,
+     "far": 12371
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 13,
+     "near": 357,
+     "far": 8507
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 14,
+     "near": 306,
+     "far": 4276
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 15,
+     "near": 235,
+     "far": 1970
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 16,
+     "near": 238,
+     "far": 955
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 17,
+     "near": 288,
+     "far": 469
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 18,
+     "near": 305,
+     "far": 207
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 19,
+     "near": 223,
+     "far": 63
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 11,
+     "near": 83,
+     "far": 7295
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 12,
+     "near": 221,
+     "far": 13223
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 13,
+     "near": 296,
+     "far": 11835
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 14,
+     "near": 323,
+     "far": 7547
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 15,
+     "near": 304,
+     "far": 4710
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 16,
+     "near": 254,
+     "far": 3181
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 17,
+     "near": 291,
+     "far": 2230
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 18,
+     "near": 408,
+     "far": 1386
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 19,
+     "near": 387,
+     "far": 670
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 20,
+     "near": 203,
+     "far": 226
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 21,
+     "near": 46,
+     "far": 53
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 11,
+     "near": 50,
+     "far": 4549
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 12,
+     "near": 134,
+     "far": 10343
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 13,
+     "near": 186,
+     "far": 11564
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 14,
+     "near": 243,
+     "far": 9429
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 15,
+     "near": 283,
+     "far": 6910
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 16,
+     "near": 293,
+     "far": 5753
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 17,
+     "near": 265,
+     "far": 5047
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 18,
+     "near": 397,
+     "far": 4108
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 19,
+     "near": 560,
+     "far": 2683
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 20,
+     "near": 363,
+     "far": 1194
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 21,
+     "near": 80,
+     "far": 392
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 11,
+     "near": 31,
+     "far": 2031
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 12,
+     "near": 67,
+     "far": 5569
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 13,
+     "near": 141,
+     "far": 7992
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 14,
+     "near": 170,
+     "far": 7852
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 15,
+     "near": 233,
+     "far": 6963
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 16,
+     "near": 231,
+     "far": 6342
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 17,
+     "near": 243,
+     "far": 6777
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 18,
+     "near": 340,
+     "far": 6406
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 19,
+     "near": 582,
+     "far": 5109
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 20,
+     "near": 497,
+     "far": 2851
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 21,
+     "near": 125,
+     "far": 1223
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 12,
+     "near": 40,
+     "far": 2156
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 13,
+     "near": 66,
+     "far": 3799
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 14,
+     "near": 107,
+     "far": 4701
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 15,
+     "near": 132,
+     "far": 4667
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 16,
+     "near": 168,
+     "far": 4930
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 17,
+     "near": 182,
+     "far": 5432
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 18,
+     "near": 226,
+     "far": 6328
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 19,
+     "near": 413,
+     "far": 5986
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 20,
+     "near": 444,
+     "far": 3690
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 21,
+     "near": 125,
+     "far": 1826
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 13,
+     "near": 30,
+     "far": 1124
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 14,
+     "near": 49,
+     "far": 1769
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 15,
+     "near": 46,
+     "far": 2080
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 16,
+     "near": 63,
+     "far": 2452
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 17,
+     "near": 87,
+     "far": 2877
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 18,
+     "near": 89,
+     "far": 3684
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 19,
+     "near": 176,
+     "far": 3948
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 20,
+     "near": 252,
+     "far": 2927
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 21,
+     "near": 80,
+     "far": 1355
+    },
+    {
+     "mass_bin": 45,
+     "d_bin": 19,
+     "near": 45,
+     "far": 1465
+    },
+    {
+     "mass_bin": 45,
+     "d_bin": 20,
+     "near": 73,
+     "far": 1239
+    }
+   ]
+  },
+  "outside_footprint": {
+   "n_classes_ge30_both": 53,
+   "gate_pass": true,
+   "near_in_kept": 4643,
+   "far_in_kept": 42380,
+   "classes": [
+    {
+     "mass_bin": 36,
+     "d_bin": 10,
+     "near": 71,
+     "far": 35
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 11,
+     "near": 191,
+     "far": 93
+    },
+    {
+     "mass_bin": 36,
+     "d_bin": 12,
+     "near": 270,
+     "far": 37
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 10,
+     "near": 35,
+     "far": 205
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 11,
+     "near": 150,
+     "far": 396
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 12,
+     "near": 271,
+     "far": 339
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 13,
+     "near": 183,
+     "far": 160
+    },
+    {
+     "mass_bin": 37,
+     "d_bin": 14,
+     "near": 102,
+     "far": 49
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 11,
+     "near": 77,
+     "far": 1113
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 12,
+     "near": 228,
+     "far": 1155
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 13,
+     "near": 171,
+     "far": 653
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 14,
+     "near": 109,
+     "far": 257
+    },
+    {
+     "mass_bin": 38,
+     "d_bin": 15,
+     "near": 64,
+     "far": 70
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 11,
+     "near": 60,
+     "far": 1528
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 12,
+     "near": 157,
+     "far": 2052
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 13,
+     "near": 128,
+     "far": 1417
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 14,
+     "near": 95,
+     "far": 759
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 15,
+     "near": 47,
+     "far": 324
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 16,
+     "near": 44,
+     "far": 162
+    },
+    {
+     "mass_bin": 39,
+     "d_bin": 17,
+     "near": 49,
+     "far": 72
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 12,
+     "near": 93,
+     "far": 2262
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 13,
+     "near": 107,
+     "far": 2089
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 14,
+     "near": 97,
+     "far": 1288
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 15,
+     "near": 83,
+     "far": 806
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 16,
+     "near": 56,
+     "far": 504
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 17,
+     "near": 54,
+     "far": 306
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 18,
+     "near": 76,
+     "far": 180
+    },
+    {
+     "mass_bin": 40,
+     "d_bin": 19,
+     "near": 59,
+     "far": 84
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 12,
+     "near": 54,
+     "far": 1850
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 13,
+     "near": 70,
+     "far": 1978
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 14,
+     "near": 78,
+     "far": 1637
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 15,
+     "near": 64,
+     "far": 1209
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 16,
+     "near": 64,
+     "far": 968
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 17,
+     "near": 60,
+     "far": 770
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 18,
+     "near": 79,
+     "far": 589
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 19,
+     "near": 111,
+     "far": 325
+    },
+    {
+     "mass_bin": 41,
+     "d_bin": 20,
+     "near": 61,
+     "far": 165
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 13,
+     "near": 38,
+     "far": 1416
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 14,
+     "near": 46,
+     "far": 1433
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 15,
+     "near": 60,
+     "far": 1216
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 16,
+     "near": 45,
+     "far": 1150
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 17,
+     "near": 56,
+     "far": 1121
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 18,
+     "near": 65,
+     "far": 980
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 19,
+     "near": 101,
+     "far": 754
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 20,
+     "near": 88,
+     "far": 454
+    },
+    {
+     "mass_bin": 42,
+     "d_bin": 21,
+     "near": 31,
+     "far": 213
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 14,
+     "near": 31,
+     "far": 885
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 15,
+     "near": 41,
+     "far": 782
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 16,
+     "near": 42,
+     "far": 880
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 18,
+     "near": 35,
+     "far": 1051
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 19,
+     "near": 70,
+     "far": 1002
+    },
+    {
+     "mass_bin": 43,
+     "d_bin": 20,
+     "near": 83,
+     "far": 631
+    },
+    {
+     "mass_bin": 44,
+     "d_bin": 20,
+     "near": 43,
+     "far": 526
+    }
+   ]
+  }
+ },
+ "finished": "2026-12-28T13:27:14Z",
+ "requests": [
+  "2026-12-28T13:24:14Z GET bytes=0-34559 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:15Z GET bytes=5760-40319 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=17280-25183103 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=25183104-50348927 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=50348928-75514751 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=75514752-100680575 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=100680576-125846399 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=125846400-151012223 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=151012224-176178047 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:16Z GET bytes=176178048-201343871 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:19Z GET bytes=25183104-50348927 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:19Z GET bytes=50348928-75514751 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:21Z GET bytes=201343872-226509695 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:22Z GET bytes=226509696-251675519 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:23Z GET bytes=251675520-276841343 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:24Z GET bytes=201343872-226509695 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:25Z GET bytes=276841344-302007167 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:28Z GET bytes=302007168-313265907 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:46Z GET bytes=313266240-313300799 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=313289280-338455103 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=338455104-363620927 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=363620928-388786751 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=388786752-413952575 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=413952576-439118399 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=439118400-464284223 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=464284224-489450047 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:47Z GET bytes=489450048-514615871 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:51Z GET bytes=514615872-539781695 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:51Z GET bytes=464284224-489450047 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:51Z GET bytes=539781696-564947519 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:52Z GET bytes=564947520-590113343 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:55Z GET bytes=590113344-615279167 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:55Z GET bytes=615279168-640444991 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:57Z GET bytes=640444992-665610815 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:58Z GET bytes=665610816-690776639 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:24:59Z GET bytes=690776640-715942463 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:00Z GET bytes=715942464-741108287 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:02Z GET bytes=741108288-766274111 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:02Z GET bytes=766274112-791439935 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:02Z GET bytes=791439936-816605759 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:04Z GET bytes=816605760-841771583 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:07Z GET bytes=841771584-856389173 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp01.fits",
+  "2026-12-28T13:25:32Z GET bytes=0-34559 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:33Z GET bytes=5760-40319 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=17280-25183103 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=25183104-50348927 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=50348928-75514751 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=75514752-100680575 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=100680576-125846399 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=125846400-151012223 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=151012224-176178047 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:34Z GET bytes=176178048-201343871 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:37Z GET bytes=100680576-125846399 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:37Z GET bytes=176178048-201343871 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:43Z GET bytes=201343872-226509695 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:47Z GET bytes=226509696-251675519 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:48Z GET bytes=251675520-276841343 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:48Z GET bytes=276841344-302007167 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:25:59Z GET bytes=302007168-327172991 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:03Z GET bytes=302007168-327172991 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:06Z GET bytes=327172992-352338815 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:06Z GET bytes=352338816-377504639 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:07Z GET bytes=377504640-402670463 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:08Z GET bytes=402670464-418474395 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:12Z GET bytes=402670464-418474395 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:15Z GET bytes=402670464-418474395 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:24Z GET bytes=418475520-418510079 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=418498560-443664383 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=443664384-468830207 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=468830208-493996031 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=493996032-519161855 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=519161856-544327679 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=544327680-569493503 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=569493504-594659327 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:25Z GET bytes=594659328-619825151 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:28Z GET bytes=619825152-644990975 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:28Z GET bytes=569493504-594659327 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:28Z GET bytes=544327680-569493503 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:28Z GET bytes=644990976-670156799 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:32Z GET bytes=670156800-695322623 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:32Z GET bytes=695322624-720488447 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:32Z GET bytes=720488448-745654271 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:33Z GET bytes=745654272-770820095 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:39Z GET bytes=770820096-795985919 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:39Z GET bytes=795985920-821151743 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:41Z GET bytes=821151744-846317567 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:42Z GET bytes=846317568-871483391 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:44Z GET bytes=871483392-896649215 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:45Z GET bytes=896649216-921815039 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:47Z GET bytes=871483392-896649215 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:48Z GET bytes=921815040-946980863 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:48Z GET bytes=946980864-972146687 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:51Z GET bytes=972146688-997312511 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:51Z GET bytes=997312512-1022478335 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:52Z GET bytes=1022478336-1047644159 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:53Z GET bytes=1047644160-1072809983 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:54Z GET bytes=1072809984-1097975807 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:55Z GET bytes=1097975808-1123141631 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:55Z GET bytes=1022478336-1047644159 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits",
+  "2026-12-28T13:26:55Z GET bytes=1123141632-1144005377 https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/catalogs/fastspec-iron-main-bright-nside1-hp02.fits"
+ ]
+}
