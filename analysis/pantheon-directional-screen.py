@@ -42,7 +42,7 @@ def orthogonal_columns(matrix):
 def compare_models(y, nuisance, templates, covariance):
     factor = cholesky(covariance, lower=True)
     yw = solve_triangular(factor, y, lower=True)
-    nw = solve_triangular(factor, nuisance, lower=True)
+    nw = solve_triangular(factor, np.asarray(nuisance, dtype=float), lower=True)
     tw = solve_triangular(factor, templates, lower=True)
     q_nuisance, _, _ = orthogonal_columns(nw)
     null_residual = yw - q_nuisance @ (q_nuisance.T @ yw)

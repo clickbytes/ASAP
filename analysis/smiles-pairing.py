@@ -296,10 +296,9 @@ def project_smooth_nuisance(wave_angstrom: np.ndarray, values: np.ndarray) -> tu
     """Unweighted least-squares projection onto 1, x, and x²."""
     if wave_angstrom.shape != values.shape or values.ndim != 1 or values.size < 3:
         raise InputError("projection requires at least three aligned samples")
-    center = 0.5 * (float(wave_angstrom.min()) + float(wave_angstrom.max()))
-    half_range = 0.5 * (float(wave_angstrom.max()) - float(wave_angstrom.min()))
-    if half_range <= 0:
-        raise InputError("wavelength range must be positive")
+    # Keep the same centered/scaled coordinate on native pixels and bin centers.
+    center = 0.5 * (WAVE_START_A + WAVE_END_A)
+    half_range = 0.5 * (WAVE_END_A - WAVE_START_A)
     scaled = (wave_angstrom - center) / half_range
     design = np.column_stack((np.ones(values.size), scaled, scaled**2))
     coefficients, _, rank, _ = np.linalg.lstsq(design, values, rcond=None)
