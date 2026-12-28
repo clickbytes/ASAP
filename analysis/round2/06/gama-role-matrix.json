@@ -1,0 +1,88 @@
+{
+  "parent_count": {
+    "query": "SELECT COUNT(*) AS n FROM G3CFoFGroupv10",
+    "aggregate_rows": [
+      {
+        "n": "26194"
+      }
+    ],
+    "response_sha256": "ab1753796d7d6f0dc6097e1d1b45159af92f9d511e6d679bff3b29094ae22bc8",
+    "runtime_s": 0.23201540001900867
+  },
+  "parent_iter_bcg_different": {
+    "query": "SELECT COUNT(*) AS n FROM G3CFoFGroupv10 WHERE NOT IterCenCATAID=BCGCATAID",
+    "aggregate_rows": [
+      {
+        "n": "972"
+      }
+    ],
+    "response_sha256": "3c9254901b3f3d8991103f0560ac6d0db290c3a86a9d82769815c04cd3e9354d",
+    "runtime_s": 0.5099495000031311
+  },
+  "selected_role_matrix": {
+    "query": "SELECT g.RankIterCen=1 AS iterative, g.RankBCG=1 AS brightest, g.RankCen=1 AS light, COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND g.GroupID>0 GROUP BY iterative,brightest,light",
+    "aggregate_rows": [
+      {
+        "iterative": "0",
+        "brightest": "0",
+        "light": "0",
+        "n": "47001"
+      },
+      {
+        "iterative": "1",
+        "brightest": "1",
+        "light": "1",
+        "n": "15145"
+      },
+      {
+        "iterative": "1",
+        "brightest": "1",
+        "light": "0",
+        "n": "2210"
+      },
+      {
+        "iterative": "0",
+        "brightest": "0",
+        "light": "1",
+        "n": "4199"
+      },
+      {
+        "iterative": "1",
+        "brightest": "0",
+        "light": "0",
+        "n": "530"
+      },
+      {
+        "iterative": "0",
+        "brightest": "1",
+        "light": "0",
+        "n": "624"
+      },
+      {
+        "iterative": "1",
+        "brightest": "0",
+        "light": "1",
+        "n": "235"
+      },
+      {
+        "iterative": "0",
+        "brightest": "1",
+        "light": "1",
+        "n": "58"
+      }
+    ],
+    "response_sha256": "f682734dd40bb30f6ae9d023dad4d3c01805bb1727c5e551bbc8cab506d8ceab",
+    "runtime_s": 3.103873799991561
+  },
+  "represented_groups": {
+    "query": "SELECT COUNT(DISTINCT g.GroupID) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND g.GroupID>0",
+    "aggregate_rows": [
+      {
+        "n": "25674"
+      }
+    ],
+    "response_sha256": "ee7bc3c2b1f037f58008412ec386ff0fe524a59df60b48310ca999e97f7ea95e",
+    "runtime_s": 3.07451950001996
+  },
+  "runtime_s": 6.920414499996696
+}

@@ -1,0 +1,324 @@
+{
+  "scope": "synthetic covariance modes on previously selected observed coordinates only",
+  "mode_order": [
+    "x",
+    "y",
+    "z",
+    "x2-y2",
+    "2z2-x2-y2",
+    "xy",
+    "xz",
+    "yz"
+  ],
+  "archive_sha256": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+  "exchangeable_mode_grid": [
+    {
+      "plate_scatter_over_row_scatter": 0.03,
+      "exchangeable_correlation": 0.0,
+      "effective_differential_scatter_ratio": 0.03,
+      "information_min_max": [
+        0.9300436265564018,
+        0.9434123654416704
+      ],
+      "worst_angular_coefficients": [
+        0.0016777770135239264,
+        0.001651159124037911,
+        -0.006689486016359282,
+        -0.00022609530988467044,
+        0.0037742553956256687,
+        -0.004798179432132675,
+        -0.00701056795303681,
+        -0.003893448748771735
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.03,
+      "exchangeable_correlation": 0.5,
+      "effective_differential_scatter_ratio": 0.021213203435596427,
+      "information_min_max": [
+        0.9636951071185544,
+        0.9707903370840414
+      ],
+      "worst_angular_coefficients": [
+        0.0016626562115456367,
+        0.0016657851836028108,
+        -0.006615735680250865,
+        -0.00015563704280214174,
+        0.003723621653350019,
+        -0.004851071124524619,
+        -0.007074008945731648,
+        -0.00395358650046941
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.03,
+      "exchangeable_correlation": 0.9,
+      "effective_differential_scatter_ratio": 0.009486832980505136,
+      "information_min_max": [
+        0.9925111495303233,
+        0.9940023311245264
+      ],
+      "worst_angular_coefficients": [
+        0.0016493564872542882,
+        0.0016782137325087587,
+        -0.006547081621268515,
+        -9.506506527650008e-05,
+        0.003678171860835036,
+        -0.004894906347892178,
+        -0.007126402317086809,
+        -0.0040045411512271015
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.03,
+      "exchangeable_correlation": 1.0,
+      "effective_differential_scatter_ratio": 0.0,
+      "information_min_max": [
+        0.999999999999991,
+        1.000000000000001
+      ],
+      "worst_angular_coefficients": [
+        -0.003012971232646785,
+        -0.00016690716362639763,
+        -0.03374142093815548,
+        -0.0014759811210000636,
+        0.012691428305573916,
+        -0.0018227971981605155,
+        -0.0018950125677908982,
+        -0.0020055409088282645
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.1,
+      "exchangeable_correlation": 0.0,
+      "effective_differential_scatter_ratio": 0.1,
+      "information_min_max": [
+        0.549647283070018,
+        0.6122369630992921
+      ],
+      "worst_angular_coefficients": [
+        -0.0018184801954021189,
+        -0.0014991870908450092,
+        0.0068475651327704265,
+        0.0009410959429307431,
+        -0.004081143852343515,
+        0.004107861889484571,
+        0.006202955817445991,
+        0.003206502141100051
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.1,
+      "exchangeable_correlation": 0.5,
+      "effective_differential_scatter_ratio": 0.07071067811865477,
+      "information_min_max": [
+        0.7076336480405961,
+        0.7548424298282754
+      ],
+      "worst_angular_coefficients": [
+        -0.0017663379993352539,
+        -0.0015561185524553647,
+        0.006958995678672594,
+        0.0006702568696789692,
+        -0.004023416998617129,
+        0.004410173988551123,
+        0.006548723653824874,
+        0.003488742848941283
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.1,
+      "exchangeable_correlation": 0.9,
+      "effective_differential_scatter_ratio": 0.03162277660168379,
+      "information_min_max": [
+        0.922895746289169,
+        0.9375591511944702
+      ],
+      "worst_angular_coefficients": [
+        0.0016809309005415332,
+        0.0016480419995142431,
+        -0.006704205549817814,
+        -0.00024100564579894915,
+        0.00378464685739701,
+        -0.004786716862684854,
+        -0.006996801494898175,
+        -0.0038805994528693117
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.1,
+      "exchangeable_correlation": 1.0,
+      "effective_differential_scatter_ratio": 0.0,
+      "information_min_max": [
+        0.999999999999991,
+        1.000000000000001
+      ],
+      "worst_angular_coefficients": [
+        -0.003012971232646785,
+        -0.00016690716362639763,
+        -0.03374142093815548,
+        -0.0014759811210000636,
+        0.012691428305573916,
+        -0.0018227971981605155,
+        -0.0018950125677908982,
+        -0.0020055409088282645
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.3,
+      "exchangeable_correlation": 0.0,
+      "effective_differential_scatter_ratio": 0.3,
+      "information_min_max": [
+        0.12277336702544205,
+        0.17421555587845533
+      ],
+      "worst_angular_coefficients": [
+        -0.001912341691268998,
+        -0.0015620445715442757,
+        0.003720312021551116,
+        0.0011500422021174306,
+        -0.0032408145822825024,
+        0.0033027597748784693,
+        0.004931677846678662,
+        0.0022819547539105725
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.3,
+      "exchangeable_correlation": 0.5,
+      "effective_differential_scatter_ratio": 0.21213203435596426,
+      "information_min_max": [
+        0.2169876486062232,
+        0.28138714205179943
+      ],
+      "worst_angular_coefficients": [
+        0.0019105016666514944,
+        0.0014816821660847239,
+        -0.005100943586552001,
+        -0.0012433158039169407,
+        0.003654391732078531,
+        -0.0034581302848924796,
+        -0.005401103969501469,
+        -0.0025922002042679236
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.3,
+      "exchangeable_correlation": 0.9,
+      "effective_differential_scatter_ratio": 0.09486832980505136,
+      "information_min_max": [
+        0.5752243424659877,
+        0.6358517188536903
+      ],
+      "worst_angular_coefficients": [
+        -0.00181052031425438,
+        -0.0015072988734327495,
+        0.006886847304908197,
+        0.0009008626332172787,
+        -0.00408001418461226,
+        0.004157633076793239,
+        0.006258918887790801,
+        0.003251511837185062
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 0.3,
+      "exchangeable_correlation": 1.0,
+      "effective_differential_scatter_ratio": 0.0,
+      "information_min_max": [
+        0.999999999999991,
+        1.000000000000001
+      ],
+      "worst_angular_coefficients": [
+        -0.003012971232646785,
+        -0.00016690716362639763,
+        -0.03374142093815548,
+        -0.0014759811210000636,
+        0.012691428305573916,
+        -0.0018227971981605155,
+        -0.0018950125677908982,
+        -0.0020055409088282645
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 1.0,
+      "exchangeable_correlation": 0.0,
+      "effective_differential_scatter_ratio": 1.0,
+      "information_min_max": [
+        0.013212336134444407,
+        0.024439908340474055
+      ],
+      "worst_angular_coefficients": [
+        -0.0006465861513620221,
+        -0.002453042308772356,
+        0.0003186774173719291,
+        -0.0004926982535131593,
+        -0.0012310907241180492,
+        0.0038730513716816054,
+        0.0014183231872924678,
+        -0.0007427681241040853
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 1.0,
+      "exchangeable_correlation": 0.5,
+      "effective_differential_scatter_ratio": 0.7071067811865476,
+      "information_min_max": [
+        0.025471579655454945,
+        0.04435201289669362
+      ],
+      "worst_angular_coefficients": [
+        -0.0012977169144792688,
+        -0.0021917090906239745,
+        0.0008367810117729031,
+        9.611438939497843e-05,
+        -0.0020016822832859852,
+        0.0037107355161170156,
+        0.0026701112430225515,
+        0.00047175274292985
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 1.0,
+      "exchangeable_correlation": 0.9,
+      "effective_differential_scatter_ratio": 0.3162277660168379,
+      "information_min_max": [
+        0.11202921039996094,
+        0.16120336678176383
+      ],
+      "worst_angular_coefficients": [
+        -0.00190728585658191,
+        -0.0015801435811601402,
+        0.0035024879851533637,
+        0.0011228432579762132,
+        -0.0031739432880179344,
+        0.0032915446434932942,
+        0.004844095045415558,
+        0.002225522657367525
+      ]
+    },
+    {
+      "plate_scatter_over_row_scatter": 1.0,
+      "exchangeable_correlation": 1.0,
+      "effective_differential_scatter_ratio": 0.0,
+      "information_min_max": [
+        0.999999999999991,
+        1.000000000000001
+      ],
+      "worst_angular_coefficients": [
+        -0.003012971232646785,
+        -0.00016690716362639763,
+        -0.03374142093815548,
+        -0.0014759811210000636,
+        0.012691428305573916,
+        -0.0018227971981605155,
+        -0.0018950125677908982,
+        -0.0020055409088282645
+      ]
+    }
+  ],
+  "dense_profiled_common_mode_max_error": 2.7355895326763857e-13,
+  "generalized_eigenvector_orthogonality_error": 3.3306690738754696e-15,
+  "illustrative_half_information_differential_ratio": 0.11062930240465926,
+  "runtime_seconds": 0.5357288999948651
+}

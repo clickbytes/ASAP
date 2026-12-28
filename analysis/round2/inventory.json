@@ -1,0 +1,43 @@
+{
+  "protocol": "P-0135",
+  "synthetic": true,
+  "final_ratio": 0.08,
+  "cases": [
+    {
+      "slow_inventory": 0.8,
+      "allowed_proper_gyr": [
+        [
+          11.81239120776363,
+          null
+        ]
+      ]
+    },
+    {
+      "slow_inventory": 1.15,
+      "allowed_proper_gyr": [
+        [
+          0.2690265165997718,
+          0.33443844359387015
+        ],
+        [
+          9.470976064826433,
+          11.690880269904136
+        ]
+      ]
+    },
+    {
+      "slow_inventory": 1.7,
+      "allowed_proper_gyr": [
+        [
+          0.2690265166000927,
+          0.5585214161690993
+        ]
+      ]
+    }
+  ],
+  "null_endpoint": "unbounded by this model",
+  "lp_checks": 60,
+  "max_absolute_grid_gap": 0.00017422136839018165,
+  "membership_checks": 9003,
+  "runtime_seconds": 0.2240477000013925
+}

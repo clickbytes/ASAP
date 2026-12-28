@@ -69,11 +69,28 @@ def check_records():
     assert lo < 0 < hi
     prediction = saved("03/predict-role-result")
     verify_prediction(prediction, saved("02/prediction-verification"))
-    print("P-0125 through P-0133 saved comparisons passed")
+    disjoint = saved("03/predict-plate-result")
+    alternative = saved("02/plate-prediction-verification")
+    verify_prediction(disjoint, alternative)
+    split = saved("05/fold-support")
+    assert sum(x["test_rows"] for x in split["folds"]) == prediction["rows"]
+    assert sum(x["test_rows_on_shared_plates"] for x in split["folds"]) == 33761
+    assert [x["training_rows_on_shared_plates"] for x in split["folds"]] == disjoint["extra_training_rows_removed_per_fold"]
+    assert disjoint["extra_training_rows_removed_range"] == alternative["additional_training_rows_removed_range"]
+    for model in ("binary", "role"):
+        key = "baseline_minus_alternative_MSE_dex2"
+        delta = disjoint["gains"][model][key] - prediction["gains"][model][key]
+        assert abs(delta - disjoint["gains"][model]["change_in_pooled_gain_vs_P0133_dex2"]) < 1e-14
+    print("P-0125 through P-0134 saved comparisons passed")
 
 
 def verify_prediction(record, second):
-    assert record["complete_prediction_coverage"] and record["groups_disjoint_in_every_fold"]
+    assert record["protocol"] == second["protocol"]
+    if record["protocol"] == "P-0134":
+        assert record["complete_prediction_support"] and record["zero_shared_group_row_plate_ids_every_fold"]
+        assert not record["failed_blocks"] and not second["failed_blocks"]
+    else:
+        assert record["complete_prediction_coverage"] and record["groups_disjoint_in_every_fold"]
     assert record["rows_predicted_once"] == second["rows"] == 79572
     assert record["folds"] == second["blocks"] == 101
     assert record["outcomes_accessed"] and second["outcomes_accessed"]
@@ -119,6 +136,20 @@ if __name__ == "__main__":
     parser.add_argument("--act", action="store_true", help="also require the separately staged ACT catalogue")
     args = parser.parse_args()
     check_records()
+    forward = check("01/now_population.py")
+    inverse = check("04/production_inverse.py")
+    for a, b in zip(forward["ratio_envelope_arbitrary_source_timing"], inverse["five_gyr_envelope"], strict=True):
+        assert abs(a-b) < 1e-12
+    hiatus = check("04/production_hiatus.py")
+    assert abs(inverse["lower_bound_minimum_duration_gyr"] - hiatus["critical_hiatus_gyr"]) < 1e-12
+    inventory = check("inventory.py")
+    assert inventory["lp_checks"] == 60 and inventory["max_absolute_grid_gap"] < 0.0002
+    for case, stored in zip(inventory["cases"], saved("inventory")["cases"], strict=True):
+        assert case["slow_inventory"] == stored["slow_inventory"]
+        for pair, other in zip(case["allowed_proper_gyr"], stored["allowed_proper_gyr"], strict=True):
+            for a, b in zip(pair, other, strict=True):
+                assert a == b or abs(a-b) < 1e-8
+    assert len(check("01/review_inventory.py")["cases"]) == 7
     check("01/verify.py")
     check("01/isotope_rank.py")
     check("01/isotope_profile_identity.py")
@@ -131,6 +162,7 @@ if __name__ == "__main__":
     sky = check("02/footprint.py")
     assert sky["plate_residual_rank"] == 8 and sky["plates"] == 1971
     check("02/calibration_budget.py")
+    assert check("02/calibration_modes.py")["dense_error"] < 1e-9
     check("03/audit.py", "--check-saved")
     for name in ("history_bounds", "validate_bounds", "static_orbit_bound", "validate_orbit"):
         check(f"04/{name}.py")
@@ -140,6 +172,7 @@ if __name__ == "__main__":
         assert check(f"05/{name}.mjs")["fresh_seeds_scored"] is False
     check("05/cubic-check.py")
     check("05/identification.mjs")
+    check("05/tracer-identification.mjs")
     check("05/chemical-spatial-sensitivity.py")
     with tempfile.TemporaryDirectory() as work:
         path = Path(work) / "design.json"
@@ -150,4 +183,5 @@ if __name__ == "__main__":
     check("06/nominal_windows.py")
     check("06/aperture_identifiability.py")
     check("06/proxy_sensitivity.py")
+    assert check("06/gama_roles.py")["role_sensitive_rows"] == 7856
     subprocess.run(["node", "tools/round2-figure.mjs", "--check"], cwd=root, check=True)

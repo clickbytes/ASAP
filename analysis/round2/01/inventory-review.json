@@ -1,0 +1,97 @@
+{
+  "kind": "independent_inventory_review",
+  "cases": [
+    {
+      "inventory": 0.8,
+      "proper_gyr": 20,
+      "feasible": true,
+      "discrete_witness": [
+        {
+          "injection_age_gyr": 0.0,
+          "injected_slow": 0.6395074153561784
+        },
+        {
+          "injection_age_gyr": 4.931640625,
+          "injected_slow": 0.043389529663957704
+        },
+        {
+          "injection_age_gyr": 7.744140625,
+          "injected_slow": 0.31710305497986385
+        }
+      ],
+      "injected_total": 1.0,
+      "maximum_inventory_residual": 0.0
+    },
+    {
+      "inventory": 1.15,
+      "proper_gyr": 0.3,
+      "feasible": true,
+      "discrete_witness": [
+        {
+          "injection_age_gyr": 0.0,
+          "injected_slow": 0.10592627412565571
+        },
+        {
+          "injection_age_gyr": 0.3,
+          "injected_slow": 0.09381422201285852
+        }
+      ],
+      "injected_total": 0.19974049613851425,
+      "maximum_inventory_residual": 0.0
+    },
+    {
+      "inventory": 1.15,
+      "proper_gyr": 1,
+      "feasible": false
+    },
+    {
+      "inventory": 1.15,
+      "proper_gyr": 10,
+      "feasible": true,
+      "discrete_witness": [
+        {
+          "injection_age_gyr": 0.0,
+          "injected_slow": 0.9199378990055787
+        },
+        {
+          "injection_age_gyr": 9.15283203125,
+          "injected_slow": 0.07488663719312717
+        }
+      ],
+      "injected_total": 0.9948245361987058,
+      "maximum_inventory_residual": 0.0
+    },
+    {
+      "inventory": 1.15,
+      "proper_gyr": 12,
+      "feasible": false
+    },
+    {
+      "inventory": 1.7,
+      "proper_gyr": 0.4,
+      "feasible": true,
+      "discrete_witness": [
+        {
+          "injection_age_gyr": 0.0,
+          "injected_slow": 0.4958390714451015
+        },
+        {
+          "injection_age_gyr": 0.4,
+          "injected_slow": 0.28125152954789867
+        }
+      ],
+      "injected_total": 0.7770906009930001,
+      "maximum_inventory_residual": 0.0
+    },
+    {
+      "inventory": 1.7,
+      "proper_gyr": 4,
+      "feasible": false
+    }
+  ],
+  "limits": [
+    "Finite grid validates selected interior cases, not continuous endpoints",
+    "Same mathematical population assumptions; no independent observations"
+  ],
+  "runtime_seconds": 0.13543220001156442
+}

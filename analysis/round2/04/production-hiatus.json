@@ -1,0 +1,43 @@
+{
+  "status": "synthetic sharp fixed-yield hiatus envelope",
+  "critical_hiatus_gyr": 0.26902651659977195,
+  "target_ratio": 0.08,
+  "pulse_controls": 5151,
+  "critical_equality_upper_at_T_equal_h": 0.08,
+  "hiatus_scenarios": [
+    {
+      "hiatus_gyr": 0,
+      "upper_bound_crossings_gyr": [
+        0.6599868601640333,
+        8.931111734607361
+      ],
+      "old_age_upper_limit": 0.1
+    },
+    {
+      "hiatus_gyr": 0.1,
+      "upper_bound_crossings_gyr": [
+        0.4786689035970135,
+        12.30691065514484
+      ],
+      "old_age_upper_limit": 0.09204019365507299
+    },
+    {
+      "hiatus_gyr": 0.2,
+      "upper_bound_crossings_gyr": [
+        0.3439523761274755,
+        18.4517100835633
+      ],
+      "old_age_upper_limit": 0.08471397248063339
+    },
+    {
+      "hiatus_gyr": 0.26902651659977195,
+      "upper_bound_crossings_gyr": [],
+      "old_age_upper_limit": 0.08
+    },
+    {
+      "hiatus_gyr": 0.5,
+      "upper_bound_crossings_gyr": [],
+      "old_age_upper_limit": 0.06605225043200229
+    }
+  ]
+}

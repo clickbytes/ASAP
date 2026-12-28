@@ -1,0 +1,84 @@
+{
+  "protocol": "P-0134",
+  "outcomes_accessed": true,
+  "synthetic": {
+    "crossing_plate_removed": true,
+    "disjoint_case": true,
+    "lost_stratum_detected": true
+  },
+  "rows": 79572,
+  "blocks": 101,
+  "all_metadata_folds_supported": true,
+  "failed_blocks": [],
+  "additional_training_rows_removed_range": [
+    14,
+    1023
+  ],
+  "rows_predicted_once_metadata": 79572,
+  "outcome_scoring_permitted_by_support": true,
+  "runtime_seconds": 99.83679160001338,
+  "model_order": [
+    "baseline",
+    "binary",
+    "roles"
+  ],
+  "rmse": [
+    0.045838894219808676,
+    0.04583394896173453,
+    0.04582535264260624
+  ],
+  "mae": [
+    0.035418290102716424,
+    0.03541607887119602,
+    0.03541525574545629
+  ],
+  "mean_mse_gains": [
+    4.53345867923374e-07,
+    1.241278475590623e-06
+  ],
+  "relative_gains": [
+    0.00021575526210036906,
+    0.0005907462310561259
+  ],
+  "equal_block_mean_gains": [
+    1.0087012273379798e-06,
+    2.1614760582248455e-06
+  ],
+  "positive_blocks": [
+    56,
+    67
+  ],
+  "block_gain_ranges": [
+    [
+      -1.4615943982242031e-05,
+      3.7382632019582505e-05
+    ],
+    [
+      -2.1680091976706327e-05,
+      3.524180780809866e-05
+    ]
+  ],
+  "block_gain_medians": [
+    4.4981866256574686e-07,
+    1.3010972668089874e-06
+  ],
+  "role_counts": [
+    68104,
+    2805,
+    8663
+  ],
+  "role_total_squared_error_changes": [
+    [
+      0.003943712593928256,
+      -0.03327868075080639,
+      0.06540860555927684
+    ],
+    [
+      0.0058862429098478775,
+      0.015329270637367713,
+      0.07755549731248149
+    ]
+  ],
+  "diagnostic_pass": true,
+  "signed_role_gain_change_vs_P0133": -1.0797592965964755e-08
+}

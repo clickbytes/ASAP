@@ -1,0 +1,17 @@
+{
+  "kind": "outcome-blind catalogue role transfer review",
+  "SDSS_selfroot_labels": 416156,
+  "SDSS_nonselfroot_labels": 45,
+  "SDSS_selfroot_fainter_than_label_member": 0,
+  "SDSS_selfroot_Psat_ge_half": 0,
+  "SDSS_selfroot_labels_with_tied_maximum_luminosity": 0,
+  "GAMA_selected_grouped_rows": 70002,
+  "GAMA_iterative_brightest_disagreements": 1447,
+  "GAMA_iterative_brightest_agreement_rows": 68555,
+  "GAMA_iterative_brightest_agreement_fraction": 0.9793291620239422,
+  "GAMA_central_under_both_definitions": 17355,
+  "GAMA_all_three_stable_role_rows": 62146,
+  "GAMA_all_three_stable_role_fraction": 0.8877746350104283,
+  "bounds_are_catalogue_definition_agreement_not_physical_central_accuracy": true,
+  "no_new_outcome_access": true
+}

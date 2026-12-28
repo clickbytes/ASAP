@@ -1,4 +1,4 @@
-"""P-0134 independent plate-disjoint metadata gate; never reads outcomes."""
+"""P-0134 independent plate-disjoint verification; default mode does not read outcomes."""
 import argparse,runpy,sys,contextlib,io,json,time
 from pathlib import Path
 import numpy as np
