@@ -1,0 +1,657 @@
+{
+  "protocol": "P-0095",
+  "scope": "central synthetic fixture; optical depth supported only on z=[0.1,1.0]",
+  "source_pins": {
+    "protocol": "P-0095",
+    "inputs": {
+      "results/radial-remote-dipole.json": "66514a578ec9b46418643f61366481613576b428b7ff44e54b7552c5d2846b70",
+      "analysis/radial-remote-dipole.py": "441a9a53388f021a57a7be6b9b3122c7f63a5b45208e8e9c0538250d79046915",
+      "analysis/radial-bao-transport.py": "2e9ce56cbfe286dbf2249280dee4e48857805bef8c88da298b4bc431037fbeaa",
+      "analysis/curvature-ltb.py": "37d399c2f47f5c8fa035998353bf37a1bb580c1f52123cd60868215ed9c083bc"
+    }
+  },
+  "firas_full_sky_95_percent_reference": 1.5e-05,
+  "nonuniform_curvature_fixture": [
+    {
+      "seed_scale_factor": 0.01,
+      "nodal_results": [
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 2.2267919400397254e-08,
+          "converged_moment_differences": {
+            "nodes_12_standard": 2.8685125267466295e-12,
+            "nodes_24_standard": 3.0465171188369844e-12
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.2009676347555534e-08,
+          "axial_temperature_over_seed": 0.010943745425117356,
+          "hparallel_over_h0": 1.04945275971816,
+          "fixture_density_over_background_present": 1.3271870377419044
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 6.223022021499979e-07,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.3428841284669628e-11,
+            "nodes_24_standard": 1.4141313903261368e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 6.240804335112691e-07,
+          "axial_temperature_over_seed": 0.01293351732071264,
+          "hparallel_over_h0": 1.1735774266339554,
+          "fixture_density_over_background_present": 2.153118178701834
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 4.383001878910923e-06,
+          "converged_moment_differences": {
+            "nodes_12_standard": 3.7898168553670934e-11,
+            "nodes_24_standard": 3.584736684924351e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 4.4442227841607815e-06,
+          "axial_temperature_over_seed": 0.014923289216433731,
+          "hparallel_over_h0": 1.3249197772611996,
+          "fixture_density_over_background_present": 3.2393427939930057
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 3.570138896232045e-05,
+          "converged_moment_differences": {
+            "nodes_12_standard": 9.380739746458772e-11,
+            "nodes_24_standard": 9.033056440566284e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.58947481242815e-05,
+          "axial_temperature_over_seed": 0.019897718955766912,
+          "hparallel_over_h0": 1.7792570882766232,
+          "fixture_density_over_background_present": 7.465765057269821
+        }
+      ],
+      "homogeneous_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013711989618317606,
+            "pchip": 0.001376456187181689
+          },
+          "slice_y": {
+            "trapezoid": 2.0090230922860105e-08,
+            "pchip": 1.6700069955518753e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 2.02181842965467e-08,
+            "pchip": 1.682436764893115e-08
+          },
+          "firas_bound_fraction": 0.0013393487281906735,
+          "n0_required_cm3_for_slice_at_limit": 7.466315373673443e-05
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030166377160298734,
+            "pchip": 0.003028203611799716
+          },
+          "slice_y": {
+            "trapezoid": 4.4198508030292234e-08,
+            "pchip": 3.674015390214125e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.448000545240274e-08,
+            "pchip": 3.701360882764854e-08
+          },
+          "firas_bound_fraction": 0.002946567202019482,
+          "n0_required_cm3_for_slice_at_limit": 7.466315373673443e-05
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0054847958473270425,
+            "pchip": 0.005505824748726756
+          },
+          "slice_y": {
+            "trapezoid": 8.036092369144042e-08,
+            "pchip": 6.680027982207501e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 8.08727371861868e-08,
+            "pchip": 6.72974705957246e-08
+          },
+          "firas_bound_fraction": 0.005357394912762694,
+          "n0_required_cm3_for_slice_at_limit": 7.466315373673443e-05
+        }
+      ],
+      "mass_gauge_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013118523034250647,
+            "pchip": 0.0013166045019675967
+          },
+          "slice_y": {
+            "trapezoid": 1.881702345533526e-08,
+            "pchip": 1.569088662147775e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.893730203098444e-08,
+            "pchip": 1.580830018064916e-08
+          },
+          "firas_bound_fraction": 0.0012544682303556839,
+          "n0_required_cm3_for_slice_at_limit": 7.971505182849201e-05
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.002886075067535143,
+            "pchip": 0.0028965299043287127
+          },
+          "slice_y": {
+            "trapezoid": 4.139745160173757e-08,
+            "pchip": 3.451995056725105e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.166206446816577e-08,
+            "pchip": 3.477826039742815e-08
+          },
+          "firas_bound_fraction": 0.0027598301067825047,
+          "n0_required_cm3_for_slice_at_limit": 7.971505182849201e-05
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.005247409213700259,
+            "pchip": 0.005266418007870387
+          },
+          "slice_y": {
+            "trapezoid": 7.526809382134104e-08,
+            "pchip": 6.2763546485911e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 7.574920812393775e-08,
+            "pchip": 6.323320072259664e-08
+          },
+          "firas_bound_fraction": 0.0050178729214227355,
+          "n0_required_cm3_for_slice_at_limit": 7.971505182849201e-05
+        }
+      ]
+    },
+    {
+      "seed_scale_factor": 0.02,
+      "nodal_results": [
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 2.5320348189889887e-08,
+          "converged_moment_differences": {
+            "nodes_12_standard": 2.36623251314781e-12,
+            "nodes_24_standard": 2.3144093351665744e-12
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.5289461807345305e-08,
+          "axial_temperature_over_seed": 0.021887005073517086,
+          "hparallel_over_h0": 1.04945275971816,
+          "fixture_density_over_background_present": 1.3271870377419044
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 6.928131541799432e-07,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.0274151812867524e-11,
+            "nodes_24_standard": 1.0964915034513498e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 7.078686208573377e-07,
+          "axial_temperature_over_seed": 0.025866460541673346,
+          "hparallel_over_h0": 1.1735774266339554,
+          "fixture_density_over_background_present": 2.153118178701834
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 4.759710266959411e-06,
+          "converged_moment_differences": {
+            "nodes_12_standard": 3.0037187093917355e-11,
+            "nodes_24_standard": 2.8312389876770743e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 4.912374907153783e-06,
+          "axial_temperature_over_seed": 0.02984591600995332,
+          "hparallel_over_h0": 1.3249197772611996,
+          "fixture_density_over_background_present": 3.2393427939930057
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 3.708162166315125e-05,
+          "converged_moment_differences": {
+            "nodes_12_standard": 6.32869637907452e-11,
+            "nodes_24_standard": 6.348490429099879e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.748056468814636e-05,
+          "axial_temperature_over_seed": 0.039794554680797144,
+          "hparallel_over_h0": 1.7792570882766232,
+          "fixture_density_over_background_present": 7.465765057269821
+        }
+      ],
+      "homogeneous_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013711989618317606,
+            "pchip": 0.001376456187181689
+          },
+          "slice_y": {
+            "trapezoid": 2.0987213192124377e-08,
+            "pchip": 1.753410388653382e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 2.126791345923999e-08,
+            "pchip": 1.781437792569342e-08
+          },
+          "firas_bound_fraction": 0.001399147546141625,
+          "n0_required_cm3_for_slice_at_limit": 7.147209047092004e-05
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030166377160298734,
+            "pchip": 0.003028203611799716
+          },
+          "slice_y": {
+            "trapezoid": 4.617186902267363e-08,
+            "pchip": 3.85750285503744e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.678940961032798e-08,
+            "pchip": 3.9191631436525526e-08
+          },
+          "firas_bound_fraction": 0.003078124601511575,
+          "n0_required_cm3_for_slice_at_limit": 7.147209047092004e-05
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0054847958473270425,
+            "pchip": 0.005505824748726756
+          },
+          "slice_y": {
+            "trapezoid": 8.394885276849751e-08,
+            "pchip": 7.013641554613528e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 8.507165383695996e-08,
+            "pchip": 7.125751170277368e-08
+          },
+          "firas_bound_fraction": 0.0055965901845665,
+          "n0_required_cm3_for_slice_at_limit": 7.147209047092004e-05
+        }
+      ],
+      "mass_gauge_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013118523034250647,
+            "pchip": 0.0013166045019675967
+          },
+          "slice_y": {
+            "trapezoid": 1.966019424756108e-08,
+            "pchip": 1.647810917570862e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.9924448483950234e-08,
+            "pchip": 1.6743198351765947e-08
+          },
+          "firas_bound_fraction": 0.001310679616504072,
+          "n0_required_cm3_for_slice_at_limit": 7.629629601376297e-05
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.002886075067535143,
+            "pchip": 0.0028965299043287127
+          },
+          "slice_y": {
+            "trapezoid": 4.3252427344634376e-08,
+            "pchip": 3.625184018655897e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.3833786664690516e-08,
+            "pchip": 3.683503637388508e-08
+          },
+          "firas_bound_fraction": 0.002883495156308958,
+          "n0_required_cm3_for_slice_at_limit": 7.629629601376297e-05
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.005247409213700259,
+            "pchip": 0.005266418007870387
+          },
+          "slice_y": {
+            "trapezoid": 7.864077699024432e-08,
+            "pchip": 6.591243670283448e-08
+          },
+          "slice_y_dipole": {
+            "trapezoid": 7.969779393580093e-08,
+            "pchip": 6.697279340706379e-08
+          },
+          "firas_bound_fraction": 0.005242718466016288,
+          "n0_required_cm3_for_slice_at_limit": 7.629629601376297e-05
+        }
+      ]
+    }
+  ],
+  "flat_reference": [
+    {
+      "seed_scale_factor": 0.01,
+      "nodal_results": [
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 8.193072442846918e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.278082011458453e-16,
+            "nodes_24_standard": 1.3851088161821312e-16
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.551983815927386e-25,
+          "axial_temperature_over_seed": 0.010999999997489827,
+          "hparallel_over_h0": 1.048475083156807,
+          "fixture_density_over_background_present": 1.3310000000022446
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 4.509059348068851e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.0627366883332357e-16,
+            "nodes_24_standard": 1.1182717826193708e-16
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.895663274661635e-25,
+          "axial_temperature_over_seed": 0.012999999997145297,
+          "hparallel_over_h0": 1.1658044432920687,
+          "fixture_density_over_background_present": 2.196999999998435
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 6.5621539763342565e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.1053129026402664e-16,
+            "nodes_24_standard": 9.847805793529398e-17
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 5.851413365008543e-24,
+          "axial_temperature_over_seed": 0.0149999999970225,
+          "hparallel_over_h0": 1.308625232829887,
+          "fixture_density_over_background_present": 3.3749999999969202
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 5.618347504348062e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.1214966013910341e-16,
+            "nodes_24_standard": 1.0816392354516192e-16
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 1.1640691855820569e-23,
+          "axial_temperature_over_seed": 0.019999999996563995,
+          "hparallel_over_h0": 1.7606816861646009,
+          "fixture_density_over_background_present": 7.999999999984744
+        }
+      ],
+      "homogeneous_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013847009483377599,
+            "pchip": 0.0013911274122872098
+          },
+          "slice_y": {
+            "trapezoid": 8.257526940362635e-25,
+            "pchip": 8.249782015883546e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 9.007716511377004e-27,
+            "pchip": 9.226500867586812e-27
+          },
+          "firas_bound_fraction": 5.505017960241756e-20,
+          "n0_required_cm3_for_slice_at_limit": 1816524500414.3171
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030463420863430725,
+            "pchip": 0.003060480307031862
+          },
+          "slice_y": {
+            "trapezoid": 1.8166559268797797e-24,
+            "pchip": 1.8149520434943795e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.9816976325029412e-26,
+            "pchip": 2.0298301908690992e-26
+          },
+          "firas_bound_fraction": 1.2111039512531865e-19,
+          "n0_required_cm3_for_slice_at_limit": 1816524500414.3171
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0055388037933510395,
+            "pchip": 0.005564509649148839
+          },
+          "slice_y": {
+            "trapezoid": 3.303010776145054e-24,
+            "pchip": 3.2999128063534183e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 3.603086604550802e-26,
+            "pchip": 3.690600347034725e-26
+          },
+          "firas_bound_fraction": 2.2020071840967025e-19,
+          "n0_required_cm3_for_slice_at_limit": 1816524500414.3171
+        }
+      ],
+      "mass_gauge_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013847009483363146,
+            "pchip": 0.001391127412285776
+          },
+          "slice_y": {
+            "trapezoid": 8.2575269403547e-25,
+            "pchip": 8.249782015874442e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 9.007716511363087e-27,
+            "pchip": 9.226500867573819e-27
+          },
+          "firas_bound_fraction": 5.505017960236467e-20,
+          "n0_required_cm3_for_slice_at_limit": 1816524500416.0625
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030463420863398923,
+            "pchip": 0.003060480307028708
+          },
+          "slice_y": {
+            "trapezoid": 1.816655926878034e-24,
+            "pchip": 1.8149520434923775e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.981697632499879e-26,
+            "pchip": 2.0298301908662403e-26
+          },
+          "firas_bound_fraction": 1.2111039512520228e-19,
+          "n0_required_cm3_for_slice_at_limit": 1816524500416.0625
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0055388037933452585,
+            "pchip": 0.005564509649143104
+          },
+          "slice_y": {
+            "trapezoid": 3.30301077614188e-24,
+            "pchip": 3.2999128063497768e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 3.603086604545235e-26,
+            "pchip": 3.6906003470295276e-26
+          },
+          "firas_bound_fraction": 2.202007184094587e-19,
+          "n0_required_cm3_for_slice_at_limit": 1816524500416.0625
+        }
+      ]
+    },
+    {
+      "seed_scale_factor": 0.02,
+      "nodal_results": [
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 2.810729477349215e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 7.714252747330317e-17,
+            "nodes_24_standard": 7.291487662235426e-17
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 1.1395489790920203e-24,
+          "axial_temperature_over_seed": 0.021999999996343906,
+          "hparallel_over_h0": 1.048475083156807,
+          "fixture_density_over_background_present": 1.3310000000022446
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 2.125563662003424e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 5.814683763631928e-17,
+            "nodes_24_standard": 6.040372743377356e-17
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.248337693408407e-23,
+          "axial_temperature_over_seed": 0.025999999995935358,
+          "hparallel_over_h0": 1.1658044432920687,
+          "fixture_density_over_background_present": 2.196999999998435
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 2.9896518114900925e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 5.857465188971795e-17,
+            "nodes_24_standard": 5.371655920663452e-17
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.156375725723232e-23,
+          "axial_temperature_over_seed": 0.02999999999576629,
+          "hparallel_over_h0": 1.308625232829887,
+          "fixture_density_over_background_present": 3.3749999999969202
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 2.1870443784163504e-22,
+          "converged_moment_differences": {
+            "nodes_12_standard": 5.964449932696522e-17,
+            "nodes_24_standard": 6.006911744493954e-17
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.377448205391533e-23,
+          "axial_temperature_over_seed": 0.03999999999524129,
+          "hparallel_over_h0": 1.7606816861646009,
+          "fixture_density_over_background_present": 7.999999999984744
+        }
+      ],
+      "homogeneous_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013847009483377599,
+            "pchip": 0.0013911274122872098
+          },
+          "slice_y": {
+            "trapezoid": 3.5006226962946846e-25,
+            "pchip": 3.5123468407291087e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.195785747400533e-26,
+            "pchip": 4.257486844904774e-26
+          },
+          "firas_bound_fraction": 2.3337484641964564e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936087.571
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030463420863430725,
+            "pchip": 0.003060480307031862
+          },
+          "slice_y": {
+            "trapezoid": 7.701369931848307e-25,
+            "pchip": 7.727163049604039e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 9.230728644281173e-26,
+            "pchip": 9.366471058790507e-26
+          },
+          "firas_bound_fraction": 5.1342466212322044e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936087.571
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0055388037933510395,
+            "pchip": 0.005564509649148839
+          },
+          "slice_y": {
+            "trapezoid": 1.4002490785178739e-24,
+            "pchip": 1.4049387362916435e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.6783142989602132e-25,
+            "pchip": 1.7029947379619095e-25
+          },
+          "firas_bound_fraction": 9.334993856785825e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936087.571
+        }
+      ],
+      "mass_gauge_electron_scaling": [
+        {
+          "electron_density_reference_cm3": 1e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0013847009483363146,
+            "pchip": 0.001391127412285776
+          },
+          "slice_y": {
+            "trapezoid": 3.5006226962912537e-25,
+            "pchip": 3.5123468407258664e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 4.195785747395223e-26,
+            "pchip": 4.25748684489972e-26
+          },
+          "firas_bound_fraction": 2.333748464194169e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936091.77
+        },
+        {
+          "electron_density_reference_cm3": 2.2e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0030463420863398923,
+            "pchip": 0.003060480307028708
+          },
+          "slice_y": {
+            "trapezoid": 7.701369931840759e-25,
+            "pchip": 7.727163049596907e-25
+          },
+          "slice_y_dipole": {
+            "trapezoid": 9.230728644269492e-26,
+            "pchip": 9.366471058779384e-26
+          },
+          "firas_bound_fraction": 5.1342466212271723e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936091.77
+        },
+        {
+          "electron_density_reference_cm3": 4e-07,
+          "slice_optical_depth": {
+            "trapezoid": 0.0055388037933452585,
+            "pchip": 0.005564509649143104
+          },
+          "slice_y": {
+            "trapezoid": 1.4002490785165015e-24,
+            "pchip": 1.4049387362903466e-24
+          },
+          "slice_y_dipole": {
+            "trapezoid": 1.6783142989580893e-25,
+            "pchip": 1.702994737959888e-25
+          },
+          "firas_bound_fraction": 9.334993856776676e-20,
+          "n0_required_cm3_for_slice_at_limit": 4284951936091.77
+        }
+      ]
+    }
+  ],
+  "slice_reaches_full_sky_reference_in_both_seeds": false,
+  "synthetic_assertions": 5,
+  "runtime_seconds": 2.885541600000579
+}
