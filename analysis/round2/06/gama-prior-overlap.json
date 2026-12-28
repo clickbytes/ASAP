@@ -1,0 +1,18 @@
+{
+  "query": "SELECT g.RA,g.Dec FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5",
+  "position_response_sha256": "83df895fcaf3cc986464d159e6afb149b26416feef33492660e2441331626543",
+  "position_response_bytes": 4313627,
+  "gama_position_rows": 181345,
+  "prior_rows": 143414,
+  "prior_archive_sha256": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+  "candidate_radius_arcsec": 1,
+  "gama_rows_with_prior_candidate": 8,
+  "candidate_pairs": 8,
+  "distinct_prior_rows_matched": 8,
+  "gama_rows_with_multiple_prior_candidates": 0,
+  "prior_rows_with_multiple_gama_candidates": 0,
+  "one_degree_RA_shift_candidate_pairs": 2,
+  "raw_rows_or_positions_exported": false,
+  "local_ids_submitted": false,
+  "runtime_s": 13.377181699994253
+}

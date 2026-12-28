@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_exact_optical_depth_identity",
+  "documented_shift_km_s": -2.99,
+  "resolving_power": 70000.0,
+  "stipulated_intrinsic_sigma_km_s": 2.0,
+  "instrument_sigma_km_s": 1.8187162152952168,
+  "combined_thin_profile_sigma_km_s": 2.7032810937410408,
+  "stipulated_minor_fraction": 0.1,
+  "single_line_max_profile_difference": 0.0,
+  "hypothetical_second_line_shift_km_s": 0.0,
+  "two_line_isotope_centroid_difference_km_s": -0.29900000000000004,
+  "two_line_max_thin_profile_difference": 0.008960131067717515,
+  "three_sigma_centroid_precision_requirement_km_s": 0.09966666666666668,
+  "limits": [
+    "No photon noise or empirical detection test",
+    "Multi-line discrimination requires shared component weights and ionization structure",
+    "Gaussian combined width applies to optically thin approximation; saturated flux must be convolved after exponentiation",
+    "Second-line isotope shift and 10% fraction are hypothetical"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "gama_nq_redshift": {
+    "query": "SELECT COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND s.NQ>2 AND s.Z>0.02 AND s.Z<0.22",
+    "aggregate_rows": [
+      {
+        "n": "178590"
+      }
+    ],
+    "response_sha256": "e72e89fdfe6e5b778ecd6b252397060f977f3376a4398c93c314521e3fa72941",
+    "runtime_s": 6.186114199983422
+  },
+  "gama_nominal_envelope": {
+    "query": "SELECT COUNT(*) AS n FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID WHERE s.SURVEY_CODE=5 AND s.NQ>2 AND s.Z>0.02 AND s.Z<0.22 AND s.WMIN<=4861*(1+s.Z) AND s.WMAX>=6584*(1+s.Z)",
+    "aggregate_rows": [
+      {
+        "n": "178590"
+      }
+    ],
+    "response_sha256": "e72e89fdfe6e5b778ecd6b252397060f977f3376a4398c93c314521e3fa72941",
+    "runtime_s": 5.972217100003036
+  }
+}

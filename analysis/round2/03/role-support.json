@@ -1,0 +1,79 @@
+{
+  "kind": "exploratory outcome-blind within-group role support",
+  "outcomes_accessed": false,
+  "roster_rows": 79572,
+  "retained_multirow_groups": 9182,
+  "groups_both_retained_roles": 1092,
+  "groups_reference_only": 1713,
+  "groups_other_only": 6377,
+  "groups_both_and_same_original_quarter_dex_massbin": 182,
+  "groups_both_and_same_original_stratum": 32,
+  "other_rows_in_both_role_groups": 1136,
+  "other_rows_same_reference_massbin": 183,
+  "other_rows_same_reference_stratum": 32,
+  "shells": {
+    "1": {
+      "reference_rows": 1154,
+      "other_rows": 3850,
+      "groups_both_retained_roles_in_shell": 560,
+      "groups_with_same_massbin_other_in_shell": 72,
+      "groups_with_same_original_stratum_other_in_shell": 15
+    },
+    "2": {
+      "reference_rows": 1273,
+      "other_rows": 3580,
+      "groups_both_retained_roles_in_shell": 444,
+      "groups_with_same_massbin_other_in_shell": 89,
+      "groups_with_same_original_stratum_other_in_shell": 15
+    },
+    "3": {
+      "reference_rows": 349,
+      "other_rows": 1110,
+      "groups_both_retained_roles_in_shell": 78,
+      "groups_with_same_massbin_other_in_shell": 20,
+      "groups_with_same_original_stratum_other_in_shell": 2
+    },
+    "4": {
+      "reference_rows": 29,
+      "other_rows": 123,
+      "groups_both_retained_roles_in_shell": 4,
+      "groups_with_same_massbin_other_in_shell": 1,
+      "groups_with_same_original_stratum_other_in_shell": 0
+    }
+  },
+  "covariate_order": [
+    "z",
+    "lgm_tot_p50",
+    "d4000",
+    "log2radius"
+  ],
+  "equal_group_mean_other_minus_reference": [
+    -3.3851545744502827e-06,
+    -0.40968811249955106,
+    -0.0499919967337271,
+    -0.24988534281428024
+  ],
+  "group_other_minus_reference_quantiles_0p05_0p5_0p95": [
+    [
+      -0.0004511033184249967,
+      -1.1204464435644998,
+      -0.2740509688834999,
+      -1.140751055358917
+    ],
+    [
+      -4.313886149992507e-06,
+      -0.3748917579399995,
+      -0.05004948377499996,
+      -0.228789708190699
+    ],
+    [
+      0.0004556030034850031,
+      0.21359300615099985,
+      0.1644469737985,
+      0.6085235571815887
+    ]
+  ],
+  "profile_definition": "identical original shell/z/mass/D4000/angular-radius stratum",
+  "no_new_scientific_inclusion_rule": true,
+  "catalogue_reference_not_physical_central": true
+}

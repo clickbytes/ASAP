@@ -1,0 +1,108 @@
+{
+  "scope": "descriptive sensitivity of saved I-0123 aggregates only; no rescore",
+  "source_sha256": "6c2d12c3b97dba49bf762e0c04cf0e83a4ab0df4ff48ab3a6ca40a153dd0e834",
+  "octants": [
+    {
+      "octant": 0,
+      "discrepancy": 0.07081661283011959,
+      "leave_one_octant_out_discrepancy": 0.06061037445513761,
+      "retention_fractions": {
+        "galah_near": 0.6148796498905909,
+        "galah_far": 0.9761341646957643,
+        "apogee_near": 0.66194188518781,
+        "apogee_far": 0.8580060422960725
+      },
+      "shared_ids": 556,
+      "shared_fraction_of_apogee": 0.258364312267658
+    },
+    {
+      "octant": 1,
+      "discrepancy": 0.06280038863132509,
+      "leave_one_octant_out_discrepancy": 0.061946411821603355,
+      "retention_fractions": {
+        "galah_near": 0.46209794730887344,
+        "galah_far": 0.5715419201269505,
+        "apogee_near": 0.8264072534945222,
+        "apogee_far": 0.8047904191616766
+      },
+      "shared_ids": 236,
+      "shared_fraction_of_apogee": 0.04676045175351694
+    },
+    {
+      "octant": 2,
+      "discrepancy": 0.0011985132079213034,
+      "leave_one_octant_out_discrepancy": 0.07221339105883733,
+      "retention_fractions": {
+        "galah_near": 0.5394101876675603,
+        "galah_far": 0.9770290964777948,
+        "apogee_near": 0.4824785333023903,
+        "apogee_far": 0.7734553775743707
+      },
+      "shared_ids": 153,
+      "shared_fraction_of_apogee": 0.063301613570542
+    },
+    {
+      "octant": 4,
+      "discrepancy": 0.0898507031688549,
+      "leave_one_octant_out_discrepancy": 0.05743802606534839,
+      "retention_fractions": {
+        "galah_near": 0.5204928337943173,
+        "galah_far": 0.9530400902286476,
+        "apogee_near": 0.6586586586586587,
+        "apogee_far": 0.7849740932642487
+      },
+      "shared_ids": 1148,
+      "shared_fraction_of_apogee": 0.3911413969335605
+    },
+    {
+      "octant": 5,
+      "discrepancy": 0.05679079130914308,
+      "leave_one_octant_out_discrepancy": 0.06294801137530036,
+      "retention_fractions": {
+        "galah_near": 0.5980416614693775,
+        "galah_far": 0.7495936992124016,
+        "apogee_near": 0.8794052863436124,
+        "apogee_far": 0.9168278529980658
+      },
+      "shared_ids": 194,
+      "shared_fraction_of_apogee": 0.09367455335586673
+    },
+    {
+      "octant": 6,
+      "discrepancy": 0.04569178679752878,
+      "leave_one_octant_out_discrepancy": 0.06479784546056941,
+      "retention_fractions": {
+        "galah_near": 0.6605773112636254,
+        "galah_far": 0.9945624029000518,
+        "apogee_near": 0.8478572893172032,
+        "apogee_far": 0.9068541300527241
+      },
+      "shared_ids": 1011,
+      "shared_fraction_of_apogee": 0.21737260804128145
+    },
+    {
+      "octant": 7,
+      "discrepancy": 0.10733006361605246,
+      "leave_one_octant_out_discrepancy": 0.0545247993241488,
+      "retention_fractions": {
+        "galah_near": 0.6230807330361565,
+        "galah_far": 0.9865229110512129,
+        "apogee_near": 0.4896435452793834,
+        "apogee_far": 0.5203094777562862
+      },
+      "shared_ids": 21,
+      "shared_fraction_of_apogee": 0.004561251086012163
+    }
+  ],
+  "unsupported_octants": [
+    3
+  ],
+  "missing_octant_discrepancy_needed_for_eight_octant_mean_at_0p03": -0.19447885956094524,
+  "missing_octant_discrepancy_needed_for_zero": -0.43447885956094523,
+  "eight_octant_mean_mathematical_range_with_unconstrained_missing_difference": [
+    -0.19569014255488185,
+    0.3043098574451182
+  ],
+  "shared_ids_across_supported_octants": 3319,
+  "elapsed_seconds": 0.0015740999951958656
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="865" viewBox="0 0 1030 865" role="img" aria-labelledby="title desc">
+<title id="title">SDSS oxygen proxy by catalogue multiplicity</title>
+<desc id="desc">The raw difference falls from 0.01096 dex to 0.00194 dex with common support and adjustments. The registered comparison misses its 0.005 dex benchmark.</desc>
+<rect width="1030" height="865" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#18384b" font-size="16">
+<text x="32" y="40" font-weight="bold" font-size="26">Oxygen proxy difference by catalogue multiplicity</text>
+<text x="32" y="70">Multirow minus singleton in dex, using the same SDSS source catalogue</text>
+<path d="M300 115v292" stroke="#687c88"/>
+<text x="300" y="429" text-anchor="middle">0.000</text>
+<path d="M400 115v292" stroke="#dce4e8"/>
+<text x="400" y="429" text-anchor="middle">0.002</text>
+<path d="M500 115v292" stroke="#dce4e8"/>
+<text x="500" y="429" text-anchor="middle">0.004</text>
+<path d="M600 115v292" stroke="#dce4e8"/>
+<text x="600" y="429" text-anchor="middle">0.006</text>
+<path d="M700 115v292" stroke="#dce4e8"/>
+<text x="700" y="429" text-anchor="middle">0.008</text>
+<path d="M800 115v292" stroke="#dce4e8"/>
+<text x="800" y="429" text-anchor="middle">0.010</text>
+<path d="M900 115v292" stroke="#dce4e8"/>
+<text x="900" y="429" text-anchor="middle">0.012</text>
+<path d="M550 113v294" stroke="#984514" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="550" y="105" text-anchor="middle" fill="#984514">P-0128 benchmark · 0.005</text>
+<text x="32" y="141" font-weight="bold">All clean matches</text>
+<text x="32" y="161" fill="#506471" font-size="14">98,517 rows</text>
+<circle cx="848.0770323217143" cy="142" r="6" fill="white" stroke="#275982" stroke-width="3"/>
+<text x="998" y="147" text-anchor="end" font-weight="bold">+0.01096</text>
+<text x="32" y="200" font-weight="bold">Common support</text>
+<text x="32" y="220" fill="#506471" font-size="14">79,572 rows</text>
+<circle cx="826.1015050175288" cy="201" r="6" fill="white" stroke="#275982" stroke-width="3"/>
+<text x="998" y="206" text-anchor="end" font-weight="bold">+0.01052</text>
+<text x="32" y="259" font-weight="bold">Standardized classes</text>
+<text x="32" y="279" fill="#506471" font-size="14">377 strata</text>
+<path d="M399.7475209736117 260H502.87268969358496 M399.7475209736117 253v14 M502.87268969358496 253v14" fill="none" stroke="#116857" stroke-width="3"/>
+<circle cx="451.31010533359836" cy="260" r="6" fill="#116857" stroke="#116857" stroke-width="3"/>
+<text x="998" y="265" text-anchor="end" font-weight="bold">+0.00303</text>
+<text x="32" y="318" font-weight="bold">Continuous adjustment</text>
+<text x="32" y="338" fill="#506471" font-size="14">Within classes</text>
+<path d="M354.41380863129484 319H449.88543748034175 M354.41380863129484 312v14 M449.88543748034175 312v14" fill="none" stroke="#275982" stroke-width="3"/>
+<circle cx="402.14962305581827" cy="319" r="6" fill="#275982" stroke="#275982" stroke-width="3"/>
+<text x="998" y="324" text-anchor="end" font-weight="bold">+0.00204</text>
+<text x="32" y="377" font-weight="bold">Plate adjustment</text>
+<text x="32" y="397" fill="#506471" font-size="14">1,886 plate intercepts</text>
+<path d="M350.3965194996586 378H443.68372808805475 M350.3965194996586 371v14 M443.68372808805475 371v14" fill="none" stroke="#275982" stroke-width="3"/>
+<circle cx="397.04012379385665" cy="378" r="6" fill="#275982" stroke="#275982" stroke-width="3"/>
+<text x="998" y="383" text-anchor="end" font-weight="bold">+0.00194</text>
+<text x="32" y="467">Bars show 95% spatial jackknife intervals. Open points are descriptive means without intervals.</text>
+<text x="32" y="492">Only the standardized comparison tests the benchmark. The other rows reuse the same data.</text>
+<path d="M32 517H998" stroke="#adbdc8"/>
+<text x="32" y="554" font-weight="bold" font-size="24">Do both catalogue roles show the same difference?</text>
+<text x="32" y="580">Exploratory plate-adjusted contrasts in dex with paired 95% intervals. The scale changes below.</text>
+<path d="M340 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="340" y="795" text-anchor="middle">-0.004</text>
+<path d="M420 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="420" y="795" text-anchor="middle">-0.002</text>
+<path d="M500 606v166" stroke="#344d5c" stroke-width="2"/>
+<text x="500" y="795" text-anchor="middle">0.000</text>
+<path d="M580 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="580" y="795" text-anchor="middle">0.002</text>
+<path d="M660 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="660" y="795" text-anchor="middle">0.004</text>
+<path d="M740 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="740" y="795" text-anchor="middle">0.006</text>
+<path d="M820 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="820" y="795" text-anchor="middle">0.008</text>
+<path d="M900 606v166" stroke="#dce4e8" stroke-width="1"/>
+<text x="900" y="795" text-anchor="middle">0.010</text>
+<text x="32" y="635" font-weight="bold">Reference minus singleton</text>
+<path d="M330.54045345413437 630H481.51570853000754 M330.54045345413437 623v14 M481.51570853000754 623v14" fill="none" stroke="#275982" stroke-width="3"/>
+<circle cx="406.02808099207095" cy="630" r="7" fill="#275982"/>
+<text x="998" y="635" text-anchor="end" font-weight="bold">-0.00235</text>
+<text x="32" y="692" font-weight="bold">Other minus singleton</text>
+<path d="M583.3296567342707 687H678.2491823034742 M583.3296567342707 680v14 M678.2491823034742 680v14" fill="none" stroke="#275982" stroke-width="3"/>
+<circle cx="630.7894195188724" cy="687" r="7" fill="#275982"/>
+<text x="998" y="692" text-anchor="end" font-weight="bold">+0.00327</text>
+<text x="32" y="749" font-weight="bold">Other minus reference</text>
+<path d="M627.9588757035112 744H821.5638013500918 M627.9588757035112 737v14 M821.5638013500918 737v14" fill="none" stroke="#275982" stroke-width="3"/>
+<circle cx="724.7613385268014" cy="744" r="7" fill="#275982"/>
+<text x="998" y="749" text-anchor="end" font-weight="bold">+0.00562</text>
+<text x="32" y="837">A reference is the row named by the group catalogue. Its physical location within the group is uncertain.</text>
+</g></svg>

@@ -1,0 +1,34 @@
+{
+  "instrument": {
+    "query": "SELECT COUNT(*) AS joined_rows, COUNT(DISTINCT g.CATAID) AS unique_objects FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN AATSpecAllv27 a ON a.SPECID=s.SPECID AND a.CATAID=s.CATAID JOIN AATFieldsv27 f ON f.FIELDID=a.FIELDID WHERE s.SURVEY_CODE=5",
+    "aggregate_rows": [
+      {
+        "joined_rows": "181345",
+        "unique_objects": "181345"
+      }
+    ],
+    "response_sha256": "9f9b27c4a2a23e207062c21f32bd9c80b9176dd2b6ca79901241855280edaf43",
+    "runtime_s": 14.12350219997461
+  },
+  "prior_sdss_lineage": {
+    "query": "SELECT COUNT(DISTINCT g.CATAID) AS objects_with_sdss_spectrum FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN SpecAllv27 old ON old.CATAID=s.CATAID AND old.SURVEY_CODE=1 WHERE s.SURVEY_CODE=5",
+    "aggregate_rows": [
+      {
+        "objects_with_sdss_spectrum": "1682"
+      }
+    ],
+    "response_sha256": "1cce56248666546430baee9f2909641e47e7d2d46b133d6abca080309d737a26",
+    "runtime_s": 1.7234664999996312
+  },
+  "covariate_records": {
+    "query": "SELECT COUNT(*) AS joined_rows, COUNT(DISTINCT g.CATAID) AS unique_objects FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID JOIN StellarMassesv19 m ON m.CATAID=g.CATAID JOIN SersicCatSDSSv09 z ON z.CATAID=g.CATAID JOIN DirectSummationv05 d ON d.CATAID=s.CATAID AND d.SPECID=s.SPECID WHERE s.SURVEY_CODE=5",
+    "aggregate_rows": [
+      {
+        "joined_rows": "162377",
+        "unique_objects": "162377"
+      }
+    ],
+    "response_sha256": "ac5f0eb080260da2172e3448356bb5e54f63c5f477f5fca298c7daffb5b44824",
+    "runtime_s": 15.048096499987878
+  }
+}

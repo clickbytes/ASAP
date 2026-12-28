@@ -13,6 +13,8 @@
 
 ## Log in UTC
 
+The [SDSS research record](../iterations/I-0129.md) separates the registered size benchmark from subsequent diagnostics. The other directions retain their own execution notes and limitations.
+
 - 10:24 · Launched 03, 05 and 06. Initial priorities are group support, estimator power and third-field metadata. Second rotation covers 01, 02 and 04. Later cycles depend on the first findings.
 - 10:32 · 03 found 559,028 rows and an apparent group schema mismatch. 06 recovered complete MAST pagination and is checking custom aperture metadata with transport provenance. 05 tested local polynomial estimators and identified missing-corner sensitivity. Keep calibration and outcomes closed.
 - 10:35 · 03 and 05 finished first pass. The 05 reviewer reproduced 03 with staged metadata. 01 and 02 launched. Next checks include DR7/DR8 bridge coverage and missing-stencil bias. 06 recovered 313 medium MSA IDs, with 306 numeric matches per grating. Source identity remains unresolved.
@@ -26,3 +28,8 @@
 - 11:14 · 03 recovered 107,243 conservative metadata matches. Under complete group metadata 14079 provisional multirow galaxies motivated P-0128, committed a3a3703 before measuring this contrast. Both the historical outcome and catalogue limitations are known. 01 and 04 reviewed isotope rank, 06 checked support and estimator controls.
 - 11:18 · P-0128 outcome access released for the primary calculation after independent preflight agreed on 79,572 retained objects in 377 classes and 101 blocks. Implementation commit 1393a72 includes the masked support and second implementation. Defaults leave the outcome closed.
 - 11:21 · P-0128 primary score 28.464 s. Both implementations agree within 4e-16 dex on +0.00302620 [0.00199495, 0.00405745] dex. The prediction failed the 0.005 dex benchmark. P-0129 predefines a separate exploratory decomposition and residual balance test. 05 examines tracer selection, 04 checks a lensing alternative.
+- 11:25 · Halfway review. Six branches now have repeatable controls. P-0129 primary calculation reached JSON serialization but NumPy bool failed after 91.189 s. Second implementation finished. Restrict repair to serialization, keep sample, model and thresholds fixed. Next priorities are independent comparison, plate calibration and spatial support.
+- 11:30 · Serialization repair 2942901 passed. P-0129 adjusted difference +0.002043 dex, P-0130 +0.001941 after fitting 1,886 plate intercepts. Published-size prediction remains failed. P-0131 predefines a within-group role diagnostic. The [contrast figure](round2/oxygen.svg) uses only committed summaries.
+- 11:34 · P-0130 independent Schur check agreed within 1.3e-16 for interval endpoints. P-0131 detected opposite signed role associations. Other minus reference +0.005619 dex, 95% spatial interval [0.003199,0.008039]. Requested an alternative numerical implementation and a within-group support audit before interpreting it.
+- 11:40 · Only 32 groups support an exactly within-stratum role comparison. P-0132 restricted to common classes with 53,540 rows. No within-group claim. Design 334f5af and implementation 8b111be before scoring. The six-direction summary distinguishes identification, precision and catalogue selection.
+- 11:42 · P-0132 one score, 91.128 s wall. The narrower population gives +0.004429 dex [0.001577,0.007282] with quadratic terms. Requested Schur verification. Earlier integrated check python -B tools/check-round2.py --act passed in 34.830 s.

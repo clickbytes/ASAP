@@ -1,0 +1,29 @@
+{
+  "kind": "conditional_analytic_bias_budget_not_empirical_score",
+  "input_sha256": {
+    "results/des-rise-decline.json": "559dbea05776b781a3f0fbaddf8aa45a1416116af1b8db2a8f5825f47dda860f",
+    "results/des-shape-cadence-injection.json": "076eb709b0619b04930697771b94b8fe23f3e59c0fd3ffbc1ad483da197f23ab"
+  },
+  "reported_shape_slope": -0.5181172248069267,
+  "reported_interval": [
+    -0.9451071799374049,
+    -0.09112726967644846
+  ],
+  "paired_slope_standard_error_from_covariance": 0.18875344390409524,
+  "independent_arm_standard_error_incorrect_if_covariance_ignored": 0.2141614505984412,
+  "des_log1pz_endpoint_span": 0.5151140973906502,
+  "linear_bias_endpoint_log_shape_change_to_match_point": -0.2668894865989686,
+  "linear_bias_endpoint_ratio_multiplier_to_match_point": 0.7657576932764156,
+  "ztf_center_overlap_log1pz_span": 0.11183660347836023,
+  "ztf_same_slope_log_shape_change": -0.05794447062604069,
+  "ztf_same_slope_ratio_multiplier": 0.943702349182521,
+  "point_bias_magnitude_required": 0.5181172248069267,
+  "reported_interval_minimum_bias_magnitude_for_zero_intrinsic": 0.09112726967644846,
+  "cadence_heterogeneous_prior_median": -0.017731968790799222,
+  "limits": [
+    "Endpoint calculations assume a linear trend; are not measured endpoint contrasts",
+    "No finite distribution-free slope bound from aggregate redshift span alone",
+    "ZTF wavelength overlap is not event/field or noise support",
+    "Synthetic trial percentiles do not bound all possible cadence mechanisms"
+  ]
+}

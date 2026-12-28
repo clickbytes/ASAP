@@ -1,0 +1,131 @@
+{
+  "endpoint": "https://www.gama-survey.org/dr4/query/index.php",
+  "queries": {
+    "group_structure": {
+      "query": "SELECT COUNT(*) AS n, COUNT(DISTINCT CATAID) AS unique_objects, COUNT(DISTINCT CASE WHEN GroupID>0 THEN GroupID END) AS positive_groups, SUM(GroupID=0) AS ungrouped_rows FROM G3CGalv10",
+      "aggregate_rows": [
+        {
+          "n": "204110",
+          "unique_objects": "204110",
+          "positive_groups": "26194",
+          "ungrouped_rows": "121017"
+        }
+      ],
+      "response_sha256": "f97c74f2cc975a0513c8728e890ccb90b451315dc5684aa3b94ff89bf1d6514b",
+      "runtime_s": 1.0390173000050709
+    },
+    "spectrum_structure": {
+      "query": "SELECT COUNT(*) AS n, COUNT(DISTINCT CATAID) AS unique_objects, COUNT(DISTINCT SPECID) AS unique_spectra FROM SpecObjv27",
+      "aggregate_rows": [
+        {
+          "n": "344905",
+          "unique_objects": "344905",
+          "unique_spectra": "344905"
+        }
+      ],
+      "response_sha256": "cbd52d2ba46e32d537e61dd849837b901b9aa9660b5ed01e5d4a01beb50348a9",
+      "runtime_s": 5.405417400004808
+    },
+    "line_structure": {
+      "query": "SELECT COUNT(*) AS n, COUNT(DISTINCT CATAID) AS unique_objects, COUNT(DISTINCT SPECID) AS unique_spectra FROM GaussFitComplexv05",
+      "aggregate_rows": [
+        {
+          "n": "427829",
+          "unique_objects": "305532",
+          "unique_spectra": "427829"
+        }
+      ],
+      "response_sha256": "fb0cfe45b2002aed94d744f458803a0c686a247b4fb7f21e05c4116d019f741d",
+      "runtime_s": 4.406326700001955
+    },
+    "overlap_by_spectrum_origin": {
+      "query": "SELECT s.SURVEY, s.SURVEY_CODE, COUNT(*) AS joined_rows, COUNT(DISTINCT g.CATAID) AS unique_objects, SUM(g.GroupID=0) AS ungrouped_rows, SUM(g.GroupID>0) AS grouped_rows FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID GROUP BY s.SURVEY,s.SURVEY_CODE",
+      "aggregate_rows": [
+        {
+          "SURVEY": "2dFGRS",
+          "SURVEY_CODE": "2",
+          "joined_rows": "2063",
+          "unique_objects": "2063",
+          "ungrouped_rows": "1153",
+          "grouped_rows": "910"
+        },
+        {
+          "SURVEY": "2QZ",
+          "SURVEY_CODE": "8",
+          "joined_rows": "35",
+          "unique_objects": "35",
+          "ungrouped_rows": "27",
+          "grouped_rows": "8"
+        },
+        {
+          "SURVEY": "2SLAQ-LRG",
+          "SURVEY_CODE": "4",
+          "joined_rows": "17",
+          "unique_objects": "17",
+          "ungrouped_rows": "12",
+          "grouped_rows": "5"
+        },
+        {
+          "SURVEY": "2SLAQ-QSO",
+          "SURVEY_CODE": "9",
+          "joined_rows": "3",
+          "unique_objects": "3",
+          "ungrouped_rows": "2",
+          "grouped_rows": "1"
+        },
+        {
+          "SURVEY": "6dFGS",
+          "SURVEY_CODE": "6",
+          "joined_rows": "89",
+          "unique_objects": "89",
+          "ungrouped_rows": "26",
+          "grouped_rows": "63"
+        },
+        {
+          "SURVEY": "GAMA",
+          "SURVEY_CODE": "5",
+          "joined_rows": "181345",
+          "unique_objects": "181345",
+          "ungrouped_rows": "111343",
+          "grouped_rows": "70002"
+        },
+        {
+          "SURVEY": "MGC",
+          "SURVEY_CODE": "3",
+          "joined_rows": "716",
+          "unique_objects": "716",
+          "ungrouped_rows": "404",
+          "grouped_rows": "312"
+        },
+        {
+          "SURVEY": "SDSS",
+          "SURVEY_CODE": "1",
+          "joined_rows": "19810",
+          "unique_objects": "19810",
+          "ungrouped_rows": "8037",
+          "grouped_rows": "11773"
+        },
+        {
+          "SURVEY": "WiggleZ",
+          "SURVEY_CODE": "12",
+          "joined_rows": "14",
+          "unique_objects": "14",
+          "ungrouped_rows": "9",
+          "grouped_rows": "5"
+        }
+      ],
+      "response_sha256": "250f346668b92603a2cdf7fe82d0d2cabcd61c640996a75cc1be47175184dd3c",
+      "runtime_s": 7.129895399993984
+    },
+    "nominal_four_line_support": {
+      "query": "SELECT s.SURVEY, s.SURVEY_CODE, COUNT(*) AS joined_rows, SUM(s.NQ>2) AS good_redshift, SUM(s.NQ>2 AND s.Z>0.02 AND s.Z<0.22 AND s.WMIN<=4861*(1+s.Z) AND s.WMAX>=6584*(1+s.Z)) AS nominal_four_line_envelope FROM G3CGalv10 g JOIN SpecObjv27 s ON g.CATAID=s.CATAID JOIN GaussFitComplexv05 l ON l.SPECID=s.SPECID AND l.CATAID=s.CATAID GROUP BY s.SURVEY,s.SURVEY_CODE",
+      "status": "blocked",
+      "response_excerpt": " GAMA | Galaxy And Mass Assembly 0&&parent.frames.length) { d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);} if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i function activatetab($index) { document.getElementById('cornerdiv_' + $index).className='boxtop_over'; document.getElementById('maindiv_' + $index).className='box_over'; return 1; } function deactivatetab($index) { document.getElementById('cornerdiv_' + $index).className='boxtop'; document.getElementById('maindiv_' + $index).className='box'; return 1; } Data Release 4 Schema Browser Query File Server Tools GAMA Query Query Builder Example queries Single Object Viewer Image Viewer DR4 > Query > SQL query SQL Query Results Processing your query... Fatal error: you may have exceeded the allowed size for query results. ",
+      "runtime_s": 0.12007629999425262
+    }
+  },
+  "source_rows_downloaded": 0,
+  "flux_columns_queried": false,
+  "local_ids_submitted": false,
+  "runtime_s": 12.563222500000848
+}

@@ -37,7 +37,26 @@ def check_records():
     assert abs(score["primary_dex"] - verify["standardized_difference_dex"]) < 1e-10
     for a, b in zip(score["interval95_dex"], verify["jackknife_interval95_dex"], strict=True):
         assert abs(a - b) < 1e-10
-    print("P-0125 through P-0128 saved comparisons passed")
+    residual = saved("03/residual-result")
+    cross = saved("02/residual-verification")
+    plate = saved("02/plate-result")
+    schur = saved("06/plate-schur-verification")
+    for offset, label in ((0, "False"), (3, "True")):
+        design = residual["designs"][label]
+        assert abs(design["proxy_coefficient_dex"] - cross["coefficients"][offset]) < 1e-10
+        assert abs(sum(design["line_contributions_dex"]) - design["proxy_coefficient_dex"]) < 1e-9
+    assert abs(cross["coefficients"][3] - plate["coefficients"][0]) < 1e-10
+    for a, b in zip(plate["coefficients"], schur["coefficients"], strict=True):
+        assert abs(a - b) < 1e-10
+    roles = saved("02/roles-result")
+    ref, other, diff = roles["coefficients"][::3]
+    weights = roles["projection_weights"]
+    assert abs(other - ref - diff) < 1e-10
+    assert abs(ref * weights[0] + other * weights[1] - plate["coefficients"][3]) < 1e-10
+    support = saved("03/role-support")
+    assert support["groups_both_and_same_original_stratum"] <= support["groups_both_retained_roles"]
+    assert support["roster_rows"] == roles["rows"] == 79572
+    print("P-0125 through P-0131 saved comparisons passed")
 
 
 def check(file, *args):
@@ -62,7 +81,9 @@ if __name__ == "__main__":
     check_records()
     check("01/verify.py")
     check("01/isotope_rank.py")
+    check("01/isotope_profile_identity.py")
     check("01/published_pair_sensitivity.py")
+    check("01/des_bias_budget.py")
     flags = ["--retrospective", "--check", "analysis/round2/02/summary.json"] if args.act else []
     check("02/template_compression.py", *flags)
     if not args.act:
@@ -78,6 +99,7 @@ if __name__ == "__main__":
         assert check(f"05/{name}.mjs")["fresh_seeds_scored"] is False
     check("05/cubic-check.py")
     check("05/identification.mjs")
+    check("05/chemical-spatial-sensitivity.py")
     with tempfile.TemporaryDirectory() as work:
         path = Path(work) / "design.json"
         path.write_text(json.dumps(check("05/design-controls.mjs")), encoding="utf-8")
@@ -87,3 +109,4 @@ if __name__ == "__main__":
     check("06/nominal_windows.py")
     check("06/aperture_identifiability.py")
     check("06/proxy_sensitivity.py")
+    subprocess.run(["node", "tools/round2-figure.mjs", "--check"], cwd=root, check=True)

@@ -37,12 +37,14 @@ def main(stage):
  results={}
  for adjusted in (False,True):
   residual=center-x@np.linalg.lstsq(x,center,rcond=None)[0] if adjusted else center.copy()
-  influence=residual/(residual@center);aggregate=defaultdict(float)
+  denom=float(residual@center)
+  if denom<=1e-12:raise ValueError('Group indicator is aliased by metadata design')
+  influence=residual/denom;aggregate=defaultdict(float)
   for p,a in zip(plates,influence):aggregate[int(p)]+=float(a)
   coeff=np.array(list(aggregate.values()));l1=float(np.abs(coeff).sum())
   assert abs(influence.sum())<1e-10
   assert all(abs(influence[ids].sum())<1e-10 for ids in groups.values())
   if adjusted:assert np.max(np.abs(influence@x))<1e-10
   results[str(adjusted)]={'plate_count':len(aggregate),'plate_coefficient_sum':float(coeff.sum()),'plate_offset_L1_amplification':l1,'plate_offset_range_amplification':l1/2,'worst_case_contrast_for_plate_offsets_bounded_0p005_dex':.005*l1,'row_influence_L1':float(np.abs(influence).sum())}
- print(json.dumps({'outcomes_accessed':False,'fluxes_selected':False,'retained_rows':len(rows),'strata':len(groups),'designs':results,'runtime_s':time.monotonic()-start,'no_plate_ids_exported':True},indent=2))
+ print(json.dumps({'source_multiplicity_sha256_LF':hashlib.sha256((ROOT/'analysis/round2/03/multiplicity.py').read_bytes().replace(b'\r\n',b'\n')).hexdigest(),'archive_sha256':hashlib.sha256((ROOT/'results/sdss-sky/sdss-replay.zip').read_bytes()).hexdigest(),'selected_csv_columns':list(names),'outcomes_accessed':False,'fluxes_selected':False,'retained_rows':len(rows),'strata':len(groups),'designs':results,'runtime_s':time.monotonic()-start,'no_plate_ids_exported':True},indent=2))
 if __name__=='__main__':main(Path(sys.argv[1]))

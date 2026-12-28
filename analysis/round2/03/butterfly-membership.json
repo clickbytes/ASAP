@@ -1,0 +1,482 @@
+{
+  "kind": "exploratory native metadata and particle-identity support audit",
+  "synthetic_controls": {
+    "unbound_tail_offset": true,
+    "identical_64_population": true
+  },
+  "realizations": [
+    {
+      "realization": 0,
+      "native_group_sha256": "88530097aea59b6cb0055ee50e67755548f58c7573123f1abf4d8d38656faa8e",
+      "native_DM_ids_sha256": "19ca78a4aa113087ebda9bc57c3dba9755e9574d3aaec300311823d92ee2790f",
+      "subhalos": 20240,
+      "group_DM_particles": 7049345,
+      "subhalo_DM_particles": 6625809,
+      "DM_mostbound_ids": 17143,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17143,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062412448406,
+        0.006488062765287316,
+        0.006488063152888297
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4109,
+          "median_DM_mass_1e10_Msun_per_h": 0.5579733848571777,
+          "median_selected_fraction_64_over_N": 0.7441860465116279,
+          "mostbound_is_DM": 3847,
+          "mostbound_DM_in_full_slice": 3847,
+          "mostbound_DM_in_first64": 3847
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3577,
+          "median_DM_mass_1e10_Msun_per_h": 1.3430290222167969,
+          "median_selected_fraction_64_over_N": 0.30917874396135264,
+          "mostbound_is_DM": 2214,
+          "mostbound_DM_in_full_slice": 2214,
+          "mostbound_DM_in_first64": 2214
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 990,
+          "median_DM_mass_1e10_Msun_per_h": 5.329943656921387,
+          "median_selected_fraction_64_over_N": 0.07790629788015921,
+          "mostbound_is_DM": 112,
+          "mostbound_DM_in_full_slice": 112,
+          "mostbound_DM_in_first64": 112
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 289,
+          "median_DM_mass_1e10_Msun_per_h": 22.786075592041016,
+          "median_selected_fraction_64_over_N": 0.018223234624145785,
+          "mostbound_is_DM": 9,
+          "mostbound_DM_in_full_slice": 9,
+          "mostbound_DM_in_first64": 9
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 95,
+          "median_DM_mass_1e10_Msun_per_h": 97.3663558959961,
+          "median_selected_fraction_64_over_N": 0.004264676484307324,
+          "mostbound_is_DM": 4,
+          "mostbound_DM_in_full_slice": 4,
+          "mostbound_DM_in_first64": 4
+        }
+      ]
+    },
+    {
+      "realization": 1,
+      "native_group_sha256": "9c4e4462676267294824f6d23b84643db1641ef06f4867c72dda43cb2434d721",
+      "native_DM_ids_sha256": "6c4da80fa5064db54699c8d812d8ab5c5db39c6e6e0d2531e80a3a76f9b177d2",
+      "subhalos": 20242,
+      "group_DM_particles": 7050115,
+      "subhalo_DM_particles": 6624471,
+      "DM_mostbound_ids": 17184,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17184,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062412448406,
+        0.006488062765287316,
+        0.006488063152888297
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4145,
+          "median_DM_mass_1e10_Msun_per_h": 0.5514853596687317,
+          "median_selected_fraction_64_over_N": 0.7529411764705882,
+          "mostbound_is_DM": 3897,
+          "mostbound_DM_in_full_slice": 3897,
+          "mostbound_DM_in_first64": 3897
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3577,
+          "median_DM_mass_1e10_Msun_per_h": 1.356005072593689,
+          "median_selected_fraction_64_over_N": 0.3062200956937799,
+          "mostbound_is_DM": 2224,
+          "mostbound_DM_in_full_slice": 2224,
+          "mostbound_DM_in_first64": 2224
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 974,
+          "median_DM_mass_1e10_Msun_per_h": 5.430508613586426,
+          "median_selected_fraction_64_over_N": 0.07646356033452807,
+          "mostbound_is_DM": 97,
+          "mostbound_DM_in_full_slice": 97,
+          "mostbound_DM_in_first64": 97
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 292,
+          "median_DM_mass_1e10_Msun_per_h": 22.87042236328125,
+          "median_selected_fraction_64_over_N": 0.01815603421350128,
+          "mostbound_is_DM": 14,
+          "mostbound_DM_in_full_slice": 14,
+          "mostbound_DM_in_first64": 14
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 97,
+          "median_DM_mass_1e10_Msun_per_h": 98.06057739257812,
+          "median_selected_fraction_64_over_N": 0.004234484583829562,
+          "mostbound_is_DM": 4,
+          "mostbound_DM_in_full_slice": 4,
+          "mostbound_DM_in_first64": 4
+        }
+      ]
+    },
+    {
+      "realization": 2,
+      "native_group_sha256": "17f32ce628d1fd4e53613bbe0b05ceadd1780eafea0cf06305d46109a00fe211",
+      "native_DM_ids_sha256": "d6f44facd24c4fd75dd141cb09dbba1c016f67dda5b50a94665f0bf9b024c7a1",
+      "subhalos": 20234,
+      "group_DM_particles": 7051901,
+      "subhalo_DM_particles": 6614082,
+      "DM_mostbound_ids": 17159,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17159,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062412448406,
+        0.006488062765287316,
+        0.006488063153492878
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4087,
+          "median_DM_mass_1e10_Msun_per_h": 0.5579733848571777,
+          "median_selected_fraction_64_over_N": 0.7441860465116279,
+          "mostbound_is_DM": 3847,
+          "mostbound_DM_in_full_slice": 3847,
+          "mostbound_DM_in_first64": 3847
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3609,
+          "median_DM_mass_1e10_Msun_per_h": 1.336540937423706,
+          "median_selected_fraction_64_over_N": 0.3106796116504854,
+          "mostbound_is_DM": 2254,
+          "mostbound_DM_in_full_slice": 2254,
+          "mostbound_DM_in_first64": 2254
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 992,
+          "median_DM_mass_1e10_Msun_per_h": 5.417531967163086,
+          "median_selected_fraction_64_over_N": 0.07664681651807739,
+          "mostbound_is_DM": 109,
+          "mostbound_DM_in_full_slice": 109,
+          "mostbound_DM_in_first64": 109
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 289,
+          "median_DM_mass_1e10_Msun_per_h": 23.395954132080078,
+          "median_selected_fraction_64_over_N": 0.01774819744869662,
+          "mostbound_is_DM": 14,
+          "mostbound_DM_in_full_slice": 14,
+          "mostbound_DM_in_first64": 14
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 94,
+          "median_DM_mass_1e10_Msun_per_h": 101.33056640625,
+          "median_selected_fraction_64_over_N": 0.004098035438417761,
+          "mostbound_is_DM": 2,
+          "mostbound_DM_in_full_slice": 2,
+          "mostbound_DM_in_first64": 2
+        }
+      ]
+    },
+    {
+      "realization": 3,
+      "native_group_sha256": "5ebd26a3bc0e43eda5d541c661cc416677d3afd4a18081d3dc097d24ce7be697",
+      "native_DM_ids_sha256": "a73a8861605e69d6d8437d259078878f07cc72f86086fc35d82e4e409f27e5c9",
+      "subhalos": 20245,
+      "group_DM_particles": 7049295,
+      "subhalo_DM_particles": 6628079,
+      "DM_mostbound_ids": 17183,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17183,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062412448406,
+        0.006488062765287316,
+        0.006488063153492878
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4125,
+          "median_DM_mass_1e10_Msun_per_h": 0.5514853596687317,
+          "median_selected_fraction_64_over_N": 0.7529411764705882,
+          "mostbound_is_DM": 3882,
+          "mostbound_DM_in_full_slice": 3882,
+          "mostbound_DM_in_first64": 3882
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3600,
+          "median_DM_mass_1e10_Msun_per_h": 1.3495171070098877,
+          "median_selected_fraction_64_over_N": 0.3076923076923077,
+          "mostbound_is_DM": 2257,
+          "mostbound_DM_in_full_slice": 2257,
+          "mostbound_DM_in_first64": 2257
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 991,
+          "median_DM_mass_1e10_Msun_per_h": 5.352651596069336,
+          "median_selected_fraction_64_over_N": 0.07757575757575758,
+          "mostbound_is_DM": 116,
+          "mostbound_DM_in_full_slice": 116,
+          "mostbound_DM_in_first64": 116
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 286,
+          "median_DM_mass_1e10_Msun_per_h": 23.2402400970459,
+          "median_selected_fraction_64_over_N": 0.01786714815771144,
+          "mostbound_is_DM": 12,
+          "mostbound_DM_in_full_slice": 12,
+          "mostbound_DM_in_first64": 12
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 94,
+          "median_DM_mass_1e10_Msun_per_h": 98.97215270996094,
+          "median_selected_fraction_64_over_N": 0.004196441435818717,
+          "mostbound_is_DM": 4,
+          "mostbound_DM_in_full_slice": 4,
+          "mostbound_DM_in_first64": 4
+        }
+      ]
+    },
+    {
+      "realization": 4,
+      "native_group_sha256": "23c615d4df4ec877958ab508cb70e877c5e6a1de59cfb006e81599f3bebe9034",
+      "native_DM_ids_sha256": "2ad97b8a114dfde3d6f15ba3b421d56f6fc35a52ee30f444141d1baf5459961c",
+      "subhalos": 20231,
+      "group_DM_particles": 7046091,
+      "subhalo_DM_particles": 6619956,
+      "DM_mostbound_ids": 17193,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17193,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062408605767,
+        0.006488062765287316,
+        0.006488063153492878
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4141,
+          "median_DM_mass_1e10_Msun_per_h": 0.5579733848571777,
+          "median_selected_fraction_64_over_N": 0.7441860465116279,
+          "mostbound_is_DM": 3898,
+          "mostbound_DM_in_full_slice": 3898,
+          "mostbound_DM_in_first64": 3898
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3560,
+          "median_DM_mass_1e10_Msun_per_h": 1.3495171070098877,
+          "median_selected_fraction_64_over_N": 0.3076923076923077,
+          "mostbound_is_DM": 2236,
+          "mostbound_DM_in_full_slice": 2236,
+          "mostbound_DM_in_first64": 2236
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 987,
+          "median_DM_mass_1e10_Msun_per_h": 5.456460952758789,
+          "median_selected_fraction_64_over_N": 0.07609988109393578,
+          "mostbound_is_DM": 118,
+          "mostbound_DM_in_full_slice": 118,
+          "mostbound_DM_in_first64": 118
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 291,
+          "median_DM_mass_1e10_Msun_per_h": 23.34404945373535,
+          "median_selected_fraction_64_over_N": 0.017787659811006114,
+          "mostbound_is_DM": 11,
+          "mostbound_DM_in_full_slice": 11,
+          "mostbound_DM_in_first64": 11
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 92,
+          "median_DM_mass_1e10_Msun_per_h": 102.34918975830078,
+          "median_selected_fraction_64_over_N": 0.004057060188686009,
+          "mostbound_is_DM": 3,
+          "mostbound_DM_in_full_slice": 3,
+          "mostbound_DM_in_first64": 3
+        }
+      ]
+    },
+    {
+      "realization": 5,
+      "native_group_sha256": "8bb470377bc73bcc42fa97125090ef51f47cbca2e91f22f6c907bca91f608658",
+      "native_DM_ids_sha256": "d789897b13575780ee5faf6e776544738af1db2533ff50be46e284e316aabcc6",
+      "subhalos": 20255,
+      "group_DM_particles": 7047270,
+      "subhalo_DM_particles": 6622167,
+      "DM_mostbound_ids": 17189,
+      "DM_mostbound_outside_derived_slice": 0,
+      "DM_mostbound_at_first_member": 17189,
+      "GroupFirstSub_matches_cumulative_GroupNsubs": true,
+      "native_DM_ids_unique": true,
+      "DM_mass_per_particle_1e10_Msun_per_h_quantiles": [
+        0.006488062417237118,
+        0.006488062765287316,
+        0.006488063162470086
+      ],
+      "named_offset_datasets": [],
+      "IDs_group_datasets": [],
+      "mass_support_bins": [
+        {
+          "DM_particle_count_lower": 64,
+          "upper_exclusive": 128,
+          "subhalos": 4117,
+          "median_DM_mass_1e10_Msun_per_h": 0.5579733848571777,
+          "median_selected_fraction_64_over_N": 0.7441860465116279,
+          "mostbound_is_DM": 3884,
+          "mostbound_DM_in_full_slice": 3884,
+          "mostbound_DM_in_first64": 3884
+        },
+        {
+          "DM_particle_count_lower": 128,
+          "upper_exclusive": 512,
+          "subhalos": 3608,
+          "median_DM_mass_1e10_Msun_per_h": 1.3430290222167969,
+          "median_selected_fraction_64_over_N": 0.30917874396135264,
+          "mostbound_is_DM": 2241,
+          "mostbound_DM_in_full_slice": 2241,
+          "mostbound_DM_in_first64": 2241
+        },
+        {
+          "DM_particle_count_lower": 512,
+          "upper_exclusive": 2048,
+          "subhalos": 986,
+          "median_DM_mass_1e10_Msun_per_h": 5.368871688842773,
+          "median_selected_fraction_64_over_N": 0.07734141796493933,
+          "mostbound_is_DM": 93,
+          "mostbound_DM_in_full_slice": 93,
+          "mostbound_DM_in_first64": 93
+        },
+        {
+          "DM_particle_count_lower": 2048,
+          "upper_exclusive": 8192,
+          "subhalos": 289,
+          "median_DM_mass_1e10_Msun_per_h": 23.266193389892578,
+          "median_selected_fraction_64_over_N": 0.01784718349135527,
+          "mostbound_is_DM": 15,
+          "mostbound_DM_in_full_slice": 15,
+          "mostbound_DM_in_first64": 15
+        },
+        {
+          "DM_particle_count_lower": 8192,
+          "upper_exclusive": 9223372036854775807,
+          "subhalos": 94,
+          "median_DM_mass_1e10_Msun_per_h": 97.56748962402344,
+          "median_selected_fraction_64_over_N": 0.004256024285206269,
+          "mostbound_is_DM": 0,
+          "mostbound_DM_in_full_slice": 0,
+          "mostbound_DM_in_first64": 0
+        }
+      ]
+    }
+  ],
+  "independent_offset_product_verified": false,
+  "uniform_independent_order_toy": [
+    {
+      "same_full_membership_N": 64,
+      "expected_shared_64": 64.0,
+      "probability_intersection_at_least32": 1.0
+    },
+    {
+      "same_full_membership_N": 128,
+      "expected_shared_64": 32.0,
+      "probability_intersection_at_least32": 0.5701117022977995
+    },
+    {
+      "same_full_membership_N": 256,
+      "expected_shared_64": 16.0,
+      "probability_intersection_at_least32": 3.394019523836586e-07
+    },
+    {
+      "same_full_membership_N": 512,
+      "expected_shared_64": 8.0,
+      "probability_intersection_at_least32": 5.250844979741547e-16
+    },
+    {
+      "same_full_membership_N": 1024,
+      "expected_shared_64": 4.0,
+      "probability_intersection_at_least32": 2.403742378776659e-25
+    },
+    {
+      "same_full_membership_N": 4096,
+      "expected_shared_64": 1.0,
+      "probability_intersection_at_least32": 1.9797958151914913e-44
+    },
+    {
+      "same_full_membership_N": 16384,
+      "expected_shared_64": 0.25,
+      "probability_intersection_at_least32": 1.1792759912850097e-63
+    }
+  ],
+  "toy_is_not_native_particle_order_model": true,
+  "tree_or_oxygen_fields_accessed": false,
+  "original_Jaccard_cutoff_changed": false
+}

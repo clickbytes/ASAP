@@ -62,6 +62,8 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
+**[Six-direction follow-up](docs/ROUND2.md) · [SDSS group comparison](iterations/I-0129.md).** The registered catalogue contrast fell below its benchmark. Exploratory analyses found different oxygen-proxy associations for two catalogue roles. Only 32 groups supplied both roles within an identical matching class. The evidence concerns population comparisons across the catalogue.
+
 **[First results across all six directions](iterations/I-0128.md).** The fine-scale curvature rule in the original synthetic test limited sensitivity to at most about 19.54% under the assumed noise model. The same review checks how line predictions and galaxy forecasts depend on the observed fields and simulated volumes. Run `node tools/check-directions.mjs` to reproduce the summary.
 
 [Six research flows](docs/DISTORTION-FLOWS.md) connect the next tests of clocks, sky patterns, chemical populations, gravity, structure across scales and measurement effects. Each diagram links prior evidence to controls, decision points and follow-up observations.

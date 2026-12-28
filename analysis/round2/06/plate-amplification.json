@@ -1,0 +1,37 @@
+{
+  "source_multiplicity_sha256_LF": "eae4ed0431534540e49898d8384efd6b746218c02ce13477886f0eb18c91afeb",
+  "archive_sha256": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+  "selected_csv_columns": [
+    "plate",
+    "mjd",
+    "fiberid",
+    "z",
+    "lgm_tot_p50",
+    "d4000",
+    "petror50_r"
+  ],
+  "outcomes_accessed": false,
+  "fluxes_selected": false,
+  "retained_rows": 79572,
+  "strata": 377,
+  "designs": {
+    "False": {
+      "plate_count": 1886,
+      "plate_coefficient_sum": 3.469446951953614e-18,
+      "plate_offset_L1_amplification": 0.4093454514428463,
+      "plate_offset_range_amplification": 0.20467272572142314,
+      "worst_case_contrast_for_plate_offsets_bounded_0p005_dex": 0.0020467272572142316,
+      "row_influence_L1": 2.0000000000000018
+    },
+    "True": {
+      "plate_count": 1886,
+      "plate_coefficient_sum": -3.434752482434078e-16,
+      "plate_offset_L1_amplification": 0.40986066600606597,
+      "plate_offset_range_amplification": 0.20493033300303298,
+      "worst_case_contrast_for_plate_offsets_bounded_0p005_dex": 0.00204930333003033,
+      "row_influence_L1": 1.9999999999999998
+    }
+  },
+  "runtime_s": 25.78236939999624,
+  "no_plate_ids_exported": true
+}
