@@ -1,0 +1,15 @@
+{
+  "protocol": "P-0136",
+  "historical_grid_scored": false,
+  "synthetic": {
+    "acceleration_frame_monopoles_absorbed": true,
+    "homogeneous_null": true,
+    "positive_definite_correlated_covariance": true,
+    "linked_split_order": true,
+    "calibration_contraction": true,
+    "zero_correlation_channel_identity": true,
+    "velocity_unit_factor": 1.4534348513185595
+  },
+  "solver": "symmetric eigendecomposition covariance whitening; normalized SVD nuisance range",
+  "runtime_seconds": 0.014974799996707588
+}

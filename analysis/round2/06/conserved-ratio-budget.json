@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "half_lives_Gyr": [
+    4.468,
+    0.704
+  ],
+  "normalized_ratio": 0.7999999999999999,
+  "minimum_age_any_history_Gyr": 0.2690265165997718,
+  "pivot_age_Gyr": 2.2278882219685965,
+  "young_branch_definition": "proper duration at or below pivot age",
+  "young_branch_inventory_floor": 0.9591232725699663,
+  "robust_thresholds": [
+    {
+      "normalized_ratio_log10_halfwidth_dex": 0.0,
+      "young_branch_exclusion_S_upper_must_be_less_than": 0.9591232725699663,
+      "largest_S_log10_halfwidth_about_0p8_for_young_exclusion_dex": 0.07878444203099161
+    },
+    {
+      "normalized_ratio_log10_halfwidth_dex": 0.01,
+      "young_branch_exclusion_S_upper_must_be_less_than": 0.9550015541189957,
+      "largest_S_log10_halfwidth_about_0p8_for_young_exclusion_dex": 0.07691409134023718
+    },
+    {
+      "normalized_ratio_log10_halfwidth_dex": 0.05,
+      "young_branch_exclusion_S_upper_must_be_less_than": 0.9386910467309068,
+      "largest_S_log10_halfwidth_about_0p8_for_young_exclusion_dex": 0.06943268857721906
+    }
+  ],
+  "hypothetical_S_0p8_with_0p1dex_bounds": [
+    0.6354625877794252,
+    1.0071403294353338
+  ],
+  "young_witness_S_0p96": {
+    "duration_Gyr": 0.2690265165997718,
+    "injected_slow_inventory": 0.0009140925417068235
+  },
+  "guaranteed_pivot_gap_condition": "(1-r_min)*S_max < pivot-pivot**P, plus valid joint inventory domain",
+  "pivot_gap_height": 0.596256644153956,
+  "runtime_s": 3.130000550299883e-05
+}

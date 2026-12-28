@@ -184,5 +184,7 @@ if __name__ == "__main__":
     check("06/nominal_windows.py")
     check("06/aperture_identifiability.py")
     check("06/proxy_sensitivity.py")
+    assert check("06/conserved_ratio_budget.py")["synthetic"]
     assert check("06/gama_roles.py")["role_sensitive_rows"] == 7856
     subprocess.run(["node", "tools/round2-figure.mjs", "--check"], cwd=root, check=True)
+    subprocess.run(["node", "tools/round2-inventory.mjs", "--check"], cwd=root, check=True)
