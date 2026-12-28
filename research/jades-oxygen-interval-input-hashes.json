@@ -1,0 +1,11 @@
+{
+  "protocol": "P-0102",
+  "inputs": {
+    "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+    "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+    "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+    ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+    "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a"
+  }
+}
