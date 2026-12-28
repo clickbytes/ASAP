@@ -1,0 +1,115 @@
+{
+  "kind": "exploratory outcome-blind metadata diagnostic",
+  "b0": {
+    "archive_sha256": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+    "projected_columns": [
+      "plate",
+      "mjd",
+      "fiberid",
+      "oid",
+      "ra",
+      "dec",
+      "z",
+      "shell",
+      "cell"
+    ],
+    "rows": 143414,
+    "unique_oid": 143414,
+    "unique_spectrum_keys": 143414,
+    "duplicate_oid_rows": 0,
+    "duplicate_spectrum_rows": 0,
+    "oid_above_javascript_safe_integer": 143414,
+    "shells": {
+      "1": {
+        "rows": 55005,
+        "z_gt_0p20": 0,
+        "plates": 1936
+      },
+      "2": {
+        "rows": 55124,
+        "z_gt_0p20": 0,
+        "plates": 1928
+      },
+      "3": {
+        "rows": 24216,
+        "z_gt_0p20": 0,
+        "plates": 1932
+      },
+      "4": {
+        "rows": 9069,
+        "z_gt_0p20": 751,
+        "plates": 1876
+      }
+    },
+    "external_membership_join_performed": false,
+    "missing_required_fields": [
+      "DR7-to-DR8 bridge",
+      "membership catalogue",
+      "collision/redshift-origin flag",
+      "sector completeness",
+      "angular mask and neighbour-support depth"
+    ]
+  },
+  "controls": {
+    "label": "synthetic software controls",
+    "rejected_ambiguous_or_numeric_keys": 4,
+    "unmatched_remains_unknown": true,
+    "zero_group_preserved": true
+  },
+  "external": {
+    "files": {
+      "group.dat": {
+        "bytes": 72886589,
+        "sha256": "97e61f3efa73eca4a0c9872529f6aba69e05e007aaf8d84628547f9607ce8df7"
+      },
+      "id.dat": {
+        "bytes": 36895848,
+        "sha256": "d9c3258acccd1abb1dfb34e959d3ff74c1709107733e9fe1177d22c71eb087a3"
+      },
+      "lss.dat": {
+        "bytes": 52548632,
+        "sha256": "97ed249790a6cd50acec6deec720cf0384c1cf99dd09bfda5945ae851879e03e"
+      },
+      "mregion.dat": {
+        "bytes": 99,
+        "sha256": "a5bf544a0d0753f75b1d31f3b3f3b4cec8c96c1f1bef16208c26813af6bf583e"
+      },
+      "README.dr72bright34": {
+        "bytes": 7281,
+        "sha256": "8ab8a930a98631c7b062b4a419ba53180548d2c637fb2c0d739ee4ae17bc54e6"
+      },
+      "sectors.dat": {
+        "bytes": 428850,
+        "sha256": "e87828d83e8ad450d9601730caf14e1f5103f105c38754800dd5355d81abd713"
+      }
+    },
+    "rows": 559028,
+    "distinct_igrp_labels": 416201,
+    "singleton_igrp_labels": 357221,
+    "multirow_igrp_labels": 58980,
+    "nyu_master_ids_unique": true,
+    "row_index_master_id_alignment": true,
+    "group_column_counts": [
+      12
+    ],
+    "row_position_residual_arcsec_max": 0.32286317178162466,
+    "row_position_residual_arcsec_mean": 0.034415061333669526,
+    "coordinate_equality_is_not_asserted": true,
+    "rows_whose_igrp_target_is_not_self_rooted": 89,
+    "distinct_igrp_targets_not_self_rooted": 45,
+    "nonself_targets_with_Psat_gt_0p5": 45,
+    "nonself_target_chains_reaching_self_root": 45,
+    "nonself_target_chains_cyclic": 0,
+    "nonself_target_chain_max_hops": 1,
+    "all_igrp_targets_in_bounds": true,
+    "group_root_gate_passed": false,
+    "sectors": 8577,
+    "sector_fgotten_range": [
+      0.0,
+      1.0
+    ],
+    "sector_count_includes_collision_assignments": true,
+    "isolation_labels_created": false,
+    "b0_join_performed": false
+  }
+}

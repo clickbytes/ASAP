@@ -14,3 +14,6 @@
 ## Log in UTC
 
 - 10:24 · Launched 03, 05 and 06. Initial priorities are group support, estimator power and third-field metadata. Second rotation covers 01, 02 and 04. Later cycles depend on the first findings.
+- 10:32 · 03 found 559,028 rows and an apparent group schema mismatch. 06 recovered complete MAST pagination and is checking custom aperture metadata with transport provenance. 05 tested local polynomial estimators and identified missing-corner sensitivity. Keep calibration and outcomes closed.
+- 10:35 · 03 and 05 finished first pass. The 05 reviewer reproduced 03 with staged metadata. 01 and 02 launched. Next checks include DR7/DR8 bridge coverage and missing-stencil bias. 06 recovered 313 medium MSA IDs, with 306 numeric matches per grating. Source identity remains unresolved.
+- 10:36 · 04 launched. Offline integration via python -B tools/check-round2.py passed 03 (1.489 s), 05 (0.175 + 0.109 s) and 06 (0.154 s). See [03](round2/03.md), [05](round2/05.md), [06](round2/06.md).

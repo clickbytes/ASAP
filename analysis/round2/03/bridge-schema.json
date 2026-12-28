@@ -1,0 +1,14 @@
+{
+  "checked_date_utc": "2026-12-28",
+  "endpoint": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch",
+  "query": "SELECT name FROM DBColumns WHERE tablename = 'PhotoPrimaryDR7'",
+  "required_columns": [
+    "dr7objID",
+    "dr8objID",
+    "distance"
+  ],
+  "required_columns_present": true,
+  "metadata_columns_returned": 68,
+  "outcome_rows_requested": 0,
+  "bridge_rows_requested": 0
+}
