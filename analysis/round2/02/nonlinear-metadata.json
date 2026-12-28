@@ -1,0 +1,37 @@
+{
+  "protocol": "P-0132",
+  "outcomes_accessed": false,
+  "synthetic": {
+    "omitted_quadratic": true,
+    "enriched_recovery": true,
+    "alias_rejected": true
+  },
+  "rows": 53540,
+  "strata": 206,
+  "blocks": 101,
+  "role_counts": [
+    2378,
+    5758
+  ],
+  "role_blocks": [
+    95,
+    98
+  ],
+  "loss_from_P0131": 26032,
+  "contrast_information_fraction": 0.9994024783422941,
+  "supported": true,
+  "global_covariate_mean": [
+    0.07061679345821013,
+    10.081495122638826,
+    1.4174401513065866,
+    1.518533753727378
+  ],
+  "global_covariate_population_sd": [
+    0.02665019464565587,
+    0.4343689706829287,
+    0.09591126038763412,
+    0.446113738457641
+  ],
+  "iterations": 11,
+  "runtime_seconds": 22.527579999994487
+}
