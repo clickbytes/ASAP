@@ -1,0 +1,203 @@
+{
+  "protocol": "P-0073",
+  "source": {
+    "file": "jades-dr4-combined.fits",
+    "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    "bytes": 94124160,
+    "url": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+    "schema_document": "https://jades.herts.ac.uk/DR4/Readme_DR4_catalogues.md",
+    "reference": "https://arxiv.org/abs/2510.01034"
+  },
+  "join_counts": {
+    "rows_per_extension": {
+      "Obs_info": 5190,
+      "R100_3pix": 5190,
+      "R100_5pix": 5190,
+      "R1000_3pix": 5190,
+      "R1000_5pix": 5190
+    },
+    "unique_ids_duplicated_in_any_extension": 0,
+    "unique_ids_common_to_all_extensions": 5190,
+    "counterpart_missing": 147,
+    "counterpart_duplicated": 190,
+    "quality_or_field_rejected": 2147,
+    "outside_both_redshift_ranges": 761
+  },
+  "primary_3pix": {
+    "GN": {
+      "low": {
+        "pairs": 118,
+        "median_dex": -0.004417738667284121,
+        "median_absolute_dex": 0.04559612815028946,
+        "mae_dex": 0.06823288258559669,
+        "eligible_before_line_filters": 382,
+        "supported_prism": 132,
+        "supported_grating": 209
+      },
+      "high": {
+        "pairs": 95,
+        "median_dex": 0.009620995491535833,
+        "median_absolute_dex": 0.05608496149310516,
+        "mae_dex": 0.07875938927802553,
+        "eligible_before_line_filters": 227,
+        "supported_prism": 107,
+        "supported_grating": 130
+      },
+      "high_minus_low_median_dex": 0.014038734158819954
+    },
+    "GS": {
+      "low": {
+        "pairs": 168,
+        "median_dex": -0.017876757069240634,
+        "median_absolute_dex": 0.04259994121957511,
+        "mae_dex": 0.06394240918249118,
+        "eligible_before_line_filters": 622,
+        "supported_prism": 191,
+        "supported_grating": 297
+      },
+      "high": {
+        "pairs": 120,
+        "median_dex": 0.024242312778927855,
+        "median_absolute_dex": 0.042900549696918366,
+        "mae_dex": 0.06333767958311018,
+        "eligible_before_line_filters": 381,
+        "supported_prism": 166,
+        "supported_grating": 190
+      },
+      "high_minus_low_median_dex": 0.04211906984816849
+    }
+  },
+  "high_redshift_aperture_control": {
+    "GN": {
+      "low": {
+        "eligible_before_line_filters": 36,
+        "prism_minus_grating_3pix": {
+          "pairs": 21,
+          "median_dex": 0.014645837545280926,
+          "median_absolute_dex": 0.034594923260113486,
+          "mae_dex": 0.04662277322119215
+        },
+        "prism_minus_grating_5pix": {
+          "pairs": 21,
+          "median_dex": -0.026367123935866044,
+          "median_absolute_dex": 0.04326330183318339,
+          "mae_dex": 0.07059581623376024
+        },
+        "paired_3pix_minus_5pix_contrast": {
+          "pairs": 21,
+          "median_dex": 0.015180739039310165,
+          "median_absolute_dex": 0.040781024029098,
+          "mae_dex": 0.041349758943380346
+        },
+        "all_5pix_pairs": {
+          "pairs": 22,
+          "median_dex": -0.0265759951327611,
+          "median_absolute_dex": 0.043170558918841695,
+          "mae_dex": 0.06869061753745596
+        }
+      },
+      "high": {
+        "eligible_before_line_filters": 65,
+        "prism_minus_grating_3pix": {
+          "pairs": 30,
+          "median_dex": -0.003522484085580535,
+          "median_absolute_dex": 0.03429410833223301,
+          "mae_dex": 0.06133767440490736
+        },
+        "prism_minus_grating_5pix": {
+          "pairs": 30,
+          "median_dex": -0.013015309634764938,
+          "median_absolute_dex": 0.06188345671664075,
+          "mae_dex": 0.0756293446317242
+        },
+        "paired_3pix_minus_5pix_contrast": {
+          "pairs": 30,
+          "median_dex": -0.004404367853741764,
+          "median_absolute_dex": 0.030998168786796065,
+          "mae_dex": 0.043271200327253324
+        },
+        "all_5pix_pairs": {
+          "pairs": 37,
+          "median_dex": -0.002527379886630987,
+          "median_absolute_dex": 0.06593249266309953,
+          "mae_dex": 0.08091831340202149
+        }
+      }
+    },
+    "GS": {
+      "low": {
+        "eligible_before_line_filters": 149,
+        "prism_minus_grating_3pix": {
+          "pairs": 63,
+          "median_dex": 0.001141266955651199,
+          "median_absolute_dex": 0.040154983952492396,
+          "mae_dex": 0.05568090625202391
+        },
+        "prism_minus_grating_5pix": {
+          "pairs": 63,
+          "median_dex": -0.002906411763034855,
+          "median_absolute_dex": 0.04533829453564486,
+          "mae_dex": 0.06073816834588023
+        },
+        "paired_3pix_minus_5pix_contrast": {
+          "pairs": 63,
+          "median_dex": -0.0038622800988277195,
+          "median_absolute_dex": 0.02382317517594812,
+          "mae_dex": 0.03589706361530685
+        },
+        "all_5pix_pairs": {
+          "pairs": 69,
+          "median_dex": -0.0026358059980635673,
+          "median_absolute_dex": 0.04382195046581172,
+          "mae_dex": 0.059901340300852854
+        }
+      },
+      "high": {
+        "eligible_before_line_filters": 83,
+        "prism_minus_grating_3pix": {
+          "pairs": 32,
+          "median_dex": 0.015469631126528549,
+          "median_absolute_dex": 0.050960017744783204,
+          "mae_dex": 0.07002908188492142
+        },
+        "prism_minus_grating_5pix": {
+          "pairs": 32,
+          "median_dex": -0.010716310094435078,
+          "median_absolute_dex": 0.05064308504389914,
+          "mae_dex": 0.07912929384137699
+        },
+        "paired_3pix_minus_5pix_contrast": {
+          "pairs": 32,
+          "median_dex": 0.013910810371049243,
+          "median_absolute_dex": 0.027418878340092434,
+          "mae_dex": 0.0411549853407563
+        },
+        "all_5pix_pairs": {
+          "pairs": 35,
+          "median_dex": -0.005892308053136341,
+          "median_absolute_dex": 0.049353909041776944,
+          "mae_dex": 0.07590219787131626
+        }
+      }
+    }
+  },
+  "opposite_field_low_to_high_offset_transfer": {
+    "GN_to_GS": {
+      "fitted_offset_dex": -0.004417738667284121,
+      "high_z_pairs": 120,
+      "raw_high_z_mae_dex": 0.06333767958311018,
+      "corrected_high_z_mae_dex": 0.0646630011832954
+    },
+    "GS_to_GN": {
+      "fitted_offset_dex": -0.017876757069240634,
+      "high_z_pairs": 95,
+      "raw_high_z_mae_dex": 0.07875938927802553,
+      "corrected_high_z_mae_dex": 0.0834673978923628
+    }
+  },
+  "trend_gate": {
+    "minimum_pairs_per_cell": 30,
+    "support_met": true,
+    "passed": false
+  }
+}

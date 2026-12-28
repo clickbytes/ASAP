@@ -1,0 +1,1909 @@
+{
+  "protocol": "P-0069",
+  "scope": "paired chemical proxy agreement only; age, planet and physical-membership outcomes are not read",
+  "input_metadata": {
+    "galah_dr4": {
+      "source": "galah_dr4",
+      "sha256": "97911d4436a42c77eb6d8c2116eecfb28fa927be83302aa66bbeb58d95889693",
+      "source_url": "https://cloud.datacentral.org.au/teamdata/GALAH/public/GALAH_DR4/catalogs/galah_dr4_allstar_240705.fits",
+      "hdu_name": "Joined",
+      "row_count_from_header": 917588,
+      "column_count_from_header": 184,
+      "permitted_columns": [
+        "gaiadr3_source_id",
+        "ra",
+        "dec",
+        "snr_px_ccd3",
+        "flag_red",
+        "flag_sp",
+        "flag_sp_fit",
+        "teff",
+        "logg",
+        "fe_h",
+        "flag_fe_h",
+        "mg_fe",
+        "flag_mg_fe",
+        "si_fe",
+        "flag_si_fe",
+        "ca_fe",
+        "flag_ca_fe",
+        "ni_fe",
+        "flag_ni_fe",
+        "c_fe",
+        "flag_c_fe",
+        "o_fe",
+        "flag_o_fe"
+      ],
+      "permitted_column_units_from_header": {
+        "gaiadr3_source_id": null,
+        "ra": null,
+        "dec": null,
+        "snr_px_ccd3": null,
+        "flag_red": null,
+        "flag_sp": null,
+        "flag_sp_fit": null,
+        "teff": null,
+        "logg": null,
+        "fe_h": null,
+        "flag_fe_h": null,
+        "mg_fe": null,
+        "flag_mg_fe": null,
+        "si_fe": null,
+        "flag_si_fe": null,
+        "ca_fe": null,
+        "flag_ca_fe": null,
+        "ni_fe": null,
+        "flag_ni_fe": null,
+        "c_fe": null,
+        "flag_c_fe": null,
+        "o_fe": null,
+        "flag_o_fe": null
+      },
+      "row_values_read": false
+    },
+    "apogee_dr17": {
+      "source": "apogee_dr17",
+      "sha256": "979592c332f1b82be319c026c42b0b0b9d3089715eb5d1049dfb85f19d9136cb",
+      "source_url": "https://data.sdss.org/sas/dr17/apogee/spectro/aspcap/dr17/synspec_rev1/allStarLite-dr17-synspec_rev1.fits",
+      "hdu_name": "",
+      "row_count_from_header": 733901,
+      "column_count_from_header": 191,
+      "permitted_columns": [
+        "GAIAEDR3_SOURCE_ID",
+        "RA",
+        "DEC",
+        "SNR",
+        "ASPCAPFLAG",
+        "TEFF",
+        "LOGG",
+        "FE_H",
+        "FE_H_FLAG",
+        "MG_FE",
+        "MG_FE_FLAG",
+        "SI_FE",
+        "SI_FE_FLAG",
+        "CA_FE",
+        "CA_FE_FLAG",
+        "NI_FE",
+        "NI_FE_FLAG",
+        "C_FE",
+        "C_FE_FLAG",
+        "O_FE",
+        "O_FE_FLAG"
+      ],
+      "permitted_column_units_from_header": {
+        "GAIAEDR3_SOURCE_ID": null,
+        "RA": null,
+        "DEC": null,
+        "SNR": null,
+        "ASPCAPFLAG": null,
+        "TEFF": null,
+        "LOGG": null,
+        "FE_H": null,
+        "FE_H_FLAG": null,
+        "MG_FE": null,
+        "MG_FE_FLAG": null,
+        "SI_FE": null,
+        "SI_FE_FLAG": null,
+        "CA_FE": null,
+        "CA_FE_FLAG": null,
+        "NI_FE": null,
+        "NI_FE_FLAG": null,
+        "C_FE": null,
+        "C_FE_FLAG": null,
+        "O_FE": null,
+        "O_FE_FLAG": null
+      },
+      "row_values_read": false
+    }
+  },
+  "selection_counts": {
+    "galah": {
+      "input_rows": 917588,
+      "positive_id_rows": 917578,
+      "duplicate_id_values": 1,
+      "rows_with_duplicate_ids": 8,
+      "invalid_or_nonpositive_id_rows": 10,
+      "quality_rejected_after_id_gate": 443817,
+      "retained_after_id_and_quality": 473753,
+      "co_flag_rejected_after_main_quality": 288411,
+      "galah_quality_definition": "SNR CCD3 > 30; flag_red, flag_sp, flag_sp_fit and Fe/Mg/Si/Ca/Ni flags equal zero; C/O flags gate only the secondary C/O support"
+    },
+    "apogee": {
+      "input_rows": 733901,
+      "positive_id_rows": 728336,
+      "duplicate_id_values": 60125,
+      "rows_with_duplicate_ids": 136837,
+      "invalid_or_nonpositive_id_rows": 5565,
+      "quality_rejected_after_id_gate": 150976,
+      "retained_after_id_and_quality": 440523,
+      "co_flag_rejected_after_main_quality": 3874,
+      "apogee_quality_definition": "SNR >= 70; ASPCAP STAR_BAD bit 23 clear; Fe/Mg/Si/Ca/Ni flags equal zero; C/O flags gate only the secondary C/O support; STARFLAG unused"
+    },
+    "join": {
+      "galah_quality_rows": 473753,
+      "apogee_quality_rows": 440523,
+      "exact_positive_unique_gaia_matches": 27290,
+      "galah_unmatched_quality_rows": 446463,
+      "apogee_unmatched_quality_rows": 413233,
+      "join_key": "exact signed 64-bit positive Gaia DR3 source ID"
+    }
+  },
+  "quality_masks": {
+    "galah": "SNR CCD3 > 30, zero flag_red/flag_sp/flag_sp_fit and all selected abundance flags",
+    "apogee": "SNR >= 70, ASPCAP STAR_BAD bit 23 clear, zero selected abundance flags; STARFLAG unused",
+    "duplicates": "all copies of repeated or nonpositive Gaia IDs removed before quality selection"
+  },
+  "calibration": "Per coordinate, median training-pair GALAH minus APOGEE; apply once to held-out APOGEE values only",
+  "solar_box_distance": "Euclidean norm of coordinates divided by each label's frozen Solar-box half-widths",
+  "dwarf_material_gain_gate_definition": {
+    "primary_outcome": "dwarf common-support four-element multi_element label",
+    "minimum_equal_fold_jaccard_improvement": 0.05,
+    "minimum_equal_fold_calibrated_jaccard": 0.6,
+    "minimum_folds_improved": 3,
+    "support_gate_required_in_all_four_folds": true
+  },
+  "tracers": {
+    "dwarfs": {
+      "tracer_definition": "Both surveys: 5000 <= Teff <= 6300 K and 4.0 <= logg <= 4.8",
+      "common_main_support": {
+        "pairs_before_support": 7788,
+        "pairs_after_raw_finite_broad_support": 7725,
+        "support": "both surveys finite; |[Fe/H]| <= 0.7 and |[Mg,Si,Ca,Ni/Fe]| <= 0.5 dex on raw values",
+        "eligible_pairs": 7725,
+        "ra_quartile_method": "linear quantiles at 0.25, 0.50, 0.75; exact ties enter higher interval",
+        "apogee_ra_quartile_cuts_deg": [
+          79.775525,
+          103.680481,
+          284.207586
+        ],
+        "outcomes": {
+          "iron_only": {
+            "equal_fold_jaccard_raw": 0.8129092003863145,
+            "equal_fold_jaccard_calibrated": 0.81656750290601,
+            "equal_fold_jaccard_improvement": 0.0036583025196954555,
+            "calibrated_better_fold_count": 3,
+            "all_four_fold_support_gates_pass": true,
+            "fold_values_complete": true
+          },
+          "multi_element": {
+            "equal_fold_jaccard_raw": 0.5322746864071595,
+            "equal_fold_jaccard_calibrated": 0.5980992990059021,
+            "equal_fold_jaccard_improvement": 0.06582461259874262,
+            "calibrated_better_fold_count": 4,
+            "all_four_fold_support_gates_pass": true,
+            "fold_values_complete": true
+          }
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "apogee_ra_interval_deg": {
+              "lower_cut": null,
+              "upper_cut": 79.775525,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 1931,
+            "training_rows": 5794,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.007402440533041954,
+              "mg_fe": 0.02162428293377161,
+              "si_fe": -0.03681706823408604,
+              "ca_fe": 0.0037935953587293625,
+              "ni_fe": -0.011692213825881481
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.5390989124805801,
+                  "apogee_raw": 0.5613671672708441,
+                  "apogee_calibrated": 0.5577421025375453
+                },
+                "jaccard": {
+                  "raw": 0.8100511073253833,
+                  "calibrated": 0.8180257510729614
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 90,
+                  "galah_negative_apogee_positive_raw": 133,
+                  "galah_positive_apogee_negative_calibrated": 88,
+                  "galah_negative_apogee_positive_calibrated": 124
+                },
+                "union_positive_counts": {
+                  "raw": 1174,
+                  "calibrated": 1165
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.011190487536086143,
+                    "raw_median_apogee_minus_galah_dex": 0.011746548116207123,
+                    "raw_rmse_dex": 0.055533200010604904,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0037880470030441887,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004344107583165169,
+                    "calibrated_rmse_dex": 0.05452576081284717
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9016606313529507,
+                  "calibrated": 0.903995757205459
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.38270326255826,
+                  "apogee_raw": 0.3909891248058001,
+                  "apogee_calibrated": 0.42102537545313307
+                },
+                "jaccard": {
+                  "raw": 0.5182926829268293,
+                  "calibrated": 0.582059123343527
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 229,
+                  "galah_negative_apogee_positive_raw": 245,
+                  "galah_positive_apogee_negative_calibrated": 168,
+                  "galah_negative_apogee_positive_calibrated": 242
+                },
+                "union_positive_counts": {
+                  "raw": 984,
+                  "calibrated": 981
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.011190487536086143,
+                    "raw_median_apogee_minus_galah_dex": 0.011746548116207123,
+                    "raw_rmse_dex": 0.055533200010604904,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0037880470030441887,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004344107583165169,
+                    "calibrated_rmse_dex": 0.05452576081284717
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.023412016808194727,
+                    "raw_median_apogee_minus_galah_dex": -0.019087612628936768,
+                    "raw_rmse_dex": 0.07311014805664393,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0017877338744231158,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0025366703048348427,
+                    "calibrated_rmse_dex": 0.06928323902823079
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.023758625567291206,
+                    "raw_median_apogee_minus_galah_dex": 0.032158974558115005,
+                    "raw_rmse_dex": 0.06877776797363441,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.013058442666794833,
+                    "calibrated_median_apogee_minus_galah_dex": -0.004658093675971031,
+                    "calibrated_rmse_dex": 0.06585159074365869
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0017388166533228433,
+                    "raw_median_apogee_minus_galah_dex": -0.001331506296992302,
+                    "raw_rmse_dex": 0.07201508854913492,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0020547787054065194,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0024620890617370605,
+                    "calibrated_rmse_dex": 0.07202341015887864
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.010834636131302968,
+                    "raw_median_apogee_minus_galah_dex": 0.010068081319332123,
+                    "raw_rmse_dex": 0.04160791686280277,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.000857577694578512,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0016241325065493584,
+                    "calibrated_rmse_dex": 0.040181648112868756
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.7407866605964207,
+                  "calibrated": 0.7805485380536633
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 79.775525,
+              "upper_cut": 103.680481,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 1931,
+            "training_rows": 5794,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.008009837009012699,
+              "mg_fe": 0.022408856078982353,
+              "si_fe": -0.0344440508633852,
+              "ca_fe": 0.0036983927711844444,
+              "ni_fe": -0.011549385264515877
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.571206628689798,
+                  "apogee_raw": 0.5898498187467633,
+                  "apogee_calibrated": 0.587260486794407
+                },
+                "jaccard": {
+                  "raw": 0.813915857605178,
+                  "calibrated": 0.8261224489795919
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 97,
+                  "galah_negative_apogee_positive_raw": 133,
+                  "galah_positive_apogee_negative_calibrated": 91,
+                  "galah_negative_apogee_positive_calibrated": 122
+                },
+                "union_positive_counts": {
+                  "raw": 1236,
+                  "calibrated": 1225
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.01142150966491206,
+                    "raw_median_apogee_minus_galah_dex": 0.009787321090698242,
+                    "raw_rmse_dex": 0.05491664447220881,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0034116726558993593,
+                    "calibrated_median_apogee_minus_galah_dex": 0.001777484081685543,
+                    "calibrated_rmse_dex": 0.053824032433219954
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.8751466412462535,
+                  "calibrated": 0.8788831615299247
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.4111859140341792,
+                  "apogee_raw": 0.42257897462454685,
+                  "apogee_calibrated": 0.4691869497669601
+                },
+                "jaccard": {
+                  "raw": 0.5217391304347826,
+                  "calibrated": 0.5977443609022557
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 242,
+                  "galah_negative_apogee_positive_raw": 264,
+                  "galah_positive_apogee_negative_calibrated": 158,
+                  "galah_negative_apogee_positive_calibrated": 270
+                },
+                "union_positive_counts": {
+                  "raw": 1058,
+                  "calibrated": 1064
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.01142150966491206,
+                    "raw_median_apogee_minus_galah_dex": 0.009787321090698242,
+                    "raw_rmse_dex": 0.05491664447220881,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0034116726558993593,
+                    "calibrated_median_apogee_minus_galah_dex": 0.001777484081685543,
+                    "calibrated_rmse_dex": 0.053824032433219954
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.02208076751354941,
+                    "raw_median_apogee_minus_galah_dex": -0.017121605575084686,
+                    "raw_rmse_dex": 0.06840343914724524,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.00032808856543294356,
+                    "calibrated_median_apogee_minus_galah_dex": 0.005287250503897667,
+                    "calibrated_rmse_dex": 0.06474239596501068
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.032345339961172476,
+                    "raw_median_apogee_minus_galah_dex": 0.0393679179251194,
+                    "raw_rmse_dex": 0.06780867491025194,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.002098710902212723,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0049238670617341995,
+                    "calibrated_rmse_dex": 0.059633882678654056
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0010152286766719118,
+                    "raw_median_apogee_minus_galah_dex": -0.002059219405055046,
+                    "raw_rmse_dex": 0.06880290344606202,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.002683164094512533,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0016391733661293983,
+                    "calibrated_rmse_dex": 0.06884771748504287
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.011812780260717075,
+                    "raw_median_apogee_minus_galah_dex": 0.010562986135482788,
+                    "raw_rmse_dex": 0.04103488535089895,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.000263394996201198,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0009863991290330887,
+                    "calibrated_rmse_dex": 0.039298720274297205
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.7134614295868953,
+                  "calibrated": 0.7537479998779373
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 103.680481,
+              "upper_cut": 284.207586,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 1931,
+            "training_rows": 5794,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.008872181177139282,
+              "mg_fe": 0.02109038457274437,
+              "si_fe": -0.03625923953950405,
+              "ca_fe": 0.003535292111337185,
+              "ni_fe": -0.010541535913944244
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.5422061108234075,
+                  "apogee_raw": 0.5515277058518903,
+                  "apogee_calibrated": 0.5499741066804764
+                },
+                "jaccard": {
+                  "raw": 0.7989778534923339,
+                  "calibrated": 0.8010247651579846
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 109,
+                  "galah_negative_apogee_positive_raw": 127,
+                  "galah_positive_apogee_negative_calibrated": 109,
+                  "galah_negative_apogee_positive_calibrated": 124
+                },
+                "union_positive_counts": {
+                  "raw": 1174,
+                  "calibrated": 1171
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.005893534114487264,
+                    "raw_median_apogee_minus_galah_dex": 0.006980609148740768,
+                    "raw_rmse_dex": 0.05636131662681911,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0029786470626520186,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0018915720283985138,
+                    "calibrated_rmse_dex": 0.05613142262470975
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.8936548336568843,
+                  "calibrated": 0.8916704575252955
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 1931,
+                "label_rates": {
+                  "galah": 0.39927498705334025,
+                  "apogee_raw": 0.4096323148627654,
+                  "apogee_calibrated": 0.45054375970999483
+                },
+                "jaccard": {
+                  "raw": 0.554228855721393,
+                  "calibrated": 0.6135693215339233
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 214,
+                  "galah_negative_apogee_positive_raw": 234,
+                  "galah_positive_apogee_negative_calibrated": 147,
+                  "galah_negative_apogee_positive_calibrated": 246
+                },
+                "union_positive_counts": {
+                  "raw": 1005,
+                  "calibrated": 1017
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.005893534114487264,
+                    "raw_median_apogee_minus_galah_dex": 0.006980609148740768,
+                    "raw_rmse_dex": 0.05636131662681911,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0029786470626520186,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0018915720283985138,
+                    "calibrated_rmse_dex": 0.05613142262470975
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.02506288051328384,
+                    "raw_median_apogee_minus_galah_dex": -0.021034419536590576,
+                    "raw_rmse_dex": 0.06842906885497042,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0039724959405394705,
+                    "calibrated_median_apogee_minus_galah_dex": 5.5965036153793335e-05,
+                    "calibrated_rmse_dex": 0.06379788561333943
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.028461572693652175,
+                    "raw_median_apogee_minus_galah_dex": 0.03468184918165207,
+                    "raw_rmse_dex": 0.06751075483326696,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.007797666845851877,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0015773903578519821,
+                    "calibrated_rmse_dex": 0.061712596009245384
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0009550492172884252,
+                    "raw_median_apogee_minus_galah_dex": -0.0019239876419305801,
+                    "raw_rmse_dex": 0.07128519374324725,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0025802428940487595,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0016113044694066048,
+                    "calibrated_rmse_dex": 0.07132548199204225
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.015291659274969997,
+                    "raw_median_apogee_minus_galah_dex": 0.01388225145637989,
+                    "raw_rmse_dex": 0.04438327405007963,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.004750123361025752,
+                    "calibrated_median_apogee_minus_galah_dex": 0.003340715542435646,
+                    "calibrated_rmse_dex": 0.041935710843714794
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.7432489100398264,
+                  "calibrated": 0.7784311173286114
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 284.207586,
+              "upper_cut": null,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 1932,
+            "training_rows": 5793,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.009758003056049347,
+              "mg_fe": 0.01919499784708023,
+              "si_fe": -0.0355466827750206,
+              "ca_fe": 0.0018111467361450195,
+              "ni_fe": -0.01151324063539505
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 1932,
+                "label_rates": {
+                  "galah": 0.5564182194616977,
+                  "apogee_raw": 0.5652173913043478,
+                  "apogee_calibrated": 0.5605590062111802
+                },
+                "jaccard": {
+                  "raw": 0.8286919831223629,
+                  "calibrated": 0.8210970464135021
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 93,
+                  "galah_negative_apogee_positive_raw": 110,
+                  "galah_positive_apogee_negative_calibrated": 102,
+                  "galah_negative_apogee_positive_calibrated": 110
+                },
+                "union_positive_counts": {
+                  "raw": 1185,
+                  "calibrated": 1185
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0046774134974214236,
+                    "raw_median_apogee_minus_galah_dex": 0.0047533027827739716,
+                    "raw_rmse_dex": 0.05565413055546788,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.005080589558627923,
+                    "calibrated_median_apogee_minus_galah_dex": -0.005004700273275375,
+                    "calibrated_rmse_dex": 0.05568946436375953
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.8848119586296866,
+                  "calibrated": 0.8837289455341776
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 1932,
+                "label_rates": {
+                  "galah": 0.40372670807453415,
+                  "apogee_raw": 0.4057971014492754,
+                  "apogee_calibrated": 0.4446169772256729
+                },
+                "jaccard": {
+                  "raw": 0.534838076545633,
+                  "calibrated": 0.5990243902439024
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 235,
+                  "galah_negative_apogee_positive_raw": 239,
+                  "galah_positive_apogee_negative_calibrated": 166,
+                  "galah_negative_apogee_positive_calibrated": 245
+                },
+                "union_positive_counts": {
+                  "raw": 1019,
+                  "calibrated": 1025
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0046774134974214236,
+                    "raw_median_apogee_minus_galah_dex": 0.0047533027827739716,
+                    "raw_rmse_dex": 0.05565413055546788,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.005080589558627923,
+                    "calibrated_median_apogee_minus_galah_dex": -0.005004700273275375,
+                    "calibrated_rmse_dex": 0.05568946436375953
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.02687519001745567,
+                    "raw_median_apogee_minus_galah_dex": -0.026993032544851303,
+                    "raw_rmse_dex": 0.07049598577077737,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0076801921703754375,
+                    "calibrated_median_apogee_minus_galah_dex": -0.007798034697771072,
+                    "calibrated_rmse_dex": 0.06562311729179887
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.029454285744095594,
+                    "raw_median_apogee_minus_galah_dex": 0.03661271138116717,
+                    "raw_rmse_dex": 0.06742063284373595,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.006092397030925004,
+                    "calibrated_median_apogee_minus_galah_dex": 0.001066028606146574,
+                    "calibrated_rmse_dex": 0.060951653676807147
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.006587173491832077,
+                    "raw_median_apogee_minus_galah_dex": -0.007461755536496639,
+                    "raw_rmse_dex": 0.07218194323806898,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.004776026755687057,
+                    "calibrated_median_apogee_minus_galah_dex": -0.00565060880035162,
+                    "calibrated_rmse_dex": 0.0720392428235011
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.011823360735403979,
+                    "raw_median_apogee_minus_galah_dex": 0.01087801344692707,
+                    "raw_rmse_dex": 0.04410775418036068,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.00031012010000892924,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0006352271884679794,
+                    "calibrated_rmse_dex": 0.042494685482211324
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.7250926018998881,
+                  "calibrated": 0.7633465396670589
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "carbon_oxygen_secondary_support": {
+        "pairs_after_raw_finite_broad_support": 0,
+        "exclusions_relative_to_main_support": 7725,
+        "support": "main support plus zero C/O abundance flags and finite raw [C/Fe] and [O/Fe] in [-0.5,+0.5] dex in both surveys",
+        "eligible_pairs": 0,
+        "status": "no complete common-support pairs",
+        "outcomes": {}
+      },
+      "material_calibration_gain_gate": false
+    },
+    "giants": {
+      "tracer_definition": "Both surveys: 4000 <= Teff <= 5200 K and 1.5 <= logg <= 3.3",
+      "common_main_support": {
+        "pairs_before_support": 11030,
+        "pairs_after_raw_finite_broad_support": 10198,
+        "support": "both surveys finite; |[Fe/H]| <= 0.7 and |[Mg,Si,Ca,Ni/Fe]| <= 0.5 dex on raw values",
+        "eligible_pairs": 10198,
+        "ra_quartile_method": "linear quantiles at 0.25, 0.50, 0.75; exact ties enter higher interval",
+        "apogee_ra_quartile_cuts_deg": [
+          86.00219924999999,
+          105.488405,
+          242.987012
+        ],
+        "outcomes": {
+          "iron_only": {
+            "equal_fold_jaccard_raw": 0.8050115787982612,
+            "equal_fold_jaccard_calibrated": 0.8049608344934054,
+            "equal_fold_jaccard_improvement": -5.074430485585424e-05,
+            "calibrated_better_fold_count": 2,
+            "all_four_fold_support_gates_pass": true,
+            "fold_values_complete": true
+          },
+          "multi_element": {
+            "equal_fold_jaccard_raw": 0.6127151856931006,
+            "equal_fold_jaccard_calibrated": 0.6364774569929811,
+            "equal_fold_jaccard_improvement": 0.02376227129988051,
+            "calibrated_better_fold_count": 4,
+            "all_four_fold_support_gates_pass": true,
+            "fold_values_complete": true
+          }
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "apogee_ra_interval_deg": {
+              "lower_cut": null,
+              "upper_cut": 86.00219924999999,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2550,
+            "training_rows": 7648,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": 0.0008077025413513184,
+              "mg_fe": -0.04573298804461956,
+              "si_fe": 0.012287032790482044,
+              "ca_fe": -0.003203321248292923,
+              "ni_fe": 0.022259797900915146
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 2550,
+                "label_rates": {
+                  "galah": 0.3298039215686275,
+                  "apogee_raw": 0.3270588235294118,
+                  "apogee_calibrated": 0.32745098039215687
+                },
+                "jaccard": {
+                  "raw": 0.8049568965517241,
+                  "calibrated": 0.8060344827586207
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 94,
+                  "galah_negative_apogee_positive_raw": 87,
+                  "galah_positive_apogee_negative_calibrated": 93,
+                  "galah_negative_apogee_positive_calibrated": 87
+                },
+                "union_positive_counts": {
+                  "raw": 928,
+                  "calibrated": 928
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.000529953498375036,
+                    "raw_median_apogee_minus_galah_dex": -0.0007982533425092697,
+                    "raw_rmse_dex": 0.04706556376142961,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0002777490429762824,
+                    "calibrated_median_apogee_minus_galah_dex": 9.449198842048645e-06,
+                    "calibrated_rmse_dex": 0.04706339964347699
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9655704290944307,
+                  "calibrated": 0.9654005753197007
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 2550,
+                "label_rates": {
+                  "galah": 0.23490196078431372,
+                  "apogee_raw": 0.23607843137254902,
+                  "apogee_calibrated": 0.26509803921568625
+                },
+                "jaccard": {
+                  "raw": 0.6120805369127517,
+                  "calibrated": 0.6430412371134021
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 143,
+                  "galah_negative_apogee_positive_raw": 146,
+                  "galah_positive_apogee_negative_calibrated": 100,
+                  "galah_negative_apogee_positive_calibrated": 177
+                },
+                "union_positive_counts": {
+                  "raw": 745,
+                  "calibrated": 776
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.000529953498375036,
+                    "raw_median_apogee_minus_galah_dex": -0.0007982533425092697,
+                    "raw_rmse_dex": 0.04706556376142961,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0002777490429762824,
+                    "calibrated_median_apogee_minus_galah_dex": 9.449198842048645e-06,
+                    "calibrated_rmse_dex": 0.04706339964347699
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04511044179162412,
+                    "raw_median_apogee_minus_galah_dex": 0.04247564822435379,
+                    "raw_rmse_dex": 0.07520987224456835,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0006225462529954373,
+                    "calibrated_median_apogee_minus_galah_dex": -0.00325733982026577,
+                    "calibrated_rmse_dex": 0.06018272582931005
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.014174764273943855,
+                    "raw_median_apogee_minus_galah_dex": -0.011735258623957634,
+                    "raw_rmse_dex": 0.053813814662248466,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.00188773148346181,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0005517741665244102,
+                    "calibrated_rmse_dex": 0.05194772599868647
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0005206706894415558,
+                    "raw_median_apogee_minus_galah_dex": -0.0032782340422272682,
+                    "raw_rmse_dex": 0.06358659602188906,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.003723991937734479,
+                    "calibrated_median_apogee_minus_galah_dex": -0.006481555290520191,
+                    "calibrated_rmse_dex": 0.06369342361371687
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.01632049054925458,
+                    "raw_median_apogee_minus_galah_dex": -0.01953256130218506,
+                    "raw_rmse_dex": 0.042681052971063387,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.005939307351660567,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0027272365987300873,
+                    "calibrated_rmse_dex": 0.039882192050687236
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9216793695506188,
+                  "calibrated": 0.9240206276169858
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 86.00219924999999,
+              "upper_cut": 105.488405,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2549,
+            "training_rows": 7649,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": 0.002133142203092575,
+              "mg_fe": -0.046424828469753265,
+              "si_fe": 0.013541936874389648,
+              "ca_fe": -0.0027070418000221252,
+              "ni_fe": 0.021132782101631165
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 2549,
+                "label_rates": {
+                  "galah": 0.4189878383679874,
+                  "apogee_raw": 0.4060415849352687,
+                  "apogee_calibrated": 0.40800313848568065
+                },
+                "jaccard": {
+                  "raw": 0.8113695090439277,
+                  "calibrated": 0.8125537403267412
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 126,
+                  "galah_negative_apogee_positive_raw": 93,
+                  "galah_positive_apogee_negative_calibrated": 123,
+                  "galah_negative_apogee_positive_calibrated": 95
+                },
+                "union_positive_counts": {
+                  "raw": 1161,
+                  "calibrated": 1163
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0038032882318752696,
+                    "raw_median_apogee_minus_galah_dex": 0.0032255914993584156,
+                    "raw_rmse_dex": 0.05095303596531569,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.005936430434967844,
+                    "calibrated_median_apogee_minus_galah_dex": 0.005358733702450991,
+                    "calibrated_rmse_dex": 0.051156505735021084
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9482079239174435,
+                  "calibrated": 0.947111593171015
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 2549,
+                "label_rates": {
+                  "galah": 0.3142408787759906,
+                  "apogee_raw": 0.31777167516673205,
+                  "apogee_calibrated": 0.34719497842291097
+                },
+                "jaccard": {
+                  "raw": 0.6322188449848024,
+                  "calibrated": 0.649706457925636
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 177,
+                  "galah_negative_apogee_positive_raw": 186,
+                  "galah_positive_apogee_negative_calibrated": 137,
+                  "galah_negative_apogee_positive_calibrated": 221
+                },
+                "union_positive_counts": {
+                  "raw": 987,
+                  "calibrated": 1022
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0038032882318752696,
+                    "raw_median_apogee_minus_galah_dex": 0.0032255914993584156,
+                    "raw_rmse_dex": 0.05095303596531569,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.005936430434967844,
+                    "calibrated_median_apogee_minus_galah_dex": 0.005358733702450991,
+                    "calibrated_rmse_dex": 0.051156505735021084
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04144437550214511,
+                    "raw_median_apogee_minus_galah_dex": 0.04103139042854309,
+                    "raw_rmse_dex": 0.07010160459091487,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.00498045296760816,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0053934380412101746,
+                    "calibrated_rmse_dex": 0.05675741024060848
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.012500172964505129,
+                    "raw_median_apogee_minus_galah_dex": -0.008646730333566666,
+                    "raw_rmse_dex": 0.054577490957980215,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.001041763909884519,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004895206540822983,
+                    "calibrated_rmse_dex": 0.05313693129236769
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0012786708314193901,
+                    "raw_median_apogee_minus_galah_dex": -0.0022880062460899353,
+                    "raw_rmse_dex": 0.06277905239667261,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.003985712631441515,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0049950480461120605,
+                    "calibrated_rmse_dex": 0.06289245046831515
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.019263807141566235,
+                    "raw_median_apogee_minus_galah_dex": -0.02261587232351303,
+                    "raw_rmse_dex": 0.04268912226197262,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0018689749600649284,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0014830902218818665,
+                    "calibrated_rmse_dex": 0.03814131567357815
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.886650002367486,
+                  "calibrated": 0.8890335067545443
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 105.488405,
+              "upper_cut": 242.987012,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2549,
+            "training_rows": 7649,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": 0.00017921626567840576,
+              "mg_fe": -0.04408328980207443,
+              "si_fe": 0.01337537169456482,
+              "ca_fe": -0.0016595348715782166,
+              "ni_fe": 0.021541666239500046
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 2549,
+                "label_rates": {
+                  "galah": 0.3644566496665359,
+                  "apogee_raw": 0.3468026677128286,
+                  "apogee_calibrated": 0.3468026677128286
+                },
+                "jaccard": {
+                  "raw": 0.7986111111111112,
+                  "calibrated": 0.7986111111111112
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 124,
+                  "galah_negative_apogee_positive_raw": 79,
+                  "galah_positive_apogee_negative_calibrated": 124,
+                  "galah_negative_apogee_positive_calibrated": 79
+                },
+                "union_positive_counts": {
+                  "raw": 1008,
+                  "calibrated": 1008
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.002100782909959616,
+                    "raw_median_apogee_minus_galah_dex": -0.002551361918449402,
+                    "raw_rmse_dex": 0.05039847206371877,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0019215666442812104,
+                    "calibrated_median_apogee_minus_galah_dex": -0.002372145652770996,
+                    "calibrated_rmse_dex": 0.05039131984668667
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9579855952983614,
+                  "calibrated": 0.9579494014370215
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 2549,
+                "label_rates": {
+                  "galah": 0.26755590427618675,
+                  "apogee_raw": 0.2569635151039623,
+                  "apogee_calibrated": 0.2879560612004708
+                },
+                "jaccard": {
+                  "raw": 0.6245443499392467,
+                  "calibrated": 0.6484284051222352
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 168,
+                  "galah_negative_apogee_positive_raw": 141,
+                  "galah_positive_apogee_negative_calibrated": 125,
+                  "galah_negative_apogee_positive_calibrated": 177
+                },
+                "union_positive_counts": {
+                  "raw": 823,
+                  "calibrated": 859
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.002100782909959616,
+                    "raw_median_apogee_minus_galah_dex": -0.002551361918449402,
+                    "raw_rmse_dex": 0.05039847206371877,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0019215666442812104,
+                    "calibrated_median_apogee_minus_galah_dex": -0.002372145652770996,
+                    "calibrated_rmse_dex": 0.05039131984668667
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.05130067935396861,
+                    "raw_median_apogee_minus_galah_dex": 0.04862583428621292,
+                    "raw_rmse_dex": 0.07775085295976628,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.00721738955189418,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004542544484138489,
+                    "calibrated_rmse_dex": 0.05886871958634981
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.011911714009073971,
+                    "raw_median_apogee_minus_galah_dex": -0.008420687168836594,
+                    "raw_rmse_dex": 0.05568560523986694,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0014636576854908476,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004954684525728226,
+                    "calibrated_rmse_dex": 0.05441635778069517
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.005849825530252669,
+                    "raw_median_apogee_minus_galah_dex": 0.001705871894955635,
+                    "raw_rmse_dex": 0.06409181732121567,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.004190290658674453,
+                    "calibrated_median_apogee_minus_galah_dex": 4.633702337741852e-05,
+                    "calibrated_rmse_dex": 0.06396170045117515
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.01890431651792596,
+                    "raw_median_apogee_minus_galah_dex": -0.021579787135124207,
+                    "raw_rmse_dex": 0.04379817688639694,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0026373497215740854,
+                    "calibrated_median_apogee_minus_galah_dex": -3.8120895624160767e-05,
+                    "calibrated_rmse_dex": 0.03959624640185069
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9169389997602083,
+                  "calibrated": 0.919106624935637
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 242.987012,
+              "upper_cut": null,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2550,
+            "training_rows": 7648,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": 0.00020904093980789185,
+              "mg_fe": -0.044057171791791916,
+              "si_fe": 0.00972873717546463,
+              "ca_fe": 0.0012098625302314758,
+              "ni_fe": 0.02129323873668909
+            },
+            "outcomes": {
+              "iron_only": {
+                "coordinates": [
+                  "fe_h"
+                ],
+                "heldout_rows": 2550,
+                "label_rates": {
+                  "galah": 0.3847058823529412,
+                  "apogee_raw": 0.3635294117647059,
+                  "apogee_calibrated": 0.36392156862745095
+                },
+                "jaccard": {
+                  "raw": 0.8051087984862819,
+                  "calibrated": 0.8026440037771483
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 130,
+                  "galah_negative_apogee_positive_raw": 76,
+                  "galah_positive_apogee_negative_calibrated": 131,
+                  "galah_negative_apogee_positive_calibrated": 78
+                },
+                "union_positive_counts": {
+                  "raw": 1057,
+                  "calibrated": 1059
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.002830166687513245,
+                    "raw_median_apogee_minus_galah_dex": -0.0030278563499450684,
+                    "raw_rmse_dex": 0.05159326397226856,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.002621125747705353,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0028188154101371765,
+                    "calibrated_rmse_dex": 0.051582219262245384
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.9555021066904356,
+                  "calibrated": 0.955450548171749
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              },
+              "multi_element": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe"
+                ],
+                "heldout_rows": 2550,
+                "label_rates": {
+                  "galah": 0.24392156862745099,
+                  "apogee_raw": 0.26666666666666666,
+                  "apogee_calibrated": 0.28784313725490196
+                },
+                "jaccard": {
+                  "raw": 0.5820170109356014,
+                  "calibrated": 0.6047337278106509
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 143,
+                  "galah_negative_apogee_positive_raw": 201,
+                  "galah_positive_apogee_negative_calibrated": 111,
+                  "galah_negative_apogee_positive_calibrated": 223
+                },
+                "union_positive_counts": {
+                  "raw": 823,
+                  "calibrated": 845
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.002830166687513245,
+                    "raw_median_apogee_minus_galah_dex": -0.0030278563499450684,
+                    "raw_rmse_dex": 0.05159326397226856,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.002621125747705353,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0028188154101371765,
+                    "calibrated_rmse_dex": 0.051582219262245384
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.05191680474900732,
+                    "raw_median_apogee_minus_galah_dex": 0.04812443256378174,
+                    "raw_rmse_dex": 0.08230832143862099,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.007859632957215403,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004067260771989822,
+                    "calibrated_rmse_dex": 0.0643512159397082
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.025087401359250732,
+                    "raw_median_apogee_minus_galah_dex": -0.021551033481955528,
+                    "raw_rmse_dex": 0.06623665557008117,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.015358664183786102,
+                    "calibrated_median_apogee_minus_galah_dex": -0.011822296306490898,
+                    "calibrated_rmse_dex": 0.06319656161263637
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.01710305645431885,
+                    "raw_median_apogee_minus_galah_dex": 0.012571027502417564,
+                    "raw_rmse_dex": 0.0716389701052999,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.018312918984550324,
+                    "calibrated_median_apogee_minus_galah_dex": 0.01378089003264904,
+                    "calibrated_rmse_dex": 0.07193740681594757
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.01970410001911588,
+                    "raw_median_apogee_minus_galah_dex": -0.022524144500494003,
+                    "raw_rmse_dex": 0.046490051257566924,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.001589138717573209,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0012309057638049126,
+                    "calibrated_rmse_dex": 0.042137853175399996
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.904894496715801,
+                  "calibrated": 0.9096758338601819
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "carbon_oxygen_secondary_support": {
+        "pairs_after_raw_finite_broad_support": 8657,
+        "exclusions_relative_to_main_support": 1541,
+        "support": "main support plus zero C/O abundance flags and finite raw [C/Fe] and [O/Fe] in [-0.5,+0.5] dex in both surveys",
+        "eligible_pairs": 8657,
+        "ra_quartile_method": "linear quantiles at 0.25, 0.50, 0.75; exact ties enter higher interval",
+        "apogee_ra_quartile_cuts_deg": [
+          86.097752,
+          104.468501,
+          242.692556
+        ],
+        "outcomes": {
+          "multi_element_plus_c_o": {
+            "equal_fold_jaccard_raw": 0.37075990877619913,
+            "equal_fold_jaccard_calibrated": 0.3966564326172939,
+            "equal_fold_jaccard_improvement": 0.025896523841094754,
+            "calibrated_better_fold_count": 4,
+            "all_four_fold_support_gates_pass": true,
+            "fold_values_complete": true
+          }
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "apogee_ra_interval_deg": {
+              "lower_cut": null,
+              "upper_cut": 86.097752,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2164,
+            "training_rows": 6493,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.0008321283385157585,
+              "mg_fe": -0.04265376925468445,
+              "si_fe": 0.013616487383842468,
+              "ca_fe": -0.0058611854910850525,
+              "ni_fe": 0.024794049561023712,
+              "c_fe": 0.02298862673342228,
+              "o_fe": -0.016663163900375366
+            },
+            "outcomes": {
+              "multi_element_plus_c_o": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe",
+                  "c_fe",
+                  "o_fe"
+                ],
+                "heldout_rows": 2164,
+                "label_rates": {
+                  "galah": 0.16959334565619225,
+                  "apogee_raw": 0.19454713493530498,
+                  "apogee_calibrated": 0.23706099815157117
+                },
+                "jaccard": {
+                  "raw": 0.3424190800681431,
+                  "calibrated": 0.36858475894245724
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 166,
+                  "galah_negative_apogee_positive_raw": 220,
+                  "galah_positive_apogee_negative_calibrated": 130,
+                  "galah_negative_apogee_positive_calibrated": 276
+                },
+                "union_positive_counts": {
+                  "raw": 587,
+                  "calibrated": 643
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0009112942897346277,
+                    "raw_median_apogee_minus_galah_dex": 0.00023015448823571205,
+                    "raw_rmse_dex": 0.045766280048279324,
+                    "calibrated_mean_apogee_minus_galah_dex": 7.916595121886918e-05,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0006019738502800465,
+                    "calibrated_rmse_dex": 0.04575727482513419
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04364241680880068,
+                    "raw_median_apogee_minus_galah_dex": 0.04052780568599701,
+                    "raw_rmse_dex": 0.07201184291908838,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0009886475541162375,
+                    "calibrated_median_apogee_minus_galah_dex": -0.002125963568687439,
+                    "calibrated_rmse_dex": 0.05728893784734214
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.014422022564123194,
+                    "raw_median_apogee_minus_galah_dex": -0.011513687670230865,
+                    "raw_rmse_dex": 0.05266071358865404,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0008055351802807253,
+                    "calibrated_median_apogee_minus_galah_dex": 0.002102799713611603,
+                    "calibrated_rmse_dex": 0.05065377486182884
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0017675489313984823,
+                    "raw_median_apogee_minus_galah_dex": -0.0014860299415886402,
+                    "raw_rmse_dex": 0.062165876142992564,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.00409363655968657,
+                    "calibrated_median_apogee_minus_galah_dex": -0.007347215432673693,
+                    "calibrated_rmse_dex": 0.062275434865473295
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.018681207579393164,
+                    "raw_median_apogee_minus_galah_dex": -0.021671254187822342,
+                    "raw_rmse_dex": 0.042510628796905314,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0061128419816305485,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0031227953732013702,
+                    "calibrated_rmse_dex": 0.03867212020534023
+                  },
+                  "c_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.026280105973864164,
+                    "raw_median_apogee_minus_galah_dex": -0.02720710914582014,
+                    "raw_rmse_dex": 0.08209464288196702,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0032914792404418842,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0042184824123978615,
+                    "calibrated_rmse_dex": 0.07784420502202093
+                  },
+                  "o_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.003165791076935084,
+                    "raw_median_apogee_minus_galah_dex": 0.007972773164510727,
+                    "raw_rmse_dex": 0.12265689047450345,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.013497372823440282,
+                    "calibrated_median_apogee_minus_galah_dex": -0.00869039073586464,
+                    "calibrated_rmse_dex": 0.12335667643409691
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.8290905349185833,
+                  "calibrated": 0.833679006551785
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 1,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 86.097752,
+              "upper_cut": 104.468501,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2164,
+            "training_rows": 6493,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": 0.0004767477512359619,
+              "mg_fe": -0.04276019334793091,
+              "si_fe": 0.014532160013914108,
+              "ca_fe": -0.005476487800478935,
+              "ni_fe": 0.02373163402080536,
+              "c_fe": 0.022416874766349792,
+              "o_fe": -0.01479751244187355
+            },
+            "outcomes": {
+              "multi_element_plus_c_o": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe",
+                  "c_fe",
+                  "o_fe"
+                ],
+                "heldout_rows": 2164,
+                "label_rates": {
+                  "galah": 0.23798521256931607,
+                  "apogee_raw": 0.2444547134935305,
+                  "apogee_calibrated": 0.2911275415896488
+                },
+                "jaccard": {
+                  "raw": 0.39946380697050937,
+                  "calibrated": 0.40836408364083643
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 217,
+                  "galah_negative_apogee_positive_raw": 231,
+                  "galah_positive_apogee_negative_calibrated": 183,
+                  "galah_negative_apogee_positive_calibrated": 298
+                },
+                "union_positive_counts": {
+                  "raw": 746,
+                  "calibrated": 813
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 0.005044817860051473,
+                    "raw_median_apogee_minus_galah_dex": 0.0043480610474944115,
+                    "raw_rmse_dex": 0.049485239929873456,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.005521565611287435,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004824808798730373,
+                    "calibrated_rmse_dex": 0.049536112791334366
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04069123244280591,
+                    "raw_median_apogee_minus_galah_dex": 0.03999103605747223,
+                    "raw_rmse_dex": 0.06827368245912879,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.002068960905124996,
+                    "calibrated_median_apogee_minus_galah_dex": -0.002769157290458679,
+                    "calibrated_rmse_dex": 0.05486164341361299
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0123669738472868,
+                    "raw_median_apogee_minus_galah_dex": -0.00874926894903183,
+                    "raw_rmse_dex": 0.05315214172812392,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0021651861666273087,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0057828910648822784,
+                    "calibrated_rmse_dex": 0.051738729780342024
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.0008432113425849201,
+                    "raw_median_apogee_minus_galah_dex": -0.0001961884554475546,
+                    "raw_rmse_dex": 0.0625523802106828,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.004633276457894015,
+                    "calibrated_median_apogee_minus_galah_dex": -0.00567267625592649,
+                    "calibrated_rmse_dex": 0.06271807168104607
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.021444454075821955,
+                    "raw_median_apogee_minus_galah_dex": -0.024550896137952805,
+                    "raw_rmse_dex": 0.04245071315665107,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.002287179944983403,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0008192621171474457,
+                    "calibrated_rmse_dex": 0.03670735115748568
+                  },
+                  "c_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.02965148234643712,
+                    "raw_median_apogee_minus_galah_dex": -0.029454871080815792,
+                    "raw_rmse_dex": 0.08268392086447159,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.007234607580087325,
+                    "calibrated_median_apogee_minus_galah_dex": -0.007037996314466,
+                    "calibrated_rmse_dex": 0.07752264127994471
+                  },
+                  "o_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.008885981833578178,
+                    "raw_median_apogee_minus_galah_dex": 0.014424178749322891,
+                    "raw_rmse_dex": 0.11908341859035007,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0059115306082953714,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0003733336925506592,
+                    "calibrated_rmse_dex": 0.11889846973006281
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.7611727064919964,
+                  "calibrated": 0.768862888757738
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 104.468501,
+              "upper_cut": 242.692556,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2164,
+            "training_rows": 6493,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.0010562166571617126,
+              "mg_fe": -0.04140029847621918,
+              "si_fe": 0.013947054743766785,
+              "ca_fe": -0.0043669939041137695,
+              "ni_fe": 0.023803040385246277,
+              "c_fe": 0.024074167013168335,
+              "o_fe": -0.013708982616662979
+            },
+            "outcomes": {
+              "multi_element_plus_c_o": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe",
+                  "c_fe",
+                  "o_fe"
+                ],
+                "heldout_rows": 2164,
+                "label_rates": {
+                  "galah": 0.20841035120147874,
+                  "apogee_raw": 0.21857670979667282,
+                  "apogee_calibrated": 0.26386321626617376
+                },
+                "jaccard": {
+                  "raw": 0.36484490398818314,
+                  "calibrated": 0.405777166437414
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 204,
+                  "galah_negative_apogee_positive_raw": 226,
+                  "galah_positive_apogee_negative_calibrated": 156,
+                  "galah_negative_apogee_positive_calibrated": 276
+                },
+                "union_positive_counts": {
+                  "raw": 677,
+                  "calibrated": 727
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": 4.128660883387816e-05,
+                    "raw_median_apogee_minus_galah_dex": -0.0005503545980900526,
+                    "raw_rmse_dex": 0.049405390241370695,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0010149300483278344,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0016065712552517653,
+                    "calibrated_rmse_dex": 0.04941579669823261
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04636759574304709,
+                    "raw_median_apogee_minus_galah_dex": 0.04391103610396385,
+                    "raw_rmse_dex": 0.07234946559376694,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.004967297266827907,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0025107376277446747,
+                    "calibrated_rmse_dex": 0.05575988951612139
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.01453114853325763,
+                    "raw_median_apogee_minus_galah_dex": -0.009814746677875519,
+                    "raw_rmse_dex": 0.05542312529466374,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0005840937894908454,
+                    "calibrated_median_apogee_minus_galah_dex": 0.004132308065891266,
+                    "calibrated_rmse_dex": 0.05348747241445723
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.007406782555456709,
+                    "raw_median_apogee_minus_galah_dex": 0.0025123776867985725,
+                    "raw_rmse_dex": 0.06379729470600341,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.003039788651342939,
+                    "calibrated_median_apogee_minus_galah_dex": -0.001854616217315197,
+                    "calibrated_rmse_dex": 0.06343874761552018
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.022130410246606554,
+                    "raw_median_apogee_minus_galah_dex": -0.0240237838588655,
+                    "raw_rmse_dex": 0.04321594817679521,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0016726301386397221,
+                    "calibrated_median_apogee_minus_galah_dex": -0.00022074347361922264,
+                    "calibrated_rmse_dex": 0.03715724439079177
+                  },
+                  "c_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.02370093526681687,
+                    "raw_median_apogee_minus_galah_dex": -0.023838868364691734,
+                    "raw_rmse_dex": 0.07676628671841326,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.00037323174635146345,
+                    "calibrated_median_apogee_minus_galah_dex": 0.00023529864847660065,
+                    "calibrated_rmse_dex": 0.0730169004131802
+                  },
+                  "o_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.013136096777536006,
+                    "raw_median_apogee_minus_galah_dex": 0.016439024358987808,
+                    "raw_rmse_dex": 0.11560664044605397,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0005728858391269732,
+                    "calibrated_median_apogee_minus_galah_dex": 0.002730041742324829,
+                    "calibrated_rmse_dex": 0.11485933342510342
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.80215567751578,
+                  "calibrated": 0.8101741379196725
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "apogee_ra_interval_deg": {
+              "lower_cut": 242.692556,
+              "upper_cut": null,
+              "lower_inclusive": true,
+              "cut_ties_assigned_to_higher_interval": true
+            },
+            "heldout_rows": 2165,
+            "training_rows": 6492,
+            "training_pair_median_galah_minus_apogee_offsets_dex": {
+              "fe_h": -0.0013897940516471863,
+              "mg_fe": -0.04157794266939163,
+              "si_fe": 0.010157273150980473,
+              "ca_fe": -0.00040381820872426033,
+              "ni_fe": 0.023370902985334396,
+              "c_fe": 0.026149640092626214,
+              "o_fe": -0.013553343713283539
+            },
+            "outcomes": {
+              "multi_element_plus_c_o": {
+                "coordinates": [
+                  "fe_h",
+                  "mg_fe",
+                  "si_fe",
+                  "ca_fe",
+                  "ni_fe",
+                  "c_fe",
+                  "o_fe"
+                ],
+                "heldout_rows": 2165,
+                "label_rates": {
+                  "galah": 0.18983833718244802,
+                  "apogee_raw": 0.23418013856812933,
+                  "apogee_calibrated": 0.27575057736720554
+                },
+                "jaccard": {
+                  "raw": 0.37631184407796103,
+                  "calibrated": 0.403899721448468
+                },
+                "disagreement_orientation": {
+                  "galah_positive_apogee_negative_raw": 160,
+                  "galah_negative_apogee_positive_raw": 256,
+                  "galah_positive_apogee_negative_calibrated": 121,
+                  "galah_negative_apogee_positive_calibrated": 307
+                },
+                "union_positive_counts": {
+                  "raw": 667,
+                  "calibrated": 718
+                },
+                "per_element_residuals": {
+                  "fe_h": {
+                    "raw_mean_apogee_minus_galah_dex": -0.0006611757684825957,
+                    "raw_median_apogee_minus_galah_dex": -0.0012742802500724792,
+                    "raw_rmse_dex": 0.05063661737434586,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.002050969820129782,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0026640743017196655,
+                    "calibrated_rmse_dex": 0.05067382305413871
+                  },
+                  "mg_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.04733963645564491,
+                    "raw_median_apogee_minus_galah_dex": 0.04422733932733536,
+                    "raw_rmse_dex": 0.07851071512243939,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.0057616937862532795,
+                    "calibrated_median_apogee_minus_galah_dex": 0.0026493966579437256,
+                    "calibrated_rmse_dex": 0.06289744290963471
+                  },
+                  "si_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.028440466394118843,
+                    "raw_median_apogee_minus_galah_dex": -0.024294018745422363,
+                    "raw_rmse_dex": 0.06728309302557235,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.01828319324313837,
+                    "calibrated_median_apogee_minus_galah_dex": -0.01413674559444189,
+                    "calibrated_rmse_dex": 0.06365869644862954
+                  },
+                  "ca_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.02337952532319408,
+                    "raw_median_apogee_minus_galah_dex": 0.017371950671076775,
+                    "raw_rmse_dex": 0.07267261024544498,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.02297570711446982,
+                    "calibrated_median_apogee_minus_galah_dex": 0.016968132462352514,
+                    "calibrated_rmse_dex": 0.07254370539859667
+                  },
+                  "ni_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.023590171386651246,
+                    "raw_median_apogee_minus_galah_dex": -0.025633137673139572,
+                    "raw_rmse_dex": 0.04632742597956179,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.00021926840131685104,
+                    "calibrated_median_apogee_minus_galah_dex": -0.0022622346878051758,
+                    "calibrated_rmse_dex": 0.03987207406784871
+                  },
+                  "c_fe": {
+                    "raw_mean_apogee_minus_galah_dex": -0.017462816193439583,
+                    "raw_median_apogee_minus_galah_dex": -0.016401216387748718,
+                    "raw_rmse_dex": 0.08277633159374743,
+                    "calibrated_mean_apogee_minus_galah_dex": 0.008686823899186631,
+                    "calibrated_median_apogee_minus_galah_dex": 0.009748423704877496,
+                    "calibrated_rmse_dex": 0.08137832655054818
+                  },
+                  "o_fe": {
+                    "raw_mean_apogee_minus_galah_dex": 0.011806942846714229,
+                    "raw_median_apogee_minus_galah_dex": 0.01896606106311083,
+                    "raw_rmse_dex": 0.11994052695441444,
+                    "calibrated_mean_apogee_minus_galah_dex": -0.0017464008665693102,
+                    "calibrated_median_apogee_minus_galah_dex": 0.00541271734982729,
+                    "calibrated_rmse_dex": 0.11937075028123009
+                  }
+                },
+                "spearman_normalized_distance_to_solar_box_center": {
+                  "raw": 0.8003283768775556,
+                  "calibrated": 0.8081452254199719
+                },
+                "support_gate": {
+                  "minimum_heldout_rows": 50,
+                  "minimum_union_positive_per_comparison": 10,
+                  "passes": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "material_calibration_gain_gate": null
+    }
+  },
+  "interpretation_limits": [
+    "The result measures agreement on a measured multivariate chemical proxy, not age, formation history or a Solar-neighborhood membership probability.",
+    "GALAH and APOGEE have different selections and share possible calibration lineage; neither is physical ground truth.",
+    "Training-pair offsets remove coordinate medians only and do not establish an absolute Solar abundance scale."
+  ]
+}
