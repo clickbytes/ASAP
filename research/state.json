@@ -4,7 +4,16 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0127",
+  "latest_iteration": "I-0128",
+  "direction_audit": {
+    "date": "2026-12-28",
+    "status": "first retrospective pass complete",
+    "record": "iterations/I-0128.md",
+    "summary": "results/directions-0128.json",
+    "bound_protocol": "protocols/P-0124.md",
+    "check": "node tools/check-directions.mjs",
+    "clock_fit_control": "python -B analysis/directions/check-clock-fit.py"
+  },
   "distortion_research_plan": {
     "document": "docs/DISTORTION-FLOWS.md",
     "date": "2026-12-28",

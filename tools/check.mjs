@@ -9,6 +9,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8').replace(/\r\n/g,'\n');
 const run=p=>execFileSync(process.execPath,[path.join(root,p)],{cwd:root,encoding:'utf8'});
 execFileSync(process.execPath,[path.join(root,'tools/check-submodules.mjs')],{cwd:root,stdio:'inherit'});
+execFileSync(process.execPath,[path.join(root,'tools/check-directions.mjs')],{cwd:root,stdio:'inherit'});
 let total=0;
 for(const name of ['screen','inverse','tomography','fractal/b4f1','fractal/b4f2']){
  const actual=JSON.parse(run('analysis/'+name+'.mjs')), expected=JSON.parse(read('results/'+name+'.json'));

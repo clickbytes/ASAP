@@ -1,5 +1,7 @@
 # Six research flows for ASAP
 
+**Follow-up · [First completed diagnostics for all six flows](../iterations/I-0128.md).** The design below preserves the starting evidence and proposed tests.
+
 **Proposed design · 2026-12-28 · evidence through [I-0127](../iterations/I-0127.md).** These diagrams organize future work. The [completed session](SESSION-2026-12-28.md), protocols, thresholds and hypothesis statuses stay as recorded. No new prediction has been registered or scored here. [P0 and B0](REDSHIFT-MATTER-EVOLUTION.md) remain the primary observational programme.
 
 **What changes when the observation, the source history or the location changes, and which of those changes can we distinguish?** Start with a difference relative to a named reference. Use [information distortion](INFORMATION-DISTORTION.md) for a systematic effect of observation, selection or reconstruction. Use the actual physical quantity for time dilation, enrichment or gravitational shifts. An unexplained residual can have several causes.

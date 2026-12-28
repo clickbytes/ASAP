@@ -1,0 +1,129 @@
+{
+  "iteration": "I-0128",
+  "status": "retrospective diagnostics and synthetic controls",
+  "clock_slopes_synthetic": {
+    "no_stretch": {
+      "rise": 0,
+      "fall": 0,
+      "geometric": 0,
+      "shape": 0
+    },
+    "pure_common": {
+      "rise": 1,
+      "fall": 1,
+      "geometric": 1,
+      "shape": 0
+    },
+    "common_plus_differential": {
+      "rise": 0.8,
+      "fall": 1.2,
+      "geometric": 1,
+      "shape": 0.4
+    }
+  },
+  "hemisphere_residual_fraction_by_depth_model": {
+    "fixed": [
+      0.004036051649,
+      0.01317575888
+    ],
+    "mass_scaled": [
+      0.01605585303,
+      0.05582910033
+    ]
+  },
+  "tng_simulation": {
+    "all_volumes": {
+      "equal_volume": {
+        "gain_nats_per_label": 0.02354333721,
+        "direct_coverage_pct": 84.89726321,
+        "blend_coverage_pct": 87.91689902,
+        "coverage_change_pp": 3.01963581,
+        "direct_width_dex": 0.5731390903,
+        "blend_width_dex": 0.6357104654,
+        "width_change_dex": 0.06257137512
+      },
+      "observed_label": {
+        "gain_nats_per_label": 0.02408505993,
+        "direct_coverage_pct": 84.73282443,
+        "blend_coverage_pct": 87.84987277,
+        "coverage_change_pp": 3.117048346,
+        "direct_width_dex": 0.5731390903,
+        "blend_width_dex": 0.6358105335,
+        "width_change_dex": 0.06267144327
+      }
+    },
+    "equal_volume_gain_nats_per_label_by_omitted_cv": {
+      "9": 0.0201714329,
+      "10": 0.0391967769,
+      "11": 0.01126180182
+    }
+  },
+  "weak_patch": {
+    "grid": {
+      "endpoint_groups": 112,
+      "nonzero_span_groups": 108,
+      "groups_with_a_strict_sign_reversal": 0,
+      "groups_with_a_strictly_smaller_magnitude": 32,
+      "rows": 448,
+      "rows_with_nonzero_accumulation": 324,
+      "rows_with_strict_sign_reversal": 0,
+      "rows_with_strictly_smaller_magnitude": 96,
+      "rows_with_both": 0
+    },
+    "largest_span_years": 516611.6402
+  },
+  "curvature_bound": {
+    "protocol": "P-0124",
+    "scope": "population probability under P-0004 independent Gaussian errors",
+    "h_Gly": 0.7,
+    "magnitude_Gyr_per_Gly2": 0.024,
+    "threshold_Gyr_per_Gly2": 0.02499479329,
+    "max_sd_Gyr_per_Gly2": 0.004563404036,
+    "near_tail": 0.4137170132,
+    "opposite_tail": 3.431370696e-27,
+    "patch_probability_upper": 0.4137170132,
+    "discovery_probability_upper": 0.1953610886,
+    "original_target": 0.8,
+    "target_ruled_out": true
+  },
+  "discovery_replay": {
+    "scope": "P-0004 R1 discovery only, retrospective replay of original seeds",
+    "trials": 400,
+    "fine_anchor_outcomes": {
+      "curvature": 937,
+      "pass": 654,
+      "tangential": 1,
+      "curvature+radius": 3,
+      "curvature+tangential": 4,
+      "curvature+radius+tangential": 1
+    },
+    "trials_by_number_passing_fine_curvature": [
+      57,
+      126,
+      135,
+      69,
+      13
+    ],
+    "enough_fine_curvature": 82,
+    "enough_fine_eligible": 82,
+    "discovery": 77
+  },
+  "masked_line_gain_in_Hbeta_units": {
+    "oxygen": {
+      "equalCell": -0.03998713021,
+      "equalTarget": -0.02902393636,
+      "equalFieldByTarget": -0.02802853087
+    },
+    "sulfur": {
+      "equalCell": 0.05877081678,
+      "equalTarget": 0.04613210989,
+      "equalFieldByTarget": 0.04396172842
+    },
+    "sulfur_omit_GS_middle": {
+      "equalCell": 0.02566411427,
+      "equalTarget": 0.02337125201,
+      "equalFieldByTarget": 0.0233775295
+    },
+    "sulfur_GS_middle_contribution_fraction": 0.6724890557
+  }
+}

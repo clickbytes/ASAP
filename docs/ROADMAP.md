@@ -1,5 +1,7 @@
 # Research graph and decision gates
 
+The [first six-direction review](../iterations/I-0128.md) identifies a sensitivity ceiling for the local multiscale estimator and tests how much two forecast comparisons depend on sample composition. The next observational dependency is compatible external-field coverage, alongside group membership and survey completeness for B0.
+
 The [six research flows](DISTORTION-FLOWS.md) organize proposed work after I-0127. Start by checking measurement transfer and the support for a comparison of galaxy environments. Develop clock and gravity controls in parallel before interpreting sky patterns across scales.
 
 The completed [six-hour research session](SIX-HOUR-RESEARCH-FLOW.md) and its [working log](SESSION-2026-12-28.md) preserve earlier priorities, including gas inventory and inflow controls, radial optical limits, general angular rays, spectral synthesis comparisons and spatially separated stellar samples.
