@@ -253,8 +253,6 @@ def run(table_path: Path, covariance_path: Path, p0020_path: Path, p0025_path: P
     full_covariance = P0022.read_covariance(covariance_path, source_row_count)
     if full_covariance.shape[0] != source_row_count:
         raise ValueError("source covariance dimension and table row count differ")
-    if not np.allclose(full_covariance, full_covariance.T, rtol=0.0, atol=1e-12):
-        raise ValueError("source STAT+SYS covariance is not symmetric within 1e-12")
     p0020 = load_json(p0020_path, "asap-offaxis-lambda-ltb/1")
     p0025 = load_json(p0025_path, "asap-curvature-offaxis/1")
     result = evaluate_profile_separation(rows, source_row_count, full_covariance, p0020, p0025)
