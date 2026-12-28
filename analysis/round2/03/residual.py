@@ -23,7 +23,7 @@ def fit(rows,targets,adjusted,omit=None):
         x[ix]-=x[ix].mean(axis=0);y[ix]-=y[ix].mean(axis=0)
     coef,_,rank,_=np.linalg.lstsq(x,y,rcond=None)
     return {'rank':int(rank),'required_rank':x.shape[1],'coefficient':coef[0],
-            'slopes':coef[1:],'resolved':rank==x.shape[1]}
+            'slopes':coef[1:],'resolved':bool(rank==x.shape[1])}
 
 def synthetic():
     rows=[];ys=[];ratios=[]
@@ -44,6 +44,7 @@ def synthetic():
     assert not fit(aliased,ys,True)['resolved']
     assert abs(raw['coefficient'][0]-adj['coefficient'][0])>1e-4
     assert fit(rows,[-v for v in ys],True)['coefficient'][0]<0
+    json.dumps({'resolved':raw['resolved'],'adjusted_positive_lower95':bool(np.float64(1)>0)})
     return {'suppression':True,'sign':True,'alias_rank_failure':True,'two_term_reconstruction':True}
 
 def score(stage):
@@ -120,7 +121,7 @@ def score(stage):
         result['paired_raw_adjusted_proxy_covariance']=( (len(delta)-1)/len(delta)*centered.T@centered).tolist()
         point=-change;critical=float(t.ppf(.975,len(delta)-1))
         result['adjusted_minus_raw_interval95_dex']=[point-critical*se,point+critical*se]
-        result['adjusted_positive_lower95']=result['designs']['True']['interval95_dex'][0]>0
+        result['adjusted_positive_lower95']=bool(result['designs']['True']['interval95_dex'][0]>0)
     return result
 
 if __name__=='__main__':

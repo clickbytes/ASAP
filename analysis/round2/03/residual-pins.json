@@ -1,6 +1,6 @@
 {
   "protocols/P-0129.md": "a6cf5f987866feb778ff5d9d1c0700c2266f97949e8748e98cbe3b2ee732f7be",
-  "analysis/round2/03/residual.py": "29271e36e8fb37dc3ea6b8c77ae8085d1df45725edcecbc061bb086ba2664858",
+  "analysis/round2/03/residual.py": "d1685046f4b9affa3252e64f839ff9a0068916f98d1181a7b42f363a66b04da9",
   "analysis/round2/03/multiplicity.py": "eae4ed0431534540e49898d8384efd6b746218c02ce13477886f0eb18c91afeb",
   "analysis/round2/03/multiplicity-pins.json": "f69a0ca5a9d01f5e076cf33aa562b01cd521abe7730765986bffee7449302103",
   "analysis/round2/03/multiplicity-result.json": "630de870100b0f5652528d60f822bb7b5713b342458502dbbef08e1ca1b93a9d"
