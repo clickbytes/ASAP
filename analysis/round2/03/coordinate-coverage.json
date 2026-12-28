@@ -1,0 +1,65 @@
+{
+  "kind": "exploratory position candidate audit",
+  "radius_arcsec": 1,
+  "radius_basis": "documented SDSS DR7/DR8 crossmatch radius; no outcome tuning",
+  "shells": {
+    "1": {
+      "b0_rows": 55005,
+      "within_one_arcsec": 45248,
+      "single_candidate": 45248,
+      "reciprocal_single_candidate": 45248,
+      "shifted_RA_one_degree_null_within_one_arcsec": 0,
+      "reciprocal_candidate_FIXED_nonzero": 1
+    },
+    "2": {
+      "b0_rows": 55124,
+      "within_one_arcsec": 41989,
+      "single_candidate": 41989,
+      "reciprocal_single_candidate": 41989,
+      "shifted_RA_one_degree_null_within_one_arcsec": 2,
+      "reciprocal_candidate_FIXED_nonzero": 1
+    },
+    "3": {
+      "b0_rows": 24216,
+      "within_one_arcsec": 16180,
+      "single_candidate": 16180,
+      "reciprocal_single_candidate": 16180,
+      "shifted_RA_one_degree_null_within_one_arcsec": 0,
+      "reciprocal_candidate_FIXED_nonzero": 0
+    },
+    "4": {
+      "b0_rows": 9069,
+      "within_one_arcsec": 4803,
+      "single_candidate": 4803,
+      "reciprocal_single_candidate": 4803,
+      "shifted_RA_one_degree_null_within_one_arcsec": 0,
+      "reciprocal_candidate_FIXED_nonzero": 0
+    }
+  },
+  "candidate_identity_is_not_validated": true,
+  "reciprocal_candidate_abs_z_difference_quantiles": [
+    1.4153042186132447e-08,
+    1.0245766253122457e-07,
+    2.163347308473118e-07,
+    0.0006721651590714112
+  ],
+  "nyu_cz_conversion_assumption_km_s": 299792.458,
+  "nyu_FIXED_counts": {
+    "0": 527359,
+    "1": 31669
+  },
+  "nyu_GOT_counts": {
+    "1": 559028
+  },
+  "nyu_ZTYPE_counts": {
+    "1": 527299,
+    "0": 31669,
+    "2": 37,
+    "4": 11,
+    "3": 12
+  },
+  "collision_to_lss_max_coordinate_component_difference_deg": 8.881784197001252e-16,
+  "collision_flag_semantics_require_primary_documentation": true,
+  "local_ids_uploaded": false,
+  "isolation_labels_created": false
+}

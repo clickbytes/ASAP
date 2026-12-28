@@ -1,0 +1,57 @@
+{
+  "kind": "exploratory exact historical spectrum linkage",
+  "file_bytes": 2597016960,
+  "file_sha256": "5b53f41093b0b79baf6eb1779b4b50cb72e256bb8be4f5e8656b41fc19a348eb",
+  "selected_fields": [
+    "PLATE",
+    "MJD",
+    "FIBERID",
+    "SPECPRIMARY",
+    "PLUG_RA",
+    "PLUG_DEC",
+    "Z"
+  ],
+  "nyu_rows": 559028,
+  "distinct_positive_spectrum_keys": 525902,
+  "duplicate_spectrum_keys": 0,
+  "key_matched_with_single_one_arcsec_position_candidate": 107267,
+  "key_and_single_position_candidate_agree": 107261,
+  "key_and_single_position_candidate_disagree": 6,
+  "key_matched_FIXED_nonzero": 0,
+  "key_matched_nonself_group_root_reference": 18,
+  "key_position_agreement_with_FIXED_zero_and_self_group_root": 107243,
+  "shells": {
+    "1": {
+      "b0_rows": 55005,
+      "no_key_match": 10032,
+      "ambiguous_master_rows": 0,
+      "unique_key_match": 44973,
+      "spectro_primary_nonzero": 44973
+    },
+    "2": {
+      "b0_rows": 55124,
+      "no_key_match": 13443,
+      "ambiguous_master_rows": 0,
+      "unique_key_match": 41681,
+      "spectro_primary_nonzero": 41681
+    },
+    "3": {
+      "b0_rows": 24216,
+      "no_key_match": 8169,
+      "ambiguous_master_rows": 0,
+      "unique_key_match": 16047,
+      "spectro_primary_nonzero": 16047
+    },
+    "4": {
+      "b0_rows": 9069,
+      "no_key_match": 4308,
+      "ambiguous_master_rows": 0,
+      "unique_key_match": 4761,
+      "spectro_primary_nonzero": 4761
+    }
+  },
+  "unique_key_plug_position_residual_arcsec_max": 3.4956378015487073,
+  "synthetic_impossible_plate_null_matches": 0,
+  "local_ids_uploaded": false,
+  "isolation_labels_created": false
+}
