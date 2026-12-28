@@ -1,0 +1,10 @@
+{
+  "protocol": "P-0103",
+  "source_url": "https://github.com/liamconnor/frb_baryon_connor2024/blob/main/data/frbsample_connor0924.csv",
+  "inputs": {
+    "analysis/radial-remote-dipole.py": "441a9a53388f021a57a7be6b9b3122c7f63a5b45208e8e9c0538250d79046915",
+    "analysis/radial-bao-transport.py": "2e9ce56cbfe286dbf2249280dee4e48857805bef8c88da298b4bc431037fbeaa",
+    "analysis/curvature-ltb.py": "37d399c2f47f5c8fa035998353bf37a1bb580c1f52123cd60868215ed9c083bc",
+    ".git/asap-session-inputs/frbsample_connor0924.csv": "d3458b33864623ec148d08944bea631f440dce8c0bdaf24de2c3fb9c20f93148"
+  }
+}
