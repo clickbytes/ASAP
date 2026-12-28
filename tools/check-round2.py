@@ -141,6 +141,7 @@ if __name__ == "__main__":
     for a, b in zip(forward["ratio_envelope_arbitrary_source_timing"], inverse["five_gyr_envelope"], strict=True):
         assert abs(a-b) < 1e-12
     hiatus = check("04/production_hiatus.py")
+    assert check("04/yield_bounds.py")["old_branch_hiatus_threshold_gyr"] > hiatus["critical_hiatus_gyr"]
     assert abs(inverse["lower_bound_minimum_duration_gyr"] - hiatus["critical_hiatus_gyr"]) < 1e-12
     inventory = check("inventory.py")
     assert inventory["lp_checks"] == 60 and inventory["max_absolute_grid_gap"] < 0.0002
