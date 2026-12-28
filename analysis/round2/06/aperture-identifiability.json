@@ -1,0 +1,41 @@
+{
+  "scope": "exploratory aggregate reuse; no target rows or new scores",
+  "source_sha256": "b4b7e50bb72c2f995066c0bdae64fb6707175bea8beb175754af33cae1d7a42f",
+  "cells": [
+    {
+      "field": "GN",
+      "historical_cell_label": "low",
+      "n": 21,
+      "interaction_mae_dex": 0.041349758943380346,
+      "interaction_median_dex": 0.015180739039310165
+    },
+    {
+      "field": "GN",
+      "historical_cell_label": "high",
+      "n": 30,
+      "interaction_mae_dex": 0.043271200327253324,
+      "interaction_median_dex": -0.004404367853741764
+    },
+    {
+      "field": "GS",
+      "historical_cell_label": "low",
+      "n": 63,
+      "interaction_mae_dex": 0.03589706361530685,
+      "interaction_median_dex": -0.0038622800988277195
+    },
+    {
+      "field": "GS",
+      "historical_cell_label": "high",
+      "n": 32,
+      "interaction_mae_dex": 0.0411549853407563,
+      "interaction_median_dex": 0.013910810371049243
+    }
+  ],
+  "total_paired_rows": 146,
+  "pooled_interaction_mae_dex": 0.039349010180117265,
+  "lower_bound_on_max_of_two_aperture_effect_maes_dex": 0.019674505090058633,
+  "individual_aperture_correction_upper_bound": "unbounded without additional assumptions",
+  "marginal_errors_determine_paired_variance": false,
+  "synthetic_gauge_checks": 2,
+  "runtime_s": 0.0006763999990653247
+}

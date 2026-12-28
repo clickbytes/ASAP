@@ -1,0 +1,57 @@
+# Two radiochronometer ratios: what is identifiable?
+
+2026-12-28. Exploratory algebra and deterministic checks, no new measured abundances or predictions scored. This revisits the original isotope-clock idea rather than the supernova observer-time proxy. See [the inverse-time counterexample](../../../docs/INVERSE-TIME.md), [historical actinide feasibility code](../../actinide-isotope-information.py), [mixed-age bounds](../../lead-mixed-age-bounds.py) and [Re charge-history model](../../re187-charge-exposure.py). Historical numerical anchors are reused explicitly; no new evaluated nuclear release is claimed.
+
+For a single closed coeval population with a stable denominator D and no differential transport, write natural-log ratios as `y_i = p_i - lambda_i A - k_i H`. Here A is elapsed source proper time since the stipulated production/reset event in Gyr, p_i is the initial log ratio, and H is accumulated bare-Re residence in years in the simplified neutral/bare two-state model. The Re coefficient is the excess bare hazard over neutral hazard. This is not cosmic epoch t_U or an individual atom's universally readable birth date. Continuous charge states require integrated state-dependent hazards; one H cannot reconstruct their sequence.
+
+Common dilution cancels only when it multiplies numerator and denominator equally. Mixing populations of different production histories or ages is a sum of surviving abundances, not the exponential at their average age. Adding pristine material can preserve a heavy-element ratio; adding another enriched component generally does not. These are assumptions to test, not nuisance parameters automatically removed by taking ratios.
+
+## Rank results
+
+The [calculation](isotope_rank.py) emits [the deterministic record](isotope-rank.json). Its matrices are Jacobians in the specified parameter units. Numerical condition numbers would change under rescaling; the report therefore emphasizes rank and explicit null directions.
+
+| Observations and assumptions | Unknowns | Rank / nullity | Consequence |
+|---|---:|---|---|
+| U/D and Re/D; independent initial ratios | p_U, p_Re, A, H | 2 / 2 | Two ratios cannot determine production, age and charge exposure. |
+| U/D and Re/D; one common production shift about known relative yields | p, A, H | 2 / 1 | Sharing production still leaves an exact continuum. |
+| U/D and Th/D; one common production shift, fixed rates | p, A | 2 / 0 | Locally solvable only because the initial U/Th ratio is fixed by assumption. |
+| U/D, Th/D and Re/D; one common production shift across all three | p, A, H | 3 / 0 | Conditional mathematical solution; common relative yields across these species are not established by this calculation. |
+| Same three ratios; three independent production offsets | p_U, p_Th, p_Re, A, H | 3 / 2 | The apparent solution disappears when production freedom is restored. |
+
+**R2-01-I01.** Two ratios with one free shared production shift, age and a charge exposure have at least one local null direction in this model. Status: derived identity; units as above; falsifier: a correct Jacobian with rank three for two scalar observations. The matrix null vectors are saved and their residuals checked below 1e-12. Physical positivity can bound a null family, but does not normally turn an interior continuum into an independent measurement. A boundary-selected unique point is not robust identifiability.
+
+## Shared denominators and uncertainty
+
+`ln(U/D) - ln(Th/D) = ln(U/Th)`. Thus U/D, Th/D and U/Th have only two independent coordinates. The third pairwise ratio supplies a consistency check, not another clock. Their observational covariance and their nuclear production covariance are separate objects.
+
+The deliberately synthetic uncertainty example assumes independent 0.1 dex errors on U, Th and D. The two denominator-sharing ratios then have covariance matrix `[[0.02,0.01],[0.01,0.02]] dex²`. Their difference has variance 0.02 dex², since the denominator cancels. Ignoring the covariance would give 0.04 dex². Real spectral fitting can also correlate numerator abundances, so this is not a measured error model.
+
+Using historical 238U and 232Th half-lives 4.468 and 14.05 Gyr gives 21.76324 Gyr per dex in U/Th. This fixture's measurement-only age uncertainty is 3.07779 Gyr. A separate 0.1 dex production-ratio uncertainty gives 2.17632 Gyr; adding it in quadrature is justified only if independent. In general `Var(A)=[Var(p)+Var(y)-2 Cov(p,y)]/(lambda_U-lambda_Th)^2`, with consistent log units, plus rate uncertainty and model discrepancy. No finite data-only age uncertainty follows if the initial ratio is unconstrained.
+
+The neutral/bare Re anchors are 42.3 Gyr and 32.9 years. About 0.77778 bare-ion years yields the same extra integrated hazard as one neutral-decay Gyr in this two-state model. The measured bare half-life uncertainty is not negligible: [Bosch et al. (1996)](https://doi.org/10.1103/PhysRevLett.77.5190) report 32.9 ± 2.0 years. Reading level: primary abstract and selected full-text passages. These endpoints validate an environmental mechanism, not a population's ionization residence time. The historical neutral 42.3 Gyr anchor is not asserted to be the newest evaluation.
+
+## Feasible measurements and alternatives
+
+[Cayrel et al. (2001)](https://www.nature.com/articles/35055507), read at the primary abstract and selected spectral-line excerpt, demonstrate a uranium abundance measurement in a very metal-poor star and explicitly retain production-model dependence. This establishes that stellar actinide chronometry is operationally possible in exceptional spectra; it does not establish routine isotope-resolved U/Re/Th measurements in distant galaxies. Observed ionic lines require atomic oscillator strengths, atmosphere and blending models; ordinary U II line abundances are not automatically a measurement of 235U/238U. Upper limits require censored likelihoods rather than symmetric Gaussian ratio errors.
+
+Two isotope ratios such as 238U/232Th and 235U/238U can add different decay responses but still require initial production ratios and isotope resolution. Their shared U numerator/denominator creates covariance with the opposite sign in the chosen coordinates. [The earlier actinide study](../../actinide-isotope-information.py) already treats production scenarios; reuse must preserve that lineage rather than present the ratios as newly independent evidence.
+
+Laboratory mineral isochrons or parent/daughter systems offer a different route: multiple subsamples can constrain an initial daughter intercept if they share formation age and closure but vary parent abundance. That supplies additional observations and chemical structure, rather than solving three unknowns with two numbers. Re/Os needs initial Os, radiogenic versus nonradiogenic contributions, nucleosynthetic production, possible neutron capture and stellar processing. It cannot be substituted for an ideal stable-denominator survival ratio without a network model.
+
+The practical next discriminator is an independently calibrated formation/reset age or production constraint on the same material, coupled to a separately constrained charge exposure. A third ratio helps only if its nuisance response is not a new independent unknown. An independent stellar-age estimate constrains stellar formation, not automatically the earlier nucleosynthesis epoch. Neither common dilution nor proximity of nuclear masses proves identical production response. No H0–H6 status changes.
+
+Execution: `python -B analysis/round2/01/isotope_rank.py` took 0.289 s wall time with process TEMP/TMP from the `round2-01` build job. Output is the linked JSON research record; no third-party data are bundled. Checks cover rank/null residuals, shared-denominator closure and covariance arithmetic. This is internal analytical/software validation, not independent observational replication.
+
+## Published same-star pair sensitivity
+
+The follow-up [script](published_pair_sensitivity.py) reads the already-used literal anchors and production brackets directly from [P-0062's implementation](../../lead-mixed-age-bounds.py), records its byte checksum, and emits [derived quantities only](published-pair-sensitivity.json). These are the CS 31082-001 LTE inputs already analyzed in [I-0063](../../../iterations/I-0063.md); no new stellar observations or external table are imported. [Plez et al. (2004), primary paper](https://lucris.lub.lu.se/ws/files/4747584/624413.pdf) was checked at selected abundance, chronology and LTE-caution passages. It cites the prior U/Th determinations and discusses elemental Pb as a daughter-budget constraint; LTE/NLTE effects and initial Pb prevent treating it as an ideal daughter clock. This is source verification of prior inputs, not a new covariance measurement or a claim that the dated analysis is current.
+
+**R2-01-I02.** The inherited anchors imply log10(U/Th)=−0.94 and log10(Pb/Th)=+0.43. Under the explicitly conditional independent-element-error assumption, their covariance matrix is `[[0.0146,0.0025],[0.0025,0.0250]] dex²`. The off-diagonal term is the shared Th error. Their difference cancels Th exactly. Status: deterministic propagation of previously reported inputs; falsifier: a same-input algebraic replay violating this cancellation. It is not a measured joint covariance: atmosphere, continuum and atomic-data systematics may correlate the elemental abundances.
+
+The quoted U and Th error magnitudes allow a U/Th ratio-error range 0.06–0.16 dex over the mathematically possible correlation interval −1 to +1. This corresponds to measurement-only age sensitivities 1.306–3.482 Gyr; zero correlation gives 2.630 Gyr. These are sensitivity scenarios, not confidence intervals and not evidence for any correlation value. Without the joint abundance-error decomposition, selecting the smallest number would be unjustified.
+
+The historical production brackets span 0.20, 0.20 and 0.50 dex. Their full conditional age widths are 4.353, 4.353 and 10.882 Gyr before other uncertainty or feasibility constraints. Their widths are not standard deviations. This makes the production dependency quantitatively comparable to the measurement uncertainty without fitting a new age. Preserve I-0063's stronger model-dependent mixture results separately: its first bracket was nominally infeasible under its external age cap, and its broad bracket allowed either all or none of the surviving thorium above eight Gyr. Nothing here rescues the failed scenario by retuning production.
+
+A U/Th plus Pb/Th pair therefore provides actual published abundance information but does not independently measure charge history. Re sensitivity from the preceding section is not a third observed ratio in this star's inherited input set. A measured Re abundance alone would also require isotope separation, production and a daughter/transport model before claiming bare-ion exposure. The feasible next step is a published joint systematic-error decomposition and independent production/reset constraints, rather than counting denominator-sharing ratios as independent clocks.
+
+Execution: `python -B analysis/round2/01/published_pair_sensitivity.py` passed its deterministic covariance/cancellation assertions in 0.097 s wall time using the same build-drive environment. No likelihood, empirical score, new age estimate, production optimization or external table reproduction was performed.

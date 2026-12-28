@@ -1,0 +1,17 @@
+{
+  "scope": "synthetic algebra; P-0128 outcome not read",
+  "benchmark_dex": 0.005,
+  "adopted_proxy_slope": -0.214,
+  "required_double_ratio_log10_change": -0.023364485981308414,
+  "required_double_ratio_factor": 0.947622827552884,
+  "single_denominator_line_gain_factor_for_positive_benchmark": 1.0552721725608631,
+  "four_coherent_line_log10_gain_magnitude": 0.0058411214953271035,
+  "synthetic_mixing": {
+    "equal_Hbeta_weight": 0.5,
+    "proxy_of_sum_minus_weighted_component_proxy_dex": -0.020738742783725783,
+    "weight_for_positive_benchmark": 0.45635235629406995,
+    "weight_change": -0.04364764370593005
+  },
+  "synthetic_assertions": 5,
+  "runtime_s": 2.3900007363408804e-05
+}

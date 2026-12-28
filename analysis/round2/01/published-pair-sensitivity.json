@@ -1,0 +1,65 @@
+{
+  "kind": "published_anchor_algebra_not_new_empirical_score",
+  "source": "analysis/lead-mixed-age-bounds.py",
+  "source_sha256": "4d7e7123eaa7842852933178cc341ec1064db6d3a976fe91986d13b4c497c5c8",
+  "derived_log10_ratios": {
+    "U_Th": -0.94,
+    "Pb_Th": 0.42999999999999994
+  },
+  "independent_element_error_covariance_dex2": [
+    [
+      0.0146,
+      0.0025000000000000005
+    ],
+    [
+      0.0025000000000000005,
+      0.025
+    ]
+  ],
+  "correlation_sensitivity": [
+    {
+      "assumed_U_Th_error_correlation": -1,
+      "log_U_Th_sigma_dex": 0.16,
+      "measurement_only_age_sigma_gyr": 3.4821183874396513
+    },
+    {
+      "assumed_U_Th_error_correlation": 0,
+      "log_U_Th_sigma_dex": 0.12083045973594572,
+      "measurement_only_age_sigma_gyr": 2.629662285058269
+    },
+    {
+      "assumed_U_Th_error_correlation": 1,
+      "log_U_Th_sigma_dex": 0.05999999999999999,
+      "measurement_only_age_sigma_gyr": 1.305794395289869
+    }
+  ],
+  "historical_production_bracket_width_age_sensitivity_gyr": [
+    {
+      "log10_initial_U_Th_interval": [
+        -0.26,
+        -0.06
+      ],
+      "full_age_width_gyr": 4.352647984299565
+    },
+    {
+      "log10_initial_U_Th_interval": [
+        -0.4,
+        -0.2
+      ],
+      "full_age_width_gyr": 4.352647984299565
+    },
+    {
+      "log10_initial_U_Th_interval": [
+        -0.6,
+        -0.1
+      ],
+      "full_age_width_gyr": 10.88161996074891
+    }
+  ],
+  "limits": [
+    "Quoted errors are not an observed joint covariance",
+    "Production brackets are historical sensitivity scenarios, not measured yields",
+    "Pb is elemental total, not a pure radiogenic daughter isotope",
+    "No external tables reproduced; no new abundance likelihood fitted"
+  ]
+}

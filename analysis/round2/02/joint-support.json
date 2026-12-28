@@ -1,0 +1,35 @@
+{
+  "scope": "exact key support only, not conservative consistency subset or scientific selection",
+  "columns_read_B0": [
+    "plate",
+    "mjd",
+    "fiberid",
+    "ra",
+    "dec"
+  ],
+  "rows_full": 143414,
+  "rows_matched": 107462,
+  "plates_matched": 1892,
+  "global_information_retention_relative_full": [
+    0.66102025343931,
+    0.6936148279007065,
+    0.7346692760805186,
+    0.7439795211837857,
+    0.7544814843915291,
+    0.7591007948820511,
+    0.763087373659968,
+    0.7788822329048293
+  ],
+  "plate_residual_information_retention_relative_full_plate_residual": [
+    0.6265033854949351,
+    0.6952776325868582,
+    0.7092312587563652,
+    0.7329695528660495,
+    0.7461524719608155,
+    0.7519987181364051,
+    0.7565986374526021,
+    0.7578065562096047
+  ],
+  "local_ids_exported": false,
+  "runtime_seconds": 2.9967212000046857
+}

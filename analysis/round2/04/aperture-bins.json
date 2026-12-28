@@ -1,0 +1,112 @@
+{
+  "status": "analytic sensitivities at nominal frozen bin edges; not observed pair mismatches",
+  "metadata_sha256_LF": "dc45330d28b37f8c707ae686d493c782e19ea094cfc5c8ccc13fd65df713d0d4",
+  "outcomes_accessed": false,
+  "cosmology": {
+    "H0": 70,
+    "Omega_m": 0.3
+  },
+  "weighted_metadata_balance": {
+    "z": -0.00031227409636359,
+    "log_mass": 0.004191490591483261,
+    "D4000": -0.0004102480931150141,
+    "log2_radius_arcsec": 0.00040430322528337264,
+    "radius_arcsec": -0.0012298928988268897
+  },
+  "angular_radius_same_bin_max_ratio": 1.4142135623730951,
+  "bins": [
+    {
+      "redshift_bin": 1,
+      "nominal_edges": [
+        0.02,
+        0.04
+      ],
+      "DA_edge_ratio": 1.9525625311686672,
+      "physical_half_light_radius_possible_ratio": 2.7613404129602683,
+      "fractional_DA_response_to_300_km_s": 0.033120039767098264,
+      "d_ln_DA_dz_at_bin_center": 32.133133109502054
+    },
+    {
+      "redshift_bin": 2,
+      "nominal_edges": [
+        0.04,
+        0.06
+      ],
+      "DA_edge_ratio": 1.4648829681843052,
+      "physical_half_light_radius_possible_ratio": 2.0716573608955997,
+      "fractional_DA_response_to_300_km_s": 0.0197699908183682,
+      "d_ln_DA_dz_at_bin_center": 18.815536958971535
+    },
+    {
+      "redshift_bin": 3,
+      "nominal_edges": [
+        0.06,
+        0.08
+      ],
+      "DA_edge_ratio": 1.3025129018055344,
+      "physical_half_light_radius_possible_ratio": 1.842031410899322,
+      "fractional_DA_response_to_300_km_s": 0.014044267704927439,
+      "d_ln_DA_dz_at_bin_center": 13.116403539159547
+    },
+    {
+      "redshift_bin": 4,
+      "nominal_edges": [
+        0.08,
+        0.1
+      ],
+      "DA_edge_ratio": 1.2214626328795373,
+      "physical_half_light_radius_possible_ratio": 1.7274090213501905,
+      "fractional_DA_response_to_300_km_s": 0.010859995431299903,
+      "d_ln_DA_dz_at_bin_center": 9.95640588445923
+    },
+    {
+      "redshift_bin": 5,
+      "nominal_edges": [
+        0.1,
+        0.12
+      ],
+      "DA_edge_ratio": 1.1729347498445408,
+      "physical_half_light_radius_possible_ratio": 1.6587802310088433,
+      "fractional_DA_response_to_300_km_s": 0.00883094037606219,
+      "d_ln_DA_dz_at_bin_center": 7.9502982636370225
+    },
+    {
+      "redshift_bin": 6,
+      "nominal_edges": [
+        0.12,
+        0.14
+      ],
+      "DA_edge_ratio": 1.1406638460281366,
+      "physical_half_light_radius_possible_ratio": 1.6131422811616467,
+      "fractional_DA_response_to_300_km_s": 0.007423939698515037,
+      "d_ln_DA_dz_at_bin_center": 6.565313068618294
+    },
+    {
+      "redshift_bin": 7,
+      "nominal_edges": [
+        0.14,
+        0.16
+      ],
+      "DA_edge_ratio": 1.1176793400547949,
+      "physical_half_light_radius_possible_ratio": 1.5806372810897014,
+      "fractional_DA_response_to_300_km_s": 0.006390187263493102,
+      "d_ln_DA_dz_at_bin_center": 5.552840425515625
+    },
+    {
+      "redshift_bin": 8,
+      "nominal_edges": [
+        0.16,
+        0.18
+      ],
+      "DA_edge_ratio": 1.1004961838039926,
+      "physical_half_light_radius_possible_ratio": 1.556336628475441,
+      "fractional_DA_response_to_300_km_s": 0.0055979647954958875,
+      "d_ln_DA_dz_at_bin_center": 4.781275287291109
+    }
+  ],
+  "limitations": [
+    "Bin edges may extend past original shell support; these are conservative nominal-bin envelopes.",
+    "Angular half-light-radius matching does not directly match fibre coverage or radial emission profiles.",
+    "Velocity sensitivity is a first-order conditional distance-assignment term, not a full Doppler flux correction."
+  ]
+}

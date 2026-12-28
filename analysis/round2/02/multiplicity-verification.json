@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "scope": "P-0128 independent metadata-only verifier",
+    "outcome_access": false,
+    "synthetic_checks": 7,
+    "pre_covariate_counts": [
+      [
+        34628,
+        6231
+      ],
+      [
+        32570,
+        5566
+      ],
+      [
+        13084,
+        1866
+      ],
+      [
+        4156,
+        416
+      ]
+    ],
+    "finite_rows": 98517,
+    "retained_counts_by_shell_label": {
+      "0": {
+        "1": 28423,
+        "2": 28470,
+        "3": 9893,
+        "4": 1318
+      },
+      "1": {
+        "1": 5004,
+        "2": 4853,
+        "3": 1459,
+        "4": 152
+      }
+    },
+    "strata": 377,
+    "blocks": 101,
+    "weight_sum": 9656.715748767348,
+    "runtime_seconds": 17.656555599998683
+  },
+  "outcome": {
+    "scope": "released independent P-0128 outcome verification",
+    "supported": true,
+    "standardized_difference_dex": 0.0030262021066719195,
+    "raw_clean_difference_dex": 0.010961540646434287,
+    "common_support_unweighted_difference_dex": 0.010522030100350577,
+    "shell_estimates_dex": {
+      "1": 0.0037551611004693597,
+      "2": 0.0024049993898977574,
+      "3": 0.002880809358981565,
+      "4": 0.0006945395542479156
+    },
+    "within_class_balance": {
+      "z": -0.00031227409636358977,
+      "lgm_tot_p50": 0.00419149059148307,
+      "d4000": -0.0004102480931149707,
+      "petror50_r": -0.0012298928988268272,
+      "log2radius": 0.00040430322528333957
+    },
+    "jackknife_variance": 2.701832850204395e-07,
+    "jackknife_interval95_dex": [
+      0.0019949504194722747,
+      0.004057453793871565
+    ],
+    "jackknife_replicate_range_dex": [
+      0.0029024257459104464,
+      0.0032098264597371145
+    ],
+    "jackknife_blocks": 101,
+    "outcome_rows_retained": 79572,
+    "gate_pass": false
+  },
+  "comparison_absolute_errors": {
+    "primary": 4.683753385137379e-17,
+    "interval": 1.3444106938820255e-16,
+    "replicate_range": 1.0408340855860843e-16,
+    "shells": 3.8716859579457363e-16
+  },
+  "command": "python -B analysis/round2/02/verify-multiplicity.py $STAGE --score",
+  "implementation_commit": "1393a72",
+  "release": "explicit coordinator release after primary score",
+  "scope": "independent aggregation on shared source data and identity ledger; not independent validation"
+}

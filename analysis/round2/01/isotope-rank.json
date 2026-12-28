@@ -1,0 +1,176 @@
+{
+  "kind": "analytic_rank_and_stipulated_uncertainty",
+  "units": {
+    "age": "Gyr",
+    "bare_exposure": "year",
+    "ratios": "natural log; synthetic errors in dex"
+  },
+  "cases": {
+    "two_ratios_independent_production_age_charge": {
+      "observations": 2,
+      "parameters": 4,
+      "rank": 2,
+      "nullity": 2,
+      "matrix": [
+        [
+          1,
+          0,
+          -0.1551358953804712,
+          0
+        ],
+        [
+          0,
+          1,
+          -0.016386458169265847,
+          -0.0210683033440982
+        ]
+      ],
+      "null_vectors": [
+        [
+          0.1532820037889365,
+          0.016187046264954007,
+          0.9880498862820368,
+          -0.00017048671152128963
+        ],
+        [
+          -2.613596944503082e-05,
+          0.021060869338601157,
+          -0.000168471451310042,
+          0.9997781807566034
+        ]
+      ]
+    },
+    "two_ratios_shared_production_age_charge": {
+      "observations": 2,
+      "parameters": 3,
+      "rank": 2,
+      "nullity": 1,
+      "matrix": [
+        [
+          1,
+          -0.1551358953804712,
+          0
+        ],
+        [
+          1,
+          -0.016386458169265847,
+          -0.0210683033440982
+        ]
+      ],
+      "null_vectors": [
+        [
+          0.023283219550280752,
+          0.1500827354828397,
+          0.988399243320917
+        ]
+      ]
+    },
+    "u_th_shared_production_known_charge": {
+      "observations": 2,
+      "parameters": 2,
+      "rank": 2,
+      "nullity": 0,
+      "matrix": [
+        [
+          1,
+          -0.1551358953804712
+        ],
+        [
+          1,
+          -0.04933431890106372
+        ]
+      ],
+      "null_vectors": []
+    },
+    "u_th_re_one_shared_production_age_charge": {
+      "observations": 3,
+      "parameters": 3,
+      "rank": 3,
+      "nullity": 0,
+      "matrix": [
+        [
+          1,
+          -0.1551358953804712,
+          0
+        ],
+        [
+          1,
+          -0.04933431890106372,
+          0
+        ],
+        [
+          1,
+          -0.016386458169265847,
+          -0.0210683033440982
+        ]
+      ],
+      "null_vectors": []
+    },
+    "u_th_re_independent_production_age_charge": {
+      "observations": 3,
+      "parameters": 5,
+      "rank": 3,
+      "nullity": 2,
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          -0.1551358953804712,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -0.04933431890106372,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -0.016386458169265847,
+          -0.0210683033440982
+        ]
+      ],
+      "null_vectors": [
+        [
+          0.15310022462409154,
+          0.04868696111177515,
+          0.01616784983116515,
+          0.9868781447943613,
+          -0.0001702845555115494
+        ],
+        [
+          -2.60740121647983e-05,
+          -8.291721448563615e-06,
+          0.021060875880752762,
+          -0.00016807207707056912,
+          0.9997781806532415
+        ]
+      ]
+    }
+  },
+  "three_pairwise_ratios_rank": 2,
+  "synthetic_shared_denominator_covariance_dex2": [
+    [
+      0.02,
+      0.01
+    ],
+    [
+      0.01,
+      0.02
+    ]
+  ],
+  "u_th_age_gyr_per_dex": 21.76323992149782,
+  "synthetic_u_th_age_sigma_gyr_measurement_only": 3.077786905816179,
+  "production_ratio_sigma_0p1_dex_age_sigma_gyr": 2.1763239921497823,
+  "re_neutral_gyr_equivalent_bare_years": 0.7777777783827161,
+  "limits": [
+    "No measured abundance or age fitted",
+    "Common production response is an assumption, not an empirical fact",
+    "Charge exposure is an integrated two-state hazard, not a recovered history",
+    "Numerical condition numbers depend on parameter units; rank does not"
+  ]
+}
