@@ -105,3 +105,37 @@ flowchart TD
 | Solar-like tags | Quantify agreement and detector recovery as two prerequisites to a credible search. | Multielement GALAH–APOGEE transfer improves but misses the absolute agreement gate. Matched Kepler yields have a confidence interval spanning zero. Gaia RVS spectral support and injected recovery remain separate checks. [I-0075](../iterations/I-0075.md), [I-0086](../iterations/I-0086.md), [P-0084](../protocols/P-0084.md), [P-0089](../protocols/P-0089.md). |
 
 Three concurrent Luna xhigh worker roles have been reused across protocol design, implementation and independent review, alongside lead scoring and publishing. The exact timing and additional work are in the [session log](SESSION-2026-12-28.md). The programme continues from the strongest remaining distinguishable question rather than moving every branch through an equal number of experiments.
+
+## Adaptive decisions at 08:41 UTC
+
+```mermaid
+flowchart TD
+    Past["One emission event provides an observation at an inferred epoch"] --> State["Forecast a later population state"]
+    State --> Cams["Score on explicit merger-tree lineages and preserve unavailable labels"]
+    Cams --> Stable["Check simulation-family transfer, stochastic histories, and proper interval calibration"]
+    State --> Obs["Map gas composition to aperture-dependent spectra"]
+    Obs --> Lines["Check actual line availability and test weak or missing fluxes"]
+    Lines --> Decision["Update only if held-out forecast scores support using the new information"]
+    Past --> Clock["Separate signal travel, observer/source durations, and local decay history"]
+    Clock --> Re["Use charge state and production as explicit controls"]
+    Clock --> Sn["Compare rise and fall on paired observer-time measurements"]
+    Past --> Geo["Test a specified profile with independent measurement operators"]
+    Geo --> Nuis["After calibration, plasma and velocity nuisance projection, report remaining shape information"]
+    Past --> Tags["Measure repeatable chemical similarity in the Milky Way"]
+    Tags --> Support["Require instrument agreement and common sky support for maps"]
+    Support --> Planets["Test observable recovery in a comparable target cohort before any occurrence claim"]
+    Stable --> Record["Review, retain failures, publish and verify"]
+    Decision --> Record
+    Re --> Record
+    Sn --> Record
+    Nuis --> Record
+    Planets --> Record
+```
+
+| Direction | Priority decision at this checkpoint | Next falsifiable evaluation |
+|---|---|---|
+| Later gas composition | Primary. Native simulated midpoints help when accurate, but line formation can erase the gain. Matched photometric errors and shared foreground assumptions belong in interval calibration. | Score a selective update on the same simulated histories and build a measurement validation using independent real ionized-gas diagnostics. [I-0096](../iterations/I-0096.md), [I-0102](../iterations/I-0102.md), [I-0104](../iterations/I-0104.md), [P-0105](../protocols/P-0105.md). |
+| Stochastic future | Same initial conditions give a controlled way to ask what survives stochastic evolution. Exact single-particle identity gave inadequate support. | Evaluate the frozen core-particle overlap and permit a bound only for its matched, available descendants. [I-0109](../iterations/I-0109.md), [P-0109](../protocols/P-0109.md). |
+| Clocks | Keep radiation travel, observed timescale, charge state, production and mixture separate. Restrict conclusions to observable ratios and measured endpoint physics. | Compare independently identified clocks and template variants, retaining rest-frame and plasma covariates. [I-0094](../iterations/I-0094.md), [I-0106](../iterations/I-0106.md), [I-0108](../iterations/I-0108.md). |
+| Geometry | The chosen fixed template does not resolve a distance in the ACT-like pair and FRB dispersion designs. The extended central spectral distortion is below its declared comparison limit. | Advance only when a distinct observation and realistic covariance provide a predicted shape that survives nuisance fits. [I-0092](../iterations/I-0092.md), [I-0099](../iterations/I-0099.md), [I-0103](../iterations/I-0103.md). |
+| Milky Way chemical analogues | Use probabilistic tags for reproducibility. Spectral agreement, map support and transit recovery are separate gates. | Measure repeat error dependence and secure enough same-star targets in common spatial strata. [I-0091](../iterations/I-0091.md), [I-0097](../iterations/I-0097.md), [I-0105](../iterations/I-0105.md), [P-0111](../protocols/P-0111.md). |

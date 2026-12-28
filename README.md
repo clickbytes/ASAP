@@ -72,6 +72,8 @@ ASAP began with a question about whether the stability of a nuclear state change
 
 The interactive knowledge graph connects the pilot to related projects. Open the HTML locally after cloning, or import the GraphML into a graph viewer. The 16 repositories under `related/` are pinned research references. To inspect their direct snapshots, run `git submodule update --init`. The registry gives each project's role and exact commit. [Knowledge graph](graf-wiedzy.html) · [GraphML](graf-wiedzy.graphml) · [Submodule registry](docs/SUBMODULES.md) · [Dependency audit](docs/DEPENDENCIES.md) · [Local synthetic demonstrator](docs/index.html) · [Figure gallery](docs/figures/README.md)
 
+The [six-hour research flow](docs/SIX-HOUR-RESEARCH-FLOW.md) and [decision log](docs/SESSION-2026-12-28.md) track subsequent tests of galaxy oxygen forecasts, radionuclide histories, survey comparability, and geometric sensitivity.
+
 ## Continue the research
 
 - **Field selection.** On an independent spectroscopic survey, compare the frozen image rule with radial and area-based allocation. Use real pointings and measure elapsed time to a fixed precision. MaNGA target ranks 1–320 have already contributed outcomes. [Research handoff](docs/AGENT-HANDOFF.md)

@@ -1,0 +1,1012 @@
+{
+  "protocol": "P-0111",
+  "same_pipeline_repeat_scope": true,
+  "source_pins": {
+    "protocol": "P-0111",
+    "inputs": {
+      "analysis/galah-repeat-chemical-tag.py": "726174cf42a73dd2c1d92f5ff6d451d03d62eeeeac9c11e698efb6b48605e9bb",
+      "research/galah-repeat-chemical-tag-input-hashes.json": "a4abad018ee649d024f176c7f0e994c5271a6291583b862fbd16757b4fcb3e76"
+    }
+  },
+  "retained_pair_count": 17363,
+  "input_metadata": {
+    "protocol": "P-0092",
+    "mode": "header_schema_only",
+    "input_file": "galah_dr4_allspec_240705.fits",
+    "sha256": "cbb4a51c3eaae39c56c8959a93209f2faa9a57b23c7fb16e1769f3c06cd4b7bd",
+    "hdu_name": "",
+    "rows_from_header": 1085520,
+    "column_count_from_header": 180,
+    "selected_columns": [
+      "gaiadr3_source_id",
+      "sobject_id",
+      "flag_sp",
+      "snr_px_ccd3",
+      "teff",
+      "logg",
+      "fe_h",
+      "e_fe_h",
+      "mg_fe",
+      "e_mg_fe",
+      "flag_mg_fe",
+      "si_fe",
+      "e_si_fe",
+      "flag_si_fe",
+      "ca_fe",
+      "e_ca_fe",
+      "flag_ca_fe",
+      "ni_fe",
+      "e_ni_fe",
+      "flag_ni_fe"
+    ],
+    "selected_formats": {
+      "sobject_id": "K",
+      "gaiadr3_source_id": "K",
+      "flag_sp": "J",
+      "snr_px_ccd3": "E",
+      "teff": "E",
+      "logg": "D",
+      "fe_h": "E",
+      "e_fe_h": "E",
+      "mg_fe": "E",
+      "e_mg_fe": "E",
+      "flag_mg_fe": "J",
+      "si_fe": "E",
+      "e_si_fe": "E",
+      "flag_si_fe": "J",
+      "ca_fe": "E",
+      "e_ca_fe": "E",
+      "flag_ca_fe": "J",
+      "ni_fe": "E",
+      "e_ni_fe": "E",
+      "flag_ni_fe": "J"
+    },
+    "abundance_values_read": false
+  },
+  "pair_counts": {
+    "input_rows_from_header": 1085520,
+    "positive_spectrum_id_rows": 1085520,
+    "duplicated_spectrum_ids_removed_all_copies": 0,
+    "rows_removed_for_duplicate_spectrum_id": 0,
+    "unique_positive_spectrum_id_rows": 1085520,
+    "invalid_or_nonpositive_source_id_after_spectrum_dedup": 4324,
+    "rows_passing_both_visit_quality_and_abundance_finiteness": 243406,
+    "invalid_encoded_date_rows_after_quality": 0,
+    "quality_visits_by_valid_source_id": 243406,
+    "stars_with_fewer_than_two_eligible_visits": 202472,
+    "stars_with_two_or_more_visits_but_earliest_latest_same_utc_night": 960,
+    "stars_rejected_for_nonpositive_or_nonfinite_first_visit_errors": 0,
+    "paired_stars": 17363,
+    "paired_stars_with_two_or_more_eligible_visits": 17363,
+    "spectrum_ids_reused_in_pairs": 0,
+    "source_ids_printed": false
+  },
+  "residual_draws_per_fold": 2048,
+  "seed_runs": [
+    {
+      "seed": 11111,
+      "folds": [
+        {
+          "fold": 0,
+          "training_pairs": 14239,
+          "heldout_pairs": 3124,
+          "heldout_positive": 1182,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.16523695542739558,
+            "joint_empirical": 0.16709023011936575,
+            "marginal_empirical": 0.17789249818547892
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.337858663407079,
+              -0.5889659166358818,
+              -0.14773181268650878,
+              -0.043454271169825934
+            ],
+            [
+              -0.337858663407079,
+              1.0,
+              0.26178806449477604,
+              0.042734020101517854,
+              0.13619360210633352
+            ],
+            [
+              -0.5889659166358818,
+              0.26178806449477604,
+              1.0,
+              0.05844931784882785,
+              0.1861344490345277
+            ],
+            [
+              -0.1477318126865088,
+              0.04273402010151785,
+              0.058449317848827856,
+              1.0,
+              -0.01741003712614446
+            ],
+            [
+              -0.043454271169825934,
+              0.13619360210633352,
+              0.1861344490345277,
+              -0.01741003712614446,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "training_pairs": 13846,
+          "heldout_pairs": 3517,
+          "heldout_positive": 1274,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.1568623892644143,
+            "joint_empirical": 0.15870971180750695,
+            "marginal_empirical": 0.16774171822986922
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.41441471434599086,
+              -0.6194434836092775,
+              -0.17267199600649338,
+              0.0016311194193104333
+            ],
+            [
+              -0.41441471434599086,
+              1.0,
+              0.30086149125283485,
+              0.10274684982939382,
+              0.059938944528112624
+            ],
+            [
+              -0.6194434836092775,
+              0.30086149125283485,
+              1.0,
+              0.1017970626501365,
+              0.1045729015804547
+            ],
+            [
+              -0.1726719960064934,
+              0.1027468498293938,
+              0.10179706265013648,
+              1.0,
+              0.010367995232688134
+            ],
+            [
+              0.001631119419310433,
+              0.05993894452811263,
+              0.10457290158045471,
+              0.010367995232688134,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "training_pairs": 14849,
+          "heldout_pairs": 2514,
+          "heldout_positive": 960,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.1676451783933453,
+            "joint_empirical": 0.17066745854789717,
+            "marginal_empirical": 0.17878392924367195
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.41542364189230174,
+              -0.6114862943632972,
+              -0.16366472454095585,
+              -0.05054081472161845
+            ],
+            [
+              -0.4154236418923018,
+              1.0,
+              0.3402816281296388,
+              0.07565356747822048,
+              0.08249251001445816
+            ],
+            [
+              -0.6114862943632972,
+              0.3402816281296388,
+              1.0,
+              0.0876716518450654,
+              0.09810444727245843
+            ],
+            [
+              -0.16366472454095585,
+              0.07565356747822047,
+              0.08767165184506538,
+              1.0,
+              -0.07313998548081783
+            ],
+            [
+              -0.05054081472161845,
+              0.08249251001445816,
+              0.09810444727245843,
+              -0.07313998548081783,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "training_pairs": 13187,
+          "heldout_pairs": 4176,
+          "heldout_positive": 1567,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.17169792737081882,
+            "joint_empirical": 0.17203894126232555,
+            "marginal_empirical": 0.18037391559602656
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.3687125781467147,
+              -0.6033242821277023,
+              -0.11253717576622899,
+              -0.09293259487267513
+            ],
+            [
+              -0.3687125781467147,
+              1.0,
+              0.296397978268784,
+              0.04479005370619907,
+              0.14007568874859963
+            ],
+            [
+              -0.6033242821277023,
+              0.296397978268784,
+              1.0,
+              0.04441087833526478,
+              0.2004346266834318
+            ],
+            [
+              -0.11253717576622897,
+              0.044790053706199075,
+              0.04441087833526478,
+              1.0,
+              0.03527721353492751
+            ],
+            [
+              -0.09293259487267513,
+              0.14007568874859963,
+              0.20043462668343182,
+              0.03527721353492751,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "training_pairs": 13331,
+          "heldout_pairs": 4032,
+          "heldout_positive": 1475,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.15875153038847867,
+            "joint_empirical": 0.1613000383571027,
+            "marginal_empirical": 0.16955254688149407
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.3781185480522129,
+              -0.6327860025199219,
+              -0.18671432545957778,
+              -0.06421559056205414
+            ],
+            [
+              -0.37811854805221295,
+              1.0,
+              0.2918504880172952,
+              0.06519355991528392,
+              0.09443791723977199
+            ],
+            [
+              -0.632786002519922,
+              0.29185048801729524,
+              1.0,
+              0.11248014643412747,
+              0.1438975538893126
+            ],
+            [
+              -0.18671432545957778,
+              0.06519355991528392,
+              0.11248014643412747,
+              1.0,
+              0.024525236380350184
+            ],
+            [
+              -0.06421559056205414,
+              0.09443791723977199,
+              0.1438975538893126,
+              0.024525236380350184,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "support_all_folds": true,
+      "equal_fold_brier": {
+        "common_normal": 0.16403879616889055,
+        "joint_empirical": 0.16596127601883962,
+        "marginal_empirical": 0.17486892162730813
+      },
+      "per_fold_joint_gain_over_normal": [
+        -0.0018532746919701637,
+        -0.0018473225430926665,
+        -0.0030222801545518596,
+        -0.00034101389150673067,
+        -0.0025485079686240197
+      ],
+      "joint_gain_over_normal": -0.0019224798499490603,
+      "joint_gain_over_marginals": 0.008907645608468517,
+      "marginal_gain_over_normal": -0.010830125458417578,
+      "fold_wins_over_normal": 0,
+      "registered_gate_passed": false,
+      "repeat_label_reliability": {
+        "common_normal": [
+          {
+            "decile": 0,
+            "count": 8425,
+            "mean_predicted_probability": 0.01361574285766359,
+            "observed_repeat_positive_fraction": 0.07347181008902078
+          },
+          {
+            "decile": 1,
+            "count": 1396,
+            "mean_predicted_probability": 0.148293735736895,
+            "observed_repeat_positive_fraction": 0.35888252148997135
+          },
+          {
+            "decile": 2,
+            "count": 1283,
+            "mean_predicted_probability": 0.25010808199238094,
+            "observed_repeat_positive_fraction": 0.5183164458300857
+          },
+          {
+            "decile": 3,
+            "count": 1350,
+            "mean_predicted_probability": 0.3496530525638381,
+            "observed_repeat_positive_fraction": 0.6192592592592593
+          },
+          {
+            "decile": 4,
+            "count": 1401,
+            "mean_predicted_probability": 0.4519356901154434,
+            "observed_repeat_positive_fraction": 0.7123483226266952
+          },
+          {
+            "decile": 5,
+            "count": 1548,
+            "mean_predicted_probability": 0.549992815504632,
+            "observed_repeat_positive_fraction": 0.7822997416020672
+          },
+          {
+            "decile": 6,
+            "count": 1458,
+            "mean_predicted_probability": 0.648701584282554,
+            "observed_repeat_positive_fraction": 0.823045267489712
+          },
+          {
+            "decile": 7,
+            "count": 502,
+            "mean_predicted_probability": 0.7251207819514146,
+            "observed_repeat_positive_fraction": 0.852589641434263
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ],
+        "joint_empirical": [
+          {
+            "decile": 0,
+            "count": 8365,
+            "mean_predicted_probability": 0.016084737372982667,
+            "observed_repeat_positive_fraction": 0.07232516437537358
+          },
+          {
+            "decile": 1,
+            "count": 1452,
+            "mean_predicted_probability": 0.1477424054106405,
+            "observed_repeat_positive_fraction": 0.3608815426997245
+          },
+          {
+            "decile": 2,
+            "count": 1250,
+            "mean_predicted_probability": 0.249306640625,
+            "observed_repeat_positive_fraction": 0.5096
+          },
+          {
+            "decile": 3,
+            "count": 1330,
+            "mean_predicted_probability": 0.3504658863956767,
+            "observed_repeat_positive_fraction": 0.6293233082706767
+          },
+          {
+            "decile": 4,
+            "count": 1556,
+            "mean_predicted_probability": 0.4521710314910026,
+            "observed_repeat_positive_fraction": 0.7062982005141388
+          },
+          {
+            "decile": 5,
+            "count": 1897,
+            "mean_predicted_probability": 0.5501230870288614,
+            "observed_repeat_positive_fraction": 0.7891407485503427
+          },
+          {
+            "decile": 6,
+            "count": 1498,
+            "mean_predicted_probability": 0.6398163045519025,
+            "observed_repeat_positive_fraction": 0.8324432576769025
+          },
+          {
+            "decile": 7,
+            "count": 15,
+            "mean_predicted_probability": 0.70458984375,
+            "observed_repeat_positive_fraction": 0.8
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ],
+        "marginal_empirical": [
+          {
+            "decile": 0,
+            "count": 8562,
+            "mean_predicted_probability": 0.015792721929017754,
+            "observed_repeat_positive_fraction": 0.07813594954449894
+          },
+          {
+            "decile": 1,
+            "count": 1507,
+            "mean_predicted_probability": 0.14793949848623092,
+            "observed_repeat_positive_fraction": 0.37491705374917056
+          },
+          {
+            "decile": 2,
+            "count": 1394,
+            "mean_predicted_probability": 0.2503737418176112,
+            "observed_repeat_positive_fraction": 0.56025824964132
+          },
+          {
+            "decile": 3,
+            "count": 1476,
+            "mean_predicted_probability": 0.3507023839769648,
+            "observed_repeat_positive_fraction": 0.6483739837398373
+          },
+          {
+            "decile": 4,
+            "count": 1780,
+            "mean_predicted_probability": 0.4520974148525281,
+            "observed_repeat_positive_fraction": 0.7387640449438202
+          },
+          {
+            "decile": 5,
+            "count": 1929,
+            "mean_predicted_probability": 0.549024551257128,
+            "observed_repeat_positive_fraction": 0.8201140487299119
+          },
+          {
+            "decile": 6,
+            "count": 715,
+            "mean_predicted_probability": 0.6246708369755245,
+            "observed_repeat_positive_fraction": 0.8237762237762237
+          },
+          {
+            "decile": 7,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ]
+      },
+      "auc_descriptive": {
+        "common_normal": 0.8832313588639407,
+        "joint_empirical": 0.8830138493015711,
+        "marginal_empirical": 0.8823439331971024
+      }
+    },
+    {
+      "seed": 11112,
+      "folds": [
+        {
+          "fold": 0,
+          "training_pairs": 14239,
+          "heldout_pairs": 3124,
+          "heldout_positive": 1182,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.16523695542739558,
+            "joint_empirical": 0.1656297348372915,
+            "marginal_empirical": 0.17531938421588852
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.337858663407079,
+              -0.5889659166358818,
+              -0.14773181268650878,
+              -0.043454271169825934
+            ],
+            [
+              -0.337858663407079,
+              1.0,
+              0.26178806449477604,
+              0.042734020101517854,
+              0.13619360210633352
+            ],
+            [
+              -0.5889659166358818,
+              0.26178806449477604,
+              1.0,
+              0.05844931784882785,
+              0.1861344490345277
+            ],
+            [
+              -0.1477318126865088,
+              0.04273402010151785,
+              0.058449317848827856,
+              1.0,
+              -0.01741003712614446
+            ],
+            [
+              -0.043454271169825934,
+              0.13619360210633352,
+              0.1861344490345277,
+              -0.01741003712614446,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 1,
+          "training_pairs": 13846,
+          "heldout_pairs": 3517,
+          "heldout_positive": 1274,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.1568623892644143,
+            "joint_empirical": 0.15699173307974704,
+            "marginal_empirical": 0.16576194241198078
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.41441471434599086,
+              -0.6194434836092775,
+              -0.17267199600649338,
+              0.0016311194193104333
+            ],
+            [
+              -0.41441471434599086,
+              1.0,
+              0.30086149125283485,
+              0.10274684982939382,
+              0.059938944528112624
+            ],
+            [
+              -0.6194434836092775,
+              0.30086149125283485,
+              1.0,
+              0.1017970626501365,
+              0.1045729015804547
+            ],
+            [
+              -0.1726719960064934,
+              0.1027468498293938,
+              0.10179706265013648,
+              1.0,
+              0.010367995232688134
+            ],
+            [
+              0.001631119419310433,
+              0.05993894452811263,
+              0.10457290158045471,
+              0.010367995232688134,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 2,
+          "training_pairs": 14849,
+          "heldout_pairs": 2514,
+          "heldout_positive": 960,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.1676451783933453,
+            "joint_empirical": 0.1701010184906358,
+            "marginal_empirical": 0.17950800789094862
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.41542364189230174,
+              -0.6114862943632972,
+              -0.16366472454095585,
+              -0.05054081472161845
+            ],
+            [
+              -0.4154236418923018,
+              1.0,
+              0.3402816281296388,
+              0.07565356747822048,
+              0.08249251001445816
+            ],
+            [
+              -0.6114862943632972,
+              0.3402816281296388,
+              1.0,
+              0.0876716518450654,
+              0.09810444727245843
+            ],
+            [
+              -0.16366472454095585,
+              0.07565356747822047,
+              0.08767165184506538,
+              1.0,
+              -0.07313998548081783
+            ],
+            [
+              -0.05054081472161845,
+              0.08249251001445816,
+              0.09810444727245843,
+              -0.07313998548081783,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 3,
+          "training_pairs": 13187,
+          "heldout_pairs": 4176,
+          "heldout_positive": 1567,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.17169792737081882,
+            "joint_empirical": 0.17407055593085016,
+            "marginal_empirical": 0.1832189529106535
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.3687125781467147,
+              -0.6033242821277023,
+              -0.11253717576622899,
+              -0.09293259487267513
+            ],
+            [
+              -0.3687125781467147,
+              1.0,
+              0.296397978268784,
+              0.04479005370619907,
+              0.14007568874859963
+            ],
+            [
+              -0.6033242821277023,
+              0.296397978268784,
+              1.0,
+              0.04441087833526478,
+              0.2004346266834318
+            ],
+            [
+              -0.11253717576622897,
+              0.044790053706199075,
+              0.04441087833526478,
+              1.0,
+              0.03527721353492751
+            ],
+            [
+              -0.09293259487267513,
+              0.14007568874859963,
+              0.20043462668343182,
+              0.03527721353492751,
+              1.0
+            ]
+          ]
+        },
+        {
+          "fold": 4,
+          "training_pairs": 13331,
+          "heldout_pairs": 4032,
+          "heldout_positive": 1475,
+          "passed_support": true,
+          "brier_loss": {
+            "common_normal": 0.15875153038847867,
+            "joint_empirical": 0.1595132653675382,
+            "marginal_empirical": 0.16965155202954535
+          },
+          "heldout_repeat_residual_correlation_descriptive": [
+            [
+              1.0,
+              -0.3781185480522129,
+              -0.6327860025199219,
+              -0.18671432545957778,
+              -0.06421559056205414
+            ],
+            [
+              -0.37811854805221295,
+              1.0,
+              0.2918504880172952,
+              0.06519355991528392,
+              0.09443791723977199
+            ],
+            [
+              -0.632786002519922,
+              0.29185048801729524,
+              1.0,
+              0.11248014643412747,
+              0.1438975538893126
+            ],
+            [
+              -0.18671432545957778,
+              0.06519355991528392,
+              0.11248014643412747,
+              1.0,
+              0.024525236380350184
+            ],
+            [
+              -0.06421559056205414,
+              0.09443791723977199,
+              0.1438975538893126,
+              0.024525236380350184,
+              1.0
+            ]
+          ]
+        }
+      ],
+      "support_all_folds": true,
+      "equal_fold_brier": {
+        "common_normal": 0.16403879616889055,
+        "joint_empirical": 0.1652612615412125,
+        "marginal_empirical": 0.17469196789180336
+      },
+      "per_fold_joint_gain_over_normal": [
+        -0.00039277940989590476,
+        -0.00012934381533274975,
+        -0.002455840097290496,
+        -0.0023726285600313424,
+        -0.0007617349790595418
+      ],
+      "joint_gain_over_normal": -0.001222465372321957,
+      "joint_gain_over_marginals": 0.009430706350590845,
+      "marginal_gain_over_normal": -0.010653171722912802,
+      "fold_wins_over_normal": 0,
+      "registered_gate_passed": false,
+      "repeat_label_reliability": {
+        "common_normal": [
+          {
+            "decile": 0,
+            "count": 8425,
+            "mean_predicted_probability": 0.01361574285766359,
+            "observed_repeat_positive_fraction": 0.07347181008902078
+          },
+          {
+            "decile": 1,
+            "count": 1396,
+            "mean_predicted_probability": 0.148293735736895,
+            "observed_repeat_positive_fraction": 0.35888252148997135
+          },
+          {
+            "decile": 2,
+            "count": 1283,
+            "mean_predicted_probability": 0.25010808199238094,
+            "observed_repeat_positive_fraction": 0.5183164458300857
+          },
+          {
+            "decile": 3,
+            "count": 1350,
+            "mean_predicted_probability": 0.3496530525638381,
+            "observed_repeat_positive_fraction": 0.6192592592592593
+          },
+          {
+            "decile": 4,
+            "count": 1401,
+            "mean_predicted_probability": 0.4519356901154434,
+            "observed_repeat_positive_fraction": 0.7123483226266952
+          },
+          {
+            "decile": 5,
+            "count": 1548,
+            "mean_predicted_probability": 0.549992815504632,
+            "observed_repeat_positive_fraction": 0.7822997416020672
+          },
+          {
+            "decile": 6,
+            "count": 1458,
+            "mean_predicted_probability": 0.648701584282554,
+            "observed_repeat_positive_fraction": 0.823045267489712
+          },
+          {
+            "decile": 7,
+            "count": 502,
+            "mean_predicted_probability": 0.7251207819514146,
+            "observed_repeat_positive_fraction": 0.852589641434263
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ],
+        "joint_empirical": [
+          {
+            "decile": 0,
+            "count": 8305,
+            "mean_predicted_probability": 0.015895921131848283,
+            "observed_repeat_positive_fraction": 0.07068031306441902
+          },
+          {
+            "decile": 1,
+            "count": 1480,
+            "mean_predicted_probability": 0.14727387299408784,
+            "observed_repeat_positive_fraction": 0.35743243243243245
+          },
+          {
+            "decile": 2,
+            "count": 1238,
+            "mean_predicted_probability": 0.24907826067750405,
+            "observed_repeat_positive_fraction": 0.4991922455573506
+          },
+          {
+            "decile": 3,
+            "count": 1362,
+            "mean_predicted_probability": 0.3494978805295521,
+            "observed_repeat_positive_fraction": 0.6395007342143906
+          },
+          {
+            "decile": 4,
+            "count": 1555,
+            "mean_predicted_probability": 0.45298558078778134,
+            "observed_repeat_positive_fraction": 0.7009646302250804
+          },
+          {
+            "decile": 5,
+            "count": 1863,
+            "mean_predicted_probability": 0.5511471333199142,
+            "observed_repeat_positive_fraction": 0.7815351583467526
+          },
+          {
+            "decile": 6,
+            "count": 1546,
+            "mean_predicted_probability": 0.6416625186974451,
+            "observed_repeat_positive_fraction": 0.8369987063389392
+          },
+          {
+            "decile": 7,
+            "count": 14,
+            "mean_predicted_probability": 0.7040666852678571,
+            "observed_repeat_positive_fraction": 0.9285714285714286
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ],
+        "marginal_empirical": [
+          {
+            "decile": 0,
+            "count": 8536,
+            "mean_predicted_probability": 0.01579288958162488,
+            "observed_repeat_positive_fraction": 0.07685098406747891
+          },
+          {
+            "decile": 1,
+            "count": 1529,
+            "mean_predicted_probability": 0.1476423264797253,
+            "observed_repeat_positive_fraction": 0.38521909744931326
+          },
+          {
+            "decile": 2,
+            "count": 1388,
+            "mean_predicted_probability": 0.2508115740949208,
+            "observed_repeat_positive_fraction": 0.5504322766570605
+          },
+          {
+            "decile": 3,
+            "count": 1482,
+            "mean_predicted_probability": 0.34972469108468285,
+            "observed_repeat_positive_fraction": 0.6410256410256411
+          },
+          {
+            "decile": 4,
+            "count": 1770,
+            "mean_predicted_probability": 0.45132884224929376,
+            "observed_repeat_positive_fraction": 0.7367231638418079
+          },
+          {
+            "decile": 5,
+            "count": 1959,
+            "mean_predicted_probability": 0.549797209992343,
+            "observed_repeat_positive_fraction": 0.8249106687085248
+          },
+          {
+            "decile": 6,
+            "count": 699,
+            "mean_predicted_probability": 0.6255728048998569,
+            "observed_repeat_positive_fraction": 0.8283261802575107
+          },
+          {
+            "decile": 7,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 8,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          },
+          {
+            "decile": 9,
+            "count": 0,
+            "mean_predicted_probability": null,
+            "observed_repeat_positive_fraction": null
+          }
+        ]
+      },
+      "auc_descriptive": {
+        "common_normal": 0.8832313588639407,
+        "joint_empirical": 0.8826392140006978,
+        "marginal_empirical": 0.8820687448357808
+      }
+    }
+  ],
+  "both_seed_gates_pass": false,
+  "synthetic_assertions": 5,
+  "runtime_seconds": 11.437940799980424
+}
