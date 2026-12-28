@@ -1,0 +1,1441 @@
+{
+  "protocol": "P-0065",
+  "scope": "same-row matched InRad gas/SFR aperture test for conditional oxygen relaxation",
+  "input": {
+    "verified_inputs": [
+      {
+        "family": "IllustrisTNG",
+        "cv": 0,
+        "sha256": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+        "schema": {
+          "file": "camels-tng-cv0-tree.hdf5",
+          "rows": 129014,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "inrad_mass_shape": [
+            129014,
+            6
+          ],
+          "inrad_sfr_shape": [
+            129014
+          ]
+        }
+      },
+      {
+        "family": "IllustrisTNG",
+        "cv": 1,
+        "sha256": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+        "schema": {
+          "file": "camels-tng-cv1-tree.hdf5",
+          "rows": 135975,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "inrad_mass_shape": [
+            135975,
+            6
+          ],
+          "inrad_sfr_shape": [
+            135975
+          ]
+        }
+      },
+      {
+        "family": "IllustrisTNG",
+        "cv": 2,
+        "sha256": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+        "schema": {
+          "file": "camels-tng-cv2-tree.hdf5",
+          "rows": 135940,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "inrad_mass_shape": [
+            135940,
+            6
+          ],
+          "inrad_sfr_shape": [
+            135940
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 6,
+        "sha256": "c68c29da42940ece12b3fad0deb10efb4b16aba12343b78d9eff86f4c1be87bb",
+        "schema": {
+          "file": "camels-astrid-cv6-tree.hdf5",
+          "rows": 731124,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            731124,
+            6
+          ],
+          "inrad_sfr_shape": [
+            731124
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 7,
+        "sha256": "ea1701c13ab0a5ab3c1aade9725411a2a5ffb1694d4eae367d5abffc91e7f0f7",
+        "schema": {
+          "file": "camels-astrid-cv7-tree.hdf5",
+          "rows": 730928,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            730928,
+            6
+          ],
+          "inrad_sfr_shape": [
+            730928
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 8,
+        "sha256": "2c06b2d188fb6e8951eb98a56ecdb63deca5e80eccac9c5409247e0fb83c7235",
+        "schema": {
+          "file": "camels-astrid-cv8-tree.hdf5",
+          "rows": 748142,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            748142,
+            6
+          ],
+          "inrad_sfr_shape": [
+            748142
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 21,
+        "sha256": "bfb4390e949960afd5722f6697e43667c261319ac4972913ce8309169c8032a0",
+        "schema": {
+          "file": "camels-astrid-cv21-tree.hdf5",
+          "rows": 735175,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            735175,
+            6
+          ],
+          "inrad_sfr_shape": [
+            735175
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 22,
+        "sha256": "aa53f1930058b381bc34c2faadbed7bb005037829e2f8e10281d5e7446f0c52d",
+        "schema": {
+          "file": "camels-astrid-cv22-tree.hdf5",
+          "rows": 757431,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            757431,
+            6
+          ],
+          "inrad_sfr_shape": [
+            757431
+          ]
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 23,
+        "sha256": "48d144050073834d4fb83f7622c15e1d436a4feeb1aafa42aca2efa6eabe06e3",
+        "schema": {
+          "file": "camels-astrid-cv23-tree.hdf5",
+          "rows": 749082,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "inrad_mass_shape": [
+            749082,
+            6
+          ],
+          "inrad_sfr_shape": [
+            749082
+          ]
+        }
+      }
+    ],
+    "astrid_boxes": {
+      "calibration": [
+        6,
+        7,
+        8
+      ],
+      "evaluation": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "training_boxes": [
+    0,
+    1,
+    2
+  ],
+  "calibration_boxes": [
+    6,
+    7,
+    8
+  ],
+  "evaluation_boxes": [
+    21,
+    22,
+    23
+  ],
+  "student_t_df": 5,
+  "conditional_horizons": {
+    "24": {
+      "status": "scored",
+      "horizon_tng_departure_snapshot": 24,
+      "astrid_departure_snapshot": 72,
+      "target_snapshot": 90,
+      "departure_scale_factor": 0.65,
+      "elapsed_time_to_a1_gyr": 5.5364167475303026,
+      "training": {
+        "boxes": [
+          0,
+          1,
+          2
+        ],
+        "available_main_lineage_count": 599,
+        "p0043_aperture_mask_counts": {
+          "0": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 194,
+              "main_unavailable": 78,
+              "secondary": 55,
+              "unresolved": 0,
+              "with_intermediate_skip": 3,
+              "target_sfr_zero": 78,
+              "ineligible_departures": 2687,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 327
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 327,
+              "removed_nonpositive_or_nonfinite_inrad": 11,
+              "removed_available_labels": 2,
+              "eligible_after_aperture_mask": 316,
+              "available_before_aperture_mask": 194,
+              "available_after_aperture_mask": 192
+            }
+          },
+          "1": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 205,
+              "main_unavailable": 83,
+              "secondary": 56,
+              "unresolved": 0,
+              "with_intermediate_skip": 8,
+              "target_sfr_zero": 83,
+              "ineligible_departures": 2825,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 344
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 344,
+              "removed_nonpositive_or_nonfinite_inrad": 12,
+              "removed_available_labels": 2,
+              "eligible_after_aperture_mask": 332,
+              "available_before_aperture_mask": 205,
+              "available_after_aperture_mask": 203
+            }
+          },
+          "2": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 205,
+              "main_unavailable": 68,
+              "secondary": 50,
+              "unresolved": 0,
+              "with_intermediate_skip": 7,
+              "target_sfr_zero": 68,
+              "ineligible_departures": 2830,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 323
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 323,
+              "removed_nonpositive_or_nonfinite_inrad": 13,
+              "removed_available_labels": 1,
+              "eligible_after_aperture_mask": 310,
+              "available_before_aperture_mask": 205,
+              "available_after_aperture_mask": 204
+            }
+          }
+        },
+        "global_t_dep_training_summary": {
+          "count": 599,
+          "median_gyr": 51.82817002696196,
+          "p16_gyr": 26.266851717853758,
+          "p84_gyr": 89.36222953608221
+        },
+        "aperture_t_dep_training_summary": {
+          "count": 599,
+          "median_gyr": 5.054602590957382,
+          "p16_gyr": 2.922787244240464,
+          "p84_gyr": 8.921656364421072
+        },
+        "common_global_t_dep_median_gyr": 51.82817002696196,
+        "common_aperture_t_dep_median_gyr": 5.054602590957382,
+        "endpoint_fit_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr"
+        ],
+        "joint_ols_fit_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr",
+          "departure_oxygen_number_proxy"
+        ]
+      },
+      "aperture_definition": {
+        "gas_field": "SubhaloMassInRadType[:,0]",
+        "sfr_field": "SubhaloSFRinRad",
+        "aperture": "within twice stellar half-mass radius",
+        "gas_mass_unit": "1e10 Msun/h",
+        "sfr_unit": "Msun/yr",
+        "depletion_time_formula_gyr": "10*Mgas_code/(h*SFR)",
+        "h": 0.6711,
+        "same_departure_row_feature_identity_checked": true,
+        "inrad_values_read_only_for_eligible_departure_rows": true,
+        "target_snapshot_inrad_feature_rows_read": false,
+        "common_mask_applied_to_every_model_and_split": true
+      },
+      "conditional_calibrations_equal_box_student_t5": {
+        "persistence": {
+          "location_offset_dex": 0.10251633200022248,
+          "scale_dex": 0.0704098912779498
+        },
+        "endpoint": {
+          "location_offset_dex": -0.16712872587273608,
+          "scale_dex": 0.09144074890839707
+        },
+        "joint_ols": {
+          "location_offset_dex": -0.1584139943693721,
+          "scale_dex": 0.08922963004433286
+        },
+        "global_common_tdep_relaxation": {
+          "location_offset_dex": 0.06310442973070352,
+          "scale_dex": 0.0650285464250328
+        },
+        "global_individual_tdep_relaxation": {
+          "location_offset_dex": 0.07258558829677142,
+          "scale_dex": 0.06331280933006632
+        },
+        "aperture_common_tdep_relaxation": {
+          "location_offset_dex": -0.0972079328804778,
+          "scale_dex": 0.076044147066575
+        },
+        "aperture_individual_tdep_relaxation": {
+          "location_offset_dex": -0.03549466904628318,
+          "scale_dex": 0.060885888006263864
+        }
+      },
+      "minimum_scored_per_calibration_or_evaluation_box": 30,
+      "calibration_aperture_mask_counts": {
+        "6": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 183,
+            "main_unavailable": 112,
+            "secondary": 28,
+            "unresolved": 0,
+            "with_intermediate_skip": 21,
+            "ineligible_departures": 6930,
+            "target_sfr_zero": 112,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 323
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 323,
+            "removed_nonpositive_or_nonfinite_inrad": 12,
+            "removed_available_labels": 7,
+            "eligible_after_aperture_mask": 311,
+            "available_before_aperture_mask": 183,
+            "available_after_aperture_mask": 176
+          }
+        },
+        "7": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 173,
+            "main_unavailable": 116,
+            "secondary": 28,
+            "unresolved": 0,
+            "with_intermediate_skip": 14,
+            "ineligible_departures": 6894,
+            "target_sfr_zero": 116,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 317
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 317,
+            "removed_nonpositive_or_nonfinite_inrad": 10,
+            "removed_available_labels": 5,
+            "eligible_after_aperture_mask": 307,
+            "available_before_aperture_mask": 173,
+            "available_after_aperture_mask": 168
+          }
+        },
+        "8": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 208,
+            "main_unavailable": 117,
+            "secondary": 51,
+            "unresolved": 0,
+            "with_intermediate_skip": 28,
+            "ineligible_departures": 7391,
+            "target_sfr_zero": 117,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 376
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 376,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 8,
+            "eligible_after_aperture_mask": 362,
+            "available_before_aperture_mask": 208,
+            "available_after_aperture_mask": 200
+          }
+        }
+      },
+      "evaluation_aperture_mask_counts": {
+        "21": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 209,
+            "main_unavailable": 94,
+            "secondary": 51,
+            "unresolved": 0,
+            "with_intermediate_skip": 36,
+            "ineligible_departures": 7198,
+            "target_sfr_zero": 94,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 354
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 354,
+            "removed_nonpositive_or_nonfinite_inrad": 10,
+            "removed_available_labels": 4,
+            "eligible_after_aperture_mask": 344,
+            "available_before_aperture_mask": 209,
+            "available_after_aperture_mask": 205
+          }
+        },
+        "22": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 213,
+            "main_unavailable": 83,
+            "secondary": 44,
+            "unresolved": 0,
+            "with_intermediate_skip": 18,
+            "ineligible_departures": 7663,
+            "target_sfr_zero": 83,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 340
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 340,
+            "removed_nonpositive_or_nonfinite_inrad": 9,
+            "removed_available_labels": 1,
+            "eligible_after_aperture_mask": 331,
+            "available_before_aperture_mask": 213,
+            "available_after_aperture_mask": 212
+          }
+        },
+        "23": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 200,
+            "main_unavailable": 95,
+            "secondary": 56,
+            "unresolved": 0,
+            "with_intermediate_skip": 25,
+            "ineligible_departures": 7314,
+            "target_sfr_zero": 95,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 351
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 351,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 8,
+            "eligible_after_aperture_mask": 337,
+            "available_before_aperture_mask": 200,
+            "available_after_aperture_mask": 192
+          }
+        }
+      },
+      "evaluation_per_box": [
+        {
+          "astrid_cv": 21,
+          "eligible_after_aperture_mask": 344,
+          "available_labels_after_aperture_mask": 205,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 209,
+            "main_unavailable": 94,
+            "secondary": 51,
+            "unresolved": 0,
+            "with_intermediate_skip": 36,
+            "ineligible_departures": 7198,
+            "target_sfr_zero": 94,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 354
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 354,
+            "removed_nonpositive_or_nonfinite_inrad": 10,
+            "removed_available_labels": 4,
+            "eligible_after_aperture_mask": 344,
+            "available_before_aperture_mask": 209,
+            "available_after_aperture_mask": 205
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.5740181809479981,
+              "mae_dex": 0.11038096862298027,
+              "width_80_dex": 0.20783367083318421,
+              "coverage_80": 0.751219512195122
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.5577555932786301,
+              "mae_dex": 0.11589748791432486,
+              "width_80_dex": 0.2699118854529357,
+              "coverage_80": 0.7902439024390244
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.569970164688172,
+              "mae_dex": 0.11453789695482675,
+              "width_80_dex": 0.26338517532988115,
+              "coverage_80": 0.7804878048780488
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6618931515934952,
+              "mae_dex": 0.10271283603852681,
+              "width_80_dex": 0.19194918877389633,
+              "coverage_80": 0.7365853658536585
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6530828170791881,
+              "mae_dex": 0.10299054534386037,
+              "width_80_dex": 0.18688473075302137,
+              "coverage_80": 0.7121951219512195
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6554768024624007,
+              "mae_dex": 0.10593435058285418,
+              "width_80_dex": 0.22446468732404207,
+              "coverage_80": 0.7560975609756098
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6194701798629169,
+              "mae_dex": 0.10370116056480551,
+              "width_80_dex": 0.1797210218139173,
+              "coverage_80": 0.6878048780487804
+            }
+          }
+        },
+        {
+          "astrid_cv": 22,
+          "eligible_after_aperture_mask": 331,
+          "available_labels_after_aperture_mask": 212,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 213,
+            "main_unavailable": 83,
+            "secondary": 44,
+            "unresolved": 0,
+            "with_intermediate_skip": 18,
+            "ineligible_departures": 7663,
+            "target_sfr_zero": 83,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 340
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 340,
+            "removed_nonpositive_or_nonfinite_inrad": 9,
+            "removed_available_labels": 1,
+            "eligible_after_aperture_mask": 331,
+            "available_before_aperture_mask": 213,
+            "available_after_aperture_mask": 212
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.8800700357597715,
+              "mae_dex": 0.10417867196817357,
+              "width_80_dex": 0.20783367083318421,
+              "coverage_80": 0.7452830188679245
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.737743985574149,
+              "mae_dex": 0.11508279246749097,
+              "width_80_dex": 0.2699118854529357,
+              "coverage_80": 0.8113207547169812
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.7587240845383874,
+              "mae_dex": 0.11331441707611094,
+              "width_80_dex": 0.26338517532988115,
+              "coverage_80": 0.8113207547169812
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9855474739653209,
+              "mae_dex": 0.09744475224822959,
+              "width_80_dex": 0.19194918877389633,
+              "coverage_80": 0.7783018867924528
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9634166792080459,
+              "mae_dex": 0.09840168637476167,
+              "width_80_dex": 0.18688473075302137,
+              "coverage_80": 0.7594339622641509
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9009923220669032,
+              "mae_dex": 0.10271129381215947,
+              "width_80_dex": 0.22446468732404207,
+              "coverage_80": 0.8160377358490566
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.0227970656676033,
+              "mae_dex": 0.09498041899526892,
+              "width_80_dex": 0.1797210218139173,
+              "coverage_80": 0.8066037735849056
+            }
+          }
+        },
+        {
+          "astrid_cv": 23,
+          "eligible_after_aperture_mask": 337,
+          "available_labels_after_aperture_mask": 192,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 200,
+            "main_unavailable": 95,
+            "secondary": 56,
+            "unresolved": 0,
+            "with_intermediate_skip": 25,
+            "ineligible_departures": 7314,
+            "target_sfr_zero": 95,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 351
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 351,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 8,
+            "eligible_after_aperture_mask": 337,
+            "available_before_aperture_mask": 200,
+            "available_after_aperture_mask": 192
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -1.0009824775580425,
+              "mae_dex": 0.06952869928098802,
+              "width_80_dex": 0.20783367083318421,
+              "coverage_80": 0.8385416666666666
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.8195162121618665,
+              "mae_dex": 0.08181572424972099,
+              "width_80_dex": 0.2699118854529357,
+              "coverage_80": 0.8125
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.8419572965868464,
+              "mae_dex": 0.08008132606832319,
+              "width_80_dex": 0.26338517532988115,
+              "coverage_80": 0.8072916666666666
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.0942992467988562,
+              "mae_dex": 0.0628242590043934,
+              "width_80_dex": 0.19194918877389633,
+              "coverage_80": 0.828125
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.1286376721760245,
+              "mae_dex": 0.06038999282954665,
+              "width_80_dex": 0.18688473075302137,
+              "coverage_80": 0.828125
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9738736366823498,
+              "mae_dex": 0.07096996624794953,
+              "width_80_dex": 0.22446468732404207,
+              "coverage_80": 0.8229166666666666
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.1736447659297948,
+              "mae_dex": 0.05787180997442426,
+              "width_80_dex": 0.1797210218139173,
+              "coverage_80": 0.828125
+            }
+          }
+        }
+      ],
+      "equal_box_mean_metrics": {
+        "conditional_density_loss_nats_per_available_label": {
+          "persistence": -0.818356898088604,
+          "endpoint": -0.7050052636715485,
+          "joint_ols": -0.7235505152711353,
+          "global_common_tdep_relaxation": -0.9139132907858908,
+          "global_individual_tdep_relaxation": -0.9150457228210862,
+          "aperture_common_tdep_relaxation": -0.8434475870705512,
+          "aperture_individual_tdep_relaxation": -0.9386373371534384
+        },
+        "mae_dex": {
+          "persistence": 0.09469611329071397,
+          "endpoint": 0.10426533487717894,
+          "joint_ols": 0.10264454669975363,
+          "global_common_tdep_relaxation": 0.0876606157637166,
+          "global_individual_tdep_relaxation": 0.08726074151605623,
+          "aperture_common_tdep_relaxation": 0.0932052035476544,
+          "aperture_individual_tdep_relaxation": 0.08551779651149956
+        },
+        "width_80_dex": {
+          "persistence": 0.2078336708331842,
+          "endpoint": 0.2699118854529357,
+          "joint_ols": 0.26338517532988115,
+          "global_common_tdep_relaxation": 0.19194918877389633,
+          "global_individual_tdep_relaxation": 0.18688473075302137,
+          "aperture_common_tdep_relaxation": 0.22446468732404204,
+          "aperture_individual_tdep_relaxation": 0.17972102181391728
+        },
+        "coverage_80": {
+          "persistence": 0.7783480659099044,
+          "endpoint": 0.8046882190520019,
+          "joint_ols": 0.7997000754205655,
+          "global_common_tdep_relaxation": 0.7810040842153705,
+          "global_individual_tdep_relaxation": 0.7665846947384568,
+          "aperture_common_tdep_relaxation": 0.798350654497111,
+          "aperture_individual_tdep_relaxation": 0.7741778838778953
+        }
+      },
+      "material_individual_aperture_relaxation_gain": {
+        "contrasts": {
+          "global_common_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "global_common_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              -0.042422971730578296,
+              0.03724959170228237,
+              0.07934551913093868
+            ],
+            "equal_box_gain_nats_per_available_label": 0.024724046367547586,
+            "box_wins": 2,
+            "passed": true
+          },
+          "aperture_common_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "aperture_common_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              -0.03600662259948384,
+              0.12180474360070015,
+              0.199771129247445
+            ],
+            "equal_box_gain_nats_per_available_label": 0.0951897500828871,
+            "box_wins": 2,
+            "passed": true
+          },
+          "global_individual_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "global_individual_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              -0.03361263721627128,
+              0.059380386459557455,
+              0.04500709375377032
+            ],
+            "equal_box_gain_nats_per_available_label": 0.023591614332352167,
+            "box_wins": 2,
+            "passed": true
+          }
+        },
+        "passed_only_if_all_three_contrasts_pass": true
+      },
+      "global_common_relaxation_replication_gate": {
+        "contrasts": {
+          "persistence": {
+            "better_model": "global_common_tdep_relaxation",
+            "reference_model": "persistence",
+            "per_box_gain_nats_per_available_label": [
+              0.0878749706454971,
+              0.10547743820554945,
+              0.09331676924081367
+            ],
+            "equal_box_gain_nats_per_available_label": 0.09555639269728673,
+            "box_wins": 3,
+            "passed": true
+          },
+          "joint_ols": {
+            "better_model": "global_common_tdep_relaxation",
+            "reference_model": "joint_ols",
+            "per_box_gain_nats_per_available_label": [
+              0.09192298690532319,
+              0.22682338942693359,
+              0.2523419502120098
+            ],
+            "equal_box_gain_nats_per_available_label": 0.19036277551475553,
+            "box_wins": 3,
+            "passed": true
+          }
+        },
+        "passed_only_if_both_contrasts_pass": true
+      },
+      "models_share_identical_aperture_mask_and_case_rows": true
+    },
+    "29": {
+      "status": "scored",
+      "horizon_tng_departure_snapshot": 29,
+      "astrid_departure_snapshot": 82,
+      "target_snapshot": 90,
+      "departure_scale_factor": 0.827,
+      "elapsed_time_to_a1_gyr": 2.637163435156413,
+      "training": {
+        "boxes": [
+          0,
+          1,
+          2
+        ],
+        "available_main_lineage_count": 729,
+        "p0043_aperture_mask_counts": {
+          "0": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 236,
+              "main_unavailable": 47,
+              "secondary": 18,
+              "unresolved": 0,
+              "with_intermediate_skip": 2,
+              "target_sfr_zero": 47,
+              "ineligible_departures": 2345,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 301
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 301,
+              "removed_nonpositive_or_nonfinite_inrad": 9,
+              "removed_available_labels": 2,
+              "eligible_after_aperture_mask": 292,
+              "available_before_aperture_mask": 236,
+              "available_after_aperture_mask": 234
+            }
+          },
+          "1": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 251,
+              "main_unavailable": 45,
+              "secondary": 24,
+              "unresolved": 0,
+              "with_intermediate_skip": 3,
+              "target_sfr_zero": 45,
+              "ineligible_departures": 2455,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 320
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 320,
+              "removed_nonpositive_or_nonfinite_inrad": 6,
+              "removed_available_labels": 1,
+              "eligible_after_aperture_mask": 314,
+              "available_before_aperture_mask": 251,
+              "available_after_aperture_mask": 250
+            }
+          },
+          "2": {
+            "p0043_lineage_counts_before_aperture_mask": {
+              "main_available": 246,
+              "main_unavailable": 33,
+              "secondary": 17,
+              "unresolved": 0,
+              "ineligible_departures": 2476,
+              "with_intermediate_skip": 2,
+              "target_sfr_zero": 33,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 296
+            },
+            "common_aperture_mask_counts": {
+              "p0043_eligible_before_aperture_mask": 296,
+              "removed_nonpositive_or_nonfinite_inrad": 8,
+              "removed_available_labels": 1,
+              "eligible_after_aperture_mask": 288,
+              "available_before_aperture_mask": 246,
+              "available_after_aperture_mask": 245
+            }
+          }
+        },
+        "global_t_dep_training_summary": {
+          "count": 729,
+          "median_gyr": 71.54359625021793,
+          "p16_gyr": 30.5953855690053,
+          "p84_gyr": 148.6653726191074
+        },
+        "aperture_t_dep_training_summary": {
+          "count": 729,
+          "median_gyr": 6.759928182109999,
+          "p16_gyr": 3.7422694515302406,
+          "p84_gyr": 12.944062300358151
+        },
+        "common_global_t_dep_median_gyr": 71.54359625021793,
+        "common_aperture_t_dep_median_gyr": 6.759928182109999,
+        "endpoint_fit_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr"
+        ],
+        "joint_ols_fit_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr",
+          "departure_oxygen_number_proxy"
+        ]
+      },
+      "aperture_definition": {
+        "gas_field": "SubhaloMassInRadType[:,0]",
+        "sfr_field": "SubhaloSFRinRad",
+        "aperture": "within twice stellar half-mass radius",
+        "gas_mass_unit": "1e10 Msun/h",
+        "sfr_unit": "Msun/yr",
+        "depletion_time_formula_gyr": "10*Mgas_code/(h*SFR)",
+        "h": 0.6711,
+        "same_departure_row_feature_identity_checked": true,
+        "inrad_values_read_only_for_eligible_departure_rows": true,
+        "target_snapshot_inrad_feature_rows_read": false,
+        "common_mask_applied_to_every_model_and_split": true
+      },
+      "conditional_calibrations_equal_box_student_t5": {
+        "persistence": {
+          "location_offset_dex": 0.03969447417304117,
+          "scale_dex": 0.0416884461933557
+        },
+        "endpoint": {
+          "location_offset_dex": -0.17440348234157277,
+          "scale_dex": 0.0919783856771566
+        },
+        "joint_ols": {
+          "location_offset_dex": -0.09457311693963533,
+          "scale_dex": 0.06586066543602079
+        },
+        "global_common_tdep_relaxation": {
+          "location_offset_dex": 0.030457189011718455,
+          "scale_dex": 0.04014505112881633
+        },
+        "global_individual_tdep_relaxation": {
+          "location_offset_dex": 0.03132942987130605,
+          "scale_dex": 0.03748645107472433
+        },
+        "aperture_common_tdep_relaxation": {
+          "location_offset_dex": -0.041106565619069,
+          "scale_dex": 0.04440096440997175
+        },
+        "aperture_individual_tdep_relaxation": {
+          "location_offset_dex": -0.010709643387736278,
+          "scale_dex": 0.03459209016073537
+        }
+      },
+      "minimum_scored_per_calibration_or_evaluation_box": 30,
+      "calibration_aperture_mask_counts": {
+        "6": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 201,
+            "main_unavailable": 61,
+            "secondary": 5,
+            "unresolved": 0,
+            "with_intermediate_skip": 7,
+            "ineligible_departures": 6122,
+            "target_sfr_zero": 61,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 267
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 267,
+            "removed_nonpositive_or_nonfinite_inrad": 11,
+            "removed_available_labels": 7,
+            "eligible_after_aperture_mask": 256,
+            "available_before_aperture_mask": 201,
+            "available_after_aperture_mask": 194
+          }
+        },
+        "7": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 190,
+            "main_unavailable": 50,
+            "secondary": 8,
+            "unresolved": 0,
+            "with_intermediate_skip": 6,
+            "ineligible_departures": 6191,
+            "target_sfr_zero": 50,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 248
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 248,
+            "removed_nonpositive_or_nonfinite_inrad": 8,
+            "removed_available_labels": 5,
+            "eligible_after_aperture_mask": 240,
+            "available_before_aperture_mask": 190,
+            "available_after_aperture_mask": 185
+          }
+        },
+        "8": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 237,
+            "main_unavailable": 71,
+            "secondary": 17,
+            "unresolved": 0,
+            "ineligible_departures": 6540,
+            "with_intermediate_skip": 11,
+            "target_sfr_zero": 71,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 325
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 325,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 8,
+            "eligible_after_aperture_mask": 311,
+            "available_before_aperture_mask": 237,
+            "available_after_aperture_mask": 229
+          }
+        }
+      },
+      "evaluation_aperture_mask_counts": {
+        "21": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 246,
+            "main_unavailable": 59,
+            "secondary": 14,
+            "unresolved": 0,
+            "with_intermediate_skip": 10,
+            "ineligible_departures": 6355,
+            "target_sfr_zero": 59,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 319
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 319,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 6,
+            "eligible_after_aperture_mask": 305,
+            "available_before_aperture_mask": 246,
+            "available_after_aperture_mask": 240
+          }
+        },
+        "22": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 250,
+            "main_unavailable": 46,
+            "secondary": 13,
+            "unresolved": 0,
+            "with_intermediate_skip": 6,
+            "ineligible_departures": 6818,
+            "target_sfr_zero": 46,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 309
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 309,
+            "removed_nonpositive_or_nonfinite_inrad": 10,
+            "removed_available_labels": 4,
+            "eligible_after_aperture_mask": 299,
+            "available_before_aperture_mask": 250,
+            "available_after_aperture_mask": 246
+          }
+        },
+        "23": {
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 239,
+            "main_unavailable": 46,
+            "secondary": 19,
+            "unresolved": 0,
+            "with_intermediate_skip": 9,
+            "ineligible_departures": 6391,
+            "target_sfr_zero": 46,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 304
+          },
+          "common_aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 304,
+            "removed_nonpositive_or_nonfinite_inrad": 15,
+            "removed_available_labels": 9,
+            "eligible_after_aperture_mask": 289,
+            "available_before_aperture_mask": 239,
+            "available_after_aperture_mask": 230
+          }
+        }
+      },
+      "evaluation_per_box": [
+        {
+          "astrid_cv": 21,
+          "eligible_after_aperture_mask": 305,
+          "available_labels_after_aperture_mask": 240,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 246,
+            "main_unavailable": 59,
+            "secondary": 14,
+            "unresolved": 0,
+            "with_intermediate_skip": 10,
+            "ineligible_departures": 6355,
+            "target_sfr_zero": 59,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 319
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 319,
+            "removed_nonpositive_or_nonfinite_inrad": 14,
+            "removed_available_labels": 6,
+            "eligible_after_aperture_mask": 305,
+            "available_before_aperture_mask": 246,
+            "available_after_aperture_mask": 240
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.9553816113238622,
+              "mae_dex": 0.07818258887340829,
+              "width_80_dex": 0.1230546255141027,
+              "coverage_80": 0.7
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.7050941099831429,
+              "mae_dex": 0.1011842379059955,
+              "width_80_dex": 0.2714988645150832,
+              "coverage_80": 0.8333333333333334
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.8663947504981986,
+              "mae_dex": 0.08698220304741017,
+              "width_80_dex": 0.19440541112397788,
+              "coverage_80": 0.8083333333333333
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9927140428689558,
+              "mae_dex": 0.07591614220753791,
+              "width_80_dex": 0.11849888120052653,
+              "coverage_80": 0.725
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9941185899662308,
+              "mae_dex": 0.0749301963966528,
+              "width_80_dex": 0.11065131037644996,
+              "coverage_80": 0.7041666666666667
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.0332107391547185,
+              "mae_dex": 0.07481373525809627,
+              "width_80_dex": 0.13106135025020163,
+              "coverage_80": 0.7333333333333333
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.0824792564498191,
+              "mae_dex": 0.06990352465706486,
+              "width_80_dex": 0.10210782816745526,
+              "coverage_80": 0.6958333333333333
+            }
+          }
+        },
+        {
+          "astrid_cv": 22,
+          "eligible_after_aperture_mask": 299,
+          "available_labels_after_aperture_mask": 246,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 250,
+            "main_unavailable": 46,
+            "secondary": 13,
+            "unresolved": 0,
+            "with_intermediate_skip": 6,
+            "ineligible_departures": 6818,
+            "target_sfr_zero": 46,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 309
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 309,
+            "removed_nonpositive_or_nonfinite_inrad": 10,
+            "removed_available_labels": 4,
+            "eligible_after_aperture_mask": 299,
+            "available_before_aperture_mask": 250,
+            "available_after_aperture_mask": 246
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -1.3313690511699874,
+              "mae_dex": 0.04968281826311015,
+              "width_80_dex": 0.1230546255141027,
+              "coverage_80": 0.7439024390243902
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.861351334040237,
+              "mae_dex": 0.0805701025909349,
+              "width_80_dex": 0.2714988645150832,
+              "coverage_80": 0.8414634146341463
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -1.1232829959742092,
+              "mae_dex": 0.06218415208484259,
+              "width_80_dex": 0.19440541112397788,
+              "coverage_80": 0.8170731707317073
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3848165416277343,
+              "mae_dex": 0.04718062205245097,
+              "width_80_dex": 0.11849888120052653,
+              "coverage_80": 0.7317073170731707
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3934446720275573,
+              "mae_dex": 0.04644459053831416,
+              "width_80_dex": 0.11065131037644996,
+              "coverage_80": 0.7439024390243902
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.375378040459892,
+              "mae_dex": 0.04788015571398442,
+              "width_80_dex": 0.13106135025020163,
+              "coverage_80": 0.7845528455284553
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.5216132786321066,
+              "mae_dex": 0.0411345308546213,
+              "width_80_dex": 0.10210782816745526,
+              "coverage_80": 0.7764227642276422
+            }
+          }
+        },
+        {
+          "astrid_cv": 23,
+          "eligible_after_aperture_mask": 289,
+          "available_labels_after_aperture_mask": 230,
+          "p0043_lineage_counts_before_aperture_mask": {
+            "main_available": 239,
+            "main_unavailable": 46,
+            "secondary": 19,
+            "unresolved": 0,
+            "with_intermediate_skip": 9,
+            "ineligible_departures": 6391,
+            "target_sfr_zero": 46,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 304
+          },
+          "aperture_mask_counts": {
+            "p0043_eligible_before_aperture_mask": 304,
+            "removed_nonpositive_or_nonfinite_inrad": 15,
+            "removed_available_labels": 9,
+            "eligible_after_aperture_mask": 289,
+            "available_before_aperture_mask": 239,
+            "available_after_aperture_mask": 230
+          },
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -1.3654669721331043,
+              "mae_dex": 0.04783686238643309,
+              "width_80_dex": 0.1230546255141027,
+              "coverage_80": 0.7478260869565218
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.8317259369232444,
+              "mae_dex": 0.08134488665483627,
+              "width_80_dex": 0.2714988645150832,
+              "coverage_80": 0.8434782608695652
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -1.0632748874457185,
+              "mae_dex": 0.06432377107410307,
+              "width_80_dex": 0.19440541112397788,
+              "coverage_80": 0.8260869565217391
+            },
+            "global_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3978045754443207,
+              "mae_dex": 0.04622106026681512,
+              "width_80_dex": 0.11849888120052653,
+              "coverage_80": 0.7565217391304347
+            },
+            "global_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.4068069812857045,
+              "mae_dex": 0.04563818747572542,
+              "width_80_dex": 0.11065131037644996,
+              "coverage_80": 0.717391304347826
+            },
+            "aperture_common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3217642708369488,
+              "mae_dex": 0.05036388079031233,
+              "width_80_dex": 0.13106135025020163,
+              "coverage_80": 0.7782608695652173
+            },
+            "aperture_individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.5004775760444136,
+              "mae_dex": 0.041958913330707046,
+              "width_80_dex": 0.10210782816745526,
+              "coverage_80": 0.7608695652173914
+            }
+          }
+        }
+      ],
+      "equal_box_mean_metrics": {
+        "conditional_density_loss_nats_per_available_label": {
+          "persistence": -1.2174058782089847,
+          "endpoint": -0.7993904603155414,
+          "joint_ols": -1.0176508779727087,
+          "global_common_tdep_relaxation": -1.2584450533136702,
+          "global_individual_tdep_relaxation": -1.264790081093164,
+          "aperture_common_tdep_relaxation": -1.2434510168171864,
+          "aperture_individual_tdep_relaxation": -1.368190037042113
+        },
+        "mae_dex": {
+          "persistence": 0.05856742317431718,
+          "endpoint": 0.08769974238392224,
+          "joint_ols": 0.0711633754021186,
+          "global_common_tdep_relaxation": 0.056439274842267996,
+          "global_individual_tdep_relaxation": 0.055670991470230795,
+          "aperture_common_tdep_relaxation": 0.05768592392079767,
+          "aperture_individual_tdep_relaxation": 0.050998989614131074
+        },
+        "width_80_dex": {
+          "persistence": 0.12305462551410269,
+          "endpoint": 0.2714988645150832,
+          "joint_ols": 0.19440541112397788,
+          "global_common_tdep_relaxation": 0.11849888120052653,
+          "global_individual_tdep_relaxation": 0.11065131037644997,
+          "aperture_common_tdep_relaxation": 0.13106135025020163,
+          "aperture_individual_tdep_relaxation": 0.10210782816745527
+        },
+        "coverage_80": {
+          "persistence": 0.7305761753269707,
+          "endpoint": 0.8394250029456817,
+          "joint_ols": 0.81716448686226,
+          "global_common_tdep_relaxation": 0.7377430187345352,
+          "global_individual_tdep_relaxation": 0.7218201366796277,
+          "aperture_common_tdep_relaxation": 0.7653823494756686,
+          "aperture_individual_tdep_relaxation": 0.7443752209261222
+        }
+      },
+      "material_individual_aperture_relaxation_gain": {
+        "contrasts": {
+          "global_common_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "global_common_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              0.08976521358086331,
+              0.13679673700437234,
+              0.10267300060009288
+            ],
+            "equal_box_gain_nats_per_available_label": 0.10974498372844284,
+            "box_wins": 3,
+            "passed": true
+          },
+          "aperture_common_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "aperture_common_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              0.04926851729510062,
+              0.1462352381722145,
+              0.17871330520746476
+            ],
+            "equal_box_gain_nats_per_available_label": 0.12473902022492663,
+            "box_wins": 3,
+            "passed": true
+          },
+          "global_individual_tdep_relaxation": {
+            "better_model": "aperture_individual_tdep_relaxation",
+            "reference_model": "global_individual_tdep_relaxation",
+            "per_box_gain_nats_per_available_label": [
+              0.08836066648358831,
+              0.12816860660454932,
+              0.09367059475870909
+            ],
+            "equal_box_gain_nats_per_available_label": 0.10339995594894891,
+            "box_wins": 3,
+            "passed": true
+          }
+        },
+        "passed_only_if_all_three_contrasts_pass": true
+      },
+      "global_common_relaxation_replication_gate": {
+        "contrasts": {
+          "persistence": {
+            "better_model": "global_common_tdep_relaxation",
+            "reference_model": "persistence",
+            "per_box_gain_nats_per_available_label": [
+              0.03733243154509358,
+              0.05344749045774688,
+              0.03233760331121638
+            ],
+            "equal_box_gain_nats_per_available_label": 0.04103917510468561,
+            "box_wins": 3,
+            "passed": true
+          },
+          "joint_ols": {
+            "better_model": "global_common_tdep_relaxation",
+            "reference_model": "joint_ols",
+            "per_box_gain_nats_per_available_label": [
+              0.12631929237075723,
+              0.26153354565352505,
+              0.33452968799860217
+            ],
+            "equal_box_gain_nats_per_available_label": 0.24079417534096148,
+            "box_wins": 3,
+            "passed": true
+          }
+        },
+        "passed_only_if_both_contrasts_pass": true
+      },
+      "models_share_identical_aperture_mask_and_case_rows": true
+    }
+  },
+  "causal_limitations": [
+    "SFR-weighted oxygen abundance is not a half-mass-aperture abundance.",
+    "InRad gas mass and SFR remain proxies and do not isolate star-forming gas mass alone.",
+    "The endpoint and depletion relaxation omit object-specific feedback, inflow, outflow, merger, and yield histories.",
+    "All conclusions are conditional on the archived simulation labels and matched aperture definitions."
+  ],
+  "runtime_seconds": 13.35647179998341
+}

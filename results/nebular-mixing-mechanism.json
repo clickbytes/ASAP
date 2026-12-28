@@ -1,0 +1,172 @@
+{
+  "protocol": "P-0110",
+  "status": "scored",
+  "scope": "within-family synthetic MAPPINGS contrast; not an aperture or population prediction",
+  "grid_sha256": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+  "selection": {
+    "seed": 11019,
+    "generator": "NumPy PCG64; one permutation of eligible base fixtures, no replacement",
+    "eligible_base_fixtures": 354,
+    "selected_fixtures": 128,
+    "requested_fixtures": 128,
+    "minimum_fixtures": 64,
+    "no_fixture_repeated": true,
+    "independent_fixture_unit_note": "fixture-level descriptive counts only; native model components may recur"
+  },
+  "construction": {
+    "fit_bank": "P-0088 odd-interior-O/H holdout, native U/P fit axes, and 0.025-dex interpolation",
+    "heldout_endpoints_only": true,
+    "weighted_target": "12+log10 of equal linear-O/H mixture of the two held-out native endpoints",
+    "zero_metallicity_contrast": "both components at target x by linear interpolation of raw native log flux between held-out endpoint spectra at each component U",
+    "high_metallicity_contrast": "original low/high held-out O/H endpoint spectra",
+    "no_excitation_contrast": "both components at symmetric midpoint logU",
+    "excitation_contrast": "low/high logU at fixed common native pressure; low O/H is paired with low U in joint arm",
+    "reversed_sensitivity": "low O/H paired with high U and high O/H paired with low U only in joint_reversed arm",
+    "equal_hbeta_weights": [
+      0.5,
+      0.5
+    ],
+    "shared_across_all_five_arms": [
+      "E(B-V)",
+      "[NII]6583 shift",
+      "nine-dimensional Gaussian noise vector"
+    ],
+    "noise": "P-0088 independent Gaussian log-flux scales; each arm B and C fits the same observed vector",
+    "single_radiation_model_family": true,
+    "all_required_native_corners_positive_finite_in_all_nine_lines": true
+  },
+  "realized_contrast_ranges": {
+    "distinct_heldout_oh_pairs": 5,
+    "distinct_native_corner_spectra_used": 363,
+    "pressure_node_count": 12,
+    "heldout_oh_pair_separation_dex": {
+      "min": 0.6279993057250977,
+      "median": 0.7959995269775391,
+      "max": 1.3269996643066406
+    },
+    "symmetric_logu_low_high_span_dex": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 2.0
+    }
+  },
+  "fit_bank": {
+    "training_native_oh_indices": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      11
+    ],
+    "heldout_native_oh_indices": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "heldout_flux_values_accessible_to_candidate_bank": false,
+    "candidate_model_count": 77391
+  },
+  "results": {
+    "fixture_cases": 128,
+    "arms": {
+      "none": {
+        "B": {
+          "median_signed_bias_dex": 0.024185152314659675,
+          "mae_dex": 0.21333412339877939,
+          "mean_signed_bias_dex": 0.05567456607270205
+        },
+        "C": {
+          "median_signed_bias_dex": 0.11038664878070037,
+          "mae_dex": 0.1486246904288433,
+          "mean_signed_bias_dex": 0.12356512222928015
+        }
+      },
+      "oh_only": {
+        "B": {
+          "median_signed_bias_dex": 0.044732884558154495,
+          "mae_dex": 0.16990590667872707,
+          "mean_signed_bias_dex": 0.056291709584405075
+        },
+        "C": {
+          "median_signed_bias_dex": -0.10248081713422952,
+          "mae_dex": 0.1698160159646422,
+          "mean_signed_bias_dex": -0.111801955359798
+        }
+      },
+      "excitation_only": {
+        "B": {
+          "median_signed_bias_dex": 0.16818520572065943,
+          "mae_dex": 0.2081713089168304,
+          "mean_signed_bias_dex": 0.13958859865115517
+        },
+        "C": {
+          "median_signed_bias_dex": 0.1459478729589918,
+          "mae_dex": 0.15651455419418314,
+          "mean_signed_bias_dex": 0.13586200450104569
+        }
+      },
+      "joint": {
+        "B": {
+          "median_signed_bias_dex": 0.024185152314659675,
+          "mae_dex": 0.2444068981179045,
+          "mean_signed_bias_dex": 0.020776116592123896
+        },
+        "C": {
+          "median_signed_bias_dex": 0.070853213416882,
+          "mae_dex": 0.23973498424394177,
+          "mean_signed_bias_dex": 0.023322973889514494
+        }
+      },
+      "joint_reversed": {
+        "B": {
+          "median_signed_bias_dex": 0.1376122276354277,
+          "mae_dex": 0.19528752778074454,
+          "mean_signed_bias_dex": 0.1500182387654208
+        },
+        "C": {
+          "median_signed_bias_dex": -0.0063874443005715875,
+          "mae_dex": 0.14069726688587475,
+          "mean_signed_bias_dex": -0.012309806304797943
+        }
+      }
+    },
+    "contrasts": {
+      "B": {
+        "oh_only_minus_none_mae_dex": -0.043428216720052315,
+        "excitation_only_minus_none_mae_dex": -0.005162814481948996,
+        "joint_minus_none_mae_dex": 0.031072774719125118,
+        "joint_minus_oh_only_minus_excitation_only_plus_none_mae_dex": 0.07966380592112643,
+        "mean_casewise_absolute_error_interaction_dex": 0.07966380592112644,
+        "median_casewise_absolute_error_interaction_dex": 0.0500000000000016,
+        "mean_casewise_signed_error_interaction_dex": -0.11942962557073428,
+        "reversed_joint_minus_joint_mae_dex": -0.04911937033715996,
+        "reversed_joint_median_bias_minus_joint_median_bias_dex": 0.11342707532076801
+      },
+      "C": {
+        "oh_only_minus_none_mae_dex": 0.02119132553579889,
+        "excitation_only_minus_none_mae_dex": 0.007889863765339844,
+        "joint_minus_none_mae_dex": 0.09111029381509847,
+        "joint_minus_oh_only_minus_excitation_only_plus_none_mae_dex": 0.06202910451395974,
+        "mean_casewise_absolute_error_interaction_dex": 0.06202910451395975,
+        "median_casewise_absolute_error_interaction_dex": 0.03646560508430863,
+        "mean_casewise_signed_error_interaction_dex": 0.12282804697754698,
+        "reversed_joint_minus_joint_mae_dex": -0.09903771735806702,
+        "reversed_joint_median_bias_minus_joint_median_bias_dex": -0.07724065771745359
+      }
+    },
+    "seven_line_material_mechanism_gate": {
+      "joint_mae_increase_dex": 0.031072774719125118,
+      "minimum_joint_mae_increase_dex": 0.06,
+      "largest_isolated_contrast_mae_increase_dex": -0.005162814481948996,
+      "minimum_isolated_contrast_mae_increase_dex": 0.03,
+      "passed": false
+    }
+  },
+  "no_observed_galaxy_transfer_claim": true,
+  "source_release": "P-0088 pinned NebulaBayes 0.9.9 MAPPINGS 5.1 H II-region grid",
+  "runtime_seconds": 14.495737200020812
+}

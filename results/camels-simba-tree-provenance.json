@@ -1,0 +1,742 @@
+{
+  "protocol": "P-0068",
+  "mode": "exact_native_row_provenance_audit",
+  "tree_input": {
+    "filename": "camels-simba-cv11-tree.hdf5",
+    "sha256": "cd7c01bffb64ab0c9eb49c2d12d3e9f4376cd945da846ebf180b26030d692cc6",
+    "tree_rows": 158920,
+    "snapshot_counts": {
+      "24": 3883,
+      "29": 3507,
+      "33": 3244
+    },
+    "required_schema": {
+      "SnapNum": {
+        "shape": [
+          158920
+        ],
+        "dtype": "int16"
+      },
+      "SubfindID": {
+        "shape": [
+          158920
+        ],
+        "dtype": "int32"
+      },
+      "SubhaloIDMostbound": {
+        "shape": [
+          158920
+        ],
+        "dtype": "int32"
+      },
+      "SubhaloPos": {
+        "shape": [
+          158920,
+          3
+        ],
+        "dtype": "float32"
+      },
+      "SubhaloMassType": {
+        "shape": [
+          158920,
+          6
+        ],
+        "dtype": "float32"
+      },
+      "SubhaloMassInRadType": {
+        "shape": [
+          158920,
+          6
+        ],
+        "dtype": "float32"
+      },
+      "SubhaloSFR": {
+        "shape": [
+          158920
+        ],
+        "dtype": "float32"
+      },
+      "SubhaloSFRinRad": {
+        "shape": [
+          158920
+        ],
+        "dtype": "float32"
+      },
+      "SubhaloGasMetalFractionsSfrWeighted": {
+        "shape": [
+          158920,
+          11
+        ],
+        "dtype": "float32"
+      }
+    },
+    "abundance_values_read": false
+  },
+  "group_catalog_inputs": [
+    {
+      "filename": "camels-simba-cv11-groups-072.hdf5",
+      "sha256": "082d98ab1bba11727dd55851f46e06b238e57e53f727cb37f88db77bcd8cf83f",
+      "departure_snapshot": 24,
+      "catalog_rows": 17875,
+      "header": {
+        "BoxSize_ckpc_h": 25000.0,
+        "Time_scale_factor": 0.6503599561823248,
+        "HubbleParam": 0.6711,
+        "Nsubgroups_Total": 17875,
+        "NumFiles": 1
+      },
+      "required_schema": {
+        "SubhaloIDMostbound": {
+          "shape": [
+            17875
+          ],
+          "dtype": "int32"
+        },
+        "SubhaloPos": {
+          "shape": [
+            17875,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassType": {
+          "shape": [
+            17875,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassInRadType": {
+          "shape": [
+            17875,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFR": {
+          "shape": [
+            17875
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFRinRad": {
+          "shape": [
+            17875
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloGasMetalFractionsSfrWeighted": {
+          "shape": [
+            17875,
+            11
+          ],
+          "dtype": "float32"
+        }
+      },
+      "catalogue_values_read": false
+    },
+    {
+      "filename": "camels-simba-cv11-groups-082.hdf5",
+      "sha256": "0e0970c5cf3660e4129616d327a8b13a0045c88b9703d88558057e4d8394d6f8",
+      "departure_snapshot": 29,
+      "catalog_rows": 16817,
+      "header": {
+        "BoxSize_ckpc_h": 25000.0,
+        "Time_scale_factor": 0.8259566232460903,
+        "HubbleParam": 0.6711,
+        "Nsubgroups_Total": 16817,
+        "NumFiles": 1
+      },
+      "required_schema": {
+        "SubhaloIDMostbound": {
+          "shape": [
+            16817
+          ],
+          "dtype": "int32"
+        },
+        "SubhaloPos": {
+          "shape": [
+            16817,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassType": {
+          "shape": [
+            16817,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassInRadType": {
+          "shape": [
+            16817,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFR": {
+          "shape": [
+            16817
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFRinRad": {
+          "shape": [
+            16817
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloGasMetalFractionsSfrWeighted": {
+          "shape": [
+            16817,
+            11
+          ],
+          "dtype": "float32"
+        }
+      },
+      "catalogue_values_read": false
+    },
+    {
+      "filename": "camels-simba-cv11-groups-090.hdf5",
+      "sha256": "d20d8beeb56e213b9e4620c1a45116e635e95ae716b0f74b85efed3a7d9d7f29",
+      "departure_snapshot": 33,
+      "catalog_rows": 16129,
+      "header": {
+        "BoxSize_ckpc_h": 25000.0,
+        "Time_scale_factor": 0.9999999999999998,
+        "HubbleParam": 0.6711,
+        "Nsubgroups_Total": 16129,
+        "NumFiles": 1
+      },
+      "required_schema": {
+        "SubhaloIDMostbound": {
+          "shape": [
+            16129
+          ],
+          "dtype": "int32"
+        },
+        "SubhaloPos": {
+          "shape": [
+            16129,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassType": {
+          "shape": [
+            16129,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloMassInRadType": {
+          "shape": [
+            16129,
+            6
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFR": {
+          "shape": [
+            16129
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloSFRinRad": {
+          "shape": [
+            16129
+          ],
+          "dtype": "float32"
+        },
+        "SubhaloGasMetalFractionsSfrWeighted": {
+          "shape": [
+            16129,
+            11
+          ],
+          "dtype": "float32"
+        }
+      },
+      "catalogue_values_read": false
+    }
+  ],
+  "comparison_tolerances": {
+    "rtol": 2e-05,
+    "atol": 1e-07,
+    "position_tolerance_ckpc_h": 0.02
+  },
+  "element_order": [
+    "H",
+    "He",
+    "C",
+    "N",
+    "O",
+    "Ne",
+    "Mg",
+    "Si",
+    "S",
+    "Ca",
+    "Fe"
+  ],
+  "epochs": [
+    {
+      "departure_snapshot": 24,
+      "group_catalog_rows": 17875,
+      "tree_rows_at_epoch": 3883,
+      "unique_exact_native_rows_compared": 3883,
+      "id_counts": {
+        "negative_ids": 0,
+        "out_of_range_ids": 0,
+        "unmatched_ids_total": 0,
+        "max_tree_subfind_id": 16304,
+        "duplicate_id_values": 0,
+        "tree_rows_with_duplicated_id": 0,
+        "unique_catalog_rows_not_in_tree": 13992
+      },
+      "mostbound_mismatch_rows": 0,
+      "position_check": {
+        "compared_rows": 3883,
+        "nonfinite_position_rows": 0,
+        "rows_over_tolerance": 0,
+        "position_mismatch_rows": 0,
+        "max_periodic_abs_error_by_axis_ckpc_h": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tolerance_ckpc_h": 0.02
+      },
+      "field_comparisons": {
+        "stellar_mass": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_gas_mass": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_gas_mass": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_sfr": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_sfr": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "hydrogen_sfr_weighted_fraction": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "oxygen_sfr_weighted_fraction": {
+          "cell_count": 3883,
+          "finite_pair_count": 3883,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        }
+      },
+      "element_closure": {
+        "legacy_tree": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2977,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2977,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00036700553027912974,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        },
+        "current_group_catalog": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2977,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2977,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00036700553027912974,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        }
+      },
+      "identity_gate_passed": true,
+      "forecast_fields_gate_passed": true,
+      "epoch_usable_copy_gate_passed": true
+    },
+    {
+      "departure_snapshot": 29,
+      "group_catalog_rows": 16817,
+      "tree_rows_at_epoch": 3507,
+      "unique_exact_native_rows_compared": 3507,
+      "id_counts": {
+        "negative_ids": 0,
+        "out_of_range_ids": 0,
+        "unmatched_ids_total": 0,
+        "max_tree_subfind_id": 16071,
+        "duplicate_id_values": 0,
+        "tree_rows_with_duplicated_id": 0,
+        "unique_catalog_rows_not_in_tree": 13310
+      },
+      "mostbound_mismatch_rows": 0,
+      "position_check": {
+        "compared_rows": 3507,
+        "nonfinite_position_rows": 0,
+        "rows_over_tolerance": 0,
+        "position_mismatch_rows": 0,
+        "max_periodic_abs_error_by_axis_ckpc_h": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tolerance_ckpc_h": 0.02
+      },
+      "field_comparisons": {
+        "stellar_mass": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_gas_mass": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_gas_mass": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_sfr": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_sfr": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "hydrogen_sfr_weighted_fraction": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "oxygen_sfr_weighted_fraction": {
+          "cell_count": 3507,
+          "finite_pair_count": 3507,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        }
+      },
+      "element_closure": {
+        "legacy_tree": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2487,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2487,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00046282834227895364,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        },
+        "current_group_catalog": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2487,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2487,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00046282834227895364,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        }
+      },
+      "identity_gate_passed": true,
+      "forecast_fields_gate_passed": true,
+      "epoch_usable_copy_gate_passed": true
+    },
+    {
+      "departure_snapshot": 33,
+      "group_catalog_rows": 16129,
+      "tree_rows_at_epoch": 3244,
+      "unique_exact_native_rows_compared": 3244,
+      "id_counts": {
+        "negative_ids": 0,
+        "out_of_range_ids": 0,
+        "unmatched_ids_total": 0,
+        "max_tree_subfind_id": 13951,
+        "duplicate_id_values": 0,
+        "tree_rows_with_duplicated_id": 0,
+        "unique_catalog_rows_not_in_tree": 12885
+      },
+      "mostbound_mismatch_rows": 0,
+      "position_check": {
+        "compared_rows": 3244,
+        "nonfinite_position_rows": 0,
+        "rows_over_tolerance": 0,
+        "position_mismatch_rows": 0,
+        "max_periodic_abs_error_by_axis_ckpc_h": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tolerance_ckpc_h": 0.02
+      },
+      "field_comparisons": {
+        "stellar_mass": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_gas_mass": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_gas_mass": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "global_sfr": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "inrad_sfr": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "hydrogen_sfr_weighted_fraction": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        },
+        "oxygen_sfr_weighted_fraction": {
+          "cell_count": 3244,
+          "finite_pair_count": 3244,
+          "nonfinite_either_count": 0,
+          "finite_outside_tolerance_count": 0,
+          "zero_versus_positive_count": 0,
+          "mismatch_count": 0,
+          "max_abs_difference": 0.0,
+          "rtol": 2e-05,
+          "atol": 1e-07
+        }
+      },
+      "element_closure": {
+        "legacy_tree": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2110,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2110,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00031370289070764557,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        },
+        "current_group_catalog": {
+          "element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "S",
+            "Ca",
+            "Fe"
+          ],
+          "positive_sfr_rows": 2110,
+          "positive_sfr_rows_with_all_11_finite_fractions": 2110,
+          "positive_sfr_rows_with_nonfinite_fraction": 0,
+          "max_abs_H_He_metals_sum_minus_one": 0.00031370289070764557,
+          "closure_is_descriptive_not_a_lineage_gate": true
+        }
+      },
+      "identity_gate_passed": true,
+      "forecast_fields_gate_passed": true,
+      "epoch_usable_copy_gate_passed": true
+    }
+  ],
+  "usable_copy_gate_passed_all_epochs": true,
+  "interpretation": "legacy tree fields match corrected current native fields on shared exact rows",
+  "descendant_forecast_computed": false
+}

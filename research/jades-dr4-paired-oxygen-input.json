@@ -1,0 +1,8 @@
+{
+  "file": "jades-dr4-combined.fits",
+  "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+  "bytes": 94124160,
+  "url": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+  "schema_document": "https://jades.herts.ac.uk/DR4/Readme_DR4_catalogues.md",
+  "reference": "https://arxiv.org/abs/2510.01034"
+}

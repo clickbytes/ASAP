@@ -1,0 +1,503 @@
+{
+  "protocol": "P-0038",
+  "drift_source": "radial-redshift-drift.json",
+  "max_absolute_errors": {
+    "homogeneous_zero": 1.6637802247032596e-12,
+    "integral_identity": 1.5013466164726097e-10,
+    "formation_cancellation": 2.220446049250313e-16
+  },
+  "profiles": {
+    "homogeneous": {
+      "central": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0484750831564846,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -5.218048215738236e-15,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -5.474477295189463e-15,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.3392990420394804e-13,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -6.630410206110577e-14
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.308625232830743,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 6.31272811801864e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 7.235908294802602e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 2.209454841306524e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 5.149144067890682e-12
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7606816861651657,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -2.4291679778798425e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -2.75934940082289e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.1336117230105932e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -1.0945721446674147e-12
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.321098877691132,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 1.6637802247032596e-12,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 1.7920178247191613e-12,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 9.705384644102348e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 4.313772256674395e-12
+        }
+      ],
+      "outward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0484750831564846,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -5.218048215738236e-15,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -5.474477295189463e-15,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.3392990420394804e-13,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -6.630410206110577e-14
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.308625232830743,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 6.31272811801864e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 7.235908294802602e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 2.209454841306524e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 5.149144067890682e-12
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7606816861651657,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -2.4291679778798425e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -2.75934940082289e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.1336117230105932e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -1.0945721446674147e-12
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.321098877691132,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 1.6637802247032596e-12,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 1.7920178247191613e-12,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 9.705384644102348e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 4.313772256674395e-12
+        }
+      ],
+      "inward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0484750831564846,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -5.218048215738236e-15,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -5.474477295189463e-15,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.3392990420394804e-13,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -6.630410206110577e-14
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.308625232830743,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 6.31272811801864e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 7.235908294802602e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 2.209454841306524e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 5.149144067890682e-12
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7606816861651657,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -2.4291679778798425e-13,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -2.75934940082289e-13,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.1336117230105932e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -1.0945721446674147e-12
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.321098877691132,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 1.6637802247032596e-12,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0,
+            "5e-05": 0.0
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 1.7920178247191613e-12,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 9.705384644102348e-11,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 4.313772256674395e-12
+        }
+      ]
+    },
+    "bang_time": {
+      "central": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0479774626076823,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -0.0004321104983019408,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.0004321104831767282,
+            "5e-05": -0.0004321104945094581
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.0004535608494379186,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.01109083612308315,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.005493416601509957
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.2912285925556675,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -0.00981064460024228,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.00981064436034382,
+            "5e-05": -0.00981064454050814
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.011396871928956286,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.34337256100847985,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.08126774450566364
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.6948357047468388,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -0.02507610407772909,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.025076103758107482,
+            "5e-05": -0.02507610399735028
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.029591191650608705,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.170218190294024,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.11843732069224751
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.1954104523018927,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": -0.035139624705449735,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.0351396244682292,
+            "5e-05": -0.03513962464596513
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.040014869051713954,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 2.0498114411512343,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.09792073247994242
+        }
+      ],
+      "outward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.037558769805405,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": -0.00184252109983718,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.0018425210841216616,
+            "5e-05": -0.001842521095887509
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.001953405694986339,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.04729137489582095,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.023860968705302684
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.2745000154085773,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": -0.008282729758385732,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.008282729757789624,
+            "5e-05": -0.008282729758800499
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.00974821066094354,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.2898955415435006,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.07053899171689812
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.6900527001368115,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": -0.012619731682901536,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.012619731741355748,
+            "5e-05": -0.01261973169731362
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.01493412800900227,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.5889208118687383,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.06080794245807532
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.211315674134913,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": -0.014279477910390415,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.01427947801324076,
+            "5e-05": -0.014279477937820986
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.016143644796413652,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.8329695447727742,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.04014248679723588
+        }
+      ],
+      "inward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0421067826198478,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": 0.0020120204828748545,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.002012020453103473,
+            "5e-05": 0.0020120204754657043
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.002123796301947404,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.051641859060454605,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.025934616150141195
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.3101882516755816,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": 0.009868024343989812,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.009868024097597626,
+            "5e-05": 0.009868024281895793
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.011297641004683561,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.34538085203964347,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.08121678210489393
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7451909110924182,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": 0.0012875742307232318,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0012875742513273995,
+            "5e-05": 0.001287574233209637
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.0014755683433135267,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.06008679743375082,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.0059139307355810114
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.236260608221866,
+          "observer_H_over_H0": 0.9931213341342459,
+          "closure_residual_over_H0": -0.021553846582046288,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.021553846154127622,
+            "5e-05": -0.021553846477354862
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.024095857279336233,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.2573077172860334,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.0587878921229013
+        }
+      ]
+    },
+    "curvature": {
+      "central": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0494527597178476,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 0.0009023188368353363,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.0009023188021445663,
+            "5e-05": 0.000902318828005827
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.0009457793229165685,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.02315951681210697,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.011454963644043055
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.3249197772630883,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 0.012727133454418782,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.012727133012237277,
+            "5e-05": 0.012727133343882209
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.014408948005187296,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.44544967090465737,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.10275506028971783
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7792570882737708,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 0.018114941438280407,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.018114940829215748,
+            "5e-05": 0.018114941288145746
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.02036236534637663,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.845363933786419,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.08159106503681207
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.3129609752094544,
+          "observer_H_over_H0": 1.0,
+          "closure_residual_over_H0": 0.012106964228964623,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.012106963741238451,
+            "5e-05": 0.01210696410805029
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.013086001405480106,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.7062395800229364,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.03203080677620892
+        }
+      ],
+      "outward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0666696130843474,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": 0.002355677256183686,
+          "integrated_gradient_over_H0": {
+            "1e-04": 0.002355677188024102,
+            "5e-05": 0.0023556772391630423
+          },
+          "emission_H_fractional_offset_to_mimic_residual": 0.0024292854601053967,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.060462382908714606,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": 0.028990839352099524
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.3212839000094088,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.0005816796077111608,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.0005816796344319516,
+            "5e-05": -0.0005816796154029801
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.0006603572567262252,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.020358786269890627,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.004651075568834312
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.738452289716372,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.015650276545237207,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.015650276288912617,
+            "5e-05": -0.015650276480862892
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.018004838715235085,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.7303462387777363,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.0710550843297107
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.2723290762189725,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.02458635938925713,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.024586358992963766,
+            "5e-05": -0.02458635926581799
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.02704973461652773,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 1.4342042977066658,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.06476029787996675
+        }
+      ],
+      "inward": [
+        {
+          "redshift": 0.1,
+          "emission_H_over_H0": 1.0605141798387294,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.003357321812241798,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.003357321709677064,
+            "5e-05": -0.00335732178658092
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.003482324011950104,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.0861712598475395,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.04155265936261784
+        },
+        {
+          "redshift": 0.5,
+          "emission_H_over_H0": 1.3057020846123684,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.014496828914100757,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.014496828424216388,
+            "5e-05": -0.014496828791531823
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.01665406192378622,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.5073890119935265,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.11683155485674514
+        },
+        {
+          "redshift": 1.0,
+          "emission_H_over_H0": 1.7638950607391761,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.009528961917122603,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.00952896160599576,
+            "5e-05": -0.009528961840639642
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.010804454447680583,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.44468488946572143,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.0423234921017204
+        },
+        {
+          "redshift": 1.5,
+          "emission_H_over_H0": 2.3354461851580344,
+          "observer_H_over_H0": 1.014849001846875,
+          "closure_residual_over_H0": -0.001197943507753152,
+          "integrated_gradient_over_H0": {
+            "1e-04": -0.0011979434643551844,
+            "5e-05": -0.001197943495739465
+          },
+          "emission_H_fractional_offset_to_mimic_residual": -0.0012823497233271613,
+          "maximum_emission_H_sigma_for_3sigma_km_s_Mpc": 0.0698800379522672,
+          "formation_time_gradient_to_cancel_Gyr_per_redshift": -0.003063998771318006
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1784 @@
+{
+  "protocol": "P-0109",
+  "status": "scored_gate_not_passed",
+  "parent_protocol": "P-0100",
+  "suite": "CAMELS IllustrisTNG Butterfly, conditional particle-overlap counterpart comparison",
+  "realization_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "departure_snapshot": 24,
+  "native_snapshot": 72,
+  "target_snapshot": 33,
+  "selected_dark_matter_particles_per_subhalo": 64,
+  "minimum_jaccard": 0.3333333333333333,
+  "particle_retrieval": {
+    "dataset": "/PartType1/ParticleIDs",
+    "source_template": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_{realization}/snapshot_072.hdf5",
+    "local_storage_dtype": "uint64",
+    "maximum_transferred_bytes_per_snapshot": 200000000,
+    "manifest_and_transport_records_pinned": true,
+    "range_retrieval_helper_sha256": "253455966153bfb8181b1a6078bc979671c05dea47bde54b360f941cdca120ba",
+    "no_whole_snapshot_fallback": true,
+    "per_id_values_reported": false
+  },
+  "pinned_preflight": {
+    "protocol": "P-0109",
+    "status": "metadata_valid",
+    "manifest_sha256": "a53ca2f3dfcb74cfd321f124e5d3ed8c2e2349361570ba2aafcfd5e8652792a8",
+    "groups": [
+      {
+        "file": "camels-tng-be0-groups-072.hdf5",
+        "sha256": "88530097aea59b6cb0055ee50e67755548f58c7573123f1abf4d8d38656faa8e",
+        "realization": 0,
+        "native_snapshot": 72,
+        "group_rows": 21335,
+        "subhalo_rows": 20240,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21335,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21335
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21335
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20240
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20240,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20240
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20240,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20240,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be1-groups-072.hdf5",
+        "sha256": "9c4e4462676267294824f6d23b84643db1641ef06f4867c72dda43cb2434d721",
+        "realization": 1,
+        "native_snapshot": 72,
+        "group_rows": 21321,
+        "subhalo_rows": 20242,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21321,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21321
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21321
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20242
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20242,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20242
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20242,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20242,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be2-groups-072.hdf5",
+        "sha256": "17f32ce628d1fd4e53613bbe0b05ceadd1780eafea0cf06305d46109a00fe211",
+        "realization": 2,
+        "native_snapshot": 72,
+        "group_rows": 21489,
+        "subhalo_rows": 20234,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21489,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21489
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21489
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20234
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20234,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20234
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20234,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20234,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be3-groups-072.hdf5",
+        "sha256": "5ebd26a3bc0e43eda5d541c661cc416677d3afd4a18081d3dc097d24ce7be697",
+        "realization": 3,
+        "native_snapshot": 72,
+        "group_rows": 21265,
+        "subhalo_rows": 20245,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21265,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21265
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21265
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20245
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20245,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20245
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20245,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20245,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be4-groups-072.hdf5",
+        "sha256": "23c615d4df4ec877958ab508cb70e877c5e6a1de59cfb006e81599f3bebe9034",
+        "realization": 4,
+        "native_snapshot": 72,
+        "group_rows": 21328,
+        "subhalo_rows": 20231,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21328,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21328
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21328
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20231
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20231,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20231
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20231,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20231,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be5-groups-072.hdf5",
+        "sha256": "8bb470377bc73bcc42fa97125090ef51f47cbca2e91f22f6c907bca91f608658",
+        "realization": 5,
+        "native_snapshot": 72,
+        "group_rows": 21278,
+        "subhalo_rows": 20255,
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "num_files": 1,
+        "schema": {
+          "Group/GroupLenType": {
+            "shape": [
+              21278,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupFirstSub": {
+            "shape": [
+              21278
+            ],
+            "dtype": "int32"
+          },
+          "Group/GroupNsubs": {
+            "shape": [
+              21278
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloGrNr": {
+            "shape": [
+              20255
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloLenType": {
+            "shape": [
+              20255,
+              6
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloIDMostbound": {
+            "shape": [
+              20255
+            ],
+            "dtype": "int32"
+          },
+          "Subhalo/SubhaloPos": {
+            "shape": [
+              20255,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "Subhalo/SubhaloMassType": {
+            "shape": [
+              20255,
+              6
+            ],
+            "dtype": "float32"
+          }
+        },
+        "group_payload_values_accessed": false
+      }
+    ],
+    "particle_id_arrays": [
+      {
+        "file": "camels-tng-be0-dm-072.npy",
+        "sha256": "19ca78a4aa113087ebda9bc57c3dba9755e9574d3aaec300311823d92ee2790f",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3026369889,
+        "source_etag": "\"641366c9-b462bd61\"",
+        "source_last_modified": "Thu, 16 Mar 2023 18:58:17 GMT",
+        "verified_range_transferred_bytes": 22444328,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be1-dm-072.npy",
+        "sha256": "6c4da80fa5064db54699c8d812d8ab5c5db39c6e6e0d2531e80a3a76f9b177d2",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3024184108,
+        "source_etag": "\"64136276-b441632c\"",
+        "source_last_modified": "Thu, 16 Mar 2023 18:39:50 GMT",
+        "verified_range_transferred_bytes": 22426262,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be2-dm-072.npy",
+        "sha256": "d6f44facd24c4fd75dd141cb09dbba1c016f67dda5b50a94665f0bf9b024c7a1",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3024532025,
+        "source_etag": "\"64135d8a-b446b239\"",
+        "source_last_modified": "Thu, 16 Mar 2023 18:18:50 GMT",
+        "verified_range_transferred_bytes": 22400116,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be3-dm-072.npy",
+        "sha256": "a73a8861605e69d6d8437d259078878f07cc72f86086fc35d82e4e409f27e5c9",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3025873047,
+        "source_etag": "\"64136485-b45b2897\"",
+        "source_last_modified": "Thu, 16 Mar 2023 18:48:37 GMT",
+        "verified_range_transferred_bytes": 22426890,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be4-dm-072.npy",
+        "sha256": "2ad97b8a114dfde3d6f15ba3b421d56f6fc35a52ee30f444141d1baf5459961c",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3022715611,
+        "source_etag": "\"64136b51-b42afadb\"",
+        "source_last_modified": "Thu, 16 Mar 2023 19:17:37 GMT",
+        "verified_range_transferred_bytes": 22421132,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be5-dm-072.npy",
+        "sha256": "d789897b13575780ee5faf6e776544738af1db2533ff50be46e284e316aabcc6",
+        "npy_bytes": 134217856,
+        "shape": [
+          16777216
+        ],
+        "dtype": "uint64",
+        "source_dataset": "/PartType1/ParticleIDs",
+        "source_id_dtype": "uint32",
+        "source_id_count": 16777216,
+        "source_content_length": 3019996226,
+        "source_etag": "\"641364b1-b4017c42\"",
+        "source_last_modified": "Thu, 16 Mar 2023 18:49:21 GMT",
+        "verified_range_transferred_bytes": 22409303,
+        "range_requests": 7,
+        "particle_values_accessed": false
+      }
+    ],
+    "total_recorded_range_bytes": 134528031,
+    "maximum_range_bytes_per_realization": 200000000,
+    "tree_and_abundance_values_accessed": false,
+    "particle_id_values_accessed": false
+  },
+  "pinned_code_dependencies_sha256": {
+    "analysis/camels-butterfly-oxygen-divergence.py": "9799af627ca12e4f2e91d4fcac7ecf1595a48799d04c1a2b11ad8109f736c4c5",
+    "analysis/camels-butterfly-particle-retrieval.py": "253455966153bfb8181b1a6078bc979671c05dea47bde54b360f941cdca120ba"
+  },
+  "p0100_tree_preflight": {
+    "manifest_sha256": "c30e9985339cf40d35057eeb44400cd2f8e3054f21553237933068ac1fc79c71",
+    "tree_files": [
+      {
+        "file": "camels-tng-be0-tree.hdf5",
+        "sha256": "6d31568ad52aa86ee2fb3b585f3874ae89a4bddae947fdcaded5faaef9dc9838",
+        "snapshot_counts": {
+          "24": 3337,
+          "33": 2634
+        }
+      },
+      {
+        "file": "camels-tng-be1-tree.hdf5",
+        "sha256": "2ea96534077ae8ae4b4de377c9978f85e35ff91e455a36f59f06ee7a1d6d33b8",
+        "snapshot_counts": {
+          "24": 3317,
+          "33": 2605
+        }
+      },
+      {
+        "file": "camels-tng-be2-tree.hdf5",
+        "sha256": "296fbb8b68a2d9585c56ac85e186771331141b75b5b7d8f3438dc0e95d1a67ac",
+        "snapshot_counts": {
+          "24": 3311,
+          "33": 2621
+        }
+      },
+      {
+        "file": "camels-tng-be3-tree.hdf5",
+        "sha256": "df040bb61b254f7e7ca23441a88f86741c9e570511f5e1846e08f25c5cf33826",
+        "snapshot_counts": {
+          "24": 3290,
+          "33": 2608
+        }
+      },
+      {
+        "file": "camels-tng-be4-tree.hdf5",
+        "sha256": "dfc608be1162d6fb3685a552820b543b4bdc7dad4e15ac469a7eea37f48add88",
+        "snapshot_counts": {
+          "24": 3275,
+          "33": 2619
+        }
+      },
+      {
+        "file": "camels-tng-be5-tree.hdf5",
+        "sha256": "e50fb85cc4aa0026b12af8164b13de6eef839aa076ee8d925079994296ae816e",
+        "snapshot_counts": {
+          "24": 3230,
+          "33": 2591
+        }
+      }
+    ],
+    "be0_native_position_identity_anchor": [
+      {
+        "legacy_tree_snapshot": 24,
+        "native_archive_snapshot": 72,
+        "tree_rows_at_epoch": 3337,
+        "negative_or_out_of_range_subfind_ids": 0,
+        "duplicate_valid_subfind_rows": 0,
+        "unique_exact_native_rows_compared": 3337,
+        "mostbound_mismatch_rows": 0,
+        "position_mismatch_rows_over_0_02_ckpc_h": 0,
+        "maximum_periodic_coordinate_error_ckpc_h": 0.0,
+        "identity_position_anchor_passed": true
+      },
+      {
+        "legacy_tree_snapshot": 33,
+        "native_archive_snapshot": 90,
+        "tree_rows_at_epoch": 2634,
+        "negative_or_out_of_range_subfind_ids": 0,
+        "duplicate_valid_subfind_rows": 0,
+        "unique_exact_native_rows_compared": 2634,
+        "mostbound_mismatch_rows": 0,
+        "position_mismatch_rows_over_0_02_ckpc_h": 0,
+        "maximum_periodic_coordinate_error_ckpc_h": 0.0,
+        "identity_position_anchor_passed": true
+      }
+    ],
+    "abundance_values_accessed": false
+  },
+  "pair_results": [
+    {
+      "realization_pair": [
+        0,
+        1
+      ],
+      "matched_candidate_counts": {
+        "selected_particle_sets_exactly_64": {
+          "first": 3000,
+          "second": 2980
+        },
+        "sets_with_any_cross_namespace_overlap": {
+          "first": 2310,
+          "second": 2302
+        },
+        "sets_without_cross_namespace_overlap": {
+          "first": 690,
+          "second": 678
+        },
+        "cross_catalog_pairs_with_nonzero_particle_overlap": 2318,
+        "sets_with_unique_largest_jaccard": {
+          "first": 2310,
+          "second": 2302
+        },
+        "sets_with_tied_largest_overlap_rejected": {
+          "first": 0,
+          "second": 0
+        },
+        "unique_best_below_jaccard_one_third": {
+          "first": 1930,
+          "second": 1922
+        },
+        "unique_best_meeting_jaccard_one_third": {
+          "first": 380,
+          "second": 380
+        },
+        "mutual_unique_max_pairs_before_jaccard_gate": 2299,
+        "mutual_unique_max_pairs_passing_jaccard": 380,
+        "mutual_max_pairs_rejected_for_invalid_position": 0,
+        "mutual_max_pairs_rejected_for_separation_threshold": 2,
+        "mutual_max_pairs_within_150_ckpc_h": 378,
+        "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+        "within_distance_rejected_for_dark_matter_mass_threshold": 10,
+        "mutual_max_pairs_passing_all_gates": 368
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "selected_particle_sets_exactly_64": {
+            "first": 3000,
+            "second": 2980
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2310,
+            "second": 2302
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 690,
+            "second": 678
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2318,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2310,
+            "second": 2302
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1930,
+            "second": 1922
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 380,
+            "second": 380
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2299,
+          "mutual_unique_max_pairs_passing_jaccard": 380,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 380,
+          "mutual_max_pairs_within_150_ckpc_h": 0,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+          "mutual_max_pairs_passing_all_gates": 0
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 0,
+          "p0043_eligible_departures": 346,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 204,
+          "available_descendant_fraction_of_eligible_departures": 0.5895953757225434,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        },
+        {
+          "realization": 1,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 209,
+          "available_descendant_fraction_of_eligible_departures": 0.6005747126436781,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 0,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 368
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "both_descendants_available_pairs": 0,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 346,
+          "unique_forward_reverse_main_descendants": 279,
+          "available_unique_star_forming_descendants": 204,
+          "lineage_exclusions": {
+            "forward_secondary": 67,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 284,
+          "available_unique_star_forming_descendants": 209,
+          "lineage_exclusions": {
+            "forward_secondary": 64,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true,
+      "particle_overlap_matching": {
+        "counts_after_each_gate": {
+          "selected_particle_sets_exactly_64": {
+            "first": 3000,
+            "second": 2980
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2310,
+            "second": 2302
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 690,
+            "second": 678
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2318,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2310,
+            "second": 2302
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1930,
+            "second": 1922
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 380,
+            "second": 380
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2299,
+          "mutual_unique_max_pairs_passing_jaccard": 380,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 2,
+          "mutual_max_pairs_within_150_ckpc_h": 378,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 10,
+          "mutual_max_pairs_passing_all_gates": 368
+        },
+        "intersection_count_distribution": {
+          "count": 368,
+          "median": 37.0,
+          "p90": 44.0,
+          "minimum": 32.0,
+          "maximum": 52.0
+        },
+        "jaccard_distribution": {
+          "count": 368,
+          "median": 0.4065934065934066,
+          "p90": 0.5238095238095238,
+          "minimum": 0.3333333333333333,
+          "maximum": 0.6842105263157895
+        },
+        "periodic_separation_ckpc_h_distribution": {
+          "count": 368,
+          "median": 9.575779582621506,
+          "p90": 28.77248273122231,
+          "minimum": 1.3440952301120124,
+          "maximum": 148.77742811881632
+        },
+        "dark_matter_logmass_difference_dex_distribution": {
+          "count": 368,
+          "median": 0.022743137294691573,
+          "p90": 0.07845590962680339,
+          "minimum": 0.0,
+          "maximum": 0.14612806712481027
+        },
+        "round_trip_controls": {
+          "first": {
+            "candidate_sets": 9060,
+            "self_matches": 9060,
+            "passed": true
+          },
+          "second": {
+            "candidate_sets": 9085,
+            "self_matches": 9085,
+            "passed": true
+          }
+        },
+        "within_realization_id_set_counts": {
+          "first": {
+            "native_subhalos": 20240,
+            "subhalos_with_at_least_64_dm_members": 9060,
+            "subhalos_with_exact_64_unique_selected_ids": 9060,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7049345,
+            "ungrouped_trailing_dm_particle_count": 9727871,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          },
+          "second": {
+            "native_subhalos": 20242,
+            "subhalos_with_at_least_64_dm_members": 9085,
+            "subhalos_with_exact_64_unique_selected_ids": 9085,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7050115,
+            "ungrouped_trailing_dm_particle_count": 9727101,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          }
+        },
+        "selected_set_tree_anchor_retention": {
+          "first": {
+            "selected_particle_sets_in_native_catalog": 9060,
+            "selected_particle_sets_with_exact_tree_anchor": 3000,
+            "selected_particle_sets_without_exact_tree_anchor": 6060
+          },
+          "second": {
+            "selected_particle_sets_in_native_catalog": 9085,
+            "selected_particle_sets_with_exact_tree_anchor": 2980,
+            "selected_particle_sets_without_exact_tree_anchor": 6105
+          }
+        },
+        "tree_source_sha256": {
+          "first": null,
+          "second": null
+        },
+        "tree_to_native_anchor_counts": {
+          "first": {
+            "tree_departure_rows": 3337,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3337,
+            "position_matches_within_0_02_ckpc_h": 3337,
+            "mostbound_identity_matches": 3337,
+            "both_position_and_mostbound_pass": 3337,
+            "native_subhalos_without_exact_tree_anchor": 16903
+          },
+          "second": {
+            "tree_departure_rows": 3317,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3317,
+            "position_matches_within_0_02_ckpc_h": 3317,
+            "mostbound_identity_matches": 3317,
+            "both_position_and_mostbound_pass": 3317,
+            "native_subhalos_without_exact_tree_anchor": 16925
+          }
+        },
+        "false_match_control": {
+          "second_catalog_x_shift_ckpc_h": 12500.0,
+          "counts_after_each_gate": {
+            "selected_particle_sets_exactly_64": {
+              "first": 3000,
+              "second": 2980
+            },
+            "sets_with_any_cross_namespace_overlap": {
+              "first": 2310,
+              "second": 2302
+            },
+            "sets_without_cross_namespace_overlap": {
+              "first": 690,
+              "second": 678
+            },
+            "cross_catalog_pairs_with_nonzero_particle_overlap": 2318,
+            "sets_with_unique_largest_jaccard": {
+              "first": 2310,
+              "second": 2302
+            },
+            "sets_with_tied_largest_overlap_rejected": {
+              "first": 0,
+              "second": 0
+            },
+            "unique_best_below_jaccard_one_third": {
+              "first": 1930,
+              "second": 1922
+            },
+            "unique_best_meeting_jaccard_one_third": {
+              "first": 380,
+              "second": 380
+            },
+            "mutual_unique_max_pairs_before_jaccard_gate": 2299,
+            "mutual_unique_max_pairs_passing_jaccard": 380,
+            "mutual_max_pairs_rejected_for_invalid_position": 0,
+            "mutual_max_pairs_rejected_for_separation_threshold": 380,
+            "mutual_max_pairs_within_150_ckpc_h": 0,
+            "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+            "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+            "mutual_max_pairs_passing_all_gates": 0
+          },
+          "accepted_matches": 0,
+          "outcome_free": true
+        },
+        "selected_particle_ids_reported": false
+      }
+    },
+    {
+      "realization_pair": [
+        2,
+        3
+      ],
+      "matched_candidate_counts": {
+        "selected_particle_sets_exactly_64": {
+          "first": 2959,
+          "second": 2946
+        },
+        "sets_with_any_cross_namespace_overlap": {
+          "first": 2263,
+          "second": 2260
+        },
+        "sets_without_cross_namespace_overlap": {
+          "first": 696,
+          "second": 686
+        },
+        "cross_catalog_pairs_with_nonzero_particle_overlap": 2275,
+        "sets_with_unique_largest_jaccard": {
+          "first": 2263,
+          "second": 2260
+        },
+        "sets_with_tied_largest_overlap_rejected": {
+          "first": 0,
+          "second": 0
+        },
+        "unique_best_below_jaccard_one_third": {
+          "first": 1905,
+          "second": 1902
+        },
+        "unique_best_meeting_jaccard_one_third": {
+          "first": 358,
+          "second": 358
+        },
+        "mutual_unique_max_pairs_before_jaccard_gate": 2255,
+        "mutual_unique_max_pairs_passing_jaccard": 358,
+        "mutual_max_pairs_rejected_for_invalid_position": 0,
+        "mutual_max_pairs_rejected_for_separation_threshold": 3,
+        "mutual_max_pairs_within_150_ckpc_h": 355,
+        "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+        "within_distance_rejected_for_dark_matter_mass_threshold": 16,
+        "mutual_max_pairs_passing_all_gates": 339
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "selected_particle_sets_exactly_64": {
+            "first": 2959,
+            "second": 2946
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2263,
+            "second": 2260
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 696,
+            "second": 686
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2275,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2263,
+            "second": 2260
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1905,
+            "second": 1902
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 358,
+            "second": 358
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2255,
+          "mutual_unique_max_pairs_passing_jaccard": 358,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 358,
+          "mutual_max_pairs_within_150_ckpc_h": 0,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+          "mutual_max_pairs_passing_all_gates": 0
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 2,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 219,
+          "available_descendant_fraction_of_eligible_departures": 0.6293103448275862,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        },
+        {
+          "realization": 3,
+          "p0043_eligible_departures": 349,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 216,
+          "available_descendant_fraction_of_eligible_departures": 0.6189111747851003,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 0,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 339
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "both_descendants_available_pairs": 0,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 284,
+          "available_unique_star_forming_descendants": 219,
+          "lineage_exclusions": {
+            "forward_secondary": 64,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 349,
+          "unique_forward_reverse_main_descendants": 286,
+          "available_unique_star_forming_descendants": 216,
+          "lineage_exclusions": {
+            "forward_secondary": 63,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true,
+      "particle_overlap_matching": {
+        "counts_after_each_gate": {
+          "selected_particle_sets_exactly_64": {
+            "first": 2959,
+            "second": 2946
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2263,
+            "second": 2260
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 696,
+            "second": 686
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2275,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2263,
+            "second": 2260
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1905,
+            "second": 1902
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 358,
+            "second": 358
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2255,
+          "mutual_unique_max_pairs_passing_jaccard": 358,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 3,
+          "mutual_max_pairs_within_150_ckpc_h": 355,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 16,
+          "mutual_max_pairs_passing_all_gates": 339
+        },
+        "intersection_count_distribution": {
+          "count": 339,
+          "median": 36.0,
+          "p90": 43.0,
+          "minimum": 32.0,
+          "maximum": 59.0
+        },
+        "jaccard_distribution": {
+          "count": 339,
+          "median": 0.391304347826087,
+          "p90": 0.5058823529411764,
+          "minimum": 0.3333333333333333,
+          "maximum": 0.855072463768116
+        },
+        "periodic_separation_ckpc_h_distribution": {
+          "count": 339,
+          "median": 9.246511110685573,
+          "p90": 25.79166619465297,
+          "minimum": 1.4301627833491086,
+          "maximum": 103.76106175230215
+        },
+        "dark_matter_logmass_difference_dex_distribution": {
+          "count": 339,
+          "median": 0.02290307587277507,
+          "p90": 0.07864300625942063,
+          "minimum": 0.0,
+          "maximum": 0.13246569045171983
+        },
+        "round_trip_controls": {
+          "first": {
+            "candidate_sets": 9071,
+            "self_matches": 9071,
+            "passed": true
+          },
+          "second": {
+            "candidate_sets": 9096,
+            "self_matches": 9096,
+            "passed": true
+          }
+        },
+        "within_realization_id_set_counts": {
+          "first": {
+            "native_subhalos": 20234,
+            "subhalos_with_at_least_64_dm_members": 9071,
+            "subhalos_with_exact_64_unique_selected_ids": 9071,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7051901,
+            "ungrouped_trailing_dm_particle_count": 9725315,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          },
+          "second": {
+            "native_subhalos": 20245,
+            "subhalos_with_at_least_64_dm_members": 9096,
+            "subhalos_with_exact_64_unique_selected_ids": 9096,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7049295,
+            "ungrouped_trailing_dm_particle_count": 9727921,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          }
+        },
+        "selected_set_tree_anchor_retention": {
+          "first": {
+            "selected_particle_sets_in_native_catalog": 9071,
+            "selected_particle_sets_with_exact_tree_anchor": 2959,
+            "selected_particle_sets_without_exact_tree_anchor": 6112
+          },
+          "second": {
+            "selected_particle_sets_in_native_catalog": 9096,
+            "selected_particle_sets_with_exact_tree_anchor": 2946,
+            "selected_particle_sets_without_exact_tree_anchor": 6150
+          }
+        },
+        "tree_source_sha256": {
+          "first": null,
+          "second": null
+        },
+        "tree_to_native_anchor_counts": {
+          "first": {
+            "tree_departure_rows": 3311,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3311,
+            "position_matches_within_0_02_ckpc_h": 3311,
+            "mostbound_identity_matches": 3311,
+            "both_position_and_mostbound_pass": 3311,
+            "native_subhalos_without_exact_tree_anchor": 16923
+          },
+          "second": {
+            "tree_departure_rows": 3290,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3290,
+            "position_matches_within_0_02_ckpc_h": 3290,
+            "mostbound_identity_matches": 3290,
+            "both_position_and_mostbound_pass": 3290,
+            "native_subhalos_without_exact_tree_anchor": 16955
+          }
+        },
+        "false_match_control": {
+          "second_catalog_x_shift_ckpc_h": 12500.0,
+          "counts_after_each_gate": {
+            "selected_particle_sets_exactly_64": {
+              "first": 2959,
+              "second": 2946
+            },
+            "sets_with_any_cross_namespace_overlap": {
+              "first": 2263,
+              "second": 2260
+            },
+            "sets_without_cross_namespace_overlap": {
+              "first": 696,
+              "second": 686
+            },
+            "cross_catalog_pairs_with_nonzero_particle_overlap": 2275,
+            "sets_with_unique_largest_jaccard": {
+              "first": 2263,
+              "second": 2260
+            },
+            "sets_with_tied_largest_overlap_rejected": {
+              "first": 0,
+              "second": 0
+            },
+            "unique_best_below_jaccard_one_third": {
+              "first": 1905,
+              "second": 1902
+            },
+            "unique_best_meeting_jaccard_one_third": {
+              "first": 358,
+              "second": 358
+            },
+            "mutual_unique_max_pairs_before_jaccard_gate": 2255,
+            "mutual_unique_max_pairs_passing_jaccard": 358,
+            "mutual_max_pairs_rejected_for_invalid_position": 0,
+            "mutual_max_pairs_rejected_for_separation_threshold": 358,
+            "mutual_max_pairs_within_150_ckpc_h": 0,
+            "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+            "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+            "mutual_max_pairs_passing_all_gates": 0
+          },
+          "accepted_matches": 0,
+          "outcome_free": true
+        },
+        "selected_particle_ids_reported": false
+      }
+    },
+    {
+      "realization_pair": [
+        4,
+        5
+      ],
+      "matched_candidate_counts": {
+        "selected_particle_sets_exactly_64": {
+          "first": 2946,
+          "second": 2928
+        },
+        "sets_with_any_cross_namespace_overlap": {
+          "first": 2259,
+          "second": 2262
+        },
+        "sets_without_cross_namespace_overlap": {
+          "first": 687,
+          "second": 666
+        },
+        "cross_catalog_pairs_with_nonzero_particle_overlap": 2271,
+        "sets_with_unique_largest_jaccard": {
+          "first": 2259,
+          "second": 2262
+        },
+        "sets_with_tied_largest_overlap_rejected": {
+          "first": 0,
+          "second": 0
+        },
+        "unique_best_below_jaccard_one_third": {
+          "first": 1886,
+          "second": 1889
+        },
+        "unique_best_meeting_jaccard_one_third": {
+          "first": 373,
+          "second": 373
+        },
+        "mutual_unique_max_pairs_before_jaccard_gate": 2252,
+        "mutual_unique_max_pairs_passing_jaccard": 373,
+        "mutual_max_pairs_rejected_for_invalid_position": 0,
+        "mutual_max_pairs_rejected_for_separation_threshold": 5,
+        "mutual_max_pairs_within_150_ckpc_h": 368,
+        "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+        "within_distance_rejected_for_dark_matter_mass_threshold": 13,
+        "mutual_max_pairs_passing_all_gates": 355
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "selected_particle_sets_exactly_64": {
+            "first": 2946,
+            "second": 2928
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2259,
+            "second": 2262
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 687,
+            "second": 666
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2271,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2259,
+            "second": 2262
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1886,
+            "second": 1889
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 373,
+            "second": 373
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2252,
+          "mutual_unique_max_pairs_passing_jaccard": 373,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 373,
+          "mutual_max_pairs_within_150_ckpc_h": 0,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+          "mutual_max_pairs_passing_all_gates": 0
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 4,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 213,
+          "available_descendant_fraction_of_eligible_departures": 0.6120689655172413,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        },
+        {
+          "realization": 5,
+          "p0043_eligible_departures": 346,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 205,
+          "available_descendant_fraction_of_eligible_departures": 0.5924855491329479,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 0,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 355
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "both_descendants_available_pairs": 0,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 286,
+          "available_unique_star_forming_descendants": 213,
+          "lineage_exclusions": {
+            "forward_secondary": 62,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 346,
+          "unique_forward_reverse_main_descendants": 278,
+          "available_unique_star_forming_descendants": 205,
+          "lineage_exclusions": {
+            "forward_secondary": 68,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true,
+      "particle_overlap_matching": {
+        "counts_after_each_gate": {
+          "selected_particle_sets_exactly_64": {
+            "first": 2946,
+            "second": 2928
+          },
+          "sets_with_any_cross_namespace_overlap": {
+            "first": 2259,
+            "second": 2262
+          },
+          "sets_without_cross_namespace_overlap": {
+            "first": 687,
+            "second": 666
+          },
+          "cross_catalog_pairs_with_nonzero_particle_overlap": 2271,
+          "sets_with_unique_largest_jaccard": {
+            "first": 2259,
+            "second": 2262
+          },
+          "sets_with_tied_largest_overlap_rejected": {
+            "first": 0,
+            "second": 0
+          },
+          "unique_best_below_jaccard_one_third": {
+            "first": 1886,
+            "second": 1889
+          },
+          "unique_best_meeting_jaccard_one_third": {
+            "first": 373,
+            "second": 373
+          },
+          "mutual_unique_max_pairs_before_jaccard_gate": 2252,
+          "mutual_unique_max_pairs_passing_jaccard": 373,
+          "mutual_max_pairs_rejected_for_invalid_position": 0,
+          "mutual_max_pairs_rejected_for_separation_threshold": 5,
+          "mutual_max_pairs_within_150_ckpc_h": 368,
+          "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+          "within_distance_rejected_for_dark_matter_mass_threshold": 13,
+          "mutual_max_pairs_passing_all_gates": 355
+        },
+        "intersection_count_distribution": {
+          "count": 355,
+          "median": 36.0,
+          "p90": 43.0,
+          "minimum": 32.0,
+          "maximum": 55.0
+        },
+        "jaccard_distribution": {
+          "count": 355,
+          "median": 0.391304347826087,
+          "p90": 0.5058823529411764,
+          "minimum": 0.3333333333333333,
+          "maximum": 0.7534246575342466
+        },
+        "periodic_separation_ckpc_h_distribution": {
+          "count": 355,
+          "median": 9.449155396481315,
+          "p90": 31.684987409605068,
+          "minimum": 0.9226464099020155,
+          "maximum": 137.92311919331695
+        },
+        "dark_matter_logmass_difference_dex_distribution": {
+          "count": 355,
+          "median": 0.023383798564485386,
+          "p90": 0.07823654052414998,
+          "minimum": 0.0,
+          "maximum": 0.14780164445211097
+        },
+        "round_trip_controls": {
+          "first": {
+            "candidate_sets": 9071,
+            "self_matches": 9071,
+            "passed": true
+          },
+          "second": {
+            "candidate_sets": 9094,
+            "self_matches": 9094,
+            "passed": true
+          }
+        },
+        "within_realization_id_set_counts": {
+          "first": {
+            "native_subhalos": 20231,
+            "subhalos_with_at_least_64_dm_members": 9071,
+            "subhalos_with_exact_64_unique_selected_ids": 9071,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7046091,
+            "ungrouped_trailing_dm_particle_count": 9731125,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          },
+          "second": {
+            "native_subhalos": 20255,
+            "subhalos_with_at_least_64_dm_members": 9094,
+            "subhalos_with_exact_64_unique_selected_ids": 9094,
+            "subhalos_with_fewer_than_64_unique_ids_after_length_gate": 0,
+            "selected_id_intersections_between_subhalos": 0,
+            "particle_id_array_length": 16777216,
+            "grouped_dm_particle_count": 7047270,
+            "ungrouped_trailing_dm_particle_count": 9729946,
+            "derived_offset_rule": "FOF cumulative dark matter length + prior SubhaloLenType DM lengths in same FOF"
+          }
+        },
+        "selected_set_tree_anchor_retention": {
+          "first": {
+            "selected_particle_sets_in_native_catalog": 9071,
+            "selected_particle_sets_with_exact_tree_anchor": 2946,
+            "selected_particle_sets_without_exact_tree_anchor": 6125
+          },
+          "second": {
+            "selected_particle_sets_in_native_catalog": 9094,
+            "selected_particle_sets_with_exact_tree_anchor": 2928,
+            "selected_particle_sets_without_exact_tree_anchor": 6166
+          }
+        },
+        "tree_source_sha256": {
+          "first": null,
+          "second": null
+        },
+        "tree_to_native_anchor_counts": {
+          "first": {
+            "tree_departure_rows": 3275,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3275,
+            "position_matches_within_0_02_ckpc_h": 3275,
+            "mostbound_identity_matches": 3275,
+            "both_position_and_mostbound_pass": 3275,
+            "native_subhalos_without_exact_tree_anchor": 16956
+          },
+          "second": {
+            "tree_departure_rows": 3230,
+            "negative_or_out_of_range_subfind_ids": 0,
+            "duplicate_subfind_ids": 0,
+            "exact_native_index_candidates": 3230,
+            "position_matches_within_0_02_ckpc_h": 3230,
+            "mostbound_identity_matches": 3230,
+            "both_position_and_mostbound_pass": 3230,
+            "native_subhalos_without_exact_tree_anchor": 17025
+          }
+        },
+        "false_match_control": {
+          "second_catalog_x_shift_ckpc_h": 12500.0,
+          "counts_after_each_gate": {
+            "selected_particle_sets_exactly_64": {
+              "first": 2946,
+              "second": 2928
+            },
+            "sets_with_any_cross_namespace_overlap": {
+              "first": 2259,
+              "second": 2262
+            },
+            "sets_without_cross_namespace_overlap": {
+              "first": 687,
+              "second": 666
+            },
+            "cross_catalog_pairs_with_nonzero_particle_overlap": 2271,
+            "sets_with_unique_largest_jaccard": {
+              "first": 2259,
+              "second": 2262
+            },
+            "sets_with_tied_largest_overlap_rejected": {
+              "first": 0,
+              "second": 0
+            },
+            "unique_best_below_jaccard_one_third": {
+              "first": 1886,
+              "second": 1889
+            },
+            "unique_best_meeting_jaccard_one_third": {
+              "first": 373,
+              "second": 373
+            },
+            "mutual_unique_max_pairs_before_jaccard_gate": 2252,
+            "mutual_unique_max_pairs_passing_jaccard": 373,
+            "mutual_max_pairs_rejected_for_invalid_position": 0,
+            "mutual_max_pairs_rejected_for_separation_threshold": 373,
+            "mutual_max_pairs_within_150_ckpc_h": 0,
+            "within_distance_rejected_for_invalid_dark_matter_mass": 0,
+            "within_distance_rejected_for_dark_matter_mass_threshold": 0,
+            "mutual_max_pairs_passing_all_gates": 0
+          },
+          "accepted_matches": 0,
+          "outcome_free": true
+        },
+        "selected_particle_ids_reported": false
+      }
+    }
+  ],
+  "registered_gate": {
+    "minimum_complete_close_state_matches_per_pair": 30,
+    "minimum_pairs_with_supported_divergence": 3,
+    "minimum_pair_median_absolute_final_oxygen_difference_dex": 0.06,
+    "supported_pairs": 0,
+    "divergent_pairs": 0,
+    "passed": false
+  },
+  "interpretation_limit": "Particle-overlap matching is an approximate cross-realization identity criterion, not a particle-level proof. The result is conditional on one initial phase, three prespecified pairs, selected 64-particle sets, matched state and final availability; it is not a universal physical stochastic floor."
+}

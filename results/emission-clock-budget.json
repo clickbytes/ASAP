@@ -1,0 +1,210 @@
+{
+  "scope": "Conditional closed cohort in a standard flat FLRW clock",
+  "clock_source": "results/atomic-reference-audit.json",
+  "differential_slope_dex_per_Gyr": -0.04585744475711095,
+  "comparison_abundance_error_dex": 0.09,
+  "comparison_hypothetical_production_error_dex": 0.1,
+  "maximum_quadrature_analytic_discrepancy_Gyr": 3.469446951953614e-15,
+  "redshifts": [
+    {
+      "observed_redshift": 0.01,
+      "central_lookback_Gyr": 0.13867792297522563,
+      "central_ratio_change_dex": -0.0063594151918672966,
+      "scenarios": {
+        "velocity_only": {
+          "lookback_range_Gyr": [
+            0.12475969348751584,
+            0.15258975465039354
+          ],
+          "ratio_change_range_dex": [
+            -0.0069973762443815354,
+            -0.005721160752017852
+          ],
+          "ratio_span_dex": 0.0012762154923636835
+        },
+        "cosmology_only": {
+          "lookback_range_Gyr": [
+            0.13294897672341216,
+            0.14491993846502388
+          ],
+          "ratio_change_range_dex": [
+            -0.00664565807236375,
+            -0.006096700355608302
+          ],
+          "ratio_span_dex": 0.0005489577167554476
+        },
+        "joint": {
+          "lookback_range_Gyr": [
+            0.11960843307511232,
+            0.15946157084592935
+          ],
+          "ratio_change_range_dex": [
+            -0.007312500175949339,
+            -0.005484937112226565
+          ],
+          "ratio_span_dex": 0.0018275630637227735
+        }
+      }
+    },
+    {
+      "observed_redshift": 0.1,
+      "central_lookback_Gyr": 1.3012975575448404,
+      "central_ratio_change_dex": -0.059674180857675924,
+      "scenarios": {
+        "velocity_only": {
+          "lookback_range_Gyr": [
+            1.2879620532147575,
+            1.3146257930181204
+          ],
+          "ratio_change_range_dex": [
+            -0.06028537967960163,
+            -0.059062648704550934
+          ],
+          "ratio_span_dex": 0.0012227309750506982
+        },
+        "cosmology_only": {
+          "lookback_range_Gyr": [
+            1.2450814464146909,
+            1.3625746987073928
+          ],
+          "ratio_change_range_dex": [
+            -0.06248419397341136,
+            -0.057096253647065484
+          ],
+          "ratio_span_dex": 0.005387940326345875
+        },
+        "joint": {
+          "lookback_range_Gyr": [
+            1.2323510300768286,
+            1.3765633928034633
+          ],
+          "ratio_change_range_dex": [
+            -0.06312567974014603,
+            -0.056512469283116935
+          ],
+          "ratio_span_dex": 0.0066132104570290964
+        }
+      }
+    },
+    {
+      "observed_redshift": 0.21,
+      "central_lookback_Gyr": 2.536718837567201,
+      "central_ratio_change_dex": -0.11632744395806062,
+      "scenarios": {
+        "velocity_only": {
+          "lookback_range_Gyr": [
+            2.524118615080944,
+            2.5493109001762817
+          ],
+          "ratio_change_range_dex": [
+            -0.11690488377353463,
+            -0.11574962995146978
+          ],
+          "ratio_span_dex": 0.0011552538220648417
+        },
+        "cosmology_only": {
+          "lookback_range_Gyr": [
+            2.4216330431041175,
+            2.6623302048068798
+          ],
+          "ratio_change_range_dex": [
+            -0.12208766029211936,
+            -0.11104990349614155
+          ],
+          "ratio_span_dex": 0.011037756795977807
+        },
+        "joint": {
+          "lookback_range_Gyr": [
+            2.4096623040472145,
+            2.6756118577140398
+          ],
+          "ratio_change_range_dex": [
+            -0.12269672295659258,
+            -0.11050095599113782
+          ],
+          "ratio_span_dex": 0.012195766965454755
+        }
+      }
+    },
+    {
+      "observed_redshift": 0.54,
+      "central_lookback_Gyr": 5.31826537840198,
+      "central_ratio_change_dex": -0.24388206079372457,
+      "scenarios": {
+        "velocity_only": {
+          "lookback_range_Gyr": [
+            5.307829387762254,
+            5.328691815126866
+          ],
+          "ratio_change_range_dex": [
+            -0.2443601905398495,
+            -0.2434034929294776
+          ],
+          "ratio_span_dex": 0.0009566976103718983
+        },
+        "cosmology_only": {
+          "lookback_range_Gyr": [
+            5.048238218602595,
+            5.614938343940188
+          ],
+          "ratio_change_range_dex": [
+            -0.2574867249218212,
+            -0.23149930523030468
+          ],
+          "ratio_span_dex": 0.025987419691516495
+        },
+        "joint": {
+          "lookback_range_Gyr": [
+            5.038445470273929,
+            5.626081607120072
+          ],
+          "ratio_change_range_dex": [
+            -0.2579977264975067,
+            -0.2310502348148026
+          ],
+          "ratio_span_dex": 0.026947491682704078
+        }
+      }
+    },
+    {
+      "observed_redshift": 1.5,
+      "central_lookback_Gyr": 9.266252015207908,
+      "central_ratio_change_dex": -0.4249266398928646,
+      "scenarios": {
+        "velocity_only": {
+          "lookback_range_Gyr": [
+            9.26022587567512,
+            9.272270289690079
+          ],
+          "ratio_change_range_dex": [
+            -0.4252026225824639,
+            -0.42465029653214115
+          ],
+          "ratio_span_dex": 0.0005523260503227378
+        },
+        "cosmology_only": {
+          "lookback_range_Gyr": [
+            8.71948505752804,
+            9.877299630540314
+          ],
+          "ratio_change_range_dex": [
+            -0.4529477221569348,
+            -0.39985330433604643
+          ],
+          "ratio_span_dex": 0.05309441782088836
+        },
+        "joint": {
+          "lookback_range_Gyr": [
+            8.713928340014107,
+            9.883860280065086
+          ],
+          "ratio_change_range_dex": [
+            -0.45324857678008784,
+            -0.3995984874696204
+          ],
+          "ratio_span_dex": 0.05365008931046744
+        }
+      }
+    }
+  ]
+}

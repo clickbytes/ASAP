@@ -1,0 +1,15 @@
+{
+  "protocol": "P-0120",
+  "inputs": {
+    "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+    "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+    "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+    ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+    "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a",
+    "analysis/jades-masked-line-closure.py": "99b22575c91f7e4741c8bc78125c82df8bfc8527cbbbf487f98cfa0535e80e6c",
+    "analysis/jades-masked-sulfur-closure.py": "105d0e4fb288d464f925a85441173b375915abf2ba4bb6af30ba7198b7079c5b",
+    "results/jades-masked-line-closure.json": "5d07fa5aae792ca1f2b78be96587e769cd299336bd49a6aec73f1cfd1b6853bd",
+    "results/jades-masked-sulfur-closure.json": "9859129514e264db8f45c10a65a9b2da133808596d1b2179e08ac9c22e67a376"
+  }
+}

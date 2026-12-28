@@ -1,0 +1,7 @@
+{
+  "protocol": "P-0076",
+  "refined_grid": {
+    "file": "results/radial-offcenter-dipole-refined.json",
+    "sha256": "8da78c8b7d27d18b16fbcaa60aec4448bb6dc878a78d00fc2c3c92fcb5650da9"
+  }
+}

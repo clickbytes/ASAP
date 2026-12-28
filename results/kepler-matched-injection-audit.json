@@ -1,0 +1,275 @@
+{
+  "protocol": "P-0089",
+  "status": "scored",
+  "units": "injection recovery fraction; radius in Earth radii; duration hours; period days",
+  "scope": "detector recovery audit on the fixed matched P-0082 targets; not occurrence or a candidate-yield correction",
+  "input_pins": {
+    "injection_sha256": "6b9f2d8b597902aa4037b4a05d4dfd255f281f8f25f6b970e5a88fc8f0652979",
+    "stellar_sha256": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18",
+    "roster_canonical_sha256": "052e4d575cccb5529484a0e89809165b6d622f0156038057f7a9d4426c1c3f89",
+    "roster_envelope_sha256": "66d3d014b375f18e749daa344b35fe93ee35e20b80743d8cea895017c8339cbd",
+    "implementation_sha256": "6345ee96ba2ae743305798b1f4bf5736b9d79136b149b850cf44ff4e02b6df9c",
+    "all_source_and_implementation_pins_verified": true
+  },
+  "roster": {
+    "pair_count": 4115,
+    "unique_roster_targets": 8230,
+    "canonical_sha256": "052e4d575cccb5529484a0e89809165b6d622f0156038057f7a9d4426c1c3f89",
+    "envelope_sha256": "66d3d014b375f18e749daa344b35fe93ee35e20b80743d8cea895017c8339cbd",
+    "pinned_pair_count_verified": true,
+    "KIC_values_printed": false
+  },
+  "stellar_reader": {
+    "header_columns": 12,
+    "selected_fields": [
+      "kepid",
+      "radius"
+    ],
+    "data_rows": 200038,
+    "invalid_kic_rows": 0,
+    "invalid_or_nonpositive_radius_rows": 0,
+    "duplicate_kic_keys_removed": 0,
+    "unique_positive_radius_keys": 200038
+  },
+  "injection_reader": {
+    "format": "P-0034 INJ1 IPAC ASCII",
+    "selected_fields": [
+      "KIC_ID",
+      "Sky_Group",
+      "i_period",
+      "N_Transit",
+      "i_depth",
+      "i_dur",
+      "EB_injection",
+      "Offset_from_source",
+      "Expected_MES",
+      "Recovered"
+    ],
+    "header_columns": 25,
+    "rows_read": 146294,
+    "candidate_yield_or_KOI_inputs_read": false
+  },
+  "sample_construction": {
+    "input_injection_rows": 146294,
+    "invalid_kic_rows": 0,
+    "roster_member_injection_rows": 6256,
+    "invalid_flag_or_metadata_rows": 259,
+    "roster_member_rows_without_unique_positive_stellar_radius": 0,
+    "structurally_valid_roster_rows_before_period_radius_restriction": 5997,
+    "duplicate_kics_excluded_all_copies": 0,
+    "duplicate_injection_rows_excluded": 0,
+    "unique_structural_rows_before_period_radius_restriction": 5997,
+    "outside_inclusive_period_or_radius_ranges": 5990,
+    "invalid_or_missing_recovery_bits": 0,
+    "eligible_injections_after_primary_filter": 7,
+    "eligible_injections_with_at_least_three_transit_opportunities": 7,
+    "eligible_group_counts": {
+      "solar_proxy": 3,
+      "control": 4
+    },
+    "distinct_roster_targets_reused": 0,
+    "candidate_yield_or_KOI_inputs_read": false
+  },
+  "radius_conversion": {
+    "geometric_radius_ratio": "sqrt(i_depth_ppm * 1e-6)",
+    "earth_radius": "radius_ratio * DR25_radius_Rsun / EARTH_RADII_PER_SOLAR_RADIUS",
+    "EARTH_RADII_PER_SOLAR_RADIUS": 0.0091577,
+    "omits_limb_darkening_and_dilution": true
+  },
+  "primary_one_or_more_transit_opportunities": {
+    "eligible_group_counts": {
+      "solar_proxy": 3,
+      "control": 4
+    },
+    "common_strata_count": 0,
+    "common_injections_by_group": {
+      "solar_proxy": 0,
+      "control": 0
+    },
+    "common_coverage_by_group": {
+      "solar_proxy": 0.0,
+      "control": 0.0
+    },
+    "support_gate": {
+      "minimum_injections_each_group_each_stratum": 10,
+      "minimum_common_strata": 4,
+      "minimum_each_group_common_coverage": 0.6,
+      "passed": false
+    },
+    "raw": {
+      "groups": {
+        "solar_proxy": {
+          "injections": 3,
+          "recovered": 3,
+          "recovery_fraction": 1.0,
+          "expected_mes_median": 11.4304,
+          "nominal_duration_hours_median": 4.01569
+        },
+        "control": {
+          "injections": 4,
+          "recovered": 4,
+          "recovery_fraction": 1.0,
+          "expected_mes_median": 13.11835,
+          "nominal_duration_hours_median": 4.641635
+        }
+      },
+      "proxy_minus_control_recovery_fraction": 0.0,
+      "proxy_over_control_recovery_ratio": 1.0
+    },
+    "standardized": {
+      "solar_proxy_recovery_fraction": null,
+      "control_recovery_fraction": null,
+      "proxy_minus_control_recovery_fraction": null,
+      "proxy_over_control_recovery_ratio": null,
+      "conditional_95_percentile_interval": null,
+      "bootstrap_draws": 0,
+      "bootstrap_bit_generator": "PCG64",
+      "bootstrap_seed": 8900826,
+      "small_difference_within_plus_minus_0_05_after_support_gate": false,
+      "weights_defined_without_recovery_values": true
+    },
+    "strata": [
+      {
+        "stratum": "period_days=[10,20);radius_earth=[2,3);expected_mes=[10,20)",
+        "solar_proxy_count": 0,
+        "control_count": 2,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": null,
+        "control_recovery_fraction": 1.0,
+        "solar_proxy_expected_mes_median": null,
+        "control_expected_mes_median": 16.16235,
+        "solar_proxy_nominal_duration_hours_median": null,
+        "control_nominal_duration_hours_median": 4.15947
+      },
+      {
+        "stratum": "period_days=[20,30];radius_earth=[2,3);expected_mes=[10,20)",
+        "solar_proxy_count": 2,
+        "control_count": 2,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": 1.0,
+        "control_recovery_fraction": 1.0,
+        "solar_proxy_expected_mes_median": 11.02725,
+        "control_expected_mes_median": 10.3911,
+        "solar_proxy_nominal_duration_hours_median": 4.0590399999999995,
+        "control_nominal_duration_hours_median": 5.559950000000001
+      },
+      {
+        "stratum": "period_days=[20,30];radius_earth=[2,3);expected_mes=[20,infinity)",
+        "solar_proxy_count": 1,
+        "control_count": 0,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": 1.0,
+        "control_recovery_fraction": null,
+        "solar_proxy_expected_mes_median": 37.6543,
+        "control_expected_mes_median": null,
+        "solar_proxy_nominal_duration_hours_median": 2.80866,
+        "control_nominal_duration_hours_median": null
+      }
+    ]
+  },
+  "sensitivity_at_least_three_transit_opportunities": {
+    "eligible_group_counts": {
+      "solar_proxy": 3,
+      "control": 4
+    },
+    "common_strata_count": 0,
+    "common_injections_by_group": {
+      "solar_proxy": 0,
+      "control": 0
+    },
+    "common_coverage_by_group": {
+      "solar_proxy": 0.0,
+      "control": 0.0
+    },
+    "support_gate": {
+      "minimum_injections_each_group_each_stratum": 10,
+      "minimum_common_strata": 4,
+      "minimum_each_group_common_coverage": 0.6,
+      "passed": false
+    },
+    "raw": {
+      "groups": {
+        "solar_proxy": {
+          "injections": 3,
+          "recovered": 3,
+          "recovery_fraction": 1.0,
+          "expected_mes_median": 11.4304,
+          "nominal_duration_hours_median": 4.01569
+        },
+        "control": {
+          "injections": 4,
+          "recovered": 4,
+          "recovery_fraction": 1.0,
+          "expected_mes_median": 13.11835,
+          "nominal_duration_hours_median": 4.641635
+        }
+      },
+      "proxy_minus_control_recovery_fraction": 0.0,
+      "proxy_over_control_recovery_ratio": 1.0
+    },
+    "standardized": {
+      "solar_proxy_recovery_fraction": null,
+      "control_recovery_fraction": null,
+      "proxy_minus_control_recovery_fraction": null,
+      "proxy_over_control_recovery_ratio": null,
+      "conditional_95_percentile_interval": null,
+      "bootstrap_draws": 0,
+      "bootstrap_bit_generator": "PCG64",
+      "bootstrap_seed": 8900826,
+      "small_difference_within_plus_minus_0_05_after_support_gate": false,
+      "weights_defined_without_recovery_values": true
+    },
+    "strata": [
+      {
+        "stratum": "period_days=[10,20);radius_earth=[2,3);expected_mes=[10,20)",
+        "solar_proxy_count": 0,
+        "control_count": 2,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": null,
+        "control_recovery_fraction": 1.0,
+        "solar_proxy_expected_mes_median": null,
+        "control_expected_mes_median": 16.16235,
+        "solar_proxy_nominal_duration_hours_median": null,
+        "control_nominal_duration_hours_median": 4.15947
+      },
+      {
+        "stratum": "period_days=[20,30];radius_earth=[2,3);expected_mes=[10,20)",
+        "solar_proxy_count": 2,
+        "control_count": 2,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": 1.0,
+        "control_recovery_fraction": 1.0,
+        "solar_proxy_expected_mes_median": 11.02725,
+        "control_expected_mes_median": 10.3911,
+        "solar_proxy_nominal_duration_hours_median": 4.0590399999999995,
+        "control_nominal_duration_hours_median": 5.559950000000001
+      },
+      {
+        "stratum": "period_days=[20,30];radius_earth=[2,3);expected_mes=[20,infinity)",
+        "solar_proxy_count": 1,
+        "control_count": 0,
+        "retained_common_stratum": false,
+        "pooled_standardization_weight": null,
+        "solar_proxy_recovery_fraction": 1.0,
+        "control_recovery_fraction": null,
+        "solar_proxy_expected_mes_median": 37.6543,
+        "control_expected_mes_median": null,
+        "solar_proxy_nominal_duration_hours_median": 2.80866,
+        "control_nominal_duration_hours_median": null
+      }
+    ]
+  },
+  "sky_scatter_descriptive": {
+    "minimum_injections_each_group_per_sky_group": 10,
+    "supported_sky_groups": [],
+    "supported_sky_group_count": 0,
+    "descriptive_only": true
+  },
+  "interpretation_limit": "injected recovery does not reproduce true planet size, inclination, false positives, crowding, vetting rank or multi-planet distributions; do not divide observed candidate yield by this recovery fraction",
+  "P0082_candidate_yield_outcomes_read": false
+}

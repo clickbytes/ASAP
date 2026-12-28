@@ -1,0 +1,54 @@
+{
+  "scope": "Simultaneous bang-time central curvature fixture, no observational fit",
+  "redshift": [
+    0.01,
+    0.1,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "tolerances": {
+    "standard": [
+      1e-08,
+      1e-10
+    ],
+    "tight": [
+      1e-11,
+      1e-13
+    ]
+  },
+  "flat_luminosity_distance": [
+    0.010077226342482794,
+    0.10747767226129977,
+    0.661476502430917,
+    1.5428541328556222,
+    2.547344800418163
+  ],
+  "curved_luminosity_distance": {
+    "standard": [
+      0.010077194326504155,
+      0.1074459813260243,
+      0.6590527793622443,
+      1.537946578655083,
+      2.5510013316374485
+    ],
+    "tight": [
+      0.010077194326504155,
+      0.10744598132602429,
+      0.6590527793761434,
+      1.5379465786037354,
+      2.5510013313012654
+    ]
+  },
+  "relative_deviation": [
+    -3.177062571690925e-06,
+    -0.0002948606404354903,
+    -0.0036641105857373457,
+    -0.0031808284058607583,
+    0.0014354283261936995
+  ],
+  "maximum_derivative_absolute_error": 8.309523069627289e-10,
+  "maximum_homogeneous_relative_error": 1.961239948222726e-09,
+  "maximum_nonuniform_refinement_relative_error": 1.3178480529063563e-10,
+  "protocol_gates_passed": true
+}

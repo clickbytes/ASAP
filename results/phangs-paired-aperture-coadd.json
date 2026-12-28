@@ -1,0 +1,215 @@
+{
+  "protocol": "P-0104",
+  "status": "scored",
+  "scope": "synthetic Hbeta-weighted coadds of the selected PHANGS-MUSE catalog; shared labels are not independent abundance ground truth",
+  "support": {
+    "selected_regions": 95,
+    "hosts_with_P0093_evaluation_eligibility": 8,
+    "disjoint_pairs": 40,
+    "minimum_pairs_per_scored_host": 2,
+    "unmatched_regions_dropped": 5,
+    "all_pairs_disjoint_within_host": true
+  },
+  "pairing": {
+    "key": "SHA-256 of UTF-8 P-0104:<Galaxy>:<integer ID>, integer ID as tie-break",
+    "within_host_order": "disjoint adjacent pairs; no region reused; last unmatched region dropped",
+    "coadd_operator": "Hbeta-weighted linear average of each region's archived line flux divided by that region's archived Hbeta",
+    "oxygen_target": "same Hbeta-weighted linear O/H average of the two published 12+log(O/H) labels, converted back to dex",
+    "weight_schemes": {
+      "equal_hbeta": [
+        0.5,
+        0.5
+      ],
+      "first_component_80pct": [
+        0.8,
+        0.2
+      ]
+    },
+    "no_pair_selection_on_label_or_separation": true
+  },
+  "training": {
+    "fold_scheme": "P-0093 leave-one-eligible-host-out",
+    "training_rows": "original selected regions from all other hosts; no coadds enter training",
+    "models": "frozen P-0093 A and ABC ridge with training-only weighted standardization and equal-host weights"
+  },
+  "results": {
+    "evaluation_hosts": 8,
+    "disjoint_pairs": 40,
+    "pair_count_by_host_min": 2,
+    "pair_count_by_host_max": 18,
+    "weights_and_models": {
+      "equal_hbeta": {
+        "A": {
+          "pair_count": 40,
+          "coadd_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.07653621293113971,
+            "host_equal_mean_signed_bias_dex": 0.007116161924244906
+          },
+          "resolved_predictions_mixed_in_linear_oxygen_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.07246879375744705,
+            "host_equal_mean_signed_bias_dex": 0.015223053460598927
+          },
+          "coadd_minus_merged_resolved_prediction": {
+            "host_equal_mean_dex": -0.008106891536354022,
+            "host_equal_mean_absolute_dex": 0.008311413189792831
+          },
+          "coadd_minus_resolved_host_mae_dex": {
+            "host_equal_mean": 0.004067419173692663,
+            "hosts_with_positive_increase": 4,
+            "hosts_evaluated": 8
+          }
+        },
+        "ABC": {
+          "pair_count": 40,
+          "coadd_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.07795960023707191,
+            "host_equal_mean_signed_bias_dex": -0.00026171796680973325
+          },
+          "resolved_predictions_mixed_in_linear_oxygen_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.07782092433410723,
+            "host_equal_mean_signed_bias_dex": 0.0024157034529310663
+          },
+          "coadd_minus_merged_resolved_prediction": {
+            "host_equal_mean_dex": -0.0026774214197407987,
+            "host_equal_mean_absolute_dex": 0.0027700559394111413
+          },
+          "coadd_minus_resolved_host_mae_dex": {
+            "host_equal_mean": 0.00013867590296469346,
+            "hosts_with_positive_increase": 2,
+            "hosts_evaluated": 8
+          }
+        },
+        "matched_ABC_minus_A_differences": {
+          "coadd_ABC_minus_A_mae_dex": 0.0014233873059322048,
+          "coadd_A_minus_ABC_gain_dex_positive_favors_ABC": -0.0014233873059322048,
+          "resolved_ABC_minus_A_mae_dex": 0.0053521305766601746,
+          "resolved_A_minus_ABC_gain_dex_positive_favors_ABC": -0.0053521305766601746
+        }
+      },
+      "first_component_80pct": {
+        "A": {
+          "pair_count": 40,
+          "coadd_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.09168839019879574,
+            "host_equal_mean_signed_bias_dex": 0.028976161108499182
+          },
+          "resolved_predictions_mixed_in_linear_oxygen_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.08888509431715812,
+            "host_equal_mean_signed_bias_dex": 0.03526718968517304
+          },
+          "coadd_minus_merged_resolved_prediction": {
+            "host_equal_mean_dex": -0.006291028576673852,
+            "host_equal_mean_absolute_dex": 0.006410014608856657
+          },
+          "coadd_minus_resolved_host_mae_dex": {
+            "host_equal_mean": 0.0028032958816376088,
+            "hosts_with_positive_increase": 3,
+            "hosts_evaluated": 8
+          }
+        },
+        "ABC": {
+          "pair_count": 40,
+          "coadd_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.08514264099230838,
+            "host_equal_mean_signed_bias_dex": 0.01486574668694593
+          },
+          "resolved_predictions_mixed_in_linear_oxygen_vs_linear_mixed_label": {
+            "host_equal_mae_dex": 0.08500887922747014,
+            "host_equal_mean_signed_bias_dex": 0.016980897470649244
+          },
+          "coadd_minus_merged_resolved_prediction": {
+            "host_equal_mean_dex": -0.00211515078370331,
+            "host_equal_mean_absolute_dex": 0.0021598282023984803
+          },
+          "coadd_minus_resolved_host_mae_dex": {
+            "host_equal_mean": 0.00013376176483823748,
+            "hosts_with_positive_increase": 2,
+            "hosts_evaluated": 8
+          }
+        },
+        "matched_ABC_minus_A_differences": {
+          "coadd_ABC_minus_A_mae_dex": -0.0065457492064873515,
+          "coadd_A_minus_ABC_gain_dex_positive_favors_ABC": 0.0065457492064873515,
+          "resolved_ABC_minus_A_mae_dex": -0.0038762150896879807,
+          "resolved_A_minus_ABC_gain_dex_positive_favors_ABC": 0.0038762150896879807
+        }
+      }
+    },
+    "primary_material_coadd_penalty_gate": {
+      "primary_case": "ABC equal-Hbeta coadd versus linear-mixed resolved ABC predictions",
+      "mean_host_equal_coadd_mae_increase_dex": 0.00013867590296469346,
+      "minimum_mae_increase_dex": 0.025,
+      "hosts_with_positive_mae_increase": 2,
+      "hosts_evaluated": 8,
+      "minimum_hosts_with_positive_increase": 6,
+      "material_coadd_penalty": false
+    },
+    "host_bootstrap": {
+      "confidence_level": 0.95,
+      "method": "percentile bootstrap over paired held-out hosts; the same resampled host indices are used across contrasts",
+      "draws": 20000,
+      "generator": "NumPy PCG64",
+      "seed": 10401,
+      "intervals": {
+        "equal_hbeta": {
+          "material_penalty_ABC_equal_host": [
+            -0.001822793087495098,
+            0.0024065615632569708
+          ],
+          "matched_A_minus_ABC_coadd_mae_dex": [
+            -0.015543545434331474,
+            0.010691305269365348
+          ],
+          "matched_A_minus_ABC_resolved_mae_dex": [
+            -0.020651916851661106,
+            0.007077583710609541
+          ]
+        },
+        "first_component_80pct": {
+          "material_penalty_ABC_equal_host": [
+            -0.001436191290797916,
+            0.0021578207981612298
+          ],
+          "matched_A_minus_ABC_coadd_mae_dex": [
+            -0.005535719573739572,
+            0.017839849523934324
+          ],
+          "matched_A_minus_ABC_resolved_mae_dex": [
+            -0.010778653773097216,
+            0.01715955682492721
+          ]
+        }
+      }
+    }
+  },
+  "caveats": [
+    "The Hbeta-weighted linear O/H target is an illustrative aperture proxy, not oxygen inventory or gas-mass weighting.",
+    "Published direct-method labels share oxygen and Balmer flux information with these predictors.",
+    "The coadd and resolved predictions use the same pairs and host-specific models; their shift is a measurement-operator change."
+  ],
+  "aggregate_only_output": true,
+  "input_reuse": {
+    "protocol": "P-0093",
+    "sha256": "f5ff9eb185be7ad92819089c20176627c3e660cebde181d1557ca71131b46c7f",
+    "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+    "source_table": "J/A+A/691/A173/catalog",
+    "parsed_row_count": 95,
+    "parse_audit": {
+      "header_line_1based": 49,
+      "units_row_skipped": true,
+      "metadata_or_divider_lines_after_header": 3
+    },
+    "P0093_selection_audit": {
+      "parsed_rows": 95,
+      "duplicate_key_count_removed_entirely": 0,
+      "duplicate_rows_removed": 0,
+      "rows_after_duplicate_removal": 95,
+      "nonfinite_oxygen_label_rows_removed": 0,
+      "nonpositive_or_nonfinite_required_flux_error_rows_removed": 0,
+      "rows_removed_for_snr_below_5": 0,
+      "eligible_rows": 95
+    },
+    "P0093_helper_sha256": "aa6ef9e7f50c51ad0ab5f0feee34df60580f2b9dbe44fe0cadd282b96edf47e2"
+  },
+  "runtime_seconds": 0.03422669999417849
+}

@@ -1,0 +1,237 @@
+{
+  "protocol": "P-0052",
+  "scope": "retrospective single closed cohort; quoted LTE inputs",
+  "inputs_log_epsilon_dex_value_quoted_error": {
+    "u238": [
+      -1.92,
+      0.11
+    ],
+    "th232": [
+      -0.98,
+      0.05
+    ],
+    "pb": [
+      -0.55,
+      0.15
+    ]
+  },
+  "decay_rates_per_gyr": {
+    "u238": 0.1551358953804712,
+    "th232": 0.04933431890106372
+  },
+  "nominal_feasible_age_interval_gyr": [
+    0.0,
+    16.686780113624273
+  ],
+  "external_age_reference_gyr": 13.8,
+  "log_input_box_sensitivities": {
+    "1": {
+      "min": {
+        "signs_u_th_pb": [
+          1,
+          1,
+          -1
+        ],
+        "upper_gyr": 12.75605770114857
+      },
+      "max": {
+        "signs_u_th_pb": [
+          -1,
+          -1,
+          1
+        ],
+        "upper_gyr": 20.904346281760663
+      },
+      "all": [
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            -1
+          ],
+          "upper_gyr": 15.435844584115408
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            1
+          ],
+          "upper_gyr": 20.904346281760663
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            -1
+          ],
+          "upper_gyr": 14.405564358055415
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            1
+          ],
+          "upper_gyr": 20.042921793035283
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            -1
+          ],
+          "upper_gyr": 13.532282448608424
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            1
+          ],
+          "upper_gyr": 18.523697558799764
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            -1
+          ],
+          "upper_gyr": 12.75605770114857
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            1
+          ],
+          "upper_gyr": 17.86314025977787
+        }
+      ]
+    },
+    "2": {
+      "min": {
+        "signs_u_th_pb": [
+          1,
+          1,
+          -1
+        ],
+        "upper_gyr": 9.300509895412942
+      },
+      "max": {
+        "signs_u_th_pb": [
+          -1,
+          -1,
+          1
+        ],
+        "upper_gyr": 25.244412129494005
+      },
+      "all": [
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            -1
+          ],
+          "upper_gyr": 14.119057550115189
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            1
+          ],
+          "upper_gyr": 25.244412129494005
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            -1
+          ],
+          "upper_gyr": 11.756201770924157
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            1
+          ],
+          "upper_gyr": 23.5568722531783
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            -1
+          ],
+          "upper_gyr": 10.632544517368
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            1
+          ],
+          "upper_gyr": 19.978076843184
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            -1
+          ],
+          "upper_gyr": 9.300509895412942
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            1
+          ],
+          "upper_gyr": 18.96350497185363
+        }
+      ]
+    }
+  },
+  "pb_only_systematic": [
+    {
+      "shift_dex": -0.3,
+      "upper_gyr": 11.585538138343932
+    },
+    {
+      "shift_dex": 0.3,
+      "upper_gyr": 22.05704328784025
+    }
+  ],
+  "retention_half_upper_gyr": 22.075448822665855,
+  "zero_retention_has_finite_upper_bound": false,
+  "minimum_required_radiogenic_abundance": [
+    {
+      "age_gyr": 8,
+      "log_epsilon_pb_dex": -1.0956153985455848,
+      "slack_on_linear_abundance_scale": 0.20159946053110414
+    },
+    {
+      "age_gyr": 12,
+      "log_epsilon_pb_dex": -0.8241924444853233,
+      "slack_on_linear_abundance_scale": 0.1319362488597469
+    },
+    {
+      "age_gyr": 13.8,
+      "log_epsilon_pb_dex": -0.7157987494686082,
+      "slack_on_linear_abundance_scale": 0.0894399841918134
+    }
+  ],
+  "synthetic_isotope_resolved_control": {
+    "age_gyr": 12.0,
+    "Pb206_radiogenic": 0.06533370387257956,
+    "Pb208_radiogenic": 0.08456834039411892,
+    "Pb206_direct_added": 0.03266685193628978,
+    "upper_limits_u_th_gyr": [
+      14.270709871439843,
+      12.0
+    ],
+    "combined_upper_limit_gyr": 12.0
+  }
+}

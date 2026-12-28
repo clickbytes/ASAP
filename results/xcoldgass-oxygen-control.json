@@ -1,0 +1,75 @@
+{
+  "schema": "asap-xcoldgass-oxygen-control/1",
+  "scope": "exploratory one-epoch descriptive comparison in the xCOLD GASS catalogue",
+  "source": {
+    "catalogue": "xCOLD GASS VizieR J/ApJS/233/22",
+    "retrieval_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/233/22",
+    "primary_data_page": "http://www.star.ucl.ac.uk/xCOLDGASS/data.html",
+    "paper": "https://doi.org/10.3847/1538-4365/aa97e0",
+    "input_sha256": "1e5568be03f2a7244c4473d1e08bcc9c7c3dd4e27f443b308d3aaddb7c99c1ad",
+    "reuse_terms": "No explicit catalogue reuse licence was verified; the source FITS remains local and is not redistributed."
+  },
+  "selection": {
+    "rows_read": 532,
+    "excluded_search_development_ids": 9,
+    "not_star_forming_class": 301,
+    "invalid_matching_covariates": 2,
+    "eligible_star_forming_rows": 220,
+    "co_status_counts_in_eligible_rows": {
+      "detection": 196,
+      "upper_limit": 24
+    }
+  },
+  "matching": {
+    "calipers_dex": {
+      "ZPP04_O3N2": 0.1,
+      "logMstar": 0.1,
+      "logSFR_BEST": 0.2
+    },
+    "algorithm": "all unique unordered eligible pairs within every caliper; pair reuse is allowed",
+    "candidate_pair_count": 533,
+    "pair_co_status_counts": {
+      "detection|detection": 458,
+      "detection|upper_limit": 59,
+      "upper_limit|upper_limit": 16
+    },
+    "both_detection_absolute_delta_log10_LCO_COR": {
+      "n": 458,
+      "median": 0.14710129382533577,
+      "p90": 0.3902540569974307,
+      "minimum": 9.379988424029762E-05,
+      "maximum": 0.9672262429785636
+    },
+    "direct_lco_units": "K km s^-1 pc^2; detection-pair differences are in dex",
+    "matched_upper_limits": {
+      "unique_rows_with_valid_bound": 20,
+      "reported_log10_upper_bound_summary": {
+        "n": 20,
+        "median": 7.378358639081572,
+        "p90": 8.044178221043516,
+        "minimum": 6.930577201496965,
+        "maximum": 8.308515325907173
+      },
+      "limit_marker_counts": {
+        "<": 20
+      },
+      "handling": "Flag-CO=2 values are summarized only as reported upper bounds; never treated as detected luminosities."
+    },
+    "catalogue_weight_summary_for_eligible_rows": {
+      "n": 220,
+      "median": 1.2395570000000002,
+      "p90": 2.6853350999999988,
+      "minimum": 0.14025700000000002,
+      "maximum": 3.8818370000000004
+    },
+    "weighting": "The catalog Weight field is audited, but no pair weights are applied because overlapping pairs lack a frozen pair-inclusion estimator; this is a sample-conditional descriptive summary."
+  },
+  "limits": [
+    "O3N2 is a central-fiber emission-line abundance proxy and is restricted here to the catalogue star-forming class; it is not a global gas-phase oxygen inventory.",
+    "The comparison uses direct CO luminosity and no CO-to-H2 conversion; it is not a gas-mass estimate.",
+    "This single-epoch catalogue cannot track the same material through time or identify an evolutionary rate.",
+    "Matched pairs can reuse galaxies, so the pair summaries are descriptive and have no independent-pair confidence interval or p-value.",
+    "The xCOLD GASS catalogue selection and emission-line availability limit generalization; the output is not a population-wide relation.",
+    "The JSON output contains aggregate counts and summaries only, with no source rows or object identifiers."
+  ]
+}

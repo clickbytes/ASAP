@@ -1,0 +1,2014 @@
+{
+  "protocol": "P-0113",
+  "status": "scored",
+  "scope": "survey-specific, standardized local-shell chemical-tag prevalence contrast on common four-cell strata; not population prevalence or independent survey significance",
+  "supported_octants": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "supported_octant_count": 7,
+  "equal_octant_near_minus_far_contrasts": {
+    "galah_native": 0.037280612584933585,
+    "apogee_native": 0.11609760980207115,
+    "apogee_calibrated_to_galah": 0.09934902109364005,
+    "iron_galah_native": 0.030870993507462585,
+    "iron_apogee_native": 0.04876704117786563,
+    "iron_apogee_calibrated_to_galah": 0.049154573083534034
+  },
+  "calibrated_cross_survey_contrast_difference": 0.062068408508706464,
+  "registered_gate": {
+    "both_primary_contrasts_same_nonzero_sign": true,
+    "galah_absolute_contrast_at_least_0_04": false,
+    "calibrated_apogee_absolute_contrast_at_least_0_04": true,
+    "calibrated_cross_survey_contrast_discrepancy_at_most_0_03": false,
+    "passed": false
+  },
+  "octant_paired_bootstrap_95_percent_intervals": {
+    "draws": 20000,
+    "seed": 11309,
+    "primary_five_element_box": {
+      "galah_contrast": [
+        -0.004208107743534376,
+        0.07824099042704612
+      ],
+      "aligned_apogee_contrast": [
+        0.07674332243973582,
+        0.12319182540563453
+      ],
+      "aligned_apogee_minus_galah_contrast": [
+        0.03783142074635304,
+        0.08439698909465491
+      ],
+      "raw_apogee_descriptive_contrast": [
+        0.09503776960928682,
+        0.1377644589458747
+      ]
+    },
+    "iron_only_same_support": {
+      "galah_contrast": [
+        -0.006166742975272833,
+        0.0648821872552123
+      ],
+      "aligned_apogee_contrast": [
+        0.02587110147782654,
+        0.07287501164898644
+      ],
+      "aligned_apogee_minus_galah_contrast": [
+        0.0021917922813236806,
+        0.036726918966886776
+      ],
+      "raw_apogee_descriptive_contrast": [
+        0.024485630147381428,
+        0.07328312671543843
+      ]
+    },
+    "descriptive_only_with_few_octants": true
+  },
+  "retained_denominators_across_supported_octants": {
+    "galah_near": 39859,
+    "galah_far": 26837,
+    "apogee_near": 20752,
+    "apogee_far": 3125
+  },
+  "octants": [
+    {
+      "octant": 0,
+      "calibration_donor_count": 6403,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 30256,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 0,
+        "raw_stratified_pool_counts": {
+          "galah_near": 10054,
+          "galah_far": 4651,
+          "apogee_near": 2822,
+          "apogee_far": 331
+        },
+        "matched_strata": [
+          1,
+          6,
+          7,
+          8,
+          10,
+          12,
+          13
+        ],
+        "matched_stratum_minimum_weights": {
+          "1": 15,
+          "6": 33,
+          "7": 133,
+          "8": 29,
+          "10": 13,
+          "12": 20,
+          "13": 40
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 181,
+            "galah_far": 11,
+            "apogee_near": 27,
+            "apogee_far": 6
+          },
+          "1": {
+            "galah_near": 349,
+            "galah_far": 15,
+            "apogee_near": 64,
+            "apogee_far": 15
+          },
+          "2": {
+            "galah_near": 28,
+            "galah_far": 0,
+            "apogee_near": 19,
+            "apogee_far": 2
+          },
+          "3": {
+            "galah_near": 705,
+            "galah_far": 9,
+            "apogee_near": 148,
+            "apogee_far": 7
+          },
+          "4": {
+            "galah_near": 1935,
+            "galah_far": 0,
+            "apogee_near": 358,
+            "apogee_far": 13
+          },
+          "5": {
+            "galah_near": 274,
+            "galah_far": 0,
+            "apogee_near": 157,
+            "apogee_far": 1
+          },
+          "6": {
+            "galah_near": 812,
+            "galah_far": 560,
+            "apogee_near": 189,
+            "apogee_far": 33
+          },
+          "7": {
+            "galah_near": 2238,
+            "galah_far": 1476,
+            "apogee_near": 664,
+            "apogee_far": 133
+          },
+          "8": {
+            "galah_near": 238,
+            "galah_far": 207,
+            "apogee_near": 183,
+            "apogee_far": 29
+          },
+          "9": {
+            "galah_near": 486,
+            "galah_far": 29,
+            "apogee_near": 67,
+            "apogee_far": 6
+          },
+          "10": {
+            "galah_near": 1340,
+            "galah_far": 13,
+            "apogee_near": 326,
+            "apogee_far": 14
+          },
+          "11": {
+            "galah_near": 141,
+            "galah_far": 1,
+            "apogee_near": 88,
+            "apogee_far": 3
+          },
+          "12": {
+            "galah_near": 460,
+            "galah_far": 925,
+            "apogee_near": 165,
+            "apogee_far": 20
+          },
+          "13": {
+            "galah_near": 745,
+            "galah_far": 1344,
+            "apogee_near": 277,
+            "apogee_far": 40
+          },
+          "14": {
+            "galah_near": 74,
+            "galah_far": 54,
+            "apogee_near": 59,
+            "apogee_far": 6
+          },
+          "15": {
+            "galah_near": 16,
+            "galah_far": 5,
+            "apogee_near": 14,
+            "apogee_far": 2
+          },
+          "16": {
+            "galah_near": 31,
+            "galah_far": 2,
+            "apogee_near": 16,
+            "apogee_far": 1
+          },
+          "17": {
+            "galah_near": 1,
+            "galah_far": 0,
+            "apogee_near": 1,
+            "apogee_far": 0
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 6182,
+          "galah_far": 4540,
+          "apogee_near": 1868,
+          "apogee_far": 284
+        },
+        "retained_stratum_weight_sum": 283,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 10722,
+        "heldout_apogee_ids_any_shell": 2152,
+        "shared_source_ids_any_shell": 556,
+        "shared_source_ids_near_cell": 542,
+        "shared_source_ids_far_cell": 14
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.0076805949211120605,
+        "mg_fe": 0.020050249993801117,
+        "si_fe": -0.03627382218837738,
+        "ca_fe": 0.0034470371901988983,
+        "ni_fe": -0.011429584585130215
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.3955091581947989,
+          "far_prevalence": 0.4053251038221661,
+          "near_minus_far": -0.00981594562736715
+        },
+        "apogee_native": {
+          "near_prevalence": 0.3562682380947015,
+          "far_prevalence": 0.26072690560323064,
+          "near_minus_far": 0.09554133249147084
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.4133479665465182,
+          "far_prevalence": 0.35234729934376574,
+          "near_minus_far": 0.061000667202752434
+        },
+        "calibrated_cross_survey_contrast_difference": 0.07081661283011959
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.5062007698815226,
+          "far_prevalence": 0.5063090458621599,
+          "near_minus_far": -0.0001082759806372291
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5404444324230754,
+          "far_prevalence": 0.5360928823826351,
+          "near_minus_far": 0.0043515500404403
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5415465790342239,
+          "far_prevalence": 0.5360928823826351,
+          "near_minus_far": 0.005453696651588791
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 6182,
+        "galah_far": 4540,
+        "apogee_near": 1868,
+        "apogee_far": 284,
+        "matched_stratum_weight_sum_each_shell_and_survey": 283
+      }
+    },
+    {
+      "octant": 1,
+      "calibration_donor_count": 7110,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 27336,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 1,
+        "raw_stratified_pool_counts": {
+          "galah_near": 6187,
+          "galah_far": 3781,
+          "apogee_near": 5294,
+          "apogee_far": 835
+        },
+        "matched_strata": [
+          1,
+          2,
+          5,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14
+        ],
+        "matched_stratum_minimum_weights": {
+          "1": 8,
+          "2": 18,
+          "5": 12,
+          "7": 114,
+          "8": 158,
+          "10": 13,
+          "11": 39,
+          "13": 50,
+          "14": 22
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 112,
+            "galah_far": 5,
+            "apogee_near": 1,
+            "apogee_far": 5
+          },
+          "1": {
+            "galah_near": 153,
+            "galah_far": 8,
+            "apogee_near": 107,
+            "apogee_far": 14
+          },
+          "2": {
+            "galah_near": 36,
+            "galah_far": 18,
+            "apogee_near": 71,
+            "apogee_far": 33
+          },
+          "3": {
+            "galah_near": 572,
+            "galah_far": 0,
+            "apogee_near": 62,
+            "apogee_far": 15
+          },
+          "4": {
+            "galah_near": 1072,
+            "galah_far": 3,
+            "apogee_near": 803,
+            "apogee_far": 45
+          },
+          "5": {
+            "galah_near": 354,
+            "galah_far": 12,
+            "apogee_near": 655,
+            "apogee_far": 135
+          },
+          "6": {
+            "galah_near": 729,
+            "galah_far": 645,
+            "apogee_near": 1,
+            "apogee_far": 21
+          },
+          "7": {
+            "galah_near": 927,
+            "galah_far": 791,
+            "apogee_near": 1099,
+            "apogee_far": 114
+          },
+          "8": {
+            "galah_near": 196,
+            "galah_far": 456,
+            "apogee_near": 752,
+            "apogee_far": 158
+          },
+          "9": {
+            "galah_near": 424,
+            "galah_far": 1,
+            "apogee_near": 1,
+            "apogee_far": 24
+          },
+          "10": {
+            "galah_near": 666,
+            "galah_far": 13,
+            "apogee_near": 605,
+            "apogee_far": 49
+          },
+          "11": {
+            "galah_near": 127,
+            "galah_far": 39,
+            "apogee_near": 390,
+            "apogee_far": 97
+          },
+          "12": {
+            "galah_near": 392,
+            "galah_far": 961,
+            "apogee_near": 2,
+            "apogee_far": 40
+          },
+          "13": {
+            "galah_near": 327,
+            "galah_far": 734,
+            "apogee_near": 309,
+            "apogee_far": 50
+          },
+          "14": {
+            "galah_near": 73,
+            "galah_far": 90,
+            "apogee_near": 387,
+            "apogee_far": 22
+          },
+          "15": {
+            "galah_near": 8,
+            "galah_far": 1,
+            "apogee_near": 0,
+            "apogee_far": 10
+          },
+          "16": {
+            "galah_near": 17,
+            "galah_far": 3,
+            "apogee_near": 31,
+            "apogee_far": 0
+          },
+          "17": {
+            "galah_near": 2,
+            "galah_far": 1,
+            "apogee_near": 18,
+            "apogee_far": 3
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 2859,
+          "galah_far": 2161,
+          "apogee_near": 4375,
+          "apogee_far": 672
+        },
+        "retained_stratum_weight_sum": 434,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 5020,
+        "heldout_apogee_ids_any_shell": 5047,
+        "shared_source_ids_any_shell": 236,
+        "shared_source_ids_near_cell": 218,
+        "shared_source_ids_far_cell": 18
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.008698679506778717,
+        "mg_fe": 0.020540867000818253,
+        "si_fe": -0.03557188622653484,
+        "ca_fe": 0.002830083481967449,
+        "ni_fe": -0.011357727693393826
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.3718874071931438,
+          "far_prevalence": 0.3407877224717082,
+          "near_minus_far": 0.031099684721435594
+        },
+        "apogee_native": {
+          "near_prevalence": 0.36725321951568146,
+          "far_prevalence": 0.2431986749728346,
+          "near_minus_far": 0.12405454454284687
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.3983788102721293,
+          "far_prevalence": 0.3044787369193686,
+          "near_minus_far": 0.09390007335276068
+        },
+        "calibrated_cross_survey_contrast_difference": 0.06280038863132509
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.49149412831982275,
+          "far_prevalence": 0.4677286383826097,
+          "near_minus_far": 0.023765489937213058
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5015190682928778,
+          "far_prevalence": 0.4606714458285283,
+          "near_minus_far": 0.04084762246434953
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5008451073578226,
+          "far_prevalence": 0.4567188178550781,
+          "near_minus_far": 0.0441262895027445
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 2859,
+        "galah_far": 2161,
+        "apogee_near": 4375,
+        "apogee_far": 672,
+        "matched_stratum_weight_sum_each_shell_and_survey": 434
+      }
+    },
+    {
+      "octant": 2,
+      "calibration_donor_count": 7078,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 12101,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 2,
+        "raw_stratified_pool_counts": {
+          "galah_near": 1865,
+          "galah_far": 653,
+          "apogee_near": 4309,
+          "apogee_far": 437
+        },
+        "matched_strata": [
+          2,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "matched_stratum_minimum_weights": {
+          "2": 19,
+          "7": 55,
+          "8": 186,
+          "11": 17,
+          "13": 24,
+          "14": 26
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 10,
+            "galah_far": 0,
+            "apogee_near": 20,
+            "apogee_far": 10
+          },
+          "1": {
+            "galah_near": 31,
+            "galah_far": 1,
+            "apogee_near": 34,
+            "apogee_far": 13
+          },
+          "2": {
+            "galah_near": 44,
+            "galah_far": 19,
+            "apogee_near": 87,
+            "apogee_far": 20
+          },
+          "3": {
+            "galah_near": 37,
+            "galah_far": 0,
+            "apogee_near": 191,
+            "apogee_far": 5
+          },
+          "4": {
+            "galah_near": 207,
+            "galah_far": 0,
+            "apogee_near": 372,
+            "apogee_far": 3
+          },
+          "5": {
+            "galah_near": 385,
+            "galah_far": 6,
+            "apogee_near": 762,
+            "apogee_far": 9
+          },
+          "6": {
+            "galah_near": 58,
+            "galah_far": 6,
+            "apogee_near": 252,
+            "apogee_far": 30
+          },
+          "7": {
+            "galah_near": 243,
+            "galah_far": 58,
+            "apogee_near": 279,
+            "apogee_far": 55
+          },
+          "8": {
+            "galah_near": 352,
+            "galah_far": 432,
+            "apogee_near": 825,
+            "apogee_far": 186
+          },
+          "9": {
+            "galah_near": 16,
+            "galah_far": 0,
+            "apogee_near": 143,
+            "apogee_far": 2
+          },
+          "10": {
+            "galah_near": 90,
+            "galah_far": 1,
+            "apogee_near": 198,
+            "apogee_far": 0
+          },
+          "11": {
+            "galah_near": 177,
+            "galah_far": 36,
+            "apogee_near": 444,
+            "apogee_far": 17
+          },
+          "12": {
+            "galah_near": 21,
+            "galah_far": 1,
+            "apogee_near": 205,
+            "apogee_far": 26
+          },
+          "13": {
+            "galah_near": 94,
+            "galah_far": 24,
+            "apogee_near": 105,
+            "apogee_far": 34
+          },
+          "14": {
+            "galah_near": 96,
+            "galah_far": 69,
+            "apogee_near": 339,
+            "apogee_far": 26
+          },
+          "15": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 30,
+            "apogee_far": 0
+          },
+          "16": {
+            "galah_near": 1,
+            "galah_far": 0,
+            "apogee_near": 5,
+            "apogee_far": 0
+          },
+          "17": {
+            "galah_near": 3,
+            "galah_far": 0,
+            "apogee_near": 18,
+            "apogee_far": 1
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 1006,
+          "galah_far": 638,
+          "apogee_near": 2079,
+          "apogee_far": 338
+        },
+        "retained_stratum_weight_sum": 327,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 1644,
+        "heldout_apogee_ids_any_shell": 2417,
+        "shared_source_ids_any_shell": 153,
+        "shared_source_ids_near_cell": 142,
+        "shared_source_ids_far_cell": 11
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.008467324078083038,
+        "mg_fe": 0.02136744186282158,
+        "si_fe": -0.03681706823408604,
+        "ca_fe": 0.0038252808153629303,
+        "ni_fe": -0.011549385264515877
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.38404223148059763,
+          "far_prevalence": 0.26269943519575584,
+          "near_minus_far": 0.12134279628484179
+        },
+        "apogee_native": {
+          "near_prevalence": 0.3748138309316638,
+          "far_prevalence": 0.2563950350782515,
+          "near_minus_far": 0.1184187958534123
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.4161462744145116,
+          "far_prevalence": 0.2936049649217485,
+          "near_minus_far": 0.1225413094927631
+        },
+        "calibrated_cross_survey_contrast_difference": 0.0011985132079213034
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.49953961439093547,
+          "far_prevalence": 0.4069777674873063,
+          "near_minus_far": 0.09256184690362917
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5218895078002683,
+          "far_prevalence": 0.43924266954488217,
+          "near_minus_far": 0.08264683825538616
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5193481198598383,
+          "far_prevalence": 0.44029501708940455,
+          "near_minus_far": 0.07905310277043376
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 1006,
+        "galah_far": 638,
+        "apogee_near": 2079,
+        "apogee_far": 338,
+        "matched_stratum_weight_sum_each_shell_and_survey": 327
+      }
+    },
+    {
+      "octant": 3,
+      "calibration_donor_count": 7624,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 12154,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 3,
+        "raw_stratified_pool_counts": {
+          "galah_near": 0,
+          "galah_far": 0,
+          "apogee_near": 6229,
+          "apogee_far": 623
+        },
+        "matched_strata": [],
+        "matched_stratum_minimum_weights": {},
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 8,
+            "apogee_far": 8
+          },
+          "1": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 68,
+            "apogee_far": 19
+          },
+          "2": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 126,
+            "apogee_far": 24
+          },
+          "3": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 130,
+            "apogee_far": 8
+          },
+          "4": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 537,
+            "apogee_far": 60
+          },
+          "5": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 893,
+            "apogee_far": 126
+          },
+          "6": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 67,
+            "apogee_far": 20
+          },
+          "7": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 874,
+            "apogee_far": 92
+          },
+          "8": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 1347,
+            "apogee_far": 93
+          },
+          "9": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 18,
+            "apogee_far": 3
+          },
+          "10": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 413,
+            "apogee_far": 31
+          },
+          "11": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 653,
+            "apogee_far": 73
+          },
+          "12": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 68,
+            "apogee_far": 19
+          },
+          "13": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 446,
+            "apogee_far": 28
+          },
+          "14": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 522,
+            "apogee_far": 14
+          },
+          "15": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 7,
+            "apogee_far": 2
+          },
+          "16": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 21,
+            "apogee_far": 1
+          },
+          "17": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 31,
+            "apogee_far": 2
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 0,
+          "galah_far": 0,
+          "apogee_near": 0,
+          "apogee_far": 0
+        },
+        "retained_stratum_weight_sum": 0,
+        "included": false
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 0,
+        "heldout_apogee_ids_any_shell": 0,
+        "shared_source_ids_any_shell": 0,
+        "shared_source_ids_near_cell": 0,
+        "shared_source_ids_far_cell": 0
+      },
+      "included": false,
+      "exclusion_reasons": [
+        "four_cell_common_support_failed"
+      ]
+    },
+    {
+      "octant": 4,
+      "calibration_donor_count": 4756,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 64769,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 4,
+        "raw_stratified_pool_counts": {
+          "galah_near": 23862,
+          "galah_far": 9753,
+          "apogee_near": 3996,
+          "apogee_far": 386
+        },
+        "matched_strata": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "matched_stratum_minimum_weights": {
+          "1": 23,
+          "2": 8,
+          "6": 46,
+          "7": 140,
+          "8": 33,
+          "12": 9,
+          "13": 44
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 221,
+            "galah_far": 8,
+            "apogee_near": 8,
+            "apogee_far": 6
+          },
+          "1": {
+            "galah_near": 656,
+            "galah_far": 23,
+            "apogee_near": 144,
+            "apogee_far": 23
+          },
+          "2": {
+            "galah_near": 248,
+            "galah_far": 25,
+            "apogee_near": 13,
+            "apogee_far": 8
+          },
+          "3": {
+            "galah_near": 998,
+            "galah_far": 0,
+            "apogee_near": 54,
+            "apogee_far": 6
+          },
+          "4": {
+            "galah_near": 3596,
+            "galah_far": 0,
+            "apogee_near": 526,
+            "apogee_far": 35
+          },
+          "5": {
+            "galah_near": 1984,
+            "galah_far": 4,
+            "apogee_near": 109,
+            "apogee_far": 1
+          },
+          "6": {
+            "galah_near": 2086,
+            "galah_far": 1209,
+            "apogee_near": 99,
+            "apogee_far": 46
+          },
+          "7": {
+            "galah_near": 5022,
+            "galah_far": 2979,
+            "apogee_near": 1457,
+            "apogee_far": 140
+          },
+          "8": {
+            "galah_near": 1638,
+            "galah_far": 1597,
+            "apogee_near": 103,
+            "apogee_far": 33
+          },
+          "9": {
+            "galah_near": 747,
+            "galah_far": 0,
+            "apogee_near": 29,
+            "apogee_far": 8
+          },
+          "10": {
+            "galah_near": 2524,
+            "galah_far": 7,
+            "apogee_near": 450,
+            "apogee_far": 19
+          },
+          "11": {
+            "galah_near": 961,
+            "galah_far": 30,
+            "apogee_near": 59,
+            "apogee_far": 4
+          },
+          "12": {
+            "galah_near": 1252,
+            "galah_far": 1495,
+            "apogee_near": 84,
+            "apogee_far": 9
+          },
+          "13": {
+            "galah_near": 1518,
+            "galah_far": 1967,
+            "apogee_near": 732,
+            "apogee_far": 44
+          },
+          "14": {
+            "galah_near": 312,
+            "galah_far": 394,
+            "apogee_near": 73,
+            "apogee_far": 3
+          },
+          "15": {
+            "galah_near": 29,
+            "galah_far": 6,
+            "apogee_near": 5,
+            "apogee_far": 0
+          },
+          "16": {
+            "galah_near": 51,
+            "galah_far": 6,
+            "apogee_near": 46,
+            "apogee_far": 1
+          },
+          "17": {
+            "galah_near": 19,
+            "galah_far": 3,
+            "apogee_near": 5,
+            "apogee_far": 0
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 12420,
+          "galah_far": 9295,
+          "apogee_near": 2632,
+          "apogee_far": 303
+        },
+        "retained_stratum_weight_sum": 303,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 21715,
+        "heldout_apogee_ids_any_shell": 2935,
+        "shared_source_ids_any_shell": 1148,
+        "shared_source_ids_near_cell": 1126,
+        "shared_source_ids_far_cell": 22
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.008067566901445389,
+        "mg_fe": 0.02506730519235134,
+        "si_fe": -0.03305112570524216,
+        "ca_fe": 0.0030220672488212585,
+        "ni_fe": -0.010587974451482296
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.36736131208964323,
+          "far_prevalence": 0.36586119756145674,
+          "near_minus_far": 0.0015001145281864914
+        },
+        "apogee_native": {
+          "near_prevalence": 0.33086443879590133,
+          "far_prevalence": 0.22112211221122113,
+          "near_minus_far": 0.1097423265846802
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.39498118073334504,
+          "far_prevalence": 0.30363036303630364,
+          "near_minus_far": 0.0913508176970414
+        },
+        "calibrated_cross_survey_contrast_difference": 0.0898507031688549
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.48870457796934363,
+          "far_prevalence": 0.4842644967227284,
+          "near_minus_far": 0.004440081246615213
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5121119772932619,
+          "far_prevalence": 0.47854785478547857,
+          "near_minus_far": 0.03356412250778329
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5157682601468787,
+          "far_prevalence": 0.47854785478547857,
+          "near_minus_far": 0.037220405361400144
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 12420,
+        "galah_far": 9295,
+        "apogee_near": 2632,
+        "apogee_far": 303,
+        "matched_stratum_weight_sum_each_shell_and_survey": 303
+      }
+    },
+    {
+      "octant": 5,
+      "calibration_donor_count": 7150,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 46000,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 5,
+        "raw_stratified_pool_counts": {
+          "galah_near": 16034,
+          "galah_far": 7999,
+          "apogee_near": 1816,
+          "apogee_far": 517
+        },
+        "matched_strata": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14
+        ],
+        "matched_stratum_minimum_weights": {
+          "1": 8,
+          "2": 18,
+          "5": 11,
+          "6": 16,
+          "7": 73,
+          "8": 162,
+          "10": 23,
+          "11": 35,
+          "13": 13,
+          "14": 10
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 298,
+            "galah_far": 13,
+            "apogee_near": 4,
+            "apogee_far": 7
+          },
+          "1": {
+            "galah_near": 503,
+            "galah_far": 21,
+            "apogee_near": 11,
+            "apogee_far": 8
+          },
+          "2": {
+            "galah_near": 48,
+            "galah_far": 24,
+            "apogee_near": 39,
+            "apogee_far": 18
+          },
+          "3": {
+            "galah_near": 1294,
+            "galah_far": 0,
+            "apogee_near": 61,
+            "apogee_far": 1
+          },
+          "4": {
+            "galah_near": 2776,
+            "galah_far": 0,
+            "apogee_near": 78,
+            "apogee_far": 25
+          },
+          "5": {
+            "galah_near": 446,
+            "galah_far": 11,
+            "apogee_near": 436,
+            "apogee_far": 87
+          },
+          "6": {
+            "galah_near": 2146,
+            "galah_far": 1759,
+            "apogee_near": 95,
+            "apogee_far": 16
+          },
+          "7": {
+            "galah_near": 3076,
+            "galah_far": 2195,
+            "apogee_near": 90,
+            "apogee_far": 73
+          },
+          "8": {
+            "galah_near": 450,
+            "galah_far": 561,
+            "apogee_near": 420,
+            "apogee_far": 162
+          },
+          "9": {
+            "galah_near": 928,
+            "galah_far": 8,
+            "apogee_near": 23,
+            "apogee_far": 2
+          },
+          "10": {
+            "galah_near": 1732,
+            "galah_far": 24,
+            "apogee_near": 23,
+            "apogee_far": 25
+          },
+          "11": {
+            "galah_near": 189,
+            "galah_far": 35,
+            "apogee_near": 215,
+            "apogee_far": 62
+          },
+          "12": {
+            "galah_near": 1094,
+            "galah_far": 1968,
+            "apogee_near": 45,
+            "apogee_far": 4
+          },
+          "13": {
+            "galah_near": 828,
+            "galah_far": 1294,
+            "apogee_near": 31,
+            "apogee_far": 13
+          },
+          "14": {
+            "galah_near": 171,
+            "galah_far": 72,
+            "apogee_near": 237,
+            "apogee_far": 10
+          },
+          "15": {
+            "galah_near": 27,
+            "galah_far": 9,
+            "apogee_near": 3,
+            "apogee_far": 0
+          },
+          "16": {
+            "galah_near": 25,
+            "galah_far": 3,
+            "apogee_near": 2,
+            "apogee_far": 1
+          },
+          "17": {
+            "galah_near": 3,
+            "galah_far": 2,
+            "apogee_near": 3,
+            "apogee_far": 3
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 9589,
+          "galah_far": 5996,
+          "apogee_near": 1597,
+          "apogee_far": 474
+        },
+        "retained_stratum_weight_sum": 369,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 15585,
+        "heldout_apogee_ids_any_shell": 2071,
+        "shared_source_ids_any_shell": 194,
+        "shared_source_ids_near_cell": 176,
+        "shared_source_ids_far_cell": 18
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.008877560496330261,
+        "mg_fe": 0.020965132862329483,
+        "si_fe": -0.036115964874625206,
+        "ca_fe": 0.002672874368727207,
+        "ni_fe": -0.011049364693462849
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.35321348581017226,
+          "far_prevalence": 0.25396747971968364,
+          "near_minus_far": 0.09924600609048861
+        },
+        "apogee_native": {
+          "near_prevalence": 0.37828640512296685,
+          "far_prevalence": 0.20796691696987418,
+          "near_minus_far": 0.17031948815309267
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.3955536348371941,
+          "far_prevalence": 0.23951683743756239,
+          "near_minus_far": 0.1560367973996317
+        },
+        "calibrated_cross_survey_contrast_difference": 0.05679079130914308
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.4885669993992244,
+          "far_prevalence": 0.4082320551258126,
+          "near_minus_far": 0.08033494427341176
+        },
+        "apogee_native": {
+          "near_prevalence": 0.4907794091164214,
+          "far_prevalence": 0.3899926345944958,
+          "near_minus_far": 0.10078677452192558
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.48656571676857535,
+          "far_prevalence": 0.3857527534860073,
+          "near_minus_far": 0.10081296328256806
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 9589,
+        "galah_far": 5996,
+        "apogee_near": 1597,
+        "apogee_far": 474,
+        "matched_stratum_weight_sum_each_shell_and_survey": 369
+      }
+    },
+    {
+      "octant": 6,
+      "calibration_donor_count": 5701,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 32344,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 6,
+        "raw_stratified_pool_counts": {
+          "galah_near": 9908,
+          "galah_far": 3862,
+          "apogee_near": 4877,
+          "apogee_far": 569
+        },
+        "matched_strata": [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14
+        ],
+        "matched_stratum_minimum_weights": {
+          "1": 15,
+          "2": 17,
+          "5": 12,
+          "6": 38,
+          "7": 96,
+          "8": 205,
+          "11": 22,
+          "12": 16,
+          "13": 23,
+          "14": 43
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 84,
+            "galah_far": 2,
+            "apogee_near": 17,
+            "apogee_far": 5
+          },
+          "1": {
+            "galah_near": 306,
+            "galah_far": 21,
+            "apogee_near": 45,
+            "apogee_far": 15
+          },
+          "2": {
+            "galah_near": 119,
+            "galah_far": 17,
+            "apogee_near": 126,
+            "apogee_far": 46
+          },
+          "3": {
+            "galah_near": 184,
+            "galah_far": 0,
+            "apogee_near": 121,
+            "apogee_far": 1
+          },
+          "4": {
+            "galah_near": 1801,
+            "galah_far": 0,
+            "apogee_near": 281,
+            "apogee_far": 32
+          },
+          "5": {
+            "galah_near": 827,
+            "galah_far": 35,
+            "apogee_near": 768,
+            "apogee_far": 12
+          },
+          "6": {
+            "galah_near": 796,
+            "galah_far": 190,
+            "apogee_near": 188,
+            "apogee_far": 38
+          },
+          "7": {
+            "galah_near": 1800,
+            "galah_far": 1655,
+            "apogee_near": 500,
+            "apogee_far": 96
+          },
+          "8": {
+            "galah_near": 914,
+            "galah_far": 675,
+            "apogee_near": 1208,
+            "apogee_far": 205
+          },
+          "9": {
+            "galah_near": 159,
+            "galah_far": 13,
+            "apogee_near": 62,
+            "apogee_far": 3
+          },
+          "10": {
+            "galah_near": 1109,
+            "galah_far": 0,
+            "apogee_near": 218,
+            "apogee_far": 6
+          },
+          "11": {
+            "galah_near": 497,
+            "galah_far": 30,
+            "apogee_near": 478,
+            "apogee_far": 22
+          },
+          "12": {
+            "galah_near": 596,
+            "galah_far": 177,
+            "apogee_near": 145,
+            "apogee_far": 16
+          },
+          "13": {
+            "galah_near": 398,
+            "galah_far": 898,
+            "apogee_near": 119,
+            "apogee_far": 23
+          },
+          "14": {
+            "galah_near": 292,
+            "galah_far": 143,
+            "apogee_near": 558,
+            "apogee_far": 43
+          },
+          "15": {
+            "galah_near": 5,
+            "galah_far": 3,
+            "apogee_near": 6,
+            "apogee_far": 1
+          },
+          "16": {
+            "galah_near": 14,
+            "galah_far": 3,
+            "apogee_near": 13,
+            "apogee_far": 0
+          },
+          "17": {
+            "galah_near": 7,
+            "galah_far": 0,
+            "apogee_near": 24,
+            "apogee_far": 5
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 6545,
+          "galah_far": 3841,
+          "apogee_near": 4135,
+          "apogee_far": 516
+        },
+        "retained_stratum_weight_sum": 487,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 10386,
+        "heldout_apogee_ids_any_shell": 4651,
+        "shared_source_ids_any_shell": 1011,
+        "shared_source_ids_near_cell": 988,
+        "shared_source_ids_far_cell": 23
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.009282052516937256,
+        "mg_fe": 0.018493346869945526,
+        "si_fe": -0.035592593252658844,
+        "ca_fe": 0.0012258421629667282,
+        "ni_fe": -0.011331010609865189
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.3773167005032555,
+          "far_prevalence": 0.3117325539025661,
+          "near_minus_far": 0.0655841466006894
+        },
+        "apogee_native": {
+          "near_prevalence": 0.3602414145584378,
+          "far_prevalence": 0.23377377019908938,
+          "near_minus_far": 0.1264676443593484
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.4010268484950845,
+          "far_prevalence": 0.28975091509686635,
+          "near_minus_far": 0.11127593339821817
+        },
+        "calibrated_cross_survey_contrast_difference": 0.04569178679752878
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.4989940510587489,
+          "far_prevalence": 0.43104479644039034,
+          "near_minus_far": 0.06794925461835855
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5261176598668098,
+          "far_prevalence": 0.45870904383537187,
+          "near_minus_far": 0.06740861603143794
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5259910569642647,
+          "far_prevalence": 0.46000357110972234,
+          "near_minus_far": 0.0659874858545424
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 6545,
+        "galah_far": 3841,
+        "apogee_near": 4135,
+        "apogee_far": 516,
+        "matched_stratum_weight_sum_each_shell_and_survey": 487
+      }
+    },
+    {
+      "octant": 7,
+      "calibration_donor_count": 7546,
+      "calibration_donor_minimum": 50,
+      "heldout_source_id_union_count": 19900,
+      "heldout_source_ids_explicitly_excluded_from_calibration": true,
+      "all_donors_same_octant_outside_fold": true,
+      "donors_require_both_parallax_qualities": true,
+      "donors_may_be_outside_two_shells": true,
+      "common_four_cell_support": {
+        "octant": 7,
+        "raw_stratified_pool_counts": {
+          "galah_near": 2019,
+          "galah_far": 371,
+          "apogee_near": 8304,
+          "apogee_far": 1034
+        },
+        "matched_strata": [
+          6,
+          7,
+          8,
+          12,
+          13
+        ],
+        "matched_stratum_minimum_weights": {
+          "6": 83,
+          "7": 98,
+          "8": 9,
+          "12": 75,
+          "13": 17
+        },
+        "stratum_cell_counts": {
+          "0": {
+            "galah_near": 63,
+            "galah_far": 1,
+            "apogee_near": 54,
+            "apogee_far": 17
+          },
+          "1": {
+            "galah_near": 36,
+            "galah_far": 2,
+            "apogee_near": 88,
+            "apogee_far": 15
+          },
+          "2": {
+            "galah_near": 3,
+            "galah_far": 0,
+            "apogee_near": 161,
+            "apogee_far": 17
+          },
+          "3": {
+            "galah_near": 194,
+            "galah_far": 0,
+            "apogee_near": 310,
+            "apogee_far": 108
+          },
+          "4": {
+            "galah_near": 192,
+            "galah_far": 0,
+            "apogee_near": 565,
+            "apogee_far": 57
+          },
+          "5": {
+            "galah_near": 11,
+            "galah_far": 0,
+            "apogee_near": 1061,
+            "apogee_far": 79
+          },
+          "6": {
+            "galah_near": 596,
+            "galah_far": 83,
+            "apogee_near": 718,
+            "apogee_far": 186
+          },
+          "7": {
+            "galah_near": 319,
+            "galah_far": 120,
+            "apogee_near": 1008,
+            "apogee_far": 98
+          },
+          "8": {
+            "galah_near": 11,
+            "galah_far": 9,
+            "apogee_near": 1634,
+            "apogee_far": 162
+          },
+          "9": {
+            "galah_near": 150,
+            "galah_far": 0,
+            "apogee_near": 260,
+            "apogee_far": 85
+          },
+          "10": {
+            "galah_near": 96,
+            "galah_far": 0,
+            "apogee_near": 418,
+            "apogee_far": 46
+          },
+          "11": {
+            "galah_near": 5,
+            "galah_far": 0,
+            "apogee_near": 708,
+            "apogee_far": 61
+          },
+          "12": {
+            "galah_near": 267,
+            "galah_far": 99,
+            "apogee_near": 412,
+            "apogee_far": 75
+          },
+          "13": {
+            "galah_near": 65,
+            "galah_far": 55,
+            "apogee_near": 294,
+            "apogee_far": 17
+          },
+          "14": {
+            "galah_near": 2,
+            "galah_far": 2,
+            "apogee_near": 559,
+            "apogee_far": 10
+          },
+          "15": {
+            "galah_near": 7,
+            "galah_far": 0,
+            "apogee_near": 22,
+            "apogee_far": 0
+          },
+          "16": {
+            "galah_near": 2,
+            "galah_far": 0,
+            "apogee_near": 13,
+            "apogee_far": 0
+          },
+          "17": {
+            "galah_near": 0,
+            "galah_far": 0,
+            "apogee_near": 19,
+            "apogee_far": 1
+          }
+        },
+        "retained_pool_counts": {
+          "galah_near": 1258,
+          "galah_far": 366,
+          "apogee_near": 4066,
+          "apogee_far": 538
+        },
+        "retained_stratum_weight_sum": 282,
+        "included": true
+      },
+      "heldout_source_overlap": {
+        "heldout_galah_ids_any_shell": 1624,
+        "heldout_apogee_ids_any_shell": 4604,
+        "shared_source_ids_any_shell": 21,
+        "shared_source_ids_near_cell": 21,
+        "shared_source_ids_far_cell": 0
+      },
+      "included": true,
+      "training_pair_coordinate_offsets_galah_minus_apogee_dex": {
+        "fe_h": -0.00816667452454567,
+        "mg_fe": 0.020869042724370956,
+        "si_fe": -0.036079756915569305,
+        "ca_fe": 0.0025778356939554214,
+        "ni_fe": -0.011158163077197969
+      },
+      "main_five_element_box": {
+        "galah_native": {
+          "near_prevalence": 0.400406367937696,
+          "far_prevalence": 0.44839888244143566,
+          "near_minus_far": -0.04799251450373965
+        },
+        "apogee_native": {
+          "near_prevalence": 0.3970239583078795,
+          "far_prevalence": 0.3288848216782328,
+          "near_minus_far": 0.06813913662964671
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.45110526054371675,
+          "far_prevalence": 0.39176771143140393,
+          "near_minus_far": 0.059337549112312815
+        },
+        "calibrated_cross_survey_contrast_difference": 0.10733006361605246
+      },
+      "iron_only_same_support": {
+        "galah_native": {
+          "near_prevalence": 0.5262316277380448,
+          "far_prevalence": 0.5790780141843972,
+          "near_minus_far": -0.05284638644635242
+        },
+        "apogee_native": {
+          "near_prevalence": 0.5510377673216241,
+          "far_prevalence": 0.5392740028978875,
+          "near_minus_far": 0.011763764423736611
+        },
+        "apogee_calibrated_to_galah": {
+          "near_prevalence": 0.5534728583188108,
+          "far_prevalence": 0.5420447901573502,
+          "near_minus_far": 0.01142806816146058
+        }
+      },
+      "retained_denominators": {
+        "galah_near": 1258,
+        "galah_far": 366,
+        "apogee_near": 4066,
+        "apogee_far": 538,
+        "matched_stratum_weight_sum_each_shell_and_survey": 282
+      }
+    }
+  ],
+  "exact_positive_unique_join": {
+    "galah_quality_rows": 179453,
+    "apogee_quality_rows": 73031,
+    "exact_positive_unique_gaia_matches": 7624,
+    "galah_unmatched_quality_rows": 171829,
+    "apogee_unmatched_quality_rows": 65407,
+    "join_key": "exact signed 64-bit positive Gaia DR3 source ID"
+  },
+  "native_GALAH_scale_preserved": true,
+  "calibration_scope": "APOGEE-to-GALAH medians trained on exact paired donors, both parallax-qualified, native five-element support, same sky octant, outside held-out octant, and excluding all held-out IDs",
+  "same_stratum_weights_used_for_all_predictions": true,
+  "heldout_source_overlap_reported_descriptively": true,
+  "overlap_is_not_independent_significance_or_underlying_population_prevalence": true,
+  "no_population_law_or_radial_migration_fit": true,
+  "input_metadata": {
+    "p0069_source_manifest": {
+      "protocol": "P-0069",
+      "sources": {
+        "galah_dr4": {
+          "file": "galah-dr4-allstar.fits",
+          "sha256": "97911d4436a42c77eb6d8c2116eecfb28fa927be83302aa66bbeb58d95889693",
+          "source_url": "https://cloud.datacentral.org.au/teamdata/GALAH/public/GALAH_DR4/catalogs/galah_dr4_allstar_240705.fits",
+          "permitted_columns": [
+            "gaiadr3_source_id",
+            "ra",
+            "dec",
+            "snr_px_ccd3",
+            "flag_red",
+            "flag_sp",
+            "flag_sp_fit",
+            "teff",
+            "logg",
+            "fe_h",
+            "flag_fe_h",
+            "mg_fe",
+            "flag_mg_fe",
+            "si_fe",
+            "flag_si_fe",
+            "ca_fe",
+            "flag_ca_fe",
+            "ni_fe",
+            "flag_ni_fe",
+            "c_fe",
+            "flag_c_fe",
+            "o_fe",
+            "flag_o_fe"
+          ]
+        },
+        "apogee_dr17": {
+          "file": "apogee-dr17-allstarlite.fits",
+          "sha256": "979592c332f1b82be319c026c42b0b0b9d3089715eb5d1049dfb85f19d9136cb",
+          "source_url": "https://data.sdss.org/sas/dr17/apogee/spectro/aspcap/dr17/synspec_rev1/allStarLite-dr17-synspec_rev1.fits",
+          "permitted_columns": [
+            "GAIAEDR3_SOURCE_ID",
+            "RA",
+            "DEC",
+            "SNR",
+            "ASPCAPFLAG",
+            "TEFF",
+            "LOGG",
+            "FE_H",
+            "FE_H_FLAG",
+            "MG_FE",
+            "MG_FE_FLAG",
+            "SI_FE",
+            "SI_FE_FLAG",
+            "CA_FE",
+            "CA_FE_FLAG",
+            "NI_FE",
+            "NI_FE_FLAG",
+            "C_FE",
+            "C_FE_FLAG",
+            "O_FE",
+            "O_FE_FLAG"
+          ]
+        }
+      }
+    },
+    "galah_selection": {
+      "p0069_selection": {
+        "input_rows": 917588,
+        "positive_id_rows": 917578,
+        "duplicate_id_values": 1,
+        "rows_with_duplicate_ids": 8,
+        "invalid_or_nonpositive_id_rows": 10,
+        "quality_rejected_after_id_gate": 443817,
+        "retained_after_id_and_quality": 473753,
+        "co_flag_rejected_after_main_quality": 288411,
+        "galah_quality_definition": "SNR CCD3 > 30; flag_red, flag_sp, flag_sp_fit and Fe/Mg/Si/Ca/Ni flags equal zero; C/O flags gate only the secondary C/O support"
+      },
+      "parallax_alignment": {
+        "all_rows_with_ids": 917588,
+        "duplicate_or_invalid_id_rows_excluded": 18,
+        "quality_retained_ids_aligned": 473753,
+        "quality_retained_ids_missing_parallax": 0,
+        "duplicate_id_values_seen": 1
+      },
+      "schema": {
+        "source": "galah_dr4",
+        "path": "E:\\Git\\ASAP\\.git\\asap-session-inputs\\galah-dr4-allstar.fits",
+        "sha256": "97911d4436a42c77eb6d8c2116eecfb28fa927be83302aa66bbeb58d95889693",
+        "source_url": "https://cloud.datacentral.org.au/teamdata/GALAH/public/GALAH_DR4/catalogs/galah_dr4_allstar_240705.fits",
+        "hdu_name": "Joined",
+        "row_count_from_header": 917588,
+        "column_count_from_header": 184,
+        "permitted_columns": [
+          "gaiadr3_source_id",
+          "ra",
+          "dec",
+          "snr_px_ccd3",
+          "flag_red",
+          "flag_sp",
+          "flag_sp_fit",
+          "teff",
+          "logg",
+          "fe_h",
+          "flag_fe_h",
+          "mg_fe",
+          "flag_mg_fe",
+          "si_fe",
+          "flag_si_fe",
+          "ca_fe",
+          "flag_ca_fe",
+          "ni_fe",
+          "flag_ni_fe",
+          "c_fe",
+          "flag_c_fe",
+          "o_fe",
+          "flag_o_fe"
+        ],
+        "permitted_column_units_from_header": {
+          "gaiadr3_source_id": null,
+          "ra": null,
+          "dec": null,
+          "snr_px_ccd3": null,
+          "flag_red": null,
+          "flag_sp": null,
+          "flag_sp_fit": null,
+          "teff": null,
+          "logg": null,
+          "fe_h": null,
+          "flag_fe_h": null,
+          "mg_fe": null,
+          "flag_mg_fe": null,
+          "si_fe": null,
+          "flag_si_fe": null,
+          "ca_fe": null,
+          "flag_ca_fe": null,
+          "ni_fe": null,
+          "flag_ni_fe": null,
+          "c_fe": null,
+          "flag_c_fe": null,
+          "o_fe": null,
+          "flag_o_fe": null
+        },
+        "row_values_read": false,
+        "p0113_parallax_columns": [
+          "parallax",
+          "parallax_error"
+        ],
+        "p0113_parallax_header_units": {
+          "parallax": "mas",
+          "parallax_error": "mas"
+        },
+        "p0113_protocol_unit": "mas",
+        "row_values_read_by_schema_check": false
+      },
+      "after_p0069_quality": 473753,
+      "dwarf_rows": 185336,
+      "native_five_element_broad_support_rows": 454564,
+      "parallax_snr_at_least_15_rows": 447363,
+      "joint_rows_after_quality_dwarf_broad_and_parallax": 179453,
+      "near_shell_rows": 69929,
+      "far_shell_rows": 31070,
+      "outside_shell_rows_available_for_calibration": 78454,
+      "native_support_applied_before_cross_survey_calibration": true,
+      "native_dwarf_box_applied_before_cross_survey_calibration": true
+    },
+    "apogee_selection": {
+      "p0069_selection": {
+        "input_rows": 733901,
+        "positive_id_rows": 728336,
+        "duplicate_id_values": 60125,
+        "rows_with_duplicate_ids": 136837,
+        "invalid_or_nonpositive_id_rows": 5565,
+        "quality_rejected_after_id_gate": 150976,
+        "retained_after_id_and_quality": 440523,
+        "co_flag_rejected_after_main_quality": 3874,
+        "apogee_quality_definition": "SNR >= 70; ASPCAP STAR_BAD bit 23 clear; Fe/Mg/Si/Ca/Ni flags equal zero; C/O flags gate only the secondary C/O support; STARFLAG unused"
+      },
+      "parallax_alignment": {
+        "all_rows_with_ids": 733901,
+        "duplicate_or_invalid_id_rows_excluded": 142402,
+        "quality_retained_ids_aligned": 440523,
+        "quality_retained_ids_missing_parallax": 0,
+        "duplicate_id_values_seen": 60125
+      },
+      "schema": {
+        "source": "apogee_dr17",
+        "path": "E:\\Git\\ASAP\\.git\\asap-session-inputs\\apogee-dr17-allstarlite.fits",
+        "sha256": "979592c332f1b82be319c026c42b0b0b9d3089715eb5d1049dfb85f19d9136cb",
+        "source_url": "https://data.sdss.org/sas/dr17/apogee/spectro/aspcap/dr17/synspec_rev1/allStarLite-dr17-synspec_rev1.fits",
+        "hdu_name": "",
+        "row_count_from_header": 733901,
+        "column_count_from_header": 191,
+        "permitted_columns": [
+          "GAIAEDR3_SOURCE_ID",
+          "RA",
+          "DEC",
+          "SNR",
+          "ASPCAPFLAG",
+          "TEFF",
+          "LOGG",
+          "FE_H",
+          "FE_H_FLAG",
+          "MG_FE",
+          "MG_FE_FLAG",
+          "SI_FE",
+          "SI_FE_FLAG",
+          "CA_FE",
+          "CA_FE_FLAG",
+          "NI_FE",
+          "NI_FE_FLAG",
+          "C_FE",
+          "C_FE_FLAG",
+          "O_FE",
+          "O_FE_FLAG"
+        ],
+        "permitted_column_units_from_header": {
+          "GAIAEDR3_SOURCE_ID": null,
+          "RA": null,
+          "DEC": null,
+          "SNR": null,
+          "ASPCAPFLAG": null,
+          "TEFF": null,
+          "LOGG": null,
+          "FE_H": null,
+          "FE_H_FLAG": null,
+          "MG_FE": null,
+          "MG_FE_FLAG": null,
+          "SI_FE": null,
+          "SI_FE_FLAG": null,
+          "CA_FE": null,
+          "CA_FE_FLAG": null,
+          "NI_FE": null,
+          "NI_FE_FLAG": null,
+          "C_FE": null,
+          "C_FE_FLAG": null,
+          "O_FE": null,
+          "O_FE_FLAG": null
+        },
+        "row_values_read": false,
+        "p0113_parallax_columns": [
+          "GAIAEDR3_PARALLAX",
+          "GAIAEDR3_PARALLAX_ERROR"
+        ],
+        "p0113_parallax_header_units": {
+          "GAIAEDR3_PARALLAX": null,
+          "GAIAEDR3_PARALLAX_ERROR": null
+        },
+        "p0113_protocol_unit": "mas",
+        "row_values_read_by_schema_check": false
+      },
+      "after_p0069_quality": 440523,
+      "dwarf_rows": 76750,
+      "native_five_element_broad_support_rows": 411048,
+      "parallax_snr_at_least_15_rows": 293636,
+      "joint_rows_after_quality_dwarf_broad_and_parallax": 73031,
+      "near_shell_rows": 37647,
+      "far_shell_rows": 4732,
+      "outside_shell_rows_available_for_calibration": 30652,
+      "native_support_applied_before_cross_survey_calibration": true,
+      "native_dwarf_box_applied_before_cross_survey_calibration": true
+    },
+    "allowed_parallax_columns": {
+      "galah": [
+        "gaiadr3_source_id",
+        "parallax",
+        "parallax_error"
+      ],
+      "apogee": [
+        "GAIAEDR3_SOURCE_ID",
+        "GAIAEDR3_PARALLAX",
+        "GAIAEDR3_PARALLAX_ERROR"
+      ]
+    },
+    "row_values_read_by_schema_check": false,
+    "only_outcome_columns_read_for_p0069_quality_and_original_box": true
+  },
+  "runtime_seconds": 5.72138659999473
+}

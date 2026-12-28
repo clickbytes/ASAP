@@ -1,0 +1,17 @@
+{
+  "protocol": "P-0048",
+  "sources": {
+    "past_ii": {
+      "file": "past2-kepler-table3.tsv",
+      "sha256": "c4a60ee1fb4931233f792f9f424ace2801f943c97c2d318b368c00db4b89f069",
+      "source_url": "https://vizier.cfa.harvard.edu/cgi-bin/VizieR-3?-source=J%2FAJ%2F162%2F100%2Ftable3",
+      "permitted_columns": ["KIC", "Fe/H", "a/Fe", "TD/D"]
+    },
+    "kepler_dr25_stellar": {
+      "file": "kepler-dr25-design-stellar.csv",
+      "sha256": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18",
+      "source_url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&format=csv&select=kepid,teff,mass,radius,dutycycle,dataspan,rrmscdpp01p5,rrmscdpp03p0,rrmscdpp06p0,rrmscdpp09p0,rrmscdpp12p0,rrmscdpp15p0",
+      "permitted_columns": ["kepid", "teff", "mass", "radius", "dutycycle", "dataspan", "rrmscdpp01p5", "rrmscdpp03p0", "rrmscdpp06p0", "rrmscdpp09p0", "rrmscdpp12p0", "rrmscdpp15p0"]
+    }
+  }
+}

@@ -1,0 +1,2480 @@
+{
+  "protocol": "P-0096",
+  "source_pins": {
+    "protocol": "P-0096",
+    "inputs": {
+      "results/radial-remote-dipole.json": "66514a578ec9b46418643f61366481613576b428b7ff44e54b7552c5d2846b70",
+      "analysis/radial-remote-dipole.py": "441a9a53388f021a57a7be6b9b3122c7f63a5b45208e8e9c0538250d79046915",
+      "analysis/radial-bao-transport.py": "2e9ce56cbfe286dbf2249280dee4e48857805bef8c88da298b4bc431037fbeaa",
+      "analysis/curvature-ltb.py": "37d399c2f47f5c8fa035998353bf37a1bb580c1f52123cd60868215ed9c083bc",
+      "results/radial-thomson-mixing.json": "2bb366a8cd71c8cbd28f7cdb89fbbf7e2b0ca35e622624f987248c3e596d25f9",
+      "analysis/radial-thomson-mixing.py": "87c2321ad7d6df296b2d6f6ab2aa354453d29f3bf738a2da29bd59bfba901508"
+    }
+  },
+  "status": "scored",
+  "seeds": [
+    {
+      "seed_scale_factor": 0.01,
+      "new_flat_controls": [
+        {
+          "redshift": 1.5,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.999790005648516e-22,
+            "24": 5.865372974046945e-22,
+            "48": 5.538980862117357e-22
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.1609380951304047e-10,
+            "24": 3.4294167505777295e-10,
+            "48": 1.1765662888407746e-09
+          },
+          "y_per_unit_optical_depth": 5.538980862117357e-22,
+          "hparallel_over_h0": 2.321098877684502,
+          "fixture_density_over_background_present": 15.624999999960849
+        },
+        {
+          "redshift": 4.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.5245332092685936e-22,
+            "24": 1.6616280280229565e-22,
+            "48": 1.6345558742936818e-22
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.2920153835693782e-10,
+            "24": 1.4518075630576277e-10,
+            "48": 1.5137580078317114e-10
+          },
+          "y_per_unit_optical_depth": 1.6345558742936818e-22,
+          "hparallel_over_h0": 6.180614856137348,
+          "fixture_density_over_background_present": 124.99999999968566
+        },
+        {
+          "redshift": 8.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.5108596439987145e-22,
+            "24": 1.3088503719632924e-22,
+            "48": 1.277938184778133e-22
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 9.278822155067701e-11,
+            "24": 9.125189492920072e-11,
+            "48": 8.843747956177594e-11
+          },
+          "y_per_unit_optical_depth": 1.277938184778133e-22,
+          "hparallel_over_h0": 14.812157169028415,
+          "fixture_density_over_background_present": 728.9999999999994
+        }
+      ],
+      "curvature_nodes": [
+        {
+          "redshift": 0.01,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 2.2171852462719138e-10,
+            "24": 2.217184931864371e-10,
+            "48": 2.2171843934974483e-10
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.0975168618365672e-07,
+            "24": 2.613880079049835e-07,
+            "48": 6.300983932394644e-07
+          },
+          "y_per_unit_optical_depth": 2.2171843934974483e-10,
+          "hparallel_over_h0": 1.0045445014065424,
+          "fixture_density_over_background_present": 1.0302691124981125
+        },
+        {
+          "redshift": 0.05,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.153850568439918e-09,
+            "24": 5.153849916692001e-09,
+            "48": 5.1538500764265465e-09
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 9.587433513758015e-09,
+            "24": 2.8364671944558495e-08,
+            "48": 7.785882227828722e-08
+          },
+          "y_per_unit_optical_depth": 5.1538500764265465e-09,
+          "hparallel_over_h0": 1.0236146184719674,
+          "fixture_density_over_background_present": 1.1567564644407056
+        },
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 2.2267919400397254e-08,
+          "converged_moment_differences": {
+            "nodes_12_standard": 2.8685125267466295e-12,
+            "nodes_24_standard": 3.0465171188369844e-12
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.2009676347555534e-08,
+          "axial_temperature_over_seed": 0.010943745425117356,
+          "hparallel_over_h0": 1.04945275971816,
+          "fixture_density_over_background_present": 1.3271870377419044,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.2,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.4859627333949655e-07,
+            "24": 1.485962724687338e-07,
+            "48": 1.4859627314203853e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.1914622621844728e-09,
+            "24": 3.719982544225786e-09,
+            "48": 9.401406986242478e-09
+          },
+          "y_per_unit_optical_depth": 1.4859627314203853e-07,
+          "hparallel_over_h0": 1.1075753884698014,
+          "fixture_density_over_background_present": 1.710364378337325
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 6.223022021499979e-07,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.3428841284669628e-11,
+            "nodes_24_standard": 1.4141313903261368e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 6.240804335112691e-07,
+          "axial_temperature_over_seed": 0.01293351732071264,
+          "hparallel_over_h0": 1.1735774266339554,
+          "fixture_density_over_background_present": 2.153118178701834,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.4,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.876852434313896e-06,
+            "24": 1.8768524371634822e-06,
+            "48": 1.8768524370211876e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 6.5773386737078e-10,
+            "24": 2.0469550499058187e-09,
+            "48": 4.8327564172723214e-09
+          },
+          "y_per_unit_optical_depth": 1.8768524370211876e-06,
+          "hparallel_over_h0": 1.246381337544112,
+          "fixture_density_over_background_present": 2.6606276191864695
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 4.383001878910923e-06,
+          "converged_moment_differences": {
+            "nodes_12_standard": 3.7898168553670934e-11,
+            "nodes_24_standard": 3.584736684924351e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 4.4442227841607815e-06,
+          "axial_temperature_over_seed": 0.014923289216433731,
+          "hparallel_over_h0": 1.3249197772611996,
+          "fixture_density_over_background_present": 3.2393427939930057,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.75,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.7260820533484783e-05,
+            "24": 1.72608205285147e-05,
+            "48": 1.726082054450971e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.9135160950488626e-10,
+            "24": 8.65346239109499e-10,
+            "48": 2.6843711697921435e-09
+          },
+          "y_per_unit_optical_depth": 1.726082054450971e-05,
+          "hparallel_over_h0": 1.5409829447267989,
+          "fixture_density_over_background_present": 5.046359903318533
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 3.570138896232045e-05,
+          "converged_moment_differences": {
+            "nodes_12_standard": 9.380739746458772e-11,
+            "nodes_24_standard": 9.033056440566284e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.58947481242815e-05,
+          "axial_temperature_over_seed": 0.019897718955766912,
+          "hparallel_over_h0": 1.7792570882766232,
+          "fixture_density_over_background_present": 7.465765057269821,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 1.25,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.153169244789442e-05,
+            "24": 5.1531692459328144e-05,
+            "48": 5.153169243658266e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.2788659848060888e-10,
+            "24": 5.737122998894506e-10,
+            "48": 1.8121247835622967e-09
+          },
+          "y_per_unit_optical_depth": 5.153169243658266e-05,
+          "hparallel_over_h0": 2.036732273975815,
+          "fixture_density_over_background_present": 10.61785948213953
+        },
+        {
+          "redshift": 1.5,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.99282764374188e-05,
+            "24": 5.9928276413083875e-05,
+            "48": 5.9928276406708034e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.3375079649667896e-10,
+            "24": 3.6502545430749933e-10,
+            "48": 1.237761004801996e-09
+          },
+          "y_per_unit_optical_depth": 5.9928276406708034e-05,
+          "hparallel_over_h0": 2.3129609752135587,
+          "fixture_density_over_background_present": 14.615306068894396
+        },
+        {
+          "redshift": 2.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.664987148955959e-05,
+            "24": 5.6649871347750876e-05,
+            "48": 5.664987137814319e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.04478878274017e-10,
+            "24": 1.9239276838334263e-10,
+            "48": 5.957063731187873e-10
+          },
+          "y_per_unit_optical_depth": 5.664987137814319e-05,
+          "hparallel_over_h0": 2.922627055048429,
+          "fixture_density_over_background_present": 25.55316855954966
+        },
+        {
+          "redshift": 2.5,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 4.2098290112017975e-05,
+            "24": 4.209828975628392e-05,
+            "48": 4.209828977899186e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.7044232691887373e-10,
+            "24": 1.8025581027814042e-10,
+            "48": 2.573052881871263e-10
+          },
+          "y_per_unit_optical_depth": 4.209828977899186e-05,
+          "hparallel_over_h0": 3.6076193872655713,
+          "fixture_density_over_background_present": 41.03229700499908
+        },
+        {
+          "redshift": 3.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 2.8036935098279666e-05,
+            "24": 2.8036934660862518e-05,
+            "48": 2.8036934663379395e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.655364734176601e-10,
+            "24": 1.6096413091304385e-10,
+            "48": 1.7102519400680194e-10
+          },
+          "y_per_unit_optical_depth": 2.8036934663379395e-05,
+          "hparallel_over_h0": 4.362505283507487,
+          "fixture_density_over_background_present": 61.759226912574256
+        },
+        {
+          "redshift": 4.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.0960923887781946e-05,
+            "24": 1.0960923725967482e-05,
+            "48": 1.0960923724331499e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.280731076747088e-10,
+            "24": 1.4370882261971474e-10,
+            "48": 1.528772664016742e-10
+          },
+          "y_per_unit_optical_depth": 1.0960923724331499e-05,
+          "hparallel_over_h0": 6.053867883160854,
+          "fixture_density_over_background_present": 121.78877744301674
+        },
+        {
+          "redshift": 5.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 4.253028504869796e-06,
+            "24": 4.253028464375437e-06,
+            "48": 4.253028466297883e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.3197221093719236e-10,
+            "24": 1.3181078450941186e-10,
+            "48": 1.3298939727235393e-10
+          },
+          "y_per_unit_optical_depth": 4.253028466297883e-06,
+          "hparallel_over_h0": 7.950396587848642,
+          "fixture_density_over_background_present": 211.40513362189841
+        },
+        {
+          "redshift": 6.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.8493966525150417e-06,
+            "24": 1.849396646677736e-06,
+            "48": 1.8493966468284727e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.044682118589435e-10,
+            "24": 1.0537548611466718e-10,
+            "48": 1.1064815730321698e-10
+          },
+          "y_per_unit_optical_depth": 1.8493966468284727e-06,
+          "hparallel_over_h0": 10.023271162360585,
+          "fixture_density_over_background_present": 336.4718142676097
+        },
+        {
+          "redshift": 7.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 9.476643842690343e-07,
+            "24": 9.476643842062711e-07,
+            "48": 9.47664383328927e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 9.832445968527281e-11,
+            "24": 1.0544165540693484e-10,
+            "48": 9.584333326984051e-11
+          },
+          "y_per_unit_optical_depth": 9.47664383328927e-07,
+          "hparallel_over_h0": 12.254543566624333,
+          "fixture_density_over_background_present": 502.8869182268555
+        },
+        {
+          "redshift": 8.0,
+          "seed_scale_factor": 0.01,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.582422694533402e-07,
+            "24": 5.582422695002194e-07,
+            "48": 5.582422685517606e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.0205769562787737e-10,
+            "24": 9.82569581253756e-11,
+            "48": 9.41160482881287e-11
+          },
+          "y_per_unit_optical_depth": 5.582422685517606e-07,
+          "hparallel_over_h0": 14.631845878792722,
+          "fixture_density_over_background_present": 716.5581552758
+        }
+      ],
+      "numerical_gate": true,
+      "integration": {
+        "homogeneous": {
+          "1e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 8.581365286965868e-05,
+                  "trapezoid": 8.580547328429786e-05
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.001376143314004782,
+                  "trapezoid": 0.0013749385726899619
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.005342950506443418,
+                  "trapezoid": 0.005336468609106635
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.011383838439234443,
+                  "trapezoid": 0.011372299226931282
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.0044462594710089134,
+                  "trapezoid": 0.0044445427323605655
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.00473053718937421,
+                  "trapezoid": 0.004729051199574348
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.0181887459125523,
+                  "trapezoid": 0.018169511882012178
+                },
+                "7": {
+                  "pchip": 0.022635005383561214,
+                  "trapezoid": 0.02261405461437274
+                },
+                "8": {
+                  "pchip": 0.027365542572935424,
+                  "trapezoid": 0.02734310581394709
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 6.910821963898791e-13,
+                  "trapezoid": 7.878472884983442e-13
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 1.723306096245647e-08,
+                  "trapezoid": 1.7860942940254923e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 2.5521292972926895e-07,
+                  "trapezoid": 2.5247546878645063e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 1.0132341059021771e-07,
+                  "trapezoid": 1.0589796375569189e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 5.908840446399476e-09,
+                  "trapezoid": 6.149648552018139e-09
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 3.401044670095311e-09,
+                  "trapezoid": 3.5339384176070383e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 3.737700923641395e-07,
+                  "trapezoid": 3.7623516332968594e-07
+                },
+                "7": {
+                  "pchip": 3.79678932810539e-07,
+                  "trapezoid": 3.8238481188170407e-07
+                },
+                "8": {
+                  "pchip": 3.830799774806343e-07,
+                  "trapezoid": 3.8591875029931113e-07
+                }
+              }
+            }
+          },
+          "2.2e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.0001887900363132491,
+                  "trapezoid": 0.00018877204122545532
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0030275152908105204,
+                  "trapezoid": 0.0030248648599179163
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.011754491114175524,
+                  "trapezoid": 0.0117402309400346
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.025044444566315775,
+                  "trapezoid": 0.02501905829924882
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.00978177083621961,
+                  "trapezoid": 0.009777994011193244
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.010407181816623264,
+                  "trapezoid": 0.010403912639063567
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.04001524100761507,
+                  "trapezoid": 0.039972926140426794
+                },
+                "7": {
+                  "pchip": 0.04979701184383468,
+                  "trapezoid": 0.04975092015162003
+                },
+                "8": {
+                  "pchip": 0.06020419366045794,
+                  "trapezoid": 0.0601548327906836
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 1.5203808320577345e-12,
+                  "trapezoid": 1.733264034696357e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 3.791273411740424e-08,
+                  "trapezoid": 3.929407446856084e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 5.614684454043918e-07,
+                  "trapezoid": 5.554460313301915e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 2.2291150329847895e-07,
+                  "trapezoid": 2.3297552026252215e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 1.2999448982078848e-08,
+                  "trapezoid": 1.3529226814439904e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 7.482298274209684e-09,
+                  "trapezoid": 7.774664518735484e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 8.22294203201107e-07,
+                  "trapezoid": 8.277173593253091e-07
+                },
+                "7": {
+                  "pchip": 8.352936521831858e-07,
+                  "trapezoid": 8.41246586139749e-07
+                },
+                "8": {
+                  "pchip": 8.427759504573956e-07,
+                  "trapezoid": 8.490212506584845e-07
+                }
+              }
+            }
+          },
+          "4e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.00034325461147863474,
+                  "trapezoid": 0.00034322189313719143
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.005504573256019128,
+                  "trapezoid": 0.0054997542907598475
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.021371802025773674,
+                  "trapezoid": 0.02134587443642654
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.04553535375693777,
+                  "trapezoid": 0.04548919690772513
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.017785037884035654,
+                  "trapezoid": 0.017778170929442262
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.01892214875749684,
+                  "trapezoid": 0.018916204798297392
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.0727549836502092,
+                  "trapezoid": 0.07267804752804871
+                },
+                "7": {
+                  "pchip": 0.09054002153424485,
+                  "trapezoid": 0.09045621845749097
+                },
+                "8": {
+                  "pchip": 0.1094621702917417,
+                  "trapezoid": 0.10937242325578836
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 2.7643287855595166e-12,
+                  "trapezoid": 3.1513891539933767e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 6.893224384982589e-08,
+                  "trapezoid": 7.14437717610197e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 1.0208517189170758e-06,
+                  "trapezoid": 1.0099018751458025e-06
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 4.0529364236087084e-07,
+                  "trapezoid": 4.2359185502276756e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 2.3635361785597904e-08,
+                  "trapezoid": 2.4598594208072555e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 1.3604178680381244e-08,
+                  "trapezoid": 1.4135753670428153e-08
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 1.495080369456558e-06,
+                  "trapezoid": 1.5049406533187438e-06
+                },
+                "7": {
+                  "pchip": 1.518715731242156e-06,
+                  "trapezoid": 1.5295392475268163e-06
+                },
+                "8": {
+                  "pchip": 1.5323199099225373e-06,
+                  "trapezoid": 1.5436750011972445e-06
+                }
+              }
+            }
+          }
+        },
+        "mass_gauge": {
+          "1e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 8.571899763729192e-05,
+                  "trapezoid": 8.570035735973658e-05
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0013152464731806999,
+                  "trapezoid": 0.0013143874048814706
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.00506588986832898,
+                  "trapezoid": 0.0050604355029622615
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.01111052213977947,
+                  "trapezoid": 0.011097007868419856
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.0043646708987669655,
+                  "trapezoid": 0.0043627834621702355
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.004648260173283537,
+                  "trapezoid": 0.004646660079209134
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.017577377478926442,
+                  "trapezoid": 0.017557531133623325
+                },
+                "7": {
+                  "pchip": 0.021942048377693407,
+                  "trapezoid": 0.02192031459579356
+                },
+                "8": {
+                  "pchip": 0.026590308550976945,
+                  "trapezoid": 0.026566974675002693
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 6.898633582111769e-13,
+                  "trapezoid": 7.860658789629588e-13
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 1.619765505103551e-08,
+                  "trapezoid": 1.6775944108249457e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 2.415738250523637e-07,
+                  "trapezoid": 2.3892580446088165e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 9.853587192088339e-08,
+                  "trapezoid": 1.0285734124192194e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 5.799951939016536e-09,
+                  "trapezoid": 6.035288451586581e-09
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 3.3419800998779355e-09,
+                  "trapezoid": 3.4720322342885496e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 3.563080418876408e-07,
+                  "trapezoid": 3.58559875876932e-07
+                },
+                "7": {
+                  "pchip": 3.6210799382665733e-07,
+                  "trapezoid": 3.645951643285186e-07
+                },
+                "8": {
+                  "pchip": 3.654499739265353e-07,
+                  "trapezoid": 3.6806719656280716e-07
+                }
+              }
+            }
+          },
+          "2.2e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.00018858179480204222,
+                  "trapezoid": 0.0001885407861914205
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.00289354224099754,
+                  "trapezoid": 0.0028916522907392354
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.011144957710323759,
+                  "trapezoid": 0.011132958106516978
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.024443148707514836,
+                  "trapezoid": 0.02441341731052369
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.009602275977287328,
+                  "trapezoid": 0.00959812361677452
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.010226172381223784,
+                  "trapezoid": 0.010222652174260096
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.038670230453638176,
+                  "trapezoid": 0.03862656849397132
+                },
+                "7": {
+                  "pchip": 0.0482725064309255,
+                  "trapezoid": 0.04822469211074584
+                },
+                "8": {
+                  "pchip": 0.05849867881214929,
+                  "trapezoid": 0.05844734428500594
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 1.5176993880645895e-12,
+                  "trapezoid": 1.7293449337185093e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 3.563484111227812e-08,
+                  "trapezoid": 3.690707703814881e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 5.314624151152001e-07,
+                  "trapezoid": 5.256367698139398e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 2.167789182259435e-07,
+                  "trapezoid": 2.2628615073222825e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 1.2759894265836386e-08,
+                  "trapezoid": 1.3277634593490483e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 7.3523562197314584e-09,
+                  "trapezoid": 7.63847091543481e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 7.838776921528098e-07,
+                  "trapezoid": 7.888317269292506e-07
+                },
+                "7": {
+                  "pchip": 7.966375864186462e-07,
+                  "trapezoid": 8.021093615227411e-07
+                },
+                "8": {
+                  "pchip": 8.039899426383777e-07,
+                  "trapezoid": 8.097478324381758e-07
+                }
+              }
+            }
+          },
+          "4e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.0003428759905491677,
+                  "trapezoid": 0.0003428014294389463
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0052609858927227995,
+                  "trapezoid": 0.005257549619525882
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.02026355947331592,
+                  "trapezoid": 0.020241742011849046
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.04444208855911788,
+                  "trapezoid": 0.044388031473679423
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.017458683595067862,
+                  "trapezoid": 0.017451133848680942
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.01859304069313415,
+                  "trapezoid": 0.018586640316836538
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.07030950991570577,
+                  "trapezoid": 0.0702301245344933
+                },
+                "7": {
+                  "pchip": 0.08776819351077363,
+                  "trapezoid": 0.08768125838317424
+                },
+                "8": {
+                  "pchip": 0.10636123420390778,
+                  "trapezoid": 0.10626789870001077
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 2.7594534328447078e-12,
+                  "trapezoid": 3.1442635158518354e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 6.479062020414205e-08,
+                  "trapezoid": 6.710377643299783e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 9.662953002094548e-07,
+                  "trapezoid": 9.557032178435266e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 3.9414348768353357e-07,
+                  "trapezoid": 4.1142936496768776e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 2.3199807756066146e-08,
+                  "trapezoid": 2.4141153806346325e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 1.3367920399511742e-08,
+                  "trapezoid": 1.3888128937154198e-08
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 1.4252321675505632e-06,
+                  "trapezoid": 1.434239503507728e-06
+                },
+                "7": {
+                  "pchip": 1.4484319753066293e-06,
+                  "trapezoid": 1.4583806573140744e-06
+                },
+                "8": {
+                  "pchip": 1.4617998957061412e-06,
+                  "trapezoid": 1.4722687862512286e-06
+                }
+              }
+            }
+          }
+        }
+      },
+      "low_redshift_densification": {
+        "densified": {
+          "redshift": [
+            0.1,
+            1
+          ],
+          "pchip": 3.791273411740424e-08,
+          "trapezoid": 3.929407446856084e-08
+        },
+        "prior_on_four_nodes": {
+          "trapezoid": 4.4198508030292234e-08,
+          "pchip": 3.674015390214125e-08
+        }
+      }
+    },
+    {
+      "seed_scale_factor": 0.02,
+      "new_flat_controls": [
+        {
+          "redshift": 1.5,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 3.592324778075317e-22,
+            "24": 3.550010970798774e-22,
+            "48": 3.3332027984153604e-22
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.5015233501003422e-10,
+            "24": 3.4294167505777295e-10,
+            "48": 1.1765662888407746e-09
+          },
+          "y_per_unit_optical_depth": 3.3332027984153604e-22,
+          "hparallel_over_h0": 2.321098877684502,
+          "fixture_density_over_background_present": 15.624999999960849
+        },
+        {
+          "redshift": 4.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.0571669034110777e-22,
+            "24": 1.0456263149376082e-22,
+            "48": 1.049063460324769e-22
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 8.536193973895934e-11,
+            "24": 9.398504197122293e-11,
+            "48": 9.633782660500856e-11
+          },
+          "y_per_unit_optical_depth": 1.049063460324769e-22,
+          "hparallel_over_h0": 6.180614856137348,
+          "fixture_density_over_background_present": 124.99999999968566
+        },
+        {
+          "redshift": 8.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.3847706990525565e-23,
+            "24": 1.7067741650073605e-23,
+            "48": 1.5050309396520912e-23
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 4.37740954595256e-11,
+            "24": 4.390354746419689e-11,
+            "48": 4.3893555456975264e-11
+          },
+          "y_per_unit_optical_depth": 1.5050309396520912e-23,
+          "hparallel_over_h0": 14.812157169028415,
+          "fixture_density_over_background_present": 728.9999999999994
+        }
+      ],
+      "curvature_nodes": [
+        {
+          "redshift": 0.01,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 2.4615391390840505e-10,
+            "24": 2.4615397347783826e-10,
+            "48": 2.4615397015998317e-10
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.0967208941004003e-07,
+            "24": 2.613880079049835e-07,
+            "48": 6.27859523261165e-07
+          },
+          "y_per_unit_optical_depth": 2.4615397015998317e-10,
+          "hparallel_over_h0": 1.0045445014065424,
+          "fixture_density_over_background_present": 1.0302691124981125
+        },
+        {
+          "redshift": 0.05,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.805604992552308e-09,
+            "24": 5.805605395088142e-09,
+            "48": 5.805605093342572e-09
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 9.517184151874858e-09,
+            "24": 2.833161683035712e-08,
+            "48": 7.774921018111058e-08
+          },
+          "y_per_unit_optical_depth": 5.805605093342572e-09,
+          "hparallel_over_h0": 1.0236146184719674,
+          "fixture_density_over_background_present": 1.1567564644407056
+        },
+        {
+          "redshift": 0.1,
+          "y_per_unit_optical_depth": 2.5320348189889887e-08,
+          "converged_moment_differences": {
+            "nodes_12_standard": 2.36623251314781e-12,
+            "nodes_24_standard": 2.3144093351665744e-12
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 2.5289461807345305e-08,
+          "axial_temperature_over_seed": 0.021887005073517086,
+          "hparallel_over_h0": 1.04945275971816,
+          "fixture_density_over_background_present": 1.3271870377419044,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.2,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.6803714887672737e-07,
+            "24": 1.6803714734048754e-07,
+            "48": 1.6803714738602403e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.116939207790324e-09,
+            "24": 3.6161789118693832e-09,
+            "48": 9.326947658649942e-09
+          },
+          "y_per_unit_optical_depth": 1.6803714738602403e-07,
+          "hparallel_over_h0": 1.1075753884698014,
+          "fixture_density_over_background_present": 1.710364378337325
+        },
+        {
+          "redshift": 0.3,
+          "y_per_unit_optical_depth": 6.928131541799432e-07,
+          "converged_moment_differences": {
+            "nodes_12_standard": 1.0274151812867524e-11,
+            "nodes_24_standard": 1.0964915034513498e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 7.078686208573377e-07,
+          "axial_temperature_over_seed": 0.025866460541673346,
+          "hparallel_over_h0": 1.1735774266339554,
+          "fixture_density_over_background_present": 2.153118178701834,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.4,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 2.060897732060783e-06,
+            "24": 2.060897730021915e-06,
+            "48": 2.0608977289368822e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 5.881926057327291e-10,
+            "24": 1.9456880551160793e-09,
+            "48": 4.763285321729427e-09
+          },
+          "y_per_unit_optical_depth": 2.0608977289368822e-06,
+          "hparallel_over_h0": 1.246381337544112,
+          "fixture_density_over_background_present": 2.6606276191864695
+        },
+        {
+          "redshift": 0.5,
+          "y_per_unit_optical_depth": 4.759710266959411e-06,
+          "converged_moment_differences": {
+            "nodes_12_standard": 3.0037187093917355e-11,
+            "nodes_24_standard": 2.8312389876770743e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 4.912374907153783e-06,
+          "axial_temperature_over_seed": 0.02984591600995332,
+          "hparallel_over_h0": 1.3249197772611996,
+          "fixture_density_over_background_present": 3.2393427939930057,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 0.75,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.8320459301978992e-05,
+            "24": 1.8320459291983187e-05,
+            "48": 1.8320459307155983e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 2.2144130973345e-10,
+            "24": 8.65346239109499e-10,
+            "48": 2.6843711697921435e-09
+          },
+          "y_per_unit_optical_depth": 1.8320459307155983e-05,
+          "hparallel_over_h0": 1.5409829447267989,
+          "fixture_density_over_background_present": 5.046359903318533
+        },
+        {
+          "redshift": 1.0,
+          "y_per_unit_optical_depth": 3.708162166315125e-05,
+          "converged_moment_differences": {
+            "nodes_12_standard": 6.32869637907452e-11,
+            "nodes_24_standard": 6.348490429099879e-11
+          },
+          "dipole_approximation_y_per_unit_optical_depth": 3.748056468814636e-05,
+          "axial_temperature_over_seed": 0.039794554680797144,
+          "hparallel_over_h0": 1.7792570882766232,
+          "fixture_density_over_background_present": 7.465765057269821,
+          "angular_resolution_gate_passed": true,
+          "node_origin": "P-0095 pinned anchor"
+        },
+        {
+          "redshift": 1.25,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.2491108339710395e-05,
+            "24": 5.249110833534839e-05,
+            "48": 5.24911083172407e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.6476908726303918e-10,
+            "24": 5.737122998894506e-10,
+            "48": 1.8121247835622967e-09
+          },
+          "y_per_unit_optical_depth": 5.24911083172407e-05,
+          "hparallel_over_h0": 2.036732273975815,
+          "fixture_density_over_background_present": 10.61785948213953
+        },
+        {
+          "redshift": 1.5,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 6.015178538934377e-05,
+            "24": 6.015178539541785e-05,
+            "48": 6.015178538833267e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.6035817118620344e-10,
+            "24": 3.6502545430749933e-10,
+            "48": 1.237761004801996e-09
+          },
+          "y_per_unit_optical_depth": 6.015178538833267e-05,
+          "hparallel_over_h0": 2.3129609752135587,
+          "fixture_density_over_background_present": 14.615306068894396
+        },
+        {
+          "redshift": 2.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.605298862365891e-05,
+            "24": 5.605298851933031e-05,
+            "48": 5.6052988516552534e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.3733170156626784e-10,
+            "24": 1.7589385503669064e-10,
+            "48": 5.957063731187873e-10
+          },
+          "y_per_unit_optical_depth": 5.6052988516552534e-05,
+          "hparallel_over_h0": 2.922627055048429,
+          "fixture_density_over_background_present": 25.55316855954966
+        },
+        {
+          "redshift": 2.5,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 4.147046318139367e-05,
+            "24": 4.147046300169741e-05,
+            "48": 4.147046301442681e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 1.104292213227609e-10,
+            "24": 1.1150302903217835e-10,
+            "48": 2.573052881871263e-10
+          },
+          "y_per_unit_optical_depth": 4.147046301442681e-05,
+          "hparallel_over_h0": 3.6076193872655713,
+          "fixture_density_over_background_present": 41.03229700499908
+        },
+        {
+          "redshift": 3.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 2.7451225607849675e-05,
+            "24": 2.7451225479830098e-05,
+            "48": 2.7451225491523313e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 9.603962070059424e-11,
+            "24": 9.527578725965213e-11,
+            "48": 1.0485790014058693e-10
+          },
+          "y_per_unit_optical_depth": 2.7451225491523313e-05,
+          "hparallel_over_h0": 4.362505283507487,
+          "fixture_density_over_background_present": 61.759226912574256
+        },
+        {
+          "redshift": 4.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.0462497285832256e-05,
+            "24": 1.0462497250319551e-05,
+            "48": 1.0462497248510675e-05
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 8.372258442079783e-11,
+            "24": 9.358624986077757e-11,
+            "48": 9.671929923626976e-11
+          },
+          "y_per_unit_optical_depth": 1.0462497248510675e-05,
+          "hparallel_over_h0": 6.053867883160854,
+          "fixture_density_over_background_present": 121.78877744301674
+        },
+        {
+          "redshift": 5.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 3.986380256112873e-06,
+            "24": 3.9863802472330184e-06,
+            "48": 3.986380249197718e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 7.021894177228205e-11,
+            "24": 7.17788051218804e-11,
+            "48": 7.225597897786429e-11
+          },
+          "y_per_unit_optical_depth": 3.986380249197718e-06,
+          "hparallel_over_h0": 7.950396587848642,
+          "fixture_density_over_background_present": 211.40513362189841
+        },
+        {
+          "redshift": 6.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 1.7425350890168917e-06,
+            "24": 1.7425350888598965e-06,
+            "48": 1.742535088718195e-06
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 5.88444848403924e-11,
+            "24": 5.938227687352082e-11,
+            "48": 5.951505954726599e-11
+          },
+          "y_per_unit_optical_depth": 1.742535088718195e-06,
+          "hparallel_over_h0": 10.023271162360585,
+          "fixture_density_over_background_present": 336.4718142676097
+        },
+        {
+          "redshift": 7.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 8.977753250399764e-07,
+            "24": 8.977753251717413e-07,
+            "48": 8.977753258848675e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 5.0754955793763656e-11,
+            "24": 5.102429589953772e-11,
+            "48": 5.105915690251095e-11
+          },
+          "y_per_unit_optical_depth": 8.977753258848675e-07,
+          "hparallel_over_h0": 12.254543566624333,
+          "fixture_density_over_background_present": 502.8869182268555
+        },
+        {
+          "redshift": 8.0,
+          "seed_scale_factor": 0.02,
+          "node_origin": "new integration",
+          "angular_resolution_gate_passed": true,
+          "angular_mixing_by_resolution": {
+            "12": 5.198461344450796e-07,
+            "24": 5.198461343172683e-07,
+            "48": 5.198461341442732e-07
+          },
+          "angular_momentum_residual_by_resolution": {
+            "12": 4.398925668169795e-11,
+            "24": 4.4140247013046974e-11,
+            "48": 4.418776455850093e-11
+          },
+          "y_per_unit_optical_depth": 5.198461341442732e-07,
+          "hparallel_over_h0": 14.631845878792722,
+          "fixture_density_over_background_present": 716.5581552758
+        }
+      ],
+      "numerical_gate": true,
+      "integration": {
+        "homogeneous": {
+          "1e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 8.581365286965868e-05,
+                  "trapezoid": 8.580547328429786e-05
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.001376143314004782,
+                  "trapezoid": 0.0013749385726899619
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.005342950506443418,
+                  "trapezoid": 0.005336468609106635
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.011383838439234443,
+                  "trapezoid": 0.011372299226931282
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.0044462594710089134,
+                  "trapezoid": 0.0044445427323605655
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.00473053718937421,
+                  "trapezoid": 0.004729051199574348
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.0181887459125523,
+                  "trapezoid": 0.018169511882012178
+                },
+                "7": {
+                  "pchip": 0.022635005383561214,
+                  "trapezoid": 0.02261405461437274
+                },
+                "8": {
+                  "pchip": 0.027365542572935424,
+                  "trapezoid": 0.02734310581394709
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 7.828580395347198e-13,
+                  "trapezoid": 8.934053221355204e-13
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 1.818587155877817e-08,
+                  "trapezoid": 1.8799940814148647e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 2.539541610192592e-07,
+                  "trapezoid": 2.513225233499633e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 9.725391731817035e-08,
+                  "trapezoid": 1.0185308058085523e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 5.585318951898828e-09,
+                  "trapezoid": 5.805487482716785e-09
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 3.204532279454561e-09,
+                  "trapezoid": 3.3259772478250217e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 3.693947327542472e-07,
+                  "trapezoid": 3.7197643815028934e-07
+                },
+                "7": {
+                  "pchip": 3.749800517061461e-07,
+                  "trapezoid": 3.777819256330061e-07
+                },
+                "8": {
+                  "pchip": 3.781845839856006e-07,
+                  "trapezoid": 3.811079028808311e-07
+                }
+              }
+            }
+          },
+          "2.2e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.0001887900363132491,
+                  "trapezoid": 0.00018877204122545532
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0030275152908105204,
+                  "trapezoid": 0.0030248648599179163
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.011754491114175524,
+                  "trapezoid": 0.0117402309400346
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.025044444566315775,
+                  "trapezoid": 0.02501905829924882
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.00978177083621961,
+                  "trapezoid": 0.009777994011193244
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.010407181816623264,
+                  "trapezoid": 0.010403912639063567
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.04001524100761507,
+                  "trapezoid": 0.039972926140426794
+                },
+                "7": {
+                  "pchip": 0.04979701184383468,
+                  "trapezoid": 0.04975092015162003
+                },
+                "8": {
+                  "pchip": 0.06020419366045794,
+                  "trapezoid": 0.0601548327906836
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 1.722287686976384e-12,
+                  "trapezoid": 1.9654917086981455e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 4.000891742931197e-08,
+                  "trapezoid": 4.135986979112702e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 5.586991542423702e-07,
+                  "trapezoid": 5.529095513699194e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 2.1395861809997478e-07,
+                  "trapezoid": 2.2407677727788153e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 1.2287701694177423e-08,
+                  "trapezoid": 1.2772072461976928e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 7.049971014800035e-09,
+                  "trapezoid": 7.317149945215049e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 8.126684120593439e-07,
+                  "trapezoid": 8.183481639306367e-07
+                },
+                "7": {
+                  "pchip": 8.249561137535213e-07,
+                  "trapezoid": 8.311202363926135e-07
+                },
+                "8": {
+                  "pchip": 8.320060847683213e-07,
+                  "trapezoid": 8.384373863378286e-07
+                }
+              }
+            }
+          },
+          "4e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.00034325461147863474,
+                  "trapezoid": 0.00034322189313719143
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.005504573256019128,
+                  "trapezoid": 0.0054997542907598475
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.021371802025773674,
+                  "trapezoid": 0.02134587443642654
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.04553535375693777,
+                  "trapezoid": 0.04548919690772513
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.017785037884035654,
+                  "trapezoid": 0.017778170929442262
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.01892214875749684,
+                  "trapezoid": 0.018916204798297392
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.0727549836502092,
+                  "trapezoid": 0.07267804752804871
+                },
+                "7": {
+                  "pchip": 0.09054002153424485,
+                  "trapezoid": 0.09045621845749097
+                },
+                "8": {
+                  "pchip": 0.1094621702917417,
+                  "trapezoid": 0.10937242325578836
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 3.1314321581388794e-12,
+                  "trapezoid": 3.5736212885420818e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 7.274348623511268e-08,
+                  "trapezoid": 7.519976325659459e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 1.0158166440770367e-06,
+                  "trapezoid": 1.0052900933998532e-06
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 3.890156692726814e-07,
+                  "trapezoid": 4.074123223234209e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 2.234127580759531e-08,
+                  "trapezoid": 2.322194993086714e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 1.2818129117818244e-08,
+                  "trapezoid": 1.3303908991300087e-08
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 1.477578931016989e-06,
+                  "trapezoid": 1.4879057526011574e-06
+                },
+                "7": {
+                  "pchip": 1.4999202068245843e-06,
+                  "trapezoid": 1.5111277025320245e-06
+                },
+                "8": {
+                  "pchip": 1.5127383359424025e-06,
+                  "trapezoid": 1.5244316115233245e-06
+                }
+              }
+            }
+          }
+        },
+        "mass_gauge": {
+          "1e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 8.571899763729192e-05,
+                  "trapezoid": 8.570035735973658e-05
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0013152464731806999,
+                  "trapezoid": 0.0013143874048814706
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.00506588986832898,
+                  "trapezoid": 0.0050604355029622615
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.01111052213977947,
+                  "trapezoid": 0.011097007868419856
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.0043646708987669655,
+                  "trapezoid": 0.0043627834621702355
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.004648260173283537,
+                  "trapezoid": 0.004646660079209134
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.017577377478926442,
+                  "trapezoid": 0.017557531133623325
+                },
+                "7": {
+                  "pchip": 0.021942048377693407,
+                  "trapezoid": 0.02192031459579356
+                },
+                "8": {
+                  "pchip": 0.026590308550976945,
+                  "trapezoid": 0.026566974675002693
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 7.814756531962223e-13,
+                  "trapezoid": 8.913814742728465e-13
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 1.709516571857629e-08,
+                  "trapezoid": 1.7660208209378932e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 2.4035427950652376e-07,
+                  "trapezoid": 2.3780176369972088e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 9.457135883405421e-08,
+                  "trapezoid": 9.891895541594047e-08
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 5.482398017121416e-09,
+                  "trapezoid": 5.697536381147499e-09
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 3.1488753325368964e-09,
+                  "trapezoid": 3.2677041714738973e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 3.520215855348075e-07,
+                  "trapezoid": 3.543818187065146e-07
+                },
+                "7": {
+                  "pchip": 3.5750398355192885e-07,
+                  "trapezoid": 3.6007935508766206e-07
+                },
+                "8": {
+                  "pchip": 3.6065285888446575e-07,
+                  "trapezoid": 3.6334705925913597e-07
+                }
+              }
+            }
+          },
+          "2.2e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.00018858179480204222,
+                  "trapezoid": 0.0001885407861914205
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.00289354224099754,
+                  "trapezoid": 0.0028916522907392354
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.011144957710323759,
+                  "trapezoid": 0.011132958106516978
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.024443148707514836,
+                  "trapezoid": 0.02441341731052369
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.009602275977287328,
+                  "trapezoid": 0.00959812361677452
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.010226172381223784,
+                  "trapezoid": 0.010222652174260096
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.038670230453638176,
+                  "trapezoid": 0.03862656849397132
+                },
+                "7": {
+                  "pchip": 0.0482725064309255,
+                  "trapezoid": 0.04822469211074584
+                },
+                "8": {
+                  "pchip": 0.05849867881214929,
+                  "trapezoid": 0.05844734428500594
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 1.7192464370316889e-12,
+                  "trapezoid": 1.961039243400262e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 3.7609364580867845e-08,
+                  "trapezoid": 3.885245806063365e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 5.287794149143523e-07,
+                  "trapezoid": 5.231638801393859e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 2.0805698943491927e-07,
+                  "trapezoid": 2.1762170191506906e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 1.206127563766712e-08,
+                  "trapezoid": 1.2534580038524499e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 6.927525731581175e-09,
+                  "trapezoid": 7.188949177242576e-09
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 7.744474881765765e-07,
+                  "trapezoid": 7.79640001154332e-07
+                },
+                "7": {
+                  "pchip": 7.865087638142435e-07,
+                  "trapezoid": 7.921745811928565e-07
+                },
+                "8": {
+                  "pchip": 7.934362895458247e-07,
+                  "trapezoid": 7.993635303700991e-07
+                }
+              }
+            }
+          },
+          "4e-07": {
+            "tau": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 0.0003428759905491677,
+                  "trapezoid": 0.0003428014294389463
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 0.0052609858927227995,
+                  "trapezoid": 0.005257549619525882
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 0.02026355947331592,
+                  "trapezoid": 0.020241742011849046
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 0.04444208855911788,
+                  "trapezoid": 0.044388031473679423
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 0.017458683595067862,
+                  "trapezoid": 0.017451133848680942
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 0.01859304069313415,
+                  "trapezoid": 0.018586640316836538
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 0.07030950991570577,
+                  "trapezoid": 0.0702301245344933
+                },
+                "7": {
+                  "pchip": 0.08776819351077363,
+                  "trapezoid": 0.08768125838317424
+                },
+                "8": {
+                  "pchip": 0.10636123420390778,
+                  "trapezoid": 0.10626789870001077
+                }
+              }
+            },
+            "y": {
+              "disjoint_slices": [
+                {
+                  "redshift": [
+                    0.01,
+                    0.1
+                  ],
+                  "pchip": 3.125902612784889e-12,
+                  "trapezoid": 3.565525897091386e-12
+                },
+                {
+                  "redshift": [
+                    0.1,
+                    1
+                  ],
+                  "pchip": 6.838066287430516e-08,
+                  "trapezoid": 7.064083283751573e-08
+                },
+                {
+                  "redshift": [
+                    1,
+                    3
+                  ],
+                  "pchip": 9.61417118026095e-07,
+                  "trapezoid": 9.512070547988835e-07
+                },
+                {
+                  "redshift": [
+                    3,
+                    6
+                  ],
+                  "pchip": 3.7828543533621686e-07,
+                  "trapezoid": 3.956758216637619e-07
+                },
+                {
+                  "redshift": [
+                    6,
+                    7
+                  ],
+                  "pchip": 2.1929592068485665e-08,
+                  "trapezoid": 2.2790145524589994e-08
+                },
+                {
+                  "redshift": [
+                    7,
+                    8
+                  ],
+                  "pchip": 1.2595501330147586e-08,
+                  "trapezoid": 1.3070816685895589e-08
+                }
+              ],
+              "totals_by_end_redshift": {
+                "6": {
+                  "pchip": 1.40808634213923e-06,
+                  "trapezoid": 1.4175272748260583e-06
+                },
+                "7": {
+                  "pchip": 1.4300159342077154e-06,
+                  "trapezoid": 1.4403174203506482e-06
+                },
+                "8": {
+                  "pchip": 1.442611435537863e-06,
+                  "trapezoid": 1.4533882370365439e-06
+                }
+              }
+            }
+          }
+        }
+      },
+      "low_redshift_densification": {
+        "densified": {
+          "redshift": [
+            0.1,
+            1
+          ],
+          "pchip": 4.000891742931197e-08,
+          "trapezoid": 4.135986979112702e-08
+        },
+        "prior_on_four_nodes": {
+          "trapezoid": 4.617186902267363e-08,
+          "pchip": 3.85750285503744e-08
+        }
+      }
+    }
+  ],
+  "firas_slice_gate_passes_in_both_seeds": false,
+  "synthetic_assertions": 4,
+  "runtime_seconds": 648.5553742000193
+}

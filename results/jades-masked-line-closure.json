@@ -1,0 +1,158 @@
+{
+  "protocol": "P-0118",
+  "status": "scored",
+  "pins": {
+    "protocol": "P-0118",
+    "inputs": {
+      "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+      "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+      "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+      ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+      "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a"
+    }
+  },
+  "observed_flux_read": true,
+  "metadata_exclusions": {
+    "rows_per_extension": {
+      "Obs_info": 5190,
+      "R1000_3pix": 5190,
+      "R1000_5pix": 5190
+    },
+    "unique_ids_duplicated_in_any_relevant_extension": 0,
+    "unique_ids_common_to_all_relevant_extensions_after_duplicate_exclusion": 5190,
+    "counterpart_missing_or_nonpositive": 147,
+    "counterpart_duplicated_within_field": 190,
+    "counterpart_id_misalignment": 0,
+    "quality_field_or_nonfinite_redshift_rejected": 2147,
+    "outside_declared_redshift_bins_including_gap": 880,
+    "eligible_by_field_and_bin": {
+      "GN": {
+        "low": 382,
+        "middle": 227,
+        "high": 52
+      },
+      "GS": {
+        "low": 622,
+        "middle": 381,
+        "high": 162
+      }
+    },
+    "eligible_targets": 1826
+  },
+  "masked_line_in_fit": false,
+  "result": {
+    "cells": [
+      {
+        "field": "GN",
+        "redshift_bin": "low",
+        "rows": 67,
+        "opposite_field_donor_rows": 84,
+        "support_met": true,
+        "donor_median_oii_over_hbeta": 2.5569727242041735,
+        "model_mae_in_hbeta_units": 2.441690447273466,
+        "donor_mae_in_hbeta_units": 2.208557794931902,
+        "model_median_signed_error_hbeta_units": -0.28102997330273016,
+        "donor_median_signed_error_hbeta_units": 0.508114547905226,
+        "model_median_absolute_error_per_reported_oii_error": 9.426774391148408,
+        "donor_median_absolute_error_per_reported_oii_error": 6.414971549148517,
+        "mae_gain_of_model": -0.23313265234156455,
+        "bootstrap_95_gain_in_hbeta_units": [
+          -0.40415715311374145,
+          -0.06162883031032354
+        ],
+        "median_hbeta_snr": 19.25856486407545,
+        "heldout_negative_flux_rows": 0,
+        "optional_lines_per_target_counts": [
+          0,
+          0,
+          67
+        ]
+      },
+      {
+        "field": "GN",
+        "redshift_bin": "middle",
+        "rows": 31,
+        "opposite_field_donor_rows": 37,
+        "support_met": true,
+        "donor_median_oii_over_hbeta": 1.6469957612394333,
+        "model_mae_in_hbeta_units": 2.547132823766323,
+        "donor_mae_in_hbeta_units": 2.222417606924361,
+        "model_median_signed_error_hbeta_units": -0.7010140258698334,
+        "donor_median_signed_error_hbeta_units": -0.016707242429006453,
+        "model_median_absolute_error_per_reported_oii_error": 9.64473012013097,
+        "donor_median_absolute_error_per_reported_oii_error": 4.076389303126069,
+        "mae_gain_of_model": -0.3247152168419627,
+        "bootstrap_95_gain_in_hbeta_units": [
+          -0.5503428023827989,
+          -0.08986891133706884
+        ],
+        "median_hbeta_snr": 23.595131968351478,
+        "heldout_negative_flux_rows": 0,
+        "optional_lines_per_target_counts": [
+          0,
+          0,
+          31
+        ]
+      },
+      {
+        "field": "GS",
+        "redshift_bin": "low",
+        "rows": 84,
+        "opposite_field_donor_rows": 67,
+        "support_met": true,
+        "donor_median_oii_over_hbeta": 2.0488581762989475,
+        "model_mae_in_hbeta_units": 12.190099539494316,
+        "donor_mae_in_hbeta_units": 11.944106044623098,
+        "model_median_signed_error_hbeta_units": -0.7225819669421517,
+        "donor_median_signed_error_hbeta_units": -0.508114547905226,
+        "model_median_absolute_error_per_reported_oii_error": 9.476208934809737,
+        "donor_median_absolute_error_per_reported_oii_error": 4.194472363835704,
+        "mae_gain_of_model": -0.24599349487121597,
+        "bootstrap_95_gain_in_hbeta_units": [
+          -0.4245879449182913,
+          -0.06749878634153152
+        ],
+        "median_hbeta_snr": 15.919311215557979,
+        "heldout_negative_flux_rows": 0,
+        "optional_lines_per_target_counts": [
+          0,
+          0,
+          84
+        ]
+      },
+      {
+        "field": "GS",
+        "redshift_bin": "middle",
+        "rows": 37,
+        "opposite_field_donor_rows": 31,
+        "support_met": true,
+        "donor_median_oii_over_hbeta": 1.6637030036684397,
+        "model_mae_in_hbeta_units": 0.7242288429564954,
+        "donor_mae_in_hbeta_units": 0.6126350225604171,
+        "model_median_signed_error_hbeta_units": -0.4614869224570486,
+        "donor_median_signed_error_hbeta_units": 0.016707242429006453,
+        "model_median_absolute_error_per_reported_oii_error": 7.194844949899949,
+        "donor_median_absolute_error_per_reported_oii_error": 5.4431084202347035,
+        "mae_gain_of_model": -0.1115938203960782,
+        "bootstrap_95_gain_in_hbeta_units": [
+          -0.3392354189454153,
+          0.11118654291741098
+        ],
+        "median_hbeta_snr": 17.800977187408215,
+        "heldout_negative_flux_rows": 0,
+        "optional_lines_per_target_counts": [
+          0,
+          0,
+          37
+        ]
+      }
+    ],
+    "common_support": true,
+    "equal_cell_mean_mae_gain": -0.22885879611270538,
+    "cells_improved": 0,
+    "registered_gate_met": false
+  },
+  "synthetic_assertions": 5,
+  "runtime_seconds": 2.0263835999940056
+}

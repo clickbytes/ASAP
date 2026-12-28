@@ -1,0 +1,226 @@
+{
+  "schema": "asap-geometry-overlap-control/1",
+  "title": "Synthetic survey-overlap and directional-calibration identifiability control",
+  "status": "exploratory synthetic design study; no real data or physical cosmology forward model",
+  "model": "distance-modulus residual = geometry amplitude × fixed-axis dipole × redshift shape + one free calibration offset per survey-direction cell + independent Gaussian noise",
+  "config": {
+    "seed": 20261228,
+    "trials": 400,
+    "sigmaMag": 0.1,
+    "geometryAmplitudeMag": 0.12,
+    "calibrationSigmaMag": 0.035,
+    "axis": [
+      0.6,
+      0.8,
+      0
+    ],
+    "redshiftBins": [
+      0.06,
+      0.15,
+      0.4,
+      0.9
+    ],
+    "redshiftShape": [
+      0.15,
+      0.35,
+      0.65,
+      0.95
+    ],
+    "directionCounts": [
+      12,
+      8,
+      10,
+      7,
+      9,
+      6,
+      11,
+      5,
+      8,
+      7
+    ],
+    "surveyRedshiftCoverage": {
+      "full_overlap": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "two_bin_contrast": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "nested_one_bin": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  },
+  "designs": {
+    "full_overlap": {
+      "observations": 1328,
+      "surveyCount": 4,
+      "directionCount": 10,
+      "surveyDirectionCalibrationCells": 40,
+      "cellsWithWithinCellRedshiftContrast": 40,
+      "redshiftBinsPerSurvey": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "minRedshiftBinsPerSurvey": 4,
+      "maxRedshiftBinsPerSurvey": 4,
+      "identifiable": true,
+      "designMatrixRank": 41,
+      "maximumRank": 41,
+      "geometryInformation": 46.5402,
+      "expectedGeometryAmplitudeSeMag": 0.01465837666945273,
+      "monteCarloTrials": 400,
+      "geometryAmplitudeMeanHatMag": 0.11938978775282981,
+      "geometryAmplitudeBiasMag": -0.000610212247170186,
+      "geometryAmplitudeRmseMag": 0.013967035721270461,
+      "nominal95IntervalCoverage": 0.9625,
+      "nominal95DetectionRate": 1
+    },
+    "two_bin_contrast": {
+      "observations": 1328,
+      "surveyCount": 4,
+      "directionCount": 10,
+      "surveyDirectionCalibrationCells": 40,
+      "cellsWithWithinCellRedshiftContrast": 40,
+      "redshiftBinsPerSurvey": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "minRedshiftBinsPerSurvey": 2,
+      "maxRedshiftBinsPerSurvey": 2,
+      "identifiable": true,
+      "designMatrixRank": 41,
+      "maximumRank": 41,
+      "geometryInformation": 8.2316,
+      "expectedGeometryAmplitudeSeMag": 0.03485442084739079,
+      "monteCarloTrials": 400,
+      "geometryAmplitudeMeanHatMag": 0.1173832354511611,
+      "geometryAmplitudeBiasMag": -0.0026167645488388985,
+      "geometryAmplitudeRmseMag": 0.03311659799986056,
+      "nominal95IntervalCoverage": 0.96,
+      "nominal95DetectionRate": 0.93
+    },
+    "nested_one_bin": {
+      "observations": 1328,
+      "surveyCount": 4,
+      "directionCount": 10,
+      "surveyDirectionCalibrationCells": 40,
+      "cellsWithWithinCellRedshiftContrast": 0,
+      "redshiftBinsPerSurvey": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "minRedshiftBinsPerSurvey": 1,
+      "maxRedshiftBinsPerSurvey": 1,
+      "identifiable": false,
+      "designMatrixRank": 40,
+      "maximumRank": 41,
+      "geometryInformation": 0,
+      "expectedGeometryAmplitudeSeMag": null,
+      "monteCarloTrials": 400,
+      "geometryAmplitudeMeanHatMag": null,
+      "geometryAmplitudeBiasMag": null,
+      "geometryAmplitudeRmseMag": null,
+      "nominal95IntervalCoverage": null,
+      "nominal95DetectionRate": null
+    }
+  },
+  "exactNestedGeometryVersusCalibrationOnlyMaxDifferenceMag": 0,
+  "interpretation": "Within-cell redshift contrast identifies the synthetic amplitude after survey-direction offsets are removed. In the one-bin-per-survey nested limit, the geometry column is exactly in the span of those offsets.",
+  "softwareAssertions": 12,
+  "caveat": "The templates and calibration structure are chosen design probes, not predictions from a metric or observed survey. The reported standard errors assume the fixed Gaussian noise model."
+}

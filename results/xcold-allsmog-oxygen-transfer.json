@@ -1,0 +1,168 @@
+{
+  "protocol": "P-0081",
+  "source_sha256": {
+    "xcoldgass-vizier.fits": "1e5568be03f2a7244c4473d1e08bcc9c7c3dd4e27f443b308d3aaddb7c99c1ad",
+    "allsmog-sample-cfa.tsv": "14071a5b1d48e406a227d653f32e8657673d26612b6eab50e71f1bc9e233ac14",
+    "allsmog-co-cfa.tsv": "acf0007b445b6646ce49f7371eabba78d6d3023dba937707bcc3043dfb414f88"
+  },
+  "source_urls": {
+    "xcoldgass-vizier.fits": "https://vizier.cfa.harvard.edu/viz-bin/asu-binfits?-source=J%2FApJS%2F233%2F22%2Fcatalog&-out.all=1&-out.max=unlimited",
+    "allsmog-sample-cfa.tsv": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F604%2FA53%2Fsample&-out.all=1&-out.max=unlimited",
+    "allsmog-co-cfa.tsv": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F604%2FA53%2Ftablec2&-out.max=unlimited"
+  },
+  "training_selection": {
+    "input": 532,
+    "outside_optical_tracer_or_missing_features": 402,
+    "duplicate_or_exposed_key": 11,
+    "missing_or_nondetected_CO": 20
+  },
+  "evaluation_selection": {
+    "sample_rows": 97,
+    "co_rows": 98,
+    "unique_pairs": 88,
+    "missing_or_nondetected_CO": 22,
+    "outside_optical_tracer_or_missing_features": 25
+  },
+  "status": "scored",
+  "train_rows": 99,
+  "candidate_test_rows": 41,
+  "train_median_redshift": 0.016400500000000002,
+  "train_median_log_stellar_mass": 9.522670000000002,
+  "train_feature_order": [
+    "log_stellar_mass",
+    "log_sfr_mpa_jhu",
+    "log_co10_equivalent_luminosity"
+  ],
+  "train_feature_bounds": {
+    "min": [
+      9.00819,
+      -1.51798,
+      6.787552566356734
+    ],
+    "max": [
+      9.997890000000002,
+      0.7591700000000001,
+      8.788006364647272
+    ]
+  },
+  "train_coefficients": {
+    "mass_sfr": [
+      5.166423516270196,
+      0.3617904114906769,
+      -0.07934245698882263
+    ],
+    "mass_sfr_co": [
+      5.639433239070718,
+      0.20145264858672235,
+      -0.10998404622218938,
+      0.13311713903269617
+    ]
+  },
+  "by_r21": {
+    "0.79": {
+      "supported_pairs": 39,
+      "overlap_with_primary_count": 39,
+      "per_feature_outside_count": [
+        0,
+        1,
+        1
+      ],
+      "median_redshift": 0.0216,
+      "median_log_stellar_mass": 9.7,
+      "sky_RA_median_degrees": 144.8970833333333,
+      "RA_block_counts": [
+        19,
+        20
+      ],
+      "mass_sfr": {
+        "mae_dex": 0.05696783642197841,
+        "rmse_dex": 0.07040941522101767,
+        "mean_signed_prediction_minus_label_dex": 0.01414861536116696,
+        "median_absolute_dex": 0.047209001459501465
+      },
+      "mass_sfr_co": {
+        "mae_dex": 0.06173082184928597,
+        "rmse_dex": 0.08261018134709319,
+        "mean_signed_prediction_minus_label_dex": 0.03912982978122683,
+        "median_absolute_dex": 0.041420702580493796
+      },
+      "paired_mean_mae_gain_dex": -0.004762985427307562,
+      "paired_mae_gain_by_RA_block_dex": [
+        -0.008304885161564544,
+        -0.0013981806797634278
+      ],
+      "support_met": true,
+      "primary_gate_passed": false
+    },
+    "0.6": {
+      "supported_pairs": 35,
+      "overlap_with_primary_count": 35,
+      "per_feature_outside_count": [
+        0,
+        1,
+        5
+      ],
+      "median_redshift": 0.0216,
+      "median_log_stellar_mass": 9.69,
+      "sky_RA_median_degrees": 144.8970833333333,
+      "RA_block_counts": [
+        17,
+        18
+      ],
+      "mass_sfr": {
+        "mae_dex": 0.05795207487415754,
+        "rmse_dex": 0.07185285984880563,
+        "mean_signed_prediction_minus_label_dex": 0.02016195541485806,
+        "median_absolute_dex": 0.047209001459501465
+      },
+      "mass_sfr_co": {
+        "mae_dex": 0.07401436523771204,
+        "rmse_dex": 0.09569653068285754,
+        "mean_signed_prediction_minus_label_dex": 0.05988654565900582,
+        "median_absolute_dex": 0.05051537649685045
+      },
+      "paired_mean_mae_gain_dex": -0.01606229036355451,
+      "paired_mae_gain_by_RA_block_dex": [
+        -0.02056216598726709,
+        -0.011812407830048185
+      ],
+      "support_met": true,
+      "primary_gate_passed": null
+    },
+    "1.0": {
+      "supported_pairs": 39,
+      "overlap_with_primary_count": 39,
+      "per_feature_outside_count": [
+        0,
+        1,
+        1
+      ],
+      "median_redshift": 0.0216,
+      "median_log_stellar_mass": 9.7,
+      "sky_RA_median_degrees": 144.8970833333333,
+      "RA_block_counts": [
+        19,
+        20
+      ],
+      "mass_sfr": {
+        "mae_dex": 0.05696783642197841,
+        "rmse_dex": 0.07040941522101767,
+        "mean_signed_prediction_minus_label_dex": 0.01414861536116696,
+        "median_absolute_dex": 0.047209001459501465
+      },
+      "mass_sfr_co": {
+        "mae_dex": 0.057703004829465936,
+        "rmse_dex": 0.07709515407949628,
+        "mean_signed_prediction_minus_label_dex": 0.025502241059354922,
+        "median_absolute_dex": 0.05107610036659338
+      },
+      "paired_mean_mae_gain_dex": -0.0007351684074875264,
+      "paired_mae_gain_by_RA_block_dex": [
+        -0.002513380452682936,
+        0.0009541330354481126
+      ],
+      "support_met": true,
+      "primary_gate_passed": null
+    }
+  }
+}

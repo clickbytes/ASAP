@@ -1,0 +1,1927 @@
+{
+  "protocol": "P-0086",
+  "input_pins": {
+    "protocol": "P-0086",
+    "grids": {
+      "0.1": {
+        "file": "results/radial-offcenter-dipole-refined-d01.json",
+        "sha256": "49f27a3d1615a3bf39e0caa9ad84ac93c1fb494fd9aa1018bb93295f2001388c"
+      },
+      "0.5": {
+        "file": "results/radial-offcenter-dipole-refined.json",
+        "sha256": "8da78c8b7d27d18b16fbcaa60aec4448bb6dc878a78d00fc2c3c92fcb5650da9"
+      }
+    }
+  },
+  "upstream_gates": {
+    "0.1": {
+      "maximum_absolute_error_limit_km_s": 30.0,
+      "passed": true,
+      "maximum_absolute_error_km_s": 8.951120512717921,
+      "maximum_error_position": {
+        "observer_alpha_degrees": 22.5,
+        "scatterer_redshift": 0.25,
+        "seed_scale_factor": 0.02
+      },
+      "relative_l2_error_norm": 0.008778829738843912,
+      "by_seed": {
+        "0.01": {
+          "maximum_absolute_error_km_s": 8.737961421914179,
+          "relative_l2_error_norm": 0.008954988191105854
+        },
+        "0.02": {
+          "maximum_absolute_error_km_s": 8.951120512717921,
+          "relative_l2_error_norm": 0.008615912197243758
+        }
+      }
+    },
+    "0.5": {
+      "maximum_absolute_error_limit_km_s": 30.0,
+      "passed": true,
+      "maximum_absolute_error_km_s": 12.6340164983136,
+      "maximum_error_position": {
+        "observer_alpha_degrees": 112.5,
+        "scatterer_redshift": 0.55,
+        "seed_scale_factor": 0.01
+      },
+      "relative_l2_error_norm": 0.0057158635522010955,
+      "by_seed": {
+        "0.01": {
+          "maximum_absolute_error_km_s": 12.6340164983136,
+          "relative_l2_error_norm": 0.0058079157577241814
+        },
+        "0.02": {
+          "maximum_absolute_error_km_s": 12.259456550573532,
+          "relative_l2_error_norm": 0.0056259570650743435
+        }
+      }
+    }
+  },
+  "status": "scored",
+  "act_metadata_opened": true,
+  "act_sha256": "681ce30ee958dac2e9f91021dddbb067845e8346d0bf9c2bd6b95671b89ca189",
+  "coverage_counts": {
+    "native_rows": 4195,
+    "unique_name_rows": 4195,
+    "eligible_spec_rows": 1586
+  },
+  "assumed_independent_noise_uk": 30.0,
+  "displacements_c_over_H0": [
+    0.1,
+    0.5
+  ],
+  "fixed_depth_gates": {
+    "cluster_space": {
+      "axes_passing_both_seed_slices": 0,
+      "gate_passed": false
+    },
+    "hemisphere_pair_space": {
+      "axes_passing_both_seed_slices": 0,
+      "gate_passed": false
+    }
+  },
+  "axis_results": [
+    {
+      "outward_icrs_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cluster_count": 1580,
+      "excluded_angle_coverage": 6,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          113,
+          323,
+          758,
+          1357,
+          1943,
+          2670
+        ],
+        [
+          71,
+          186,
+          417,
+          752,
+          1238,
+          1608
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36137160692058345,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.3017117119893533,
+              2.512442029933292
+            ],
+            "normalized_signed_dot": 0.43340112760637195,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.22454779735140226,
+                "free_amplitude_residual_norm": 1.173104055578735,
+                "nonnegative_amplitude_residual_norm": 1.173104055578735,
+                "hypothetical_error_lower_bound": 0.6245035902389084
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.8365102647456527,
+                "free_amplitude_residual_norm": 2.2642155767477052,
+                "nonnegative_amplitude_residual_norm": 2.2642155767477052,
+                "hypothetical_error_lower_bound": 1.2053583397222338
+              }
+            ],
+            "minimum_reciprocal_residual": 1.173104055578735
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.3246322659881898,
+              0.5306350909606777
+            ],
+            "normalized_signed_dot": 0.9994660832451927,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.6114539820478465,
+                "free_amplitude_residual_norm": 0.010606826838725825,
+                "nonnegative_amplitude_residual_norm": 0.010606826838725825,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.6337001326116471,
+                "free_amplitude_residual_norm": 0.01733763126483614,
+                "nonnegative_amplitude_residual_norm": 0.01733763126483614,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.010606826838725825
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.394943237166546,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.9967028240439777,
+              4.317655495973628
+            ],
+            "normalized_signed_dot": 0.6679986624797244,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.30891645178145366,
+                "free_amplitude_residual_norm": 1.4858713123308849,
+                "nonnegative_amplitude_residual_norm": 1.4858713123308849,
+                "hypothetical_error_lower_bound": 0.9082862970690516
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.4444753929466518,
+                "free_amplitude_residual_norm": 3.213037193487582,
+                "nonnegative_amplitude_residual_norm": 3.213037193487582,
+                "hypothetical_error_lower_bound": 1.964071606066577
+              }
+            ],
+            "minimum_reciprocal_residual": 1.4858713123308849
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.3556571867708679,
+              0.6710610152324503
+            ],
+            "normalized_signed_dot": 0.9726406862717054,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.5154920973891692,
+                "free_amplitude_residual_norm": 0.08262437394938026,
+                "nonnegative_amplitude_residual_norm": 0.08262437394938026,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.8351976866037032,
+                "free_amplitude_residual_norm": 0.15589730315540568,
+                "nonnegative_amplitude_residual_norm": 0.15589730315540568,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.08262437394938026
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36137160692058345,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.285393164110265,
+              2.5020971823203104
+            ],
+            "normalized_signed_dot": 0.4249765386071084,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.21832163094730211,
+                "free_amplitude_residual_norm": 1.1635435023388832,
+                "nonnegative_amplitude_residual_norm": 1.1635435023388832,
+                "hypothetical_error_lower_bound": 0.6165257916132896
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.8272430797756045,
+                "free_amplitude_residual_norm": 2.2649092900104195,
+                "nonnegative_amplitude_residual_norm": 2.2649092900104195,
+                "hypothetical_error_lower_bound": 1.2001055312062348
+              }
+            ],
+            "minimum_reciprocal_residual": 1.1635435023388832
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.3251609071435235,
+              0.5279450479700272
+            ],
+            "normalized_signed_dot": 0.9994752935579114,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.6155759853614169,
+                "free_amplitude_residual_norm": 0.010532089613944022,
+                "nonnegative_amplitude_residual_norm": 0.010532089613944022,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.6227905022093565,
+                "free_amplitude_residual_norm": 0.017100347656503492,
+                "nonnegative_amplitude_residual_norm": 0.017100347656503492,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.010532089613944022
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.394943237166546,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              2.022262857417274,
+              4.358774616129719
+            ],
+            "normalized_signed_dot": 0.6733640209946756,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.31240868572089364,
+                "free_amplitude_residual_norm": 1.4950813675494046,
+                "nonnegative_amplitude_residual_norm": 1.4950813675494046,
+                "hypothetical_error_lower_bound": 0.9169033661088531
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.451365232448125,
+                "free_amplitude_residual_norm": 3.2224904344263408,
+                "nonnegative_amplitude_residual_norm": 3.2224904344263408,
+                "hypothetical_error_lower_bound": 1.9762886426858322
+              }
+            ],
+            "minimum_reciprocal_residual": 1.4950813675494046
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.35687887611127334,
+              0.6713475962586588
+            ],
+            "normalized_signed_dot": 0.9722639769554651,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.5168417632133112,
+                "free_amplitude_residual_norm": 0.08346904767619215,
+                "nonnegative_amplitude_residual_norm": 0.08346904767619215,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.8289877253884257,
+                "free_amplitude_residual_norm": 0.15701894471876496,
+                "nonnegative_amplitude_residual_norm": 0.15701894471876496,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.08346904767619215
+          }
+        }
+      ]
+    },
+    {
+      "outward_icrs_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "cluster_count": 1586,
+      "excluded_angle_coverage": 0,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          95,
+          270,
+          649,
+          1157,
+          1766,
+          2368
+        ],
+        [
+          89,
+          243,
+          538,
+          963,
+          1440,
+          1950
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.0009521064310734,
+              1.7869153935967077
+            ],
+            "normalized_signed_dot": 0.4674363943884399,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.26183749116621685,
+                "free_amplitude_residual_norm": 0.8848683936704977,
+                "nonnegative_amplitude_residual_norm": 0.8848683936704977,
+                "hypothetical_error_lower_bound": 0.32000268104220175
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.8344747798555759,
+                "free_amplitude_residual_norm": 1.5796809295849028,
+                "nonnegative_amplitude_residual_norm": 1.5796809295849028,
+                "hypothetical_error_lower_bound": 0.5712738032845173
+              }
+            ],
+            "minimum_reciprocal_residual": 0.8848683936704977
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.17128132874312488,
+              0.3518207181182628
+            ],
+            "normalized_signed_dot": 0.9995202896871379,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4866091009051329,
+                "free_amplitude_residual_norm": 0.00530471991753962,
+                "nonnegative_amplitude_residual_norm": 0.00530471991753962,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.0530664297851438,
+                "free_amplitude_residual_norm": 0.010896169386938818,
+                "nonnegative_amplitude_residual_norm": 0.010896169386938818,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.00530471991753962
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.7073403788888284,
+              3.3065041932545793
+            ],
+            "normalized_signed_dot": 0.6975069977954645,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.36016342103033516,
+                "free_amplitude_residual_norm": 1.2234425039194938,
+                "nonnegative_amplitude_residual_norm": 1.2234425039194938,
+                "hypothetical_error_lower_bound": 0.6236194038433833
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3508201654178114,
+                "free_amplitude_residual_norm": 2.36936806476074,
+                "nonnegative_amplitude_residual_norm": 2.36936806476074,
+                "hypothetical_error_lower_bound": 1.207726472881209
+              }
+            ],
+            "minimum_reciprocal_residual": 1.2234425039194938
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.21803023368914107,
+              0.4797991894222088
+            ],
+            "normalized_signed_dot": 0.9926791825016246,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.45109303831841047,
+                "free_amplitude_residual_norm": 0.026333901231296922,
+                "nonnegative_amplitude_residual_norm": 0.026333901231296922,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.184498264583118,
+                "free_amplitude_residual_norm": 0.05795060735987301,
+                "nonnegative_amplitude_residual_norm": 0.05795060735987301,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.026333901231296922
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.9891256564271866,
+              1.7735219630008414
+            ],
+            "normalized_signed_dot": 0.46274004037476885,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.2580785892362918,
+                "free_amplitude_residual_norm": 0.8768539836567312,
+                "nonnegative_amplitude_residual_norm": 0.8768539836567312,
+                "hypothetical_error_lower_bound": 0.31287100452836925
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.829702090358185,
+                "free_amplitude_residual_norm": 1.572216622079374,
+                "nonnegative_amplitude_residual_norm": 1.572216622079374,
+                "hypothetical_error_lower_bound": 0.5609839301120656
+              }
+            ],
+            "minimum_reciprocal_residual": 0.8768539836567312
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.1715856703675768,
+              0.35099929106926764
+            ],
+            "normalized_signed_dot": 0.9995466997815455,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4886274556944033,
+                "free_amplitude_residual_norm": 0.005165825785833926,
+                "nonnegative_amplitude_residual_norm": 0.005165825785833926,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.044693955284066,
+                "free_amplitude_residual_norm": 0.010567322928136993,
+                "nonnegative_amplitude_residual_norm": 0.010567322928136993,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.005165825785833926
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.7387771358761572,
+              3.339453186672275
+            ],
+            "normalized_signed_dot": 0.7048024690260761,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.36697457635954916,
+                "free_amplitude_residual_norm": 1.2334947744476483,
+                "nonnegative_amplitude_residual_norm": 1.2334947744476483,
+                "hypothetical_error_lower_bound": 0.631963194186479
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3536265244123007,
+                "free_amplitude_residual_norm": 2.3690201408112985,
+                "nonnegative_amplitude_residual_norm": 2.3690201408112985,
+                "hypothetical_error_lower_bound": 1.2137331801422657
+              }
+            ],
+            "minimum_reciprocal_residual": 1.2334947744476483
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.22027591348802442,
+              0.4816052239521604
+            ],
+            "normalized_signed_dot": 0.9925211794438958,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4539579277485843,
+                "free_amplitude_residual_norm": 0.026889643267670054,
+                "nonnegative_amplitude_residual_norm": 0.026889643267670054,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.170021121847837,
+                "free_amplitude_residual_norm": 0.05879077954033315,
+                "nonnegative_amplitude_residual_norm": 0.05879077954033315,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.026889643267670054
+          }
+        }
+      ]
+    },
+    {
+      "outward_icrs_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "cluster_count": 1586,
+      "excluded_angle_coverage": 0,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          45,
+          125,
+          281,
+          493,
+          810,
+          1026
+        ],
+        [
+          139,
+          388,
+          906,
+          1627,
+          2396,
+          3292
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.8823939514154363,
+              1.3218674642009405
+            ],
+            "normalized_signed_dot": 0.4719660853736271,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.31505429272264984,
+                "free_amplitude_residual_norm": 0.7779332478197031,
+                "nonnegative_amplitude_residual_norm": 0.7779332478197031,
+                "hypothetical_error_lower_bound": 0.1741900366229815
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.7070272993836018,
+                "free_amplitude_residual_norm": 1.1653804380271555,
+                "nonnegative_amplitude_residual_norm": 1.1653804380271555,
+                "hypothetical_error_lower_bound": 0.26094483266860535
+              }
+            ],
+            "minimum_reciprocal_residual": 0.7779332478197031
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.049365684470981774,
+              0.09865792347855737
+            ],
+            "normalized_signed_dot": 0.9959667951330028,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.49835411914783295,
+                "free_amplitude_residual_norm": 0.0044292170227941945,
+                "nonnegative_amplitude_residual_norm": 0.0044292170227941945,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.9904518070477717,
+                "free_amplitude_residual_norm": 0.008851844328454884,
+                "nonnegative_amplitude_residual_norm": 0.008851844328454884,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.0044292170227941945
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.49174998211096,
+              2.3039922290318313
+            ],
+            "normalized_signed_dot": 0.7191639536785849,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.46563213257263747,
+                "free_amplitude_residual_norm": 1.0365281824557364,
+                "nonnegative_amplitude_residual_norm": 1.0365281824557364,
+                "hypothetical_error_lower_bound": 0.3848441236199054
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.110741196946781,
+                "free_amplitude_residual_norm": 1.6009069255499866,
+                "nonnegative_amplitude_residual_norm": 1.6009069255499866,
+                "hypothetical_error_lower_bound": 0.5943877196861758
+              }
+            ],
+            "minimum_reciprocal_residual": 1.0365281824557364
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.0661248692600142,
+              0.15743179808620347
+            ],
+            "normalized_signed_dot": 0.9635458754967886,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4047107751914489,
+                "free_amplitude_residual_norm": 0.017691256890439336,
+                "nonnegative_amplitude_residual_norm": 0.017691256890439336,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.294034928394685,
+                "free_amplitude_residual_norm": 0.04211980173019405,
+                "nonnegative_amplitude_residual_norm": 0.04211980173019405,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.017691256890439336
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.8733588439719362,
+              1.319584976463348
+            ],
+            "normalized_signed_dot": 0.4723603109539485,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.3126286389063199,
+                "free_amplitude_residual_norm": 0.7697833287824496,
+                "nonnegative_amplitude_residual_norm": 0.7697833287824496,
+                "hypothetical_error_lower_bound": 0.16810105289743071
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.7137038505015872,
+                "free_amplitude_residual_norm": 1.163089516759856,
+                "nonnegative_amplitude_residual_norm": 1.163089516759856,
+                "hypothetical_error_lower_bound": 0.2539890967638123
+              }
+            ],
+            "minimum_reciprocal_residual": 0.7697833287824496
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.049584514441508354,
+              0.09896008457653861
+            ],
+            "normalized_signed_dot": 0.9961015050467534,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4991023368012418,
+                "free_amplitude_residual_norm": 0.004374071359881983,
+                "nonnegative_amplitude_residual_norm": 0.004374071359881983,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.9880055355291586,
+                "free_amplitude_residual_norm": 0.008729710809780166,
+                "nonnegative_amplitude_residual_norm": 0.008729710809780166,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.004374071359881983
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.5250685781431783,
+              2.335777016952207
+            ],
+            "normalized_signed_dot": 0.7303984684026621,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.47688959416950844,
+                "free_amplitude_residual_norm": 1.041654301733798,
+                "nonnegative_amplitude_residual_norm": 1.041654301733798,
+                "hypothetical_error_lower_bound": 0.3878128492918619
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.1186696651957782,
+                "free_amplitude_residual_norm": 1.595385422314287,
+                "nonnegative_amplitude_residual_norm": 1.595385422314287,
+                "hypothetical_error_lower_bound": 0.5939695783107508
+              }
+            ],
+            "minimum_reciprocal_residual": 1.041654301733798
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.06803745716756962,
+              0.15941132665004978
+            ],
+            "normalized_signed_dot": 0.9623330463972241,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4107279877854744,
+                "free_amplitude_residual_norm": 0.01849757007572951,
+                "nonnegative_amplitude_residual_norm": 0.01849757007572951,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.254740168015678,
+                "free_amplitude_residual_norm": 0.04333968828834811,
+                "nonnegative_amplitude_residual_norm": 0.04333968828834811,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.01849757007572951
+          }
+        }
+      ]
+    },
+    {
+      "outward_icrs_axis": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "cluster_count": 1580,
+      "excluded_angle_coverage": 6,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          71,
+          186,
+          417,
+          752,
+          1238,
+          1608
+        ],
+        [
+          113,
+          323,
+          758,
+          1357,
+          1943,
+          2670
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36137160692058345,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.326880090415549,
+              2.445137452745474
+            ],
+            "normalized_signed_dot": 0.5196496672348517,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.2819934710299351,
+                "free_amplitude_residual_norm": 1.133659065372283,
+                "nonnegative_amplitude_residual_norm": 1.133659065372283,
+                "hypothetical_error_lower_bound": 0.5761852761690622
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.9575958467088992,
+                "free_amplitude_residual_norm": 2.0890751616584184,
+                "nonnegative_amplitude_residual_norm": 2.0890751616584184,
+                "hypothetical_error_lower_bound": 1.0617780827808254
+              }
+            ],
+            "minimum_reciprocal_residual": 1.133659065372283
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.32791710190497,
+              0.5463368545296273
+            ],
+            "normalized_signed_dot": 0.9996040146198408,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.5999727984833134,
+                "free_amplitude_residual_norm": 0.009227321297042042,
+                "nonnegative_amplitude_residual_norm": 0.009227321297042042,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.665422480102476,
+                "free_amplitude_residual_norm": 0.015373475990956797,
+                "nonnegative_amplitude_residual_norm": 0.015373475990956797,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.009227321297042042
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.394943237166546,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.8953329588497938,
+              3.7941748137276536
+            ],
+            "normalized_signed_dot": 0.6669259326436432,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.333154575977286,
+                "free_amplitude_residual_norm": 1.412258107414662,
+                "nonnegative_amplitude_residual_norm": 1.412258107414662,
+                "hypothetical_error_lower_bound": 0.8200258756640314
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3350865685330358,
+                "free_amplitude_residual_norm": 2.8271307775321826,
+                "nonnegative_amplitude_residual_norm": 2.8271307775321826,
+                "hypothetical_error_lower_bound": 1.6415698938394296
+              }
+            ],
+            "minimum_reciprocal_residual": 1.412258107414662
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.3612367179213571,
+              0.7209331071745201
+            ],
+            "normalized_signed_dot": 0.9862894563465512,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4941983695649868,
+                "free_amplitude_residual_norm": 0.05961293360094137,
+                "nonnegative_amplitude_residual_norm": 0.05961293360094137,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.968373332669316,
+                "free_amplitude_residual_norm": 0.11897167512764106,
+                "nonnegative_amplitude_residual_norm": 0.11897167512764106,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.05961293360094137
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36137160692058345,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.3210590375707958,
+              2.425333515557413
+            ],
+            "normalized_signed_dot": 0.5167401534989561,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.2814640730755846,
+                "free_amplitude_residual_norm": 1.1310145042777646,
+                "nonnegative_amplitude_residual_norm": 1.1310145042777646,
+                "hypothetical_error_lower_bound": 0.5728067821665663
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.948683728336507,
+                "free_amplitude_residual_norm": 2.0764305801582394,
+                "nonnegative_amplitude_residual_norm": 2.0764305801582394,
+                "hypothetical_error_lower_bound": 1.0516165040449335
+              }
+            ],
+            "minimum_reciprocal_residual": 1.1310145042777646
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.3285957059514061,
+              0.5454538260976095
+            ],
+            "normalized_signed_dot": 0.9995908803218609,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.6021797909676243,
+                "free_amplitude_residual_norm": 0.009398480442355736,
+                "nonnegative_amplitude_residual_norm": 0.009398480442355736,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.6592750919406947,
+                "free_amplitude_residual_norm": 0.015601047195499889,
+                "nonnegative_amplitude_residual_norm": 0.015601047195499889,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.009398480442355736
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.394943237166546,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.9202109510982026,
+              3.806608354559767
+            ],
+            "normalized_signed_dot": 0.6697629932244226,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.3378562001760181,
+                "free_amplitude_residual_norm": 1.4259005206682378,
+                "nonnegative_amplitude_residual_norm": 1.4259005206682378,
+                "hypothetical_error_lower_bound": 0.831731553289401
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3277319370170892,
+                "free_amplitude_residual_norm": 2.8266919484250184,
+                "nonnegative_amplitude_residual_norm": 2.8266919484250184,
+                "hypothetical_error_lower_bound": 1.6488169061277727
+              }
+            ],
+            "minimum_reciprocal_residual": 1.4259005206682378
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.36295826069541437,
+              0.7231122016677974
+            ],
+            "normalized_signed_dot": 0.985968665573691,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4948961877996513,
+                "free_amplitude_residual_norm": 0.060588802498260486,
+                "nonnegative_amplitude_residual_norm": 0.060588802498260486,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.9643194541775575,
+                "free_amplitude_residual_norm": 0.12070947851411175,
+                "nonnegative_amplitude_residual_norm": 0.12070947851411175,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.060588802498260486
+          }
+        }
+      ]
+    },
+    {
+      "outward_icrs_axis": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "cluster_count": 1586,
+      "excluded_angle_coverage": 0,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          89,
+          243,
+          538,
+          963,
+          1440,
+          1950
+        ],
+        [
+          95,
+          270,
+          649,
+          1157,
+          1766,
+          2368
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.0067141103459372,
+              1.811310010250164
+            ],
+            "normalized_signed_dot": 0.507724020533847,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.2821896487848596,
+                "free_amplitude_residual_norm": 0.8673041116475871,
+                "nonnegative_amplitude_residual_norm": 0.8673041116475871,
+                "hypothetical_error_lower_bound": 0.3040180644290774
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.9135121792634845,
+                "free_amplitude_residual_norm": 1.5604793885511095,
+                "nonnegative_amplitude_residual_norm": 1.5604793885511095,
+                "hypothetical_error_lower_bound": 0.5469983560755316
+              }
+            ],
+            "minimum_reciprocal_residual": 0.8673041116475871
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.16912679095080252,
+              0.3165820592243337
+            ],
+            "normalized_signed_dot": 0.9978357868094081,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.533071156756102,
+                "free_amplitude_residual_norm": 0.011120961122936916,
+                "nonnegative_amplitude_residual_norm": 0.011120961122936916,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.8678111633286254,
+                "free_amplitude_residual_norm": 0.020816907558290184,
+                "nonnegative_amplitude_residual_norm": 0.020816907558290184,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.011120961122936916
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.642819593492568,
+              2.9791367062283576
+            ],
+            "normalized_signed_dot": 0.719103258514729,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.3965433745831583,
+                "free_amplitude_residual_norm": 1.141600647178853,
+                "nonnegative_amplitude_residual_norm": 1.141600647178853,
+                "hypothetical_error_lower_bound": 0.5278996902395485
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3040427089472382,
+                "free_amplitude_residual_norm": 2.070211729477986,
+                "nonnegative_amplitude_residual_norm": 2.070211729477986,
+                "hypothetical_error_lower_bound": 0.9573086117482659
+              }
+            ],
+            "minimum_reciprocal_residual": 1.141600647178853
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.16615037024378043,
+              0.3648978130050246
+            ],
+            "normalized_signed_dot": 0.9843170119327758,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4481929738713736,
+                "free_amplitude_residual_norm": 0.02931036638501796,
+                "nonnegative_amplitude_residual_norm": 0.02931036638501796,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.1617473643358056,
+                "free_amplitude_residual_norm": 0.06437113908669972,
+                "nonnegative_amplitude_residual_norm": 0.06437113908669972,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.02931036638501796
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.9965811093584402,
+              1.7956673803987426
+            ],
+            "normalized_signed_dot": 0.5032161166606686,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.279280941037852,
+                "free_amplitude_residual_norm": 0.8612061278783965,
+                "nonnegative_amplitude_residual_norm": 0.8612061278783965,
+                "hypothetical_error_lower_bound": 0.2982102096443293
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.9067087038808097,
+                "free_amplitude_residual_norm": 1.5517449980827747,
+                "nonnegative_amplitude_residual_norm": 1.5517449980827747,
+                "hypothetical_error_lower_bound": 0.5373233958898893
+              }
+            ],
+            "minimum_reciprocal_residual": 0.8612061278783965
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.16935337898306696,
+              0.3142908027789755
+            ],
+            "normalized_signed_dot": 0.9977528295631397,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.5376320642614022,
+                "free_amplitude_residual_norm": 0.011347044285577517,
+                "nonnegative_amplitude_residual_norm": 0.011347044285577517,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.851657992662477,
+                "free_amplitude_residual_norm": 0.02105816653377388,
+                "nonnegative_amplitude_residual_norm": 0.02105816653377388,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.011347044285577517
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.6727073120657183,
+              3.003591455134431
+            ],
+            "normalized_signed_dot": 0.7256326480994938,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4041065685796836,
+                "free_amplitude_residual_norm": 1.1509603047702643,
+                "nonnegative_amplitude_residual_norm": 1.1509603047702643,
+                "hypothetical_error_lower_bound": 0.535099183684002
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.3029799090832095,
+                "free_amplitude_residual_norm": 2.0667181351276724,
+                "nonnegative_amplitude_residual_norm": 2.0667181351276724,
+                "hypothetical_error_lower_bound": 0.9608491121963416
+              }
+            ],
+            "minimum_reciprocal_residual": 1.1509603047702643
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.1661532591395569,
+              0.36354576566588725
+            ],
+            "normalized_signed_dot": 0.9832980565427811,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4494019521886724,
+                "free_amplitude_residual_norm": 0.030240318585414958,
+                "nonnegative_amplitude_residual_norm": 0.030240318585414958,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.1514705561289755,
+                "free_amplitude_residual_norm": 0.06616626018079541,
+                "nonnegative_amplitude_residual_norm": 0.06616626018079541,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.030240318585414958
+          }
+        }
+      ]
+    },
+    {
+      "outward_icrs_axis": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "cluster_count": 1586,
+      "excluded_angle_coverage": 0,
+      "retained_pair_bins": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "hemisphere_pair_counts": [
+        [
+          139,
+          388,
+          906,
+          1627,
+          2396,
+          3292
+        ],
+        [
+          45,
+          125,
+          281,
+          493,
+          810,
+          1026
+        ]
+      ],
+      "comparisons": [
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.8123025214558471,
+              0.8525357804730266
+            ],
+            "normalized_signed_dot": 0.22167460472856337,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.21121323525427968,
+                "free_amplitude_residual_norm": 0.7920929991894554,
+                "nonnegative_amplitude_residual_norm": 0.7920929991894554,
+                "hypothetical_error_lower_bound": 0.08506515319308428
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.23265412473988953,
+                "free_amplitude_residual_norm": 0.8313252826803004,
+                "nonnegative_amplitude_residual_norm": 0.8313252826803004,
+                "hypothetical_error_lower_bound": 0.08927842134300912
+              }
+            ],
+            "minimum_reciprocal_residual": 0.7920929991894554
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.04837934951026859,
+              0.10745776063147475
+            ],
+            "normalized_signed_dot": 0.9978142996928402,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.44923332170244673,
+                "free_amplitude_residual_norm": 0.003196928255183026,
+                "nonnegative_amplitude_residual_norm": 0.003196928255183026,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.216294581395676,
+                "free_amplitude_residual_norm": 0.007100855110268489,
+                "nonnegative_amplitude_residual_norm": 0.007100855110268489,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.003196928255183026
+          }
+        },
+        {
+          "seed_scale_factor": 0.01,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.6442028904775248,
+              2.585910740337953
+            ],
+            "normalized_signed_dot": 0.721715953396378,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.45888956574076656,
+                "free_amplitude_residual_norm": 1.1380997138274473,
+                "nonnegative_amplitude_residual_norm": 1.1380997138274473,
+                "hypothetical_error_lower_bound": 0.4910168456841858
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.1350746590762368,
+                "free_amplitude_residual_norm": 1.7899398490335996,
+                "nonnegative_amplitude_residual_norm": 1.7899398490335996,
+                "hypothetical_error_lower_bound": 0.7722439501203138
+              }
+            ],
+            "minimum_reciprocal_residual": 1.1380997138274473
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.08012017228540473,
+              0.15877219873068213
+            ],
+            "normalized_signed_dot": 0.9736442872366247,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.49132372456730106,
+                "free_amplitude_residual_norm": 0.018273161741489144,
+                "nonnegative_amplitude_residual_norm": 0.018273161741489144,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.9294472272906924,
+                "free_amplitude_residual_norm": 0.036211480638392586,
+                "nonnegative_amplitude_residual_norm": 0.036211480638392586,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.018273161741489144
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "fixed",
+          "interpolation_stress_bound_per_template": 0.36205710536832114,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              0.7965201733509484,
+              0.8638802450961568
+            ],
+            "normalized_signed_dot": 0.1934289396566016,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.17834653983691592,
+                "free_amplitude_residual_norm": 0.7814773224242555,
+                "nonnegative_amplitude_residual_norm": 0.7814773224242555,
+                "hypothetical_error_lower_bound": 0.08559409941063723
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 0.20978682698800943,
+                "free_amplitude_residual_norm": 0.8475652512262271,
+                "nonnegative_amplitude_residual_norm": 0.8475652512262271,
+                "hypothetical_error_lower_bound": 0.09283261623691097
+              }
+            ],
+            "minimum_reciprocal_residual": 0.7814773224242555
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.04853169147476295,
+              0.10717459076989876
+            ],
+            "normalized_signed_dot": 0.9977461000069383,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4518077050524618,
+                "free_amplitude_residual_norm": 0.0032565885749225596,
+                "nonnegative_amplitude_residual_norm": 0.0032565885749225596,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 2.203364991226661,
+                "free_amplitude_residual_norm": 0.007191662544973311,
+                "nonnegative_amplitude_residual_norm": 0.007191662544973311,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.0032565885749225596
+          }
+        },
+        {
+          "seed_scale_factor": 0.02,
+          "optical_depth_scenario": "mass_scaled",
+          "interpolation_stress_bound_per_template": 0.39556822455801743,
+          "cluster_space": {
+            "ranks": {
+              "nuisance": 5
+            },
+            "projected_template_norms": [
+              1.6752826701764902,
+              2.6301008782728963
+            ],
+            "normalized_signed_dot": 0.7266197228104315,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4628314599978837,
+                "free_amplitude_residual_norm": 1.1509859823879256,
+                "nonnegative_amplitude_residual_norm": 1.1509859823879256,
+                "hypothetical_error_lower_bound": 0.5034545738513166
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.1407526652996371,
+                "free_amplitude_residual_norm": 1.8069841567926943,
+                "nonnegative_amplitude_residual_norm": 1.8069841567926943,
+                "hypothetical_error_lower_bound": 0.7903957585362957
+              }
+            ],
+            "minimum_reciprocal_residual": 1.1509859823879256
+          },
+          "hemisphere_pair_space": {
+            "ranks": {
+              "covariance": 12,
+              "nuisance": 4,
+              "residual": 8
+            },
+            "projected_template_norms": [
+              0.0820335410242814,
+              0.16008569062910288
+            ],
+            "normalized_signed_dot": 0.9732108308996374,
+            "reciprocal_fits": [
+              {
+                "signal_displacement_c_over_H0": 0.1,
+                "alternative_displacement_c_over_H0": 0.5,
+                "alternative_fitted_amplitude": 0.4987074754035922,
+                "free_amplitude_residual_norm": 0.018860700801422003,
+                "nonnegative_amplitude_residual_norm": 0.018860700801422003,
+                "hypothetical_error_lower_bound": 0.0
+              },
+              {
+                "signal_displacement_c_over_H0": 0.5,
+                "alternative_displacement_c_over_H0": 0.1,
+                "alternative_fitted_amplitude": 1.8991881375226334,
+                "free_amplitude_residual_norm": 0.03680602197399737,
+                "nonnegative_amplitude_residual_norm": 0.03680602197399737,
+                "hypothetical_error_lower_bound": 0.0
+              }
+            ],
+            "minimum_reciprocal_residual": 0.018860700801422003
+          }
+        }
+      ]
+    }
+  ]
+}

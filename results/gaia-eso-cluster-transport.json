@@ -1,0 +1,303 @@
+{
+  "protocol": "P-0050",
+  "input_sha256": "9f6ccb075a4c1c406d0015b307c475431b3738618ce26a946bc768ebb2c2ed38",
+  "native_rows": 62,
+  "duplicate_name_rows": 0,
+  "complete_unique_clusters": 60,
+  "local_clusters": 14,
+  "local_minimum": 12,
+  "overlap_minimum_per_region": 6,
+  "gain_gate_dex": 0.05,
+  "local_leave_one_out": {
+    "clusters": 14,
+    "models": {
+      "median": {
+        "mae_dex": 0.3628401742817093,
+        "median_absolute_dex": 0.28470416890566913,
+        "median_signed_dex": 0.0
+      },
+      "iron": {
+        "mae_dex": 0.30394505437406055,
+        "median_absolute_dex": 0.2012417298272855,
+        "median_signed_dex": -0.058870654033536265
+      },
+      "iron_y_ba": {
+        "mae_dex": 0.37140353666551323,
+        "median_absolute_dex": 0.2415939658075034,
+        "median_signed_dex": -0.14069054500648276
+      }
+    },
+    "gains_over": {
+      "median": {
+        "mean_gain_dex": -0.008563362383803967,
+        "delete_one_gain_range_dex": [
+          -0.06162665235133057,
+          0.019070182103636892
+        ]
+      },
+      "iron": {
+        "mean_gain_dex": -0.0674584822914527,
+        "delete_one_gain_range_dex": [
+          -0.07438255077039595,
+          -0.0554264717829659
+        ]
+      }
+    },
+    "column_ranges": {
+      "[Fe/H]": [
+        -0.05,
+        0.22
+      ],
+      "Age": [
+        0.1,
+        6.31
+      ],
+      "Rgc": [
+        7.6,
+        8.98
+      ],
+      "[YII/Fe]": [
+        0.0,
+        0.2
+      ],
+      "[BaII/Fe]": [
+        -0.03,
+        0.3
+      ]
+    }
+  },
+  "holdouts": {
+    "inner": {
+      "all": {
+        "clusters": 18,
+        "models": {
+          "median": {
+            "mae_dex": 0.385770499099716,
+            "median_absolute_dex": 0.3052912635103672,
+            "median_signed_dex": -0.01645884191772494
+          },
+          "iron": {
+            "mae_dex": 0.6314745547472512,
+            "median_absolute_dex": 0.609853682163279,
+            "median_signed_dex": 0.6083251571085481
+          },
+          "iron_y_ba": {
+            "mae_dex": 0.5892820028531816,
+            "median_absolute_dex": 0.6003672632221408,
+            "median_signed_dex": 0.5886908714861534
+          }
+        },
+        "gains_over": {
+          "median": {
+            "mean_gain_dex": -0.20351150375346558,
+            "delete_one_gain_range_dex": [
+              -0.24519704983334253,
+              -0.17934850017807863
+            ]
+          },
+          "iron": {
+            "mean_gain_dex": 0.04219255189406959,
+            "delete_one_gain_range_dex": [
+              0.031278000361314263,
+              0.04950877164339979
+            ]
+          }
+        },
+        "column_ranges": {
+          "[Fe/H]": [
+            -0.08,
+            0.34
+          ],
+          "Age": [
+            0.1,
+            6.31
+          ],
+          "Rgc": [
+            5.85,
+            7.45
+          ],
+          "[YII/Fe]": [
+            -0.09,
+            0.2
+          ],
+          "[BaII/Fe]": [
+            -0.22,
+            0.27
+          ]
+        }
+      },
+      "iron_overlap": {
+        "clusters": 14,
+        "models": {
+          "median": {
+            "mae_dex": 0.3793641164472921,
+            "median_absolute_dex": 0.2759212206078271,
+            "median_signed_dex": 0.10411811048814654
+          },
+          "iron": {
+            "mae_dex": 0.6654512038982007,
+            "median_absolute_dex": 0.609853682163279,
+            "median_signed_dex": 0.5992590326283098
+          },
+          "iron_y_ba": {
+            "mae_dex": 0.6255626424993576,
+            "median_absolute_dex": 0.6030482519777798,
+            "median_signed_dex": 0.5886908714861534
+          }
+        },
+        "gains_over": {
+          "median": {
+            "mean_gain_dex": -0.2461985260520656,
+            "delete_one_gain_range_dex": [
+              -0.2828582054715151,
+              -0.21788436924568266
+            ]
+          },
+          "iron": {
+            "mean_gain_dex": 0.03988856139884296,
+            "delete_one_gain_range_dex": [
+              0.025438456279453174,
+              0.04927869564833425
+            ]
+          }
+        },
+        "column_ranges": {
+          "[Fe/H]": [
+            -0.05,
+            0.22
+          ],
+          "Age": [
+            0.1,
+            6.31
+          ],
+          "Rgc": [
+            5.85,
+            7.26
+          ],
+          "[YII/Fe]": [
+            -0.05,
+            0.2
+          ],
+          "[BaII/Fe]": [
+            -0.22,
+            0.25
+          ]
+        }
+      }
+    },
+    "outer": {
+      "all": {
+        "clusters": 28,
+        "models": {
+          "median": {
+            "mae_dex": 0.44175159382641066,
+            "median_absolute_dex": 0.44964683174591397,
+            "median_signed_dex": -0.41579325491177993
+          },
+          "iron": {
+            "mae_dex": 1.324521896109015,
+            "median_absolute_dex": 1.3411826400545896,
+            "median_signed_dex": -1.3411826400545896
+          },
+          "iron_y_ba": {
+            "mae_dex": 1.2021992850263399,
+            "median_absolute_dex": 1.171624186712795,
+            "median_signed_dex": -1.171624186712795
+          }
+        },
+        "gains_over": {
+          "median": {
+            "mean_gain_dex": -0.7604476911999292,
+            "delete_one_gain_range_dex": [
+              -0.7980899613774629,
+              -0.7277375497036088
+            ]
+          },
+          "iron": {
+            "mean_gain_dex": 0.12232261108267514,
+            "delete_one_gain_range_dex": [
+              0.10685807840961223,
+              0.12956581823618066
+            ]
+          }
+        },
+        "column_ranges": {
+          "[Fe/H]": [
+            -0.45,
+            -0.04
+          ],
+          "Age": [
+            0.23,
+            6.76
+          ],
+          "Rgc": [
+            9.87,
+            20.58
+          ],
+          "[YII/Fe]": [
+            0.01,
+            0.32
+          ],
+          "[BaII/Fe]": [
+            -0.08,
+            0.4
+          ]
+        }
+      },
+      "iron_overlap": {
+        "clusters": 1,
+        "models": {
+          "median": {
+            "mae_dex": 0.3299936915992978,
+            "median_absolute_dex": 0.3299936915992978,
+            "median_signed_dex": -0.3299936915992978
+          },
+          "iron": {
+            "mae_dex": 0.6087814091061281,
+            "median_absolute_dex": 0.6087814091061281,
+            "median_signed_dex": -0.6087814091061281
+          },
+          "iron_y_ba": {
+            "mae_dex": 0.5144130473266957,
+            "median_absolute_dex": 0.5144130473266957,
+            "median_signed_dex": -0.5144130473266957
+          }
+        },
+        "gains_over": {
+          "median": {
+            "mean_gain_dex": -0.18441935572739787,
+            "delete_one_gain_range_dex": null
+          },
+          "iron": {
+            "mean_gain_dex": 0.09436836177943242,
+            "delete_one_gain_range_dex": null
+          }
+        },
+        "column_ranges": {
+          "[Fe/H]": [
+            -0.04,
+            -0.04
+          ],
+          "Age": [
+            1.86,
+            1.86
+          ],
+          "Rgc": [
+            13.34,
+            13.34
+          ],
+          "[YII/Fe]": [
+            0.15,
+            0.15
+          ],
+          "[BaII/Fe]": [
+            0.12,
+            0.12
+          ]
+        }
+      }
+    }
+  },
+  "support_met": false,
+  "transfer_gate_passed": false
+}

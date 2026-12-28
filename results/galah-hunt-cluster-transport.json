@@ -1,0 +1,39 @@
+{
+  "protocol": "P-0056",
+  "gaia_source_digest": "9f6ccb075a4c1c406d0015b307c475431b3738618ce26a946bc768ebb2c2ed38",
+  "input_sha256": {
+    "clusters": "a880a9773ade1f745863aca9c45e3a8e2730d1584e17ffb92ba49ffe24f50b0e",
+    "members": "eaf8356c792726dd3f6fae0a219a51e8d874c6ac003dec92476b048c91eb4845",
+    "spectra": "97911d4436a42c77eb6d8c2116eecfb28fa927be83302aa66bbeb58d95889693"
+  },
+  "gaia_eso_input_counts": {
+    "native_rows": 62,
+    "unique_name_rows": 62,
+    "ambiguous_name_keys": 0
+  },
+  "hunt_cluster_rows": 7167,
+  "hunt_cluster_unique_valid_id_rows": 7167,
+  "hunt_open_clusters_passing_cmd": 5207,
+  "hunt_gaia_eso_unique_alias_matches_before_support": 53,
+  "hunt_alias_ambiguity_exclusions": 12,
+  "galah_nonanchor_clusters_with_three_members_before_age_position": 7,
+  "membership_native_rows": 653165,
+  "membership_ineligible_rows": 0,
+  "membership_conflicted_sources": 547,
+  "membership_unique_sources": 652071,
+  "galah_native_rows": 917588,
+  "galah_duplicate_positive_ids": 1,
+  "galah_unique_members_on_eligible_clusters": 4510,
+  "galah_after_quality_flags": 701,
+  "galah_after_parameters_and_snr": 147,
+  "galah_complete_stars": 147,
+  "clusters_with_any_complete_galah_member": 51,
+  "comparison": {
+    "shared_names": 53,
+    "available_anchors": 6,
+    "training_clusters": 2,
+    "evaluation_clusters": 7,
+    "support_met": false,
+    "transfer_gate_passed": false
+  }
+}

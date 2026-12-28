@@ -1,0 +1,10 @@
+{
+  "protocol": "P-0114",
+  "inputs": {
+    "analysis/gaia-rvs-chemical-tag.py": "eb81df6dafb49b984b6e4ef1e31c82d69006d724bbf6f64aecae79963051ba62",
+    "analysis/solar-fingerprint-cross-survey.py": "28cbb7df1e5afd22a700ff4535b40fd57ae154b669fadbe25b52d2673edb8af3",
+    "research/gaia-rvs-chem-input-hashes.json": "50e7a7f7864213f665a7d8fcb9db8fdac159dac623ea846b53131e4a39dd8929",
+    "research/gaia-rvs-chemical-roster-pin.json": "b7414dd1037dd97bee00e9c5f8031c88cf93b8ce301f833b16e5f8d1f90f5e40",
+    "research/solar-fingerprint-cross-survey-hashes.json": "2cdf9d706054f5a13dd70e4a7e3a20bccaf6af6fa17127b4c303e3afd8bef765"
+  }
+}

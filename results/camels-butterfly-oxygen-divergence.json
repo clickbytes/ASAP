@@ -1,0 +1,1098 @@
+{
+  "protocol": "P-0100",
+  "status": "scored_gate_not_passed",
+  "suite": "CAMELS IllustrisTNG Butterfly, conditional stochastic-realization comparison",
+  "realization_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "departure_snapshot": 24,
+  "target_snapshot": 33,
+  "position_convention": {
+    "units": "ckpc/h",
+    "periodic_box_size_ckpc_h": 25000.0,
+    "dark_matter_mass_component_index": 1
+  },
+  "thresholds": {
+    "maximum_periodic_separation_ckpc_h": 150.0,
+    "maximum_dark_matter_logmass_difference_dex": 0.15,
+    "close_initial_state_limits": {
+      "stellar_mass_dex": 0.15,
+      "sfr_dex": 0.3,
+      "gas_to_stellar_mass_dex": 0.2,
+      "initial_oxygen_dex": 0.02
+    }
+  },
+  "pinned_preflight": {
+    "protocol": "P-0100",
+    "status": "metadata_valid",
+    "manifest_sha256": "c30e9985339cf40d35057eeb44400cd2f8e3054f21553237933068ac1fc79c71",
+    "native_epoch_headers": [
+      {
+        "file": "camels-tng-be0-groups-072.hdf5",
+        "sha256": "88530097aea59b6cb0055ee50e67755548f58c7573123f1abf4d8d38656faa8e",
+        "legacy_tree_snapshot": 24,
+        "native_archive_snapshot": 72,
+        "native_subhalo_rows": 20240,
+        "native_subfind_id_semantics": "Subhalo group-catalog row index",
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.6505079852691187,
+        "hubble_param": 0.6711,
+        "redshift": 0.5372601453713048,
+        "position_units": "ckpc/h",
+        "native_payload_read_during_header_check": false
+      },
+      {
+        "file": "camels-tng-be0-groups-090.hdf5",
+        "sha256": "4398be44922fa9efb598a4d8dd4537d46d9712805bd2a73fe5db8ad750487c99",
+        "legacy_tree_snapshot": 33,
+        "native_archive_snapshot": 90,
+        "native_subhalo_rows": 18469,
+        "native_subfind_id_semantics": "Subhalo group-catalog row index",
+        "box_ckpc_h": 25000.0,
+        "scale_factor": 0.9999999999999998,
+        "hubble_param": 0.6711,
+        "redshift": 2.220446049250313e-16,
+        "position_units": "ckpc/h",
+        "native_payload_read_during_header_check": false
+      }
+    ],
+    "be0_native_position_identity_anchor": [
+      {
+        "legacy_tree_snapshot": 24,
+        "native_archive_snapshot": 72,
+        "tree_rows_at_epoch": 3337,
+        "negative_or_out_of_range_subfind_ids": 0,
+        "duplicate_valid_subfind_rows": 0,
+        "unique_exact_native_rows_compared": 3337,
+        "mostbound_mismatch_rows": 0,
+        "position_mismatch_rows_over_0_02_ckpc_h": 0,
+        "maximum_periodic_coordinate_error_ckpc_h": 0.0,
+        "identity_position_anchor_passed": true
+      },
+      {
+        "legacy_tree_snapshot": 33,
+        "native_archive_snapshot": 90,
+        "tree_rows_at_epoch": 2634,
+        "negative_or_out_of_range_subfind_ids": 0,
+        "duplicate_valid_subfind_rows": 0,
+        "unique_exact_native_rows_compared": 2634,
+        "mostbound_mismatch_rows": 0,
+        "position_mismatch_rows_over_0_02_ckpc_h": 0,
+        "maximum_periodic_coordinate_error_ckpc_h": 0.0,
+        "identity_position_anchor_passed": true
+      }
+    ],
+    "trees": [
+      {
+        "file": "camels-tng-be0-tree.hdf5",
+        "sha256": "6d31568ad52aa86ee2fb3b585f3874ae89a4bddae947fdcaded5faaef9dc9838",
+        "rows": 141003,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3337,
+          "33": 2634
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              141003
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              141003,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              141003,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              141003
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              141003,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be1-tree.hdf5",
+        "sha256": "2ea96534077ae8ae4b4de377c9978f85e35ff91e455a36f59f06ee7a1d6d33b8",
+        "rows": 140278,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3317,
+          "33": 2605
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              140278
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              140278,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              140278,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              140278
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              140278,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be2-tree.hdf5",
+        "sha256": "296fbb8b68a2d9585c56ac85e186771331141b75b5b7d8f3438dc0e95d1a67ac",
+        "rows": 139989,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3311,
+          "33": 2621
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              139989
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              139989,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              139989,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              139989
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              139989,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be3-tree.hdf5",
+        "sha256": "df040bb61b254f7e7ca23441a88f86741c9e570511f5e1846e08f25c5cf33826",
+        "rows": 140736,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3290,
+          "33": 2608
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              140736
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              140736,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              140736,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              140736
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              140736,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be4-tree.hdf5",
+        "sha256": "dfc608be1162d6fb3685a552820b543b4bdc7dad4e15ac469a7eea37f48add88",
+        "rows": 140011,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3275,
+          "33": 2619
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              140011
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              140011,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              140011,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              140011
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              140011,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      },
+      {
+        "file": "camels-tng-be5-tree.hdf5",
+        "sha256": "e50fb85cc4aa0026b12af8164b13de6eef839aa076ee8d925079994296ae816e",
+        "rows": 138307,
+        "snapshot_count": 34,
+        "snapshot_counts": {
+          "24": 3230,
+          "33": 2591
+        },
+        "tree_root_header_present": false,
+        "position_units_from_pinned_CAMELS_convention": "ckpc/h",
+        "box_ckpc_h_from_pinned_native_headers": 25000.0,
+        "schema": {
+          "SubhaloID": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int64"
+          },
+          "FirstProgenitorID": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int64"
+          },
+          "DescendantID": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int64"
+          },
+          "SnapNum": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int16"
+          },
+          "SubfindID": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloIDMostbound": {
+            "shape": [
+              138307
+            ],
+            "dtype": "int32"
+          },
+          "SubhaloPos": {
+            "shape": [
+              138307,
+              3
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloMassType": {
+            "shape": [
+              138307,
+              6
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloSFR": {
+            "shape": [
+              138307
+            ],
+            "dtype": "float32"
+          },
+          "SubhaloGasMetalFractionsSfrWeighted": {
+            "shape": [
+              138307,
+              10
+            ],
+            "dtype": "float32"
+          }
+        },
+        "abundance_values_accessed": false
+      }
+    ],
+    "identity_position_anchor_values_accessed": true,
+    "abundance_values_accessed": false,
+    "outcome_arrays_accessed": false
+  },
+  "pinned_code_dependencies_sha256": {
+    "analysis/camels-midpoint-worldline-update.py": "c9b115631d17367319e3e7aedd46eaf9a6ca3ff19fc6a2110a855e7580c61388",
+    "analysis/camels-depletion-relaxation.py": "91273d059b12aa18879bf9053e8a0956cd42a1a837e98418fa3d27d062e76575",
+    "analysis/camels-two-part-oxygen.py": "fcb751935e887182603e6ff9f987e2d10519bad0ea4bbaf85c389e470438355d",
+    "analysis/camels-descendant-oxygen.py": "f2b3a606303c9cc67af0543f45f7fb1e171ce6a01bb1be9b1886957e096b5bc0"
+  },
+  "pair_results": [
+    {
+      "realization_pair": [
+        0,
+        1
+      ],
+      "matched_candidate_counts": {
+        "raw_departure_rows": {
+          "first": 3337,
+          "second": 3317
+        },
+        "finite_position_positive_dm_rows": {
+          "first": 3291,
+          "second": 3275
+        },
+        "unique_object_rows_in_mnn_universe": {
+          "first": 3291,
+          "second": 3275
+        },
+        "nonnegative_unique_mostbound_rows": {
+          "first": 3291,
+          "second": 3275
+        },
+        "shared_unique_mostbound_identity_candidates": 8,
+        "mutual_nearest_neighbors_after_tie_rejection": 2447,
+        "shared_identity_and_mutual_nearest_candidates": 7,
+        "within_periodic_separation_threshold": 7,
+        "within_dark_matter_logmass_threshold": 7,
+        "nearest_ties_rejected": {
+          "first": 0,
+          "second": 0
+        }
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "raw_departure_rows": {
+            "first": 3337,
+            "second": 3317
+          },
+          "finite_position_positive_dm_rows": {
+            "first": 3291,
+            "second": 3275
+          },
+          "unique_object_rows_in_mnn_universe": {
+            "first": 3291,
+            "second": 3275
+          },
+          "nonnegative_unique_mostbound_rows": {
+            "first": 3291,
+            "second": 3275
+          },
+          "shared_unique_mostbound_identity_candidates": 8,
+          "mutual_nearest_neighbors_after_tie_rejection": 521,
+          "shared_identity_and_mutual_nearest_candidates": 0,
+          "within_periodic_separation_threshold": 0,
+          "within_dark_matter_logmass_threshold": 0,
+          "nearest_ties_rejected": {
+            "first": 0,
+            "second": 0
+          }
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 0,
+          "p0043_eligible_departures": 346,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 204,
+          "available_descendant_fraction_of_eligible_departures": 0.5895953757225434,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        },
+        {
+          "realization": 1,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 209,
+          "available_descendant_fraction_of_eligible_departures": 0.6005747126436781,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 0,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 7
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "both_descendants_available_pairs": 0,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 346,
+          "unique_forward_reverse_main_descendants": 279,
+          "available_unique_star_forming_descendants": 204,
+          "lineage_exclusions": {
+            "forward_secondary": 67,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 284,
+          "available_unique_star_forming_descendants": 209,
+          "lineage_exclusions": {
+            "forward_secondary": 64,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true
+    },
+    {
+      "realization_pair": [
+        2,
+        3
+      ],
+      "matched_candidate_counts": {
+        "raw_departure_rows": {
+          "first": 3311,
+          "second": 3290
+        },
+        "finite_position_positive_dm_rows": {
+          "first": 3268,
+          "second": 3246
+        },
+        "unique_object_rows_in_mnn_universe": {
+          "first": 3268,
+          "second": 3246
+        },
+        "nonnegative_unique_mostbound_rows": {
+          "first": 3268,
+          "second": 3246
+        },
+        "shared_unique_mostbound_identity_candidates": 3,
+        "mutual_nearest_neighbors_after_tie_rejection": 2410,
+        "shared_identity_and_mutual_nearest_candidates": 2,
+        "within_periodic_separation_threshold": 2,
+        "within_dark_matter_logmass_threshold": 2,
+        "nearest_ties_rejected": {
+          "first": 0,
+          "second": 0
+        }
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "raw_departure_rows": {
+            "first": 3311,
+            "second": 3290
+          },
+          "finite_position_positive_dm_rows": {
+            "first": 3268,
+            "second": 3246
+          },
+          "unique_object_rows_in_mnn_universe": {
+            "first": 3268,
+            "second": 3246
+          },
+          "nonnegative_unique_mostbound_rows": {
+            "first": 3268,
+            "second": 3246
+          },
+          "shared_unique_mostbound_identity_candidates": 3,
+          "mutual_nearest_neighbors_after_tie_rejection": 498,
+          "shared_identity_and_mutual_nearest_candidates": 0,
+          "within_periodic_separation_threshold": 0,
+          "within_dark_matter_logmass_threshold": 0,
+          "nearest_ties_rejected": {
+            "first": 0,
+            "second": 0
+          }
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 2,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 1,
+          "matched_fraction_of_eligible_departures": 0.0028735632183908046,
+          "available_unique_star_forming_descendants": 219,
+          "available_descendant_fraction_of_eligible_departures": 0.6293103448275862,
+          "matched_and_available_unique_descendants": 1,
+          "matched_and_available_fraction_of_eligible_departures": 0.0028735632183908046
+        },
+        {
+          "realization": 3,
+          "p0043_eligible_departures": 349,
+          "matched_p0043_eligible_departures": 1,
+          "matched_fraction_of_eligible_departures": 0.0028653295128939827,
+          "available_unique_star_forming_descendants": 216,
+          "available_descendant_fraction_of_eligible_departures": 0.6189111747851003,
+          "matched_and_available_unique_descendants": 1,
+          "matched_and_available_fraction_of_eligible_departures": 0.0028653295128939827
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 1,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 1
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 1,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 1,
+          "median_dex": 0.07218231901051375,
+          "p90_dex": 0.07218231901051375
+        },
+        "both_descendants_available_pairs": 1,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 1,
+          "median_dex": 0.1340896898654318,
+          "p90_dex": 0.1340896898654318
+        },
+        "absolute_change_of_change_dex": {
+          "count": 1,
+          "median_dex": 0.06190737085491804,
+          "p90_dex": 0.06190737085491804
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 284,
+          "available_unique_star_forming_descendants": 219,
+          "lineage_exclusions": {
+            "forward_secondary": 64,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 349,
+          "unique_forward_reverse_main_descendants": 286,
+          "available_unique_star_forming_descendants": 216,
+          "lineage_exclusions": {
+            "forward_secondary": 63,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true
+    },
+    {
+      "realization_pair": [
+        4,
+        5
+      ],
+      "matched_candidate_counts": {
+        "raw_departure_rows": {
+          "first": 3275,
+          "second": 3230
+        },
+        "finite_position_positive_dm_rows": {
+          "first": 3227,
+          "second": 3191
+        },
+        "unique_object_rows_in_mnn_universe": {
+          "first": 3227,
+          "second": 3191
+        },
+        "nonnegative_unique_mostbound_rows": {
+          "first": 3227,
+          "second": 3191
+        },
+        "shared_unique_mostbound_identity_candidates": 8,
+        "mutual_nearest_neighbors_after_tie_rejection": 2360,
+        "shared_identity_and_mutual_nearest_candidates": 5,
+        "within_periodic_separation_threshold": 5,
+        "within_dark_matter_logmass_threshold": 5,
+        "nearest_ties_rejected": {
+          "first": 0,
+          "second": 0
+        }
+      },
+      "false_match_control": {
+        "position_shift_second_x_ckpc_h": 12500.0,
+        "counts": {
+          "raw_departure_rows": {
+            "first": 3275,
+            "second": 3230
+          },
+          "finite_position_positive_dm_rows": {
+            "first": 3227,
+            "second": 3191
+          },
+          "unique_object_rows_in_mnn_universe": {
+            "first": 3227,
+            "second": 3191
+          },
+          "nonnegative_unique_mostbound_rows": {
+            "first": 3227,
+            "second": 3191
+          },
+          "shared_unique_mostbound_identity_candidates": 8,
+          "mutual_nearest_neighbors_after_tie_rejection": 502,
+          "shared_identity_and_mutual_nearest_candidates": 0,
+          "within_periodic_separation_threshold": 0,
+          "within_dark_matter_logmass_threshold": 0,
+          "nearest_ties_rejected": {
+            "first": 0,
+            "second": 0
+          }
+        },
+        "accepted_after_all_identity_position_and_mass_gates": 0,
+        "outcome_free": true
+      },
+      "eligible_departure_cohort_coverage": [
+        {
+          "realization": 4,
+          "p0043_eligible_departures": 348,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 213,
+          "available_descendant_fraction_of_eligible_departures": 0.6120689655172413,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        },
+        {
+          "realization": 5,
+          "p0043_eligible_departures": 346,
+          "matched_p0043_eligible_departures": 0,
+          "matched_fraction_of_eligible_departures": 0.0,
+          "available_unique_star_forming_descendants": 205,
+          "available_descendant_fraction_of_eligible_departures": 0.5924855491329479,
+          "matched_and_available_unique_descendants": 0,
+          "matched_and_available_fraction_of_eligible_departures": 0.0
+        }
+      ],
+      "final_availability_discordance_among_matched_p0043_pairs": {
+        "both_available": 0,
+        "first_only_available": 0,
+        "second_only_available": 0,
+        "neither_available": 0,
+        "unclassifiable_without_both_p0043_departures": 5
+      },
+      "matched_all_state_summary_descriptive": {
+        "matched_pairs_with_p0043_quality_at_both_departures": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "both_descendants_available_pairs": 0,
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        }
+      },
+      "approximate_close_initial_state_subset": {
+        "matched_pairs_passing_all_four_initial_state_limits": 0,
+        "complete_close_state_pairs_with_both_available_unique_descendants": 0,
+        "early_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "final_absolute_oxygen_difference_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "absolute_change_of_change_dex": {
+          "count": 0,
+          "median_dex": null,
+          "p90_dex": null
+        },
+        "limits": {
+          "stellar_mass_dex": 0.15,
+          "sfr_dex": 0.3,
+          "gas_to_stellar_mass_dex": 0.2,
+          "initial_oxygen_dex": 0.02
+        }
+      },
+      "pair_gate": {
+        "minimum_complete_close_state_matches": 30,
+        "complete_close_state_matches": 0,
+        "minimum_median_absolute_final_oxygen_difference_dex": 0.06,
+        "median_absolute_final_oxygen_difference_dex": null,
+        "support_met": false,
+        "divergence_met": false
+      },
+      "tree_endpoint_counts": {
+        "first": {
+          "p0043_eligible_departures": 348,
+          "unique_forward_reverse_main_descendants": 286,
+          "available_unique_star_forming_descendants": 213,
+          "lineage_exclusions": {
+            "forward_secondary": 62,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        },
+        "second": {
+          "p0043_eligible_departures": 346,
+          "unique_forward_reverse_main_descendants": 278,
+          "available_unique_star_forming_descendants": 205,
+          "lineage_exclusions": {
+            "forward_secondary": 68,
+            "duplicate_or_nonunique_forward_reverse_pair": 0
+          }
+        }
+      },
+      "candidate_match_not_particle_level_proof": true
+    }
+  ],
+  "registered_gate": {
+    "minimum_complete_close_state_matches_per_pair": 30,
+    "minimum_pairs_with_supported_divergence": 3,
+    "minimum_pair_median_absolute_final_oxygen_difference_dex": 0.06,
+    "supported_pairs": 0,
+    "divergent_pairs": 0,
+    "passed": false
+  },
+  "no_lineage_retained_in_multiple_pairs": true,
+  "matching_used_final_oxygen": false,
+  "bootstrap_interpretation": "Any within-phase bootstrap is descriptive only; no inferential interval or gate is based on one.",
+  "interpretation_limit": "A passing counterpart is a candidate cross-realization match, not particle-level proof. Divergence is conditional on this suite, matched subset and horizon; it is not a universal stochastic floor for fully specified physical states. Availability and close-state selection condition the reported final chemistry.",
+  "runtime_seconds": 1.2642958000069484
+}

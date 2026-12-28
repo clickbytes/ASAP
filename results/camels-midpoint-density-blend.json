@@ -1,0 +1,344 @@
+{
+  "protocol": "P-0115",
+  "pins": {
+    "protocol": "P-0115",
+    "inputs": {
+      "analysis/camels-selective-midpoint.py": "9ce82d24f6bd23a44dfe0e528ef97c15f1f1ff7d9e5805f2dda2da355ef414a9",
+      "analysis/camels-midpoint-photoionization.py": "b6a0d680de689e78754e3ae6aa4ec46fcf8553da813a14e669a07226f7af8d87",
+      "analysis/camels-midpoint-oxygen-noise.py": "1f737bc505f7f755bf6188470ef867c43df7e0b2beafd509926b059f79c374f0",
+      "research/nebula-bayes-hii-input-hashes.json": "21184c0ae1b2418af700325a1669e26995a6679cf55124c2d569b06f8836ab48",
+      "results/camels-midpoint-worldline-update.json": "2b6d8e600c2301a895872b9969ceb774061c7f175cbc1f1afe09ec1fb41c5e7e"
+    }
+  },
+  "weight_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "calibration": {
+    "any": {
+      "support_met": true,
+      "box_counts": [
+        {
+          "cv": 6,
+          "lineages": 127,
+          "selected_draws": 1016
+        },
+        {
+          "cv": 7,
+          "lineages": 135,
+          "selected_draws": 1080
+        },
+        {
+          "cv": 8,
+          "lineages": 145,
+          "selected_draws": 1160
+        }
+      ],
+      "selected_weight": 0.4,
+      "calibration_objective": [
+        -0.6335419467384646,
+        -0.6771984623718826,
+        -0.6913899512253797,
+        -0.6971872682996502,
+        -0.6973263998675178,
+        -0.6927121323287103,
+        -0.6835215311593025,
+        -0.6693921647239325,
+        -0.6492374303983677,
+        -0.6202967836256187,
+        -0.570027313625547
+      ]
+    },
+    "accepted": {
+      "support_met": true,
+      "box_counts": [
+        {
+          "cv": 6,
+          "lineages": 120,
+          "selected_draws": 379
+        },
+        {
+          "cv": 7,
+          "lineages": 134,
+          "selected_draws": 399
+        },
+        {
+          "cv": 8,
+          "lineages": 140,
+          "selected_draws": 439
+        }
+      ],
+      "selected_weight": 0.4,
+      "calibration_objective": [
+        -0.616021240068752,
+        -0.663646653205396,
+        -0.6812393901864481,
+        -0.6904761477976026,
+        -0.69427049944097,
+        -0.6936411473319305,
+        -0.6889077859379235,
+        -0.6799352747538908,
+        -0.6660665923117434,
+        -0.6455901528452803,
+        -0.6118649146976485
+      ]
+    },
+    "rejected": {
+      "support_met": true,
+      "box_counts": [
+        {
+          "cv": 6,
+          "lineages": 127,
+          "selected_draws": 637
+        },
+        {
+          "cv": 7,
+          "lineages": 135,
+          "selected_draws": 681
+        },
+        {
+          "cv": 8,
+          "lineages": 145,
+          "selected_draws": 721
+        }
+      ],
+      "selected_weight": 0.30000000000000004,
+      "calibration_objective": [
+        -0.6335419467384642,
+        -0.6745440879533603,
+        -0.6866053832534594,
+        -0.6901033211697536,
+        -0.6876850021719862,
+        -0.6801934197797058,
+        -0.6677173954184773,
+        -0.649748429335542,
+        -0.6249293557840659,
+        -0.5898789835459205,
+        -0.5290344803357537
+      ]
+    }
+  },
+  "status": "scored",
+  "support_retained": [
+    {
+      "cv": 9,
+      "role": "evaluation",
+      "input_lineages": 155,
+      "retained_common_lineages": 155,
+      "excluded_lineages": 0,
+      "exclusion_reasons": {},
+      "draws_per_retained_lineage": 4,
+      "all_case_families_and_fit_arms_share_retained_rows": true
+    },
+    {
+      "cv": 10,
+      "role": "evaluation",
+      "input_lineages": 126,
+      "retained_common_lineages": 126,
+      "excluded_lineages": 0,
+      "exclusion_reasons": {},
+      "draws_per_retained_lineage": 4,
+      "all_case_families_and_fit_arms_share_retained_rows": true
+    },
+    {
+      "cv": 11,
+      "role": "evaluation",
+      "input_lineages": 153,
+      "retained_common_lineages": 153,
+      "excluded_lineages": 0,
+      "exclusion_reasons": {},
+      "draws_per_retained_lineage": 4,
+      "all_case_families_and_fit_arms_share_retained_rows": true
+    }
+  ],
+  "metrics_by_box_and_case_family": [
+    {
+      "cv": 9,
+      "lineages": 155,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.49128776053975337,
+            "coverage_80": 0.7741935483870968,
+            "width_80_dex": 0.25529822856246426
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.49128776053975337,
+            "coverage_80": 0.7741935483870968,
+            "width_80_dex": 0.2552982285624643
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.5263686300023468,
+            "coverage_80": 0.7661290322580645,
+            "width_80_dex": 0.27447468650500406
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.44567839374273,
+            "coverage_80": 0.7451612903225806,
+            "width_80_dex": 0.27447468650500423
+          }
+        },
+        "global": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.5821890149750867,
+            "coverage_80": 0.8048387096774193,
+            "width_80_dex": 0.28461709622431286
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.5907942839749641,
+            "coverage_80": 0.8129032258064516,
+            "width_80_dex": 0.2956796823280722
+          }
+        },
+        "stratified": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.5817414177823951,
+            "coverage_80": 0.8,
+            "width_80_dex": 0.2826981204576982
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.5877529295466365,
+            "coverage_80": 0.8096774193548387,
+            "width_80_dex": 0.29210322075567124
+          }
+        }
+      }
+    },
+    {
+      "cv": 10,
+      "lineages": 126,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.36440378521588135,
+            "coverage_80": 0.7698412698412699,
+            "width_80_dex": 0.25529822856246437
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.36440378521588135,
+            "coverage_80": 0.7698412698412699,
+            "width_80_dex": 0.25529822856246426
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.518870927399639,
+            "coverage_80": 0.7956349206349206,
+            "width_80_dex": 0.27447468650500406
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.36883242026547597,
+            "coverage_80": 0.7023809523809523,
+            "width_80_dex": 0.274474686505004
+          }
+        },
+        "global": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.54353883635014,
+            "coverage_80": 0.8373015873015873,
+            "width_80_dex": 0.2937406220799479
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.5308231447322813,
+            "coverage_80": 0.8273809523809523,
+            "width_80_dex": 0.30314910127085803
+          }
+        },
+        "stratified": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.5376483597384699,
+            "coverage_80": 0.8333333333333334,
+            "width_80_dex": 0.29161596315783406
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.5245247891443229,
+            "coverage_80": 0.8273809523809523,
+            "width_80_dex": 0.2993474995940038
+          }
+        }
+      }
+    },
+    {
+      "cv": 11,
+      "lineages": 153,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.6784401997486538,
+            "coverage_80": 0.7973856209150327,
+            "width_80_dex": 0.2552982285624643
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.6784401997486538,
+            "coverage_80": 0.7973856209150327,
+            "width_80_dex": 0.2552982285624644
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.5968369115043377,
+            "coverage_80": 0.7859477124183006,
+            "width_80_dex": 0.2744746865050042
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.5036753127273513,
+            "coverage_80": 0.7369281045751634,
+            "width_80_dex": 0.27447468650500406
+          }
+        },
+        "global": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.7100737785387771,
+            "coverage_80": 0.8464052287581699,
+            "width_80_dex": 0.2830617231228173
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.7049448812661178,
+            "coverage_80": 0.8415032679738562,
+            "width_80_dex": 0.2915894771367862
+          }
+        },
+        "stratified": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.7133303352139015,
+            "coverage_80": 0.8464052287581699,
+            "width_80_dex": 0.28122561590165607
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.7110735160669224,
+            "coverage_80": 0.8398692810457516,
+            "width_80_dex": 0.2882150503935964
+          }
+        }
+      }
+    }
+  ],
+  "pooled_mean_losses_nats_per_label": {
+    "direct": -0.5113772485014295,
+    "always": -0.4933770992736468,
+    "global": -0.6103939899728945,
+    "stratified": -0.609345224582108
+  },
+  "hard_policy_pooled_density_loss": -0.5181843243838501,
+  "stratified_gains_nats_per_label": {
+    "direct": 0.09796797608067853,
+    "global": -0.0010487653907864658,
+    "always": 0.11596812530846123,
+    "hard": 0.09116090019825795
+  },
+  "boxes_won_vs_direct": 3,
+  "registered_gate_passed": false,
+  "synthetic_assertions": 7,
+  "runtime_seconds": 136.41693910001777
+}

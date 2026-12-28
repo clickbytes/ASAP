@@ -1,0 +1,45 @@
+{
+  "scope": "Prespecified phenomenological screen, not an off-centre metric fit",
+  "source_rows": 1701,
+  "included_rows": 1431,
+  "excluded_rows": 270,
+  "nonfinite_rows": 0,
+  "finite_rows_outside_redshift_window": 270,
+  "distinct_cid": 1353,
+  "axis_order": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "statistics": {
+    "nuisance_rank": 104,
+    "full_rank": 107,
+    "null_chi_square": 1174.9611629725632,
+    "alternative_chi_square": 1172.8502004892807,
+    "delta_chi_square": 2.1109624832826825,
+    "p_value": 0.5496981640296852,
+    "coefficients_mag": [
+      -0.16351959746801595,
+      -0.001598635184318794,
+      -0.133905384915265
+    ],
+    "coefficient_covariance_mag2": [
+      [
+        0.012805489539951682,
+        0.00030559618452664445,
+        0.009783663224338716
+      ],
+      [
+        0.0003055961845266443,
+        0.005149202842251818,
+        0.001598801289639324
+      ],
+      [
+        0.009783663224338716,
+        0.0015988012896393242,
+        0.01203834121353174
+      ]
+    ]
+  },
+  "p_below_gate": false
+}

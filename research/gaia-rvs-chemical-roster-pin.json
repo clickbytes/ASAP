@@ -1,0 +1,24 @@
+{
+  "protocol": "P-0084",
+  "path": "gaia-rvs-chemical-roster.json",
+  "sha256": "21c1234e164fd09d2f12ec4a8c58906663729cb505d5475550083bd6a584ba19",
+  "tracer_counts": {
+    "dwarfs": 7788,
+    "giants": 11030
+  },
+  "batch_size": 250,
+  "archive_table": "gaia_dr3.astrophysical_parameters",
+  "endpoint": "https://datalab.noirlab.edu/query/query",
+  "allowed_gaia_columns": [
+    "source_id",
+    "teff_gspspec",
+    "logg_gspspec",
+    "flags_gspspec",
+    "mh_gspspec",
+    "fem_gspspec",
+    "mgfe_gspspec",
+    "sife_gspspec",
+    "cafe_gspspec",
+    "nife_gspspec"
+  ]
+}

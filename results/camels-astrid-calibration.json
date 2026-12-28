@@ -1,0 +1,1399 @@
+{
+  "protocol": "P-0032",
+  "scope": "calibration and ranking diagnostic for fixed TNG-to-Astrid forecasts",
+  "training_boxes": [
+    0,
+    1,
+    2
+  ],
+  "calibration_boxes": [
+    6,
+    7,
+    8
+  ],
+  "evaluation_boxes": [
+    9,
+    10,
+    11
+  ],
+  "verified_inputs": [
+    {
+      "schema": {
+        "file": "camels-tng-cv0-tree.hdf5",
+        "rows": 129014,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      },
+      "sha256": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71"
+    },
+    {
+      "schema": {
+        "file": "camels-tng-cv1-tree.hdf5",
+        "rows": 135975,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      },
+      "sha256": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a"
+    },
+    {
+      "schema": {
+        "file": "camels-tng-cv2-tree.hdf5",
+        "rows": 135940,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      },
+      "sha256": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv6-tree.hdf5",
+        "rows": 731124,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "c68c29da42940ece12b3fad0deb10efb4b16aba12343b78d9eff86f4c1be87bb"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv7-tree.hdf5",
+        "rows": 730928,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "ea1701c13ab0a5ab3c1aade9725411a2a5ffb1694d4eae367d5abffc91e7f0f7"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv8-tree.hdf5",
+        "rows": 748142,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "2c06b2d188fb6e8951eb98a56ecdb63deca5e80eccac9c5409247e0fb83c7235"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv9-tree.hdf5",
+        "rows": 761347,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "a5b1fc1826c888613ea9bfe79fcd4f59136723ed69eab8eb12ba8f91db1a2c06"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv10-tree.hdf5",
+        "rows": 738699,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "a0ba5442843b86ce45da50b4068128f2b55d15cf581e0ffdc894869a73a9c134"
+    },
+    {
+      "schema": {
+        "file": "camels-astrid-cv11-tree.hdf5",
+        "rows": 751249,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      "sha256": "91bac8563df8e7e54d71e3bcecc01b7484a2dce90e0bd342c2c69e3e12dc8b97"
+    }
+  ],
+  "departure_horizons": {
+    "24": {
+      "status": "scored",
+      "horizon_tng_departure": 24,
+      "horizon_astrid_departure": 72,
+      "training_counts": [
+        {
+          "target_rows": 2469,
+          "missing_link": 263,
+          "skipped_snapshot": 5,
+          "eligible_departures": 272,
+          "unavailable_target": 78,
+          "departure_selection": 1929,
+          "scored": 194,
+          "target_availability_fraction": 0.7132352941176471
+        },
+        {
+          "target_rows": 2572,
+          "missing_link": 283,
+          "skipped_snapshot": 2,
+          "eligible_departures": 288,
+          "unavailable_target": 83,
+          "departure_selection": 1999,
+          "scored": 205,
+          "target_availability_fraction": 0.7118055555555556
+        },
+        {
+          "target_rows": 2568,
+          "missing_link": 294,
+          "skipped_snapshot": 10,
+          "eligible_departures": 273,
+          "unavailable_target": 68,
+          "departure_selection": 1991,
+          "scored": 205,
+          "target_availability_fraction": 0.7509157509157509
+        }
+      ],
+      "calibration_counts": [
+        {
+          "target_rows": 5918,
+          "missing_link": 342,
+          "skipped_snapshot": 18,
+          "eligible_departures": 295,
+          "departure_selection": 5263,
+          "unavailable_target": 112,
+          "scored": 183,
+          "target_availability_fraction": 0.6203389830508474
+        },
+        {
+          "target_rows": 5900,
+          "missing_link": 329,
+          "skipped_snapshot": 16,
+          "eligible_departures": 289,
+          "unavailable_target": 116,
+          "departure_selection": 5266,
+          "scored": 173,
+          "target_availability_fraction": 0.5986159169550173
+        },
+        {
+          "target_rows": 6315,
+          "missing_link": 368,
+          "skipped_snapshot": 13,
+          "eligible_departures": 325,
+          "unavailable_target": 117,
+          "departure_selection": 5609,
+          "scored": 208,
+          "target_availability_fraction": 0.64
+        }
+      ],
+      "evaluation_counts": [
+        {
+          "target_rows": 6529,
+          "missing_link": 373,
+          "skipped_snapshot": 12,
+          "eligible_departures": 320,
+          "departure_selection": 5824,
+          "unavailable_target": 106,
+          "scored": 214,
+          "target_availability_fraction": 0.66875
+        },
+        {
+          "target_rows": 6313,
+          "missing_link": 350,
+          "skipped_snapshot": 10,
+          "eligible_departures": 292,
+          "unavailable_target": 109,
+          "departure_selection": 5661,
+          "scored": 183,
+          "target_availability_fraction": 0.6267123287671232
+        },
+        {
+          "target_rows": 6190,
+          "skipped_snapshot": 18,
+          "missing_link": 357,
+          "eligible_departures": 313,
+          "departure_selection": 5502,
+          "unavailable_target": 106,
+          "scored": 207,
+          "target_availability_fraction": 0.6613418530351438
+        }
+      ],
+      "support": {
+        "minimum_available_per_box": 30,
+        "calibration_met": true,
+        "evaluation_met": true
+      },
+      "training_model_ranks": {
+        "mass_sfr": 3,
+        "mass_sfr_oxygen": 4,
+        "mass_sfr_oxygen_gas": 5
+      },
+      "calibration_parameters": {
+        "offset": {
+          "persistence": 0.08013731498070731,
+          "mass_sfr_oxygen": -0.16457937025844974,
+          "mass_sfr_oxygen_gas": -0.14658655203078913
+        },
+        "affine": {
+          "mass_sfr_oxygen": {
+            "status": "fit",
+            "intercept": -3.975157336104165,
+            "slope": 1.4319341683880382,
+            "rank": 2,
+            "design_columns": 2
+          },
+          "mass_sfr_oxygen_gas": {
+            "status": "fit",
+            "intercept": -5.630442148029005,
+            "slope": 1.6228728073199705,
+            "rank": 2,
+            "design_columns": 2
+          }
+        }
+      },
+      "scores": {
+        "heldout_boxes": [
+          {
+            "cv": 9,
+            "counts": {
+              "target_rows": 6529,
+              "missing_link": 373,
+              "skipped_snapshot": 12,
+              "eligible_departures": 320,
+              "departure_selection": 5824,
+              "unavailable_target": 106,
+              "scored": 214,
+              "target_availability_fraction": 0.66875
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.21556212140942863,
+                "signed_error_dex": 0.20724717145610327
+              },
+              "persistence": {
+                "mae_dex": 0.12656452009670988,
+                "signed_error_dex": -0.056677475625295924
+              },
+              "mass_sfr": {
+                "mae_dex": 0.21090506682459895,
+                "signed_error_dex": 0.20897574279779488
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.18648701695153067,
+                "signed_error_dex": 0.18342100626618837
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.17103141169201888,
+                "signed_error_dex": 0.16425817174895302
+              },
+              "persistence_offset": {
+                "mae_dex": 0.10007070380112344,
+                "signed_error_dex": 0.02345983935541104
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.09305672409482338,
+                "signed_error_dex": 0.01884163600773888
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.08765446854785751,
+                "signed_error_dex": 0.019434920873182694
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.09968959345896612,
+                "signed_error_dex": 0.017671619718164756
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.09281993922995098,
+                "signed_error_dex": 0.017798397766598403
+              }
+            }
+          },
+          {
+            "cv": 10,
+            "counts": {
+              "target_rows": 6313,
+              "missing_link": 350,
+              "skipped_snapshot": 10,
+              "eligible_departures": 292,
+              "unavailable_target": 109,
+              "departure_selection": 5661,
+              "scored": 183,
+              "target_availability_fraction": 0.6267123287671232
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.2221051164843058,
+                "signed_error_dex": 0.20880814677959555
+              },
+              "persistence": {
+                "mae_dex": 0.12685869125895285,
+                "signed_error_dex": -0.06803480155783147
+              },
+              "mass_sfr": {
+                "mae_dex": 0.21032358415221508,
+                "signed_error_dex": 0.20691859827797635
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.18365902625938924,
+                "signed_error_dex": 0.17906577415603955
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.16988657803217125,
+                "signed_error_dex": 0.1600062059377172
+              },
+              "persistence_offset": {
+                "mae_dex": 0.091450641158529,
+                "signed_error_dex": 0.012102513422875515
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.10048964194661714,
+                "signed_error_dex": 0.014486403897590025
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.08963838730165978,
+                "signed_error_dex": 0.012524276625173093
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.10531264584796704,
+                "signed_error_dex": 0.013419653906928885
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.09204364038962427,
+                "signed_error_dex": 0.009925708991988698
+              }
+            }
+          },
+          {
+            "cv": 11,
+            "counts": {
+              "target_rows": 6190,
+              "skipped_snapshot": 18,
+              "missing_link": 357,
+              "eligible_departures": 313,
+              "departure_selection": 5502,
+              "unavailable_target": 106,
+              "scored": 207,
+              "target_availability_fraction": 0.6613418530351438
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.1996719087444965,
+                "signed_error_dex": 0.18664927316684865
+              },
+              "persistence": {
+                "mae_dex": 0.12213667531989388,
+                "signed_error_dex": -0.08033607432259589
+              },
+              "mass_sfr": {
+                "mae_dex": 0.19102023532021584,
+                "signed_error_dex": 0.1868788445031754
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.16674011221083218,
+                "signed_error_dex": 0.1604106018184939
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.1539601962065667,
+                "signed_error_dex": 0.13998908861154852
+              },
+              "persistence_offset": {
+                "mae_dex": 0.08935958879593775,
+                "signed_error_dex": -0.00019875934188891094
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.08858786439709215,
+                "signed_error_dex": -0.0041687684399555934
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.08030240405745039,
+                "signed_error_dex": -0.004617527415788334
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.09809652617708353,
+                "signed_error_dex": -0.006597463419239782
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.09442611808498053,
+                "signed_error_dex": -0.008757366583363782
+              }
+            }
+          }
+        ],
+        "equal_box_mean": {
+          "training_median": {
+            "mae_dex": 0.21244638221274362,
+            "signed_error_dex": 0.20090153046751583
+          },
+          "persistence": {
+            "mae_dex": 0.1251866288918522,
+            "signed_error_dex": -0.06834945050190776
+          },
+          "mass_sfr": {
+            "mae_dex": 0.20408296209900997,
+            "signed_error_dex": 0.20092439519298222
+          },
+          "mass_sfr_oxygen": {
+            "mae_dex": 0.1789620518072507,
+            "signed_error_dex": 0.17429912741357392
+          },
+          "mass_sfr_oxygen_gas": {
+            "mae_dex": 0.16495939531025228,
+            "signed_error_dex": 0.15475115543273957
+          },
+          "persistence_offset": {
+            "mae_dex": 0.09362697791853007,
+            "signed_error_dex": 0.011787864478799212
+          },
+          "mass_sfr_oxygen_offset": {
+            "mae_dex": 0.0940447434795109,
+            "signed_error_dex": 0.009719757155124438
+          },
+          "mass_sfr_oxygen_affine": {
+            "mae_dex": 0.0858650866356559,
+            "signed_error_dex": 0.009113890027522486
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "mae_dex": 0.10103292182800556,
+            "signed_error_dex": 0.008164603401951286
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "mae_dex": 0.0930965659015186,
+            "signed_error_dex": 0.006322246725074439
+          }
+        }
+      },
+      "gates": {
+        "offset_attribution_joint_vs_raw": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "mass_sfr_oxygen",
+          "gain_dex": 0.0849173083277398,
+          "positive_boxes": 3,
+          "gate_met": true
+        },
+        "offset_joint_vs_raw_persistence": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "persistence",
+          "gain_dex": 0.03114188541234131,
+          "positive_boxes": 3,
+          "gate_met": true
+        },
+        "offset_joint_vs_offset_persistence": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "persistence_offset",
+          "gain_dex": -0.0004177655609808271,
+          "positive_boxes": 2,
+          "gate_met": false
+        },
+        "affine_joint_vs_offset_joint": {
+          "better": "mass_sfr_oxygen_affine",
+          "reference": "mass_sfr_oxygen_offset",
+          "gain_dex": 0.008179656843854998,
+          "positive_boxes": 3,
+          "gate_met": false,
+          "slope": 1.4319341683880382,
+          "interpretation": "scale calibration; positive slope preserves ranks"
+        },
+        "affine_gas_vs_offset_gas": {
+          "better": "mass_sfr_oxygen_gas_affine",
+          "reference": "mass_sfr_oxygen_gas_offset",
+          "gain_dex": 0.007936355926486971,
+          "positive_boxes": 3,
+          "gate_met": false,
+          "slope": 1.6228728073199705,
+          "interpretation": "scale calibration; positive slope preserves ranks"
+        }
+      },
+      "rank_diagnostics": {
+        "target_by_box": [
+          {
+            "cv": 9,
+            "spearman_rho": {
+              "persistence": 0.7087663122836125,
+              "persistence_offset": 0.7087663122836125,
+              "mass_sfr_oxygen": 0.7012419223010308,
+              "mass_sfr_oxygen_offset": 0.7012419223010308,
+              "mass_sfr_oxygen_affine": 0.7012419223010308,
+              "mass_sfr_oxygen_gas": 0.6602379764350065,
+              "mass_sfr_oxygen_gas_offset": 0.6602379764350065,
+              "mass_sfr_oxygen_gas_affine": 0.6602379764350065
+            }
+          },
+          {
+            "cv": 10,
+            "spearman_rho": {
+              "persistence": 0.7569082734799059,
+              "persistence_offset": 0.7569082734799059,
+              "mass_sfr_oxygen": 0.8077647584062411,
+              "mass_sfr_oxygen_offset": 0.8077647584062411,
+              "mass_sfr_oxygen_affine": 0.8077647584062411,
+              "mass_sfr_oxygen_gas": 0.7904999490886877,
+              "mass_sfr_oxygen_gas_offset": 0.7904999490886877,
+              "mass_sfr_oxygen_gas_affine": 0.7904999490886877
+            }
+          },
+          {
+            "cv": 11,
+            "spearman_rho": {
+              "persistence": 0.7165335368163565,
+              "persistence_offset": 0.7165335368163565,
+              "mass_sfr_oxygen": 0.7300859932244482,
+              "mass_sfr_oxygen_offset": 0.7300859932244482,
+              "mass_sfr_oxygen_affine": 0.7300859932244482,
+              "mass_sfr_oxygen_gas": 0.6289357188470739,
+              "mass_sfr_oxygen_gas_offset": 0.6289357188470739,
+              "mass_sfr_oxygen_gas_affine": 0.6289357188470739
+            }
+          }
+        ],
+        "target_equal_box_summary": {
+          "persistence": {
+            "equal_box_mean_rho": 0.727402707526625,
+            "defined_boxes": 3
+          },
+          "persistence_offset": {
+            "equal_box_mean_rho": 0.727402707526625,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen": {
+            "equal_box_mean_rho": 0.7463642246439067,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_offset": {
+            "equal_box_mean_rho": 0.7463642246439067,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_affine": {
+            "equal_box_mean_rho": 0.7463642246439067,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas": {
+            "equal_box_mean_rho": 0.6932245481235894,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "equal_box_mean_rho": 0.6932245481235894,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "equal_box_mean_rho": 0.6932245481235894,
+            "defined_boxes": 3
+          }
+        },
+        "change_from_departure_by_box": [
+          {
+            "cv": 9,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.5989934827395147,
+              "mass_sfr_oxygen_offset": 0.5989934827395147,
+              "mass_sfr_oxygen_affine": 0.6186793440495177,
+              "mass_sfr_oxygen_gas": 0.5975118697405034,
+              "mass_sfr_oxygen_gas_offset": 0.5975118697405034,
+              "mass_sfr_oxygen_gas_affine": 0.6337599603270568
+            }
+          },
+          {
+            "cv": 10,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.490593155953099,
+              "mass_sfr_oxygen_offset": 0.490593155953099,
+              "mass_sfr_oxygen_affine": 0.5571205344904562,
+              "mass_sfr_oxygen_gas": 0.5010534725431377,
+              "mass_sfr_oxygen_gas_offset": 0.5010534725431377,
+              "mass_sfr_oxygen_gas_affine": 0.5757462423535126
+            }
+          },
+          {
+            "cv": 11,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.5573635419034322,
+              "mass_sfr_oxygen_offset": 0.5573635419034322,
+              "mass_sfr_oxygen_affine": 0.6135013150631555,
+              "mass_sfr_oxygen_gas": 0.5340049355456701,
+              "mass_sfr_oxygen_gas_offset": 0.5340049355456701,
+              "mass_sfr_oxygen_gas_affine": 0.5775291965667653
+            }
+          }
+        ],
+        "change_from_departure_equal_box_summary": {
+          "persistence": {
+            "equal_box_mean_rho": null,
+            "defined_boxes": 0
+          },
+          "persistence_offset": {
+            "equal_box_mean_rho": null,
+            "defined_boxes": 0
+          },
+          "mass_sfr_oxygen": {
+            "equal_box_mean_rho": 0.5489833935320153,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_offset": {
+            "equal_box_mean_rho": 0.5489833935320153,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_affine": {
+            "equal_box_mean_rho": 0.5964337312010431,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas": {
+            "equal_box_mean_rho": 0.5441900926097705,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "equal_box_mean_rho": 0.5441900926097705,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "equal_box_mean_rho": 0.5956784664157783,
+            "defined_boxes": 3
+          }
+        },
+        "raw_joint_target_rho_below_raw_persistence": {
+          "mass_sfr_oxygen": {
+            "boxes": 1,
+            "in_at_least_two_boxes": false
+          },
+          "mass_sfr_oxygen_gas": {
+            "boxes": 2,
+            "in_at_least_two_boxes": true
+          }
+        },
+        "tie_method": "average ranks for exact ties; undefined if either vector is constant"
+      },
+      "observed_object_level_change": [
+        {
+          "cv": 9,
+          "n": 214,
+          "mean_observed_change_dex": 0.056677475625295924,
+          "median_observed_change_dex": 0.0823225002329453,
+          "std_observed_change_dex": 0.16551562227530986,
+          "fraction_positive_change": 0.7616822429906542
+        },
+        {
+          "cv": 10,
+          "n": 183,
+          "mean_observed_change_dex": 0.06803480155783147,
+          "median_observed_change_dex": 0.08992847034284601,
+          "std_observed_change_dex": 0.1557339782782788,
+          "fraction_positive_change": 0.8360655737704918
+        },
+        {
+          "cv": 11,
+          "n": 207,
+          "mean_observed_change_dex": 0.08033607432259589,
+          "median_observed_change_dex": 0.10355688368579052,
+          "std_observed_change_dex": 0.14265429378014688,
+          "fraction_positive_change": 0.8260869565217391
+        }
+      ],
+      "offset_meaning": "prediction correction from observed-minus-predicted error; not an abundance change"
+    },
+    "29": {
+      "status": "scored",
+      "horizon_tng_departure": 29,
+      "horizon_astrid_departure": 82,
+      "training_counts": [
+        {
+          "target_rows": 2469,
+          "missing_link": 160,
+          "skipped_snapshot": 6,
+          "eligible_departures": 283,
+          "unavailable_target": 47,
+          "departure_selection": 2020,
+          "scored": 236,
+          "target_availability_fraction": 0.833922261484099
+        },
+        {
+          "target_rows": 2572,
+          "skipped_snapshot": 7,
+          "missing_link": 184,
+          "eligible_departures": 296,
+          "unavailable_target": 45,
+          "departure_selection": 2085,
+          "scored": 251,
+          "target_availability_fraction": 0.847972972972973
+        },
+        {
+          "target_rows": 2568,
+          "skipped_snapshot": 12,
+          "missing_link": 172,
+          "departure_selection": 2105,
+          "eligible_departures": 279,
+          "unavailable_target": 33,
+          "scored": 246,
+          "target_availability_fraction": 0.8817204301075269
+        }
+      ],
+      "calibration_counts": [
+        {
+          "target_rows": 5918,
+          "missing_link": 212,
+          "skipped_snapshot": 26,
+          "eligible_departures": 262,
+          "departure_selection": 5418,
+          "unavailable_target": 61,
+          "scored": 201,
+          "target_availability_fraction": 0.767175572519084
+        },
+        {
+          "target_rows": 5900,
+          "missing_link": 193,
+          "skipped_snapshot": 18,
+          "eligible_departures": 240,
+          "departure_selection": 5449,
+          "unavailable_target": 50,
+          "scored": 190,
+          "target_availability_fraction": 0.7916666666666666
+        },
+        {
+          "target_rows": 6315,
+          "missing_link": 199,
+          "skipped_snapshot": 12,
+          "departure_selection": 5796,
+          "eligible_departures": 308,
+          "unavailable_target": 71,
+          "scored": 237,
+          "target_availability_fraction": 0.7694805194805194
+        }
+      ],
+      "evaluation_counts": [
+        {
+          "target_rows": 6529,
+          "missing_link": 188,
+          "skipped_snapshot": 17,
+          "eligible_departures": 303,
+          "unavailable_target": 54,
+          "departure_selection": 6021,
+          "scored": 249,
+          "target_availability_fraction": 0.8217821782178217
+        },
+        {
+          "target_rows": 6313,
+          "missing_link": 193,
+          "skipped_snapshot": 13,
+          "eligible_departures": 264,
+          "unavailable_target": 54,
+          "departure_selection": 5843,
+          "scored": 210,
+          "target_availability_fraction": 0.7954545454545454
+        },
+        {
+          "target_rows": 6190,
+          "skipped_snapshot": 13,
+          "missing_link": 224,
+          "eligible_departures": 291,
+          "departure_selection": 5662,
+          "unavailable_target": 62,
+          "scored": 229,
+          "target_availability_fraction": 0.7869415807560137
+        }
+      ],
+      "support": {
+        "minimum_available_per_box": 30,
+        "calibration_met": true,
+        "evaluation_met": true
+      },
+      "training_model_ranks": {
+        "mass_sfr": 3,
+        "mass_sfr_oxygen": 4,
+        "mass_sfr_oxygen_gas": 5
+      },
+      "calibration_parameters": {
+        "offset": {
+          "persistence": 0.022886003051083337,
+          "mass_sfr_oxygen": -0.10646831067815288,
+          "mass_sfr_oxygen_gas": -0.077501857832941
+        },
+        "affine": {
+          "mass_sfr_oxygen": {
+            "status": "fit",
+            "intercept": -0.14711752057907548,
+            "slope": 1.004649360294416,
+            "rank": 2,
+            "design_columns": 2
+          },
+          "mass_sfr_oxygen_gas": {
+            "status": "fit",
+            "intercept": 0.07875929799781388,
+            "slope": 0.9820678079166745,
+            "rank": 2,
+            "design_columns": 2
+          }
+        }
+      },
+      "scores": {
+        "heldout_boxes": [
+          {
+            "cv": 9,
+            "counts": {
+              "target_rows": 6529,
+              "missing_link": 188,
+              "skipped_snapshot": 17,
+              "eligible_departures": 303,
+              "unavailable_target": 54,
+              "departure_selection": 6021,
+              "scored": 249,
+              "target_availability_fraction": 0.8217821782178217
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.2147387589748797,
+                "signed_error_dex": 0.20334280497955537
+              },
+              "persistence": {
+                "mae_dex": 0.0764394761692035,
+                "signed_error_dex": -0.030543139796850388
+              },
+              "mass_sfr": {
+                "mae_dex": 0.20371906360321043,
+                "signed_error_dex": 0.20173362868577746
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.12670844096186726,
+                "signed_error_dex": 0.10788683618508264
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.10685298091905132,
+                "signed_error_dex": 0.07717710812035014
+              },
+              "persistence_offset": {
+                "mae_dex": 0.06820337287382498,
+                "signed_error_dex": -0.007657136745767694
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.07030297177397969,
+                "signed_error_dex": 0.0014185255069296616
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.07019990575376919,
+                "signed_error_dex": 0.001346846495371623
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.08016147536261713,
+                "signed_error_dex": -0.00032474971259035943
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.08053534526459498,
+                "signed_error_dex": -1.7029040359005247e-05
+              }
+            }
+          },
+          {
+            "cv": 10,
+            "counts": {
+              "target_rows": 6313,
+              "missing_link": 193,
+              "skipped_snapshot": 13,
+              "eligible_departures": 264,
+              "unavailable_target": 54,
+              "departure_selection": 5843,
+              "scored": 210,
+              "target_availability_fraction": 0.7954545454545454
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.22234669940194457,
+                "signed_error_dex": 0.2057975611803803
+              },
+              "persistence": {
+                "mae_dex": 0.07008435896281247,
+                "signed_error_dex": -0.021370975465347955
+              },
+              "mass_sfr": {
+                "mae_dex": 0.20873773096657963,
+                "signed_error_dex": 0.2056838704676604
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.11991826078999654,
+                "signed_error_dex": 0.11070433270902583
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.10880632015440644,
+                "signed_error_dex": 0.08014322585775262
+              },
+              "persistence_offset": {
+                "mae_dex": 0.0605909795921947,
+                "signed_error_dex": 0.00151502758573473
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.06835870836713435,
+                "signed_error_dex": 0.004236022030872835
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.06817166346134765,
+                "signed_error_dex": 0.004166029529770269
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.08565041063163555,
+                "signed_error_dex": 0.0026413680248121166
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.08599970610331205,
+                "signed_error_dex": 0.0029399188637454976
+              }
+            }
+          },
+          {
+            "cv": 11,
+            "counts": {
+              "target_rows": 6190,
+              "skipped_snapshot": 13,
+              "missing_link": 224,
+              "eligible_departures": 291,
+              "departure_selection": 5662,
+              "unavailable_target": 62,
+              "scored": 229,
+              "target_availability_fraction": 0.7869415807560137
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.20741280060858064,
+                "signed_error_dex": 0.1901355244272973
+              },
+              "persistence": {
+                "mae_dex": 0.07406763756055611,
+                "signed_error_dex": -0.03381467664867509
+              },
+              "mass_sfr": {
+                "mae_dex": 0.19243607939299298,
+                "signed_error_dex": 0.19006181631692431
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.11493390362960336,
+                "signed_error_dex": 0.09714695043968938
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.10871265002743173,
+                "signed_error_dex": 0.06799418420974881
+              },
+              "persistence_offset": {
+                "mae_dex": 0.06417984149010177,
+                "signed_error_dex": -0.01092867359759241
+              },
+              "mass_sfr_oxygen_offset": {
+                "mae_dex": 0.07271986978980063,
+                "signed_error_dex": -0.009321360238463597
+              },
+              "mass_sfr_oxygen_affine": {
+                "mae_dex": 0.0726112418434359,
+                "signed_error_dex": -0.009381567442575912
+              },
+              "mass_sfr_oxygen_gas_offset": {
+                "mae_dex": 0.08766003225751469,
+                "signed_error_dex": -0.009507673623191703
+              },
+              "mass_sfr_oxygen_gas_affine": {
+                "mae_dex": 0.08793278151078837,
+                "signed_error_dex": -0.0092721184872703
+              }
+            }
+          }
+        ],
+        "equal_box_mean": {
+          "training_median": {
+            "mae_dex": 0.21483275299513496,
+            "signed_error_dex": 0.19975863019574433
+          },
+          "persistence": {
+            "mae_dex": 0.07353049089752402,
+            "signed_error_dex": -0.028576263970291144
+          },
+          "mass_sfr": {
+            "mae_dex": 0.20163095798759434,
+            "signed_error_dex": 0.19915977182345404
+          },
+          "mass_sfr_oxygen": {
+            "mae_dex": 0.12052020179382239,
+            "signed_error_dex": 0.1052460397779326
+          },
+          "mass_sfr_oxygen_gas": {
+            "mae_dex": 0.10812398370029651,
+            "signed_error_dex": 0.07510483939595052
+          },
+          "persistence_offset": {
+            "mae_dex": 0.06432473131870714,
+            "signed_error_dex": -0.0056902609192084576
+          },
+          "mass_sfr_oxygen_offset": {
+            "mae_dex": 0.07046051664363823,
+            "signed_error_dex": -0.0012222709002203665
+          },
+          "mass_sfr_oxygen_affine": {
+            "mae_dex": 0.07032760368618425,
+            "signed_error_dex": -0.00128956380581134
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "mae_dex": 0.08449063941725578,
+            "signed_error_dex": -0.002397018436989982
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "mae_dex": 0.08482261095956513,
+            "signed_error_dex": -0.0021164095546279357
+          }
+        }
+      },
+      "gates": {
+        "offset_attribution_joint_vs_raw": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "mass_sfr_oxygen",
+          "gain_dex": 0.05005968515018416,
+          "positive_boxes": 3,
+          "gate_met": true
+        },
+        "offset_joint_vs_raw_persistence": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "persistence",
+          "gain_dex": 0.0030699742538857996,
+          "positive_boxes": 3,
+          "gate_met": false
+        },
+        "offset_joint_vs_offset_persistence": {
+          "better": "mass_sfr_oxygen_offset",
+          "reference": "persistence_offset",
+          "gain_dex": -0.006135785324931077,
+          "positive_boxes": 0,
+          "gate_met": false
+        },
+        "affine_joint_vs_offset_joint": {
+          "better": "mass_sfr_oxygen_affine",
+          "reference": "mass_sfr_oxygen_offset",
+          "gain_dex": 0.00013291295745398077,
+          "positive_boxes": 3,
+          "gate_met": false,
+          "slope": 1.004649360294416,
+          "interpretation": "scale calibration; positive slope preserves ranks"
+        },
+        "affine_gas_vs_offset_gas": {
+          "better": "mass_sfr_oxygen_gas_affine",
+          "reference": "mass_sfr_oxygen_gas_offset",
+          "gain_dex": -0.00033197154230934595,
+          "positive_boxes": 0,
+          "gate_met": false,
+          "slope": 0.9820678079166745,
+          "interpretation": "scale calibration; positive slope preserves ranks"
+        }
+      },
+      "rank_diagnostics": {
+        "target_by_box": [
+          {
+            "cv": 9,
+            "spearman_rho": {
+              "persistence": 0.8234481150408084,
+              "persistence_offset": 0.8234481150408084,
+              "mass_sfr_oxygen": 0.8386474931986009,
+              "mass_sfr_oxygen_offset": 0.8386474931986009,
+              "mass_sfr_oxygen_affine": 0.8386474931986009,
+              "mass_sfr_oxygen_gas": 0.777602798289934,
+              "mass_sfr_oxygen_gas_offset": 0.777602798289934,
+              "mass_sfr_oxygen_gas_affine": 0.777602798289934
+            }
+          },
+          {
+            "cv": 10,
+            "spearman_rho": {
+              "persistence": 0.893218181170289,
+              "persistence_offset": 0.893218181170289,
+              "mass_sfr_oxygen": 0.8988548493163109,
+              "mass_sfr_oxygen_offset": 0.8988548493163109,
+              "mass_sfr_oxygen_affine": 0.8988548493163109,
+              "mass_sfr_oxygen_gas": 0.8018302974152313,
+              "mass_sfr_oxygen_gas_offset": 0.8018302974152313,
+              "mass_sfr_oxygen_gas_affine": 0.8018302974152313
+            }
+          },
+          {
+            "cv": 11,
+            "spearman_rho": {
+              "persistence": 0.8857953693803525,
+              "persistence_offset": 0.8857953693803525,
+              "mass_sfr_oxygen": 0.866403525426439,
+              "mass_sfr_oxygen_offset": 0.866403525426439,
+              "mass_sfr_oxygen_affine": 0.866403525426439,
+              "mass_sfr_oxygen_gas": 0.7850139398239286,
+              "mass_sfr_oxygen_gas_offset": 0.7850139398239286,
+              "mass_sfr_oxygen_gas_affine": 0.7850139398239286
+            }
+          }
+        ],
+        "target_equal_box_summary": {
+          "persistence": {
+            "equal_box_mean_rho": 0.8674872218638167,
+            "defined_boxes": 3
+          },
+          "persistence_offset": {
+            "equal_box_mean_rho": 0.8674872218638167,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen": {
+            "equal_box_mean_rho": 0.8679686226471168,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_offset": {
+            "equal_box_mean_rho": 0.8679686226471168,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_affine": {
+            "equal_box_mean_rho": 0.8679686226471168,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas": {
+            "equal_box_mean_rho": 0.7881490118430312,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "equal_box_mean_rho": 0.7881490118430312,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "equal_box_mean_rho": 0.7881490118430312,
+            "defined_boxes": 3
+          }
+        },
+        "change_from_departure_by_box": [
+          {
+            "cv": 9,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.49142712786630394,
+              "mass_sfr_oxygen_offset": 0.49142712786630394,
+              "mass_sfr_oxygen_affine": 0.49131675087446564,
+              "mass_sfr_oxygen_gas": 0.5156393315196269,
+              "mass_sfr_oxygen_gas_offset": 0.5156393315196269,
+              "mass_sfr_oxygen_gas_affine": 0.5150983287990673
+            }
+          },
+          {
+            "cv": 10,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.555268179064637,
+              "mass_sfr_oxygen_offset": 0.555268179064637,
+              "mass_sfr_oxygen_affine": 0.5566132047049982,
+              "mass_sfr_oxygen_gas": 0.45823326087731175,
+              "mass_sfr_oxygen_gas_offset": 0.45823326087731175,
+              "mass_sfr_oxygen_gas_affine": 0.45632456842234836
+            }
+          },
+          {
+            "cv": 11,
+            "spearman_rho": {
+              "persistence": null,
+              "persistence_offset": null,
+              "mass_sfr_oxygen": 0.4608345907487535,
+              "mass_sfr_oxygen_offset": 0.4608345907487535,
+              "mass_sfr_oxygen_affine": 0.46115036023702705,
+              "mass_sfr_oxygen_gas": 0.43630249917560193,
+              "mass_sfr_oxygen_gas_offset": 0.43630249917560193,
+              "mass_sfr_oxygen_gas_affine": 0.43421302449212085
+            }
+          }
+        ],
+        "change_from_departure_equal_box_summary": {
+          "persistence": {
+            "equal_box_mean_rho": null,
+            "defined_boxes": 0
+          },
+          "persistence_offset": {
+            "equal_box_mean_rho": null,
+            "defined_boxes": 0
+          },
+          "mass_sfr_oxygen": {
+            "equal_box_mean_rho": 0.5025099658932314,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_offset": {
+            "equal_box_mean_rho": 0.5025099658932314,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_affine": {
+            "equal_box_mean_rho": 0.5030267719388303,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas": {
+            "equal_box_mean_rho": 0.47005836385751354,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_offset": {
+            "equal_box_mean_rho": 0.47005836385751354,
+            "defined_boxes": 3
+          },
+          "mass_sfr_oxygen_gas_affine": {
+            "equal_box_mean_rho": 0.46854530723784543,
+            "defined_boxes": 3
+          }
+        },
+        "raw_joint_target_rho_below_raw_persistence": {
+          "mass_sfr_oxygen": {
+            "boxes": 1,
+            "in_at_least_two_boxes": false
+          },
+          "mass_sfr_oxygen_gas": {
+            "boxes": 3,
+            "in_at_least_two_boxes": true
+          }
+        },
+        "tie_method": "average ranks for exact ties; undefined if either vector is constant"
+      },
+      "observed_object_level_change": [
+        {
+          "cv": 9,
+          "n": 249,
+          "mean_observed_change_dex": 0.030543139796850388,
+          "median_observed_change_dex": 0.034492971174444165,
+          "std_observed_change_dex": 0.13830625830601317,
+          "fraction_positive_change": 0.7550200803212851
+        },
+        {
+          "cv": 10,
+          "n": 210,
+          "mean_observed_change_dex": 0.021370975465347955,
+          "median_observed_change_dex": 0.03884015308506594,
+          "std_observed_change_dex": 0.12913983884497524,
+          "fraction_positive_change": 0.7666666666666667
+        },
+        {
+          "cv": 11,
+          "n": 229,
+          "mean_observed_change_dex": 0.03381467664867509,
+          "median_observed_change_dex": 0.04223097034653378,
+          "std_observed_change_dex": 0.13131174916379593,
+          "fraction_positive_change": 0.7685589519650655
+        }
+      ],
+      "offset_meaning": "prediction correction from observed-minus-predicted error; not an abundance change"
+    }
+  },
+  "limitations": [
+    "Calibration boxes CV6-8 were previously evaluated under P-0027; only CV9-11 are untouched here.",
+    "Boxes, not descendant rows, are the independent units for transfer interpretation.",
+    "Systematic prediction offsets are not physical oxygen changes; object-level changes are summarized separately."
+  ]
+}

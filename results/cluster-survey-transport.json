@@ -1,0 +1,181 @@
+{
+  "protocol": "P-0055",
+  "input_sha256": {
+    "gaia_eso": "9f6ccb075a4c1c406d0015b307c475431b3738618ce26a946bc768ebb2c2ed38",
+    "occaso": "d2c45edcd7c6bb9b804d6db22f3bf32c4823273ddf2d92e782ffdb724410263b"
+  },
+  "gaia_eso": {
+    "native_rows": 62,
+    "unique_name_rows": 62,
+    "ambiguous_name_keys": 0
+  },
+  "occaso": {
+    "native_rows": 36,
+    "unique_name_rows": 36,
+    "ambiguous_name_keys": 0
+  },
+  "shared_names": 5,
+  "available_anchors": 5,
+  "training_clusters": 55,
+  "evaluation_clusters": 31,
+  "support_met": true,
+  "transfer_gate_passed": true,
+  "common_support_clusters": 31,
+  "training_span_radius_kpc_and_iron_dex": [
+    [
+      5.85,
+      -0.45
+    ],
+    [
+      20.58,
+      0.34
+    ]
+  ],
+  "offset_order": [
+    "iron",
+    "yttrium",
+    "barium"
+  ],
+  "offset_dex": [
+    -0.005828289357188182,
+    0.0398949818549995,
+    -0.14906507693296248
+  ],
+  "leave_one_anchor_offset_ranges_dex": [
+    [
+      -0.016334770540764473,
+      0.030331158549582543
+    ],
+    [
+      0.03357143150254089,
+      0.06752415283418872
+    ],
+    [
+      -0.16084081410226259,
+      -0.10630327626938676
+    ]
+  ],
+  "anchor_residual_mae_dex": [
+    0.049314867934555764,
+    0.038574718684500506,
+    0.06725302708242746
+  ],
+  "raw_all": {
+    "clusters": 31,
+    "models": {
+      "median": {
+        "mae_dex": 0.307405696382239,
+        "median_absolute_dex": 0.32136784964708426,
+        "median_signed_dex": 0.09136830741075613
+      },
+      "iron_radius": {
+        "mae_dex": 0.31428906992072037,
+        "median_absolute_dex": 0.22713334555016218,
+        "median_signed_dex": -0.08064811881341843
+      },
+      "augmented": {
+        "mae_dex": 0.4594884840510232,
+        "median_absolute_dex": 0.4936241569795616,
+        "median_signed_dex": -0.4936241569795616
+      }
+    },
+    "augmented_gain_dex": {
+      "median": -0.1520827876687842,
+      "iron_radius": -0.14519941413030285
+    }
+  },
+  "corrected_all": {
+    "clusters": 31,
+    "models": {
+      "median": {
+        "mae_dex": 0.307405696382239,
+        "median_absolute_dex": 0.32136784964708426,
+        "median_signed_dex": 0.09136830741075613
+      },
+      "iron_radius": {
+        "mae_dex": 0.3144294002445308,
+        "median_absolute_dex": 0.2285834255628709,
+        "median_signed_dex": -0.08209819882612716
+      },
+      "augmented": {
+        "mae_dex": 0.1983694349052003,
+        "median_absolute_dex": 0.20046091070909644,
+        "median_signed_dex": -0.1969568275713694
+      }
+    },
+    "augmented_gain_dex": {
+      "median": 0.10903626147703874,
+      "iron_radius": 0.11605996533933052
+    }
+  },
+  "raw_common": {
+    "clusters": 31,
+    "models": {
+      "median": {
+        "mae_dex": 0.307405696382239,
+        "median_absolute_dex": 0.32136784964708426,
+        "median_signed_dex": 0.09136830741075613
+      },
+      "iron_radius": {
+        "mae_dex": 0.31428906992072037,
+        "median_absolute_dex": 0.22713334555016218,
+        "median_signed_dex": -0.08064811881341843
+      },
+      "augmented": {
+        "mae_dex": 0.4594884840510232,
+        "median_absolute_dex": 0.4936241569795616,
+        "median_signed_dex": -0.4936241569795616
+      }
+    },
+    "augmented_gain_dex": {
+      "median": -0.1520827876687842,
+      "iron_radius": -0.14519941413030285
+    }
+  },
+  "corrected_common": {
+    "clusters": 31,
+    "models": {
+      "median": {
+        "mae_dex": 0.307405696382239,
+        "median_absolute_dex": 0.32136784964708426,
+        "median_signed_dex": 0.09136830741075613
+      },
+      "iron_radius": {
+        "mae_dex": 0.3144294002445308,
+        "median_absolute_dex": 0.2285834255628709,
+        "median_signed_dex": -0.08209819882612716
+      },
+      "augmented": {
+        "mae_dex": 0.1983694349052003,
+        "median_absolute_dex": 0.20046091070909644,
+        "median_signed_dex": -0.1969568275713694
+      }
+    },
+    "augmented_gain_dex": {
+      "median": 0.10903626147703874,
+      "iron_radius": 0.11605996533933052
+    }
+  },
+  "leave_one_anchor_common_gain_dex": [
+    {
+      "median": 0.0010791003306437341,
+      "iron_radius": 0.007232177029013298
+    },
+    {
+      "median": 0.06997769917098948,
+      "iron_radius": 0.07725437226940582
+    },
+    {
+      "median": 0.006643600347926937,
+      "iron_radius": 0.013049646282421057
+    },
+    {
+      "median": 0.09461597855378556,
+      "iron_radius": 0.10076905525215513
+    },
+    {
+      "median": 0.13154025639343778,
+      "iron_radius": 0.13881692949185412
+    }
+  ]
+}

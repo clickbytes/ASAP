@@ -1,0 +1,146 @@
+{
+  "protocol": "P-0109",
+  "files": {
+    "camels-tng-be0-groups-072.hdf5": "88530097aea59b6cb0055ee50e67755548f58c7573123f1abf4d8d38656faa8e",
+    "camels-tng-be1-groups-072.hdf5": "9c4e4462676267294824f6d23b84643db1641ef06f4867c72dda43cb2434d721",
+    "camels-tng-be2-groups-072.hdf5": "17f32ce628d1fd4e53613bbe0b05ceadd1780eafea0cf06305d46109a00fe211",
+    "camels-tng-be3-groups-072.hdf5": "5ebd26a3bc0e43eda5d541c661cc416677d3afd4a18081d3dc097d24ce7be697",
+    "camels-tng-be4-groups-072.hdf5": "23c615d4df4ec877958ab508cb70e877c5e6a1de59cfb006e81599f3bebe9034",
+    "camels-tng-be5-groups-072.hdf5": "8bb470377bc73bcc42fa97125090ef51f47cbca2e91f22f6c907bca91f608658",
+    "camels-tng-be0-dm-072.npy": "19ca78a4aa113087ebda9bc57c3dba9755e9574d3aaec300311823d92ee2790f",
+    "camels-tng-be1-dm-072.npy": "6c4da80fa5064db54699c8d812d8ab5c5db39c6e6e0d2531e80a3a76f9b177d2",
+    "camels-tng-be2-dm-072.npy": "d6f44facd24c4fd75dd141cb09dbba1c016f67dda5b50a94665f0bf9b024c7a1",
+    "camels-tng-be3-dm-072.npy": "a73a8861605e69d6d8437d259078878f07cc72f86086fc35d82e4e409f27e5c9",
+    "camels-tng-be4-dm-072.npy": "2ad97b8a114dfde3d6f15ba3b421d56f6fc35a52ee30f444141d1baf5459961c",
+    "camels-tng-be5-dm-072.npy": "d789897b13575780ee5faf6e776544738af1db2533ff50be46e284e316aabcc6"
+  },
+  "group_source_template": "https://users.flatironinstitute.org/~camels/FOF_Subfind/IllustrisTNG/L25n256/BE/BE_{realization}/groups_072.hdf5",
+  "snapshot_transport": [
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_0/snapshot_072.hdf5",
+      "content_length": 3026369889,
+      "etag": "\"641366c9-b462bd61\"",
+      "last_modified": "Thu, 16 Mar 2023 18:58:17 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "19ca78a4aa113087ebda9bc57c3dba9755e9574d3aaec300311823d92ee2790f",
+      "file": "camels-tng-be0-dm-072.npy",
+      "transferred_bytes": 22444328,
+      "range_requests": 7,
+      "runtime_seconds": 3.5706959000090137
+    },
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_1/snapshot_072.hdf5",
+      "content_length": 3024184108,
+      "etag": "\"64136276-b441632c\"",
+      "last_modified": "Thu, 16 Mar 2023 18:39:50 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "6c4da80fa5064db54699c8d812d8ab5c5db39c6e6e0d2531e80a3a76f9b177d2",
+      "file": "camels-tng-be1-dm-072.npy",
+      "transferred_bytes": 22426262,
+      "range_requests": 7,
+      "runtime_seconds": 3.700848100008443
+    },
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_2/snapshot_072.hdf5",
+      "content_length": 3024532025,
+      "etag": "\"64135d8a-b446b239\"",
+      "last_modified": "Thu, 16 Mar 2023 18:18:50 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "d6f44facd24c4fd75dd141cb09dbba1c016f67dda5b50a94665f0bf9b024c7a1",
+      "file": "camels-tng-be2-dm-072.npy",
+      "transferred_bytes": 22400116,
+      "range_requests": 7,
+      "runtime_seconds": 4.465262600017013
+    },
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_3/snapshot_072.hdf5",
+      "content_length": 3025873047,
+      "etag": "\"64136485-b45b2897\"",
+      "last_modified": "Thu, 16 Mar 2023 18:48:37 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "a73a8861605e69d6d8437d259078878f07cc72f86086fc35d82e4e409f27e5c9",
+      "file": "camels-tng-be3-dm-072.npy",
+      "transferred_bytes": 22426890,
+      "range_requests": 7,
+      "runtime_seconds": 4.369335800001863
+    },
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_4/snapshot_072.hdf5",
+      "content_length": 3022715611,
+      "etag": "\"64136b51-b42afadb\"",
+      "last_modified": "Thu, 16 Mar 2023 19:17:37 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "2ad97b8a114dfde3d6f15ba3b421d56f6fc35a52ee30f444141d1baf5459961c",
+      "file": "camels-tng-be4-dm-072.npy",
+      "transferred_bytes": 22421132,
+      "range_requests": 7,
+      "runtime_seconds": 3.955753799993545
+    },
+    {
+      "url": "https://users.flatironinstitute.org/~camels/Sims/IllustrisTNG/L25n256/BE/BE_5/snapshot_072.hdf5",
+      "content_length": 3019996226,
+      "etag": "\"641364b1-b4017c42\"",
+      "last_modified": "Thu, 16 Mar 2023 18:49:21 GMT",
+      "dataset": "/PartType1/ParticleIDs",
+      "id_dtype": "uint32",
+      "id_count": 16777216,
+      "hdf5_storage": {
+        "file_offset": null,
+        "chunks": [
+          16777216
+        ],
+        "compression": "gzip"
+      },
+      "sha256": "d789897b13575780ee5faf6e776544738af1db2533ff50be46e284e316aabcc6",
+      "file": "camels-tng-be5-dm-072.npy",
+      "transferred_bytes": 22409303,
+      "range_requests": 7,
+      "runtime_seconds": 4.940387999988161
+    }
+  ]
+}

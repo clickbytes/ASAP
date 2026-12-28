@@ -1,0 +1,852 @@
+{
+  "protocol": "P-0114",
+  "coordinates": [
+    "fe_h",
+    "ca_fe"
+  ],
+  "pins": {
+    "protocol": "P-0114",
+    "inputs": {
+      "analysis/gaia-rvs-chemical-tag.py": "eb81df6dafb49b984b6e4ef1e31c82d69006d724bbf6f64aecae79963051ba62",
+      "analysis/solar-fingerprint-cross-survey.py": "28cbb7df1e5afd22a700ff4535b40fd57ae154b669fadbe25b52d2673edb8af3",
+      "research/gaia-rvs-chem-input-hashes.json": "50e7a7f7864213f665a7d8fcb9db8fdac159dac623ea846b53131e4a39dd8929",
+      "research/gaia-rvs-chemical-roster-pin.json": "b7414dd1037dd97bee00e9c5f8031c88cf93b8ce301f833b16e5f8d1f90f5e40",
+      "research/solar-fingerprint-cross-survey-hashes.json": "2cdf9d706054f5a13dd70e4a7e3a20bccaf6af6fa17127b4c303e3afd8bef765"
+    }
+  },
+  "same_roster_as_p0084": true,
+  "tracers": {
+    "dwarfs": {
+      "selection": {
+        "roster": 7788,
+        "returned": 7788,
+        "valid_gaia_tracer": 2732,
+        "first_13_flags": 1773,
+        "iron_flags": 785,
+        "calcium_flags": 785,
+        "joint_abundance_and_ra_support": 775
+      },
+      "primary_dwarf_test": true,
+      "support_met": true,
+      "folds": [
+        {
+          "fold": 0,
+          "heldout_rows": 194,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.00034339725971221924,
+              0.0011470280587673187
+            ],
+            [
+              0.06913791775703432,
+              -0.10981811076402664
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 141,
+                "triple_intersection_positive": 68,
+                "triple_jaccard": 0.48226950354609927,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8359375
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5481481481481482
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5259259259259259
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 136,
+                "triple_intersection_positive": 42,
+                "triple_jaccard": 0.3088235294117647,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7874015748031497
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.34375
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.36885245901639346
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 141,
+                "triple_intersection_positive": 72,
+                "triple_jaccard": 0.5106382978723404,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8359375
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5661764705882353
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5671641791044776
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 140,
+                "triple_intersection_positive": 57,
+                "triple_jaccard": 0.40714285714285714,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7874015748031497
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.44776119402985076
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.4881889763779528
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "heldout_rows": 193,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.3187527656555176e-05,
+              0.000132719986140728
+            ],
+            [
+              0.07492185354232792,
+              -0.11313404865562916
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 134,
+                "triple_intersection_positive": 61,
+                "triple_jaccard": 0.4552238805970149,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8145161290322581
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5396825396825397
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5038167938931297
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 129,
+                "triple_intersection_positive": 39,
+                "triple_jaccard": 0.3023255813953488,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7355371900826446
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.391304347826087
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.36065573770491804
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 141,
+                "triple_intersection_positive": 66,
+                "triple_jaccard": 0.46808510638297873,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8145161290322581
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5413533834586466
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5182481751824818
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 139,
+                "triple_intersection_positive": 51,
+                "triple_jaccard": 0.3669064748201439,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7355371900826446
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.46825396825396826
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.4253731343283582
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "heldout_rows": 194,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.003235846757888794,
+              0.00036384351551532745
+            ],
+            [
+              0.07621471613645553,
+              -0.10898189075291156
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 133,
+                "triple_intersection_positive": 56,
+                "triple_jaccard": 0.42105263157894735,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8173913043478261
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.4793388429752066
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.46153846153846156
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 127,
+                "triple_intersection_positive": 37,
+                "triple_jaccard": 0.29133858267716534,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7699115044247787
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.35964912280701755
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.325
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 131,
+                "triple_intersection_positive": 59,
+                "triple_jaccard": 0.45038167938931295,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8245614035087719
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5213675213675214
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.46875
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 126,
+                "triple_intersection_positive": 48,
+                "triple_jaccard": 0.38095238095238093,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7767857142857143
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.4690265486725664
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.4083333333333333
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "heldout_rows": 194,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.004541344940662384,
+              0.00157826766371727
+            ],
+            [
+              0.06517245382070541,
+              -0.10836933471262455
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 148,
+                "triple_intersection_positive": 69,
+                "triple_jaccard": 0.46621621621621623,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8125
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5140845070422535
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5357142857142857
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 139,
+                "triple_intersection_positive": 47,
+                "triple_jaccard": 0.3381294964028777,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.76
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.3828125
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.40476190476190477
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 148,
+                "triple_intersection_positive": 75,
+                "triple_jaccard": 0.5067567567567568,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8188976377952756
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5492957746478874
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5755395683453237
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 142,
+                "triple_intersection_positive": 60,
+                "triple_jaccard": 0.4225352112676056,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7661290322580645
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.4626865671641791
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5116279069767442
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "ra_cut_degrees": [
+        80.3806275,
+        95.613647,
+        129.64250099999998
+      ],
+      "equal_fold_agreement": {
+        "raw": {
+          "iron_only": {
+            "triple_jaccard": 0.4561905579845694,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.8200862333450211,
+              "GALAH_Gaia": 0.520313509462037,
+              "APOGEE_Gaia": 0.5067488667679507
+            }
+          },
+          "iron_calcium": {
+            "triple_jaccard": 0.31015429747178913,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.7632125673276433,
+              "GALAH_Gaia": 0.3693789926582761,
+              "APOGEE_Gaia": 0.36481752537080403
+            }
+          }
+        },
+        "calibrated": {
+          "iron_only": {
+            "triple_jaccard": 0.4839654601003472,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.8234781675840763,
+              "GALAH_Gaia": 0.5445482875155727,
+              "APOGEE_Gaia": 0.5324254806580708
+            }
+          },
+          "iron_calcium": {
+            "triple_jaccard": 0.39438423104574694,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.7664633778573933,
+              "GALAH_Gaia": 0.46193206953014115,
+              "APOGEE_Gaia": 0.4583808377540971
+            }
+          }
+        }
+      },
+      "registered_replication": false
+    },
+    "giants": {
+      "selection": {
+        "roster": 11030,
+        "returned": 11030,
+        "valid_gaia_tracer": 7286,
+        "first_13_flags": 6583,
+        "iron_flags": 3617,
+        "calcium_flags": 3617,
+        "joint_abundance_and_ra_support": 3488
+      },
+      "primary_dwarf_test": false,
+      "support_met": true,
+      "folds": [
+        {
+          "fold": 0,
+          "heldout_rows": 872,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0009592855349183083,
+              -0.0004006265662610531
+            ],
+            [
+              0.1705605135858059,
+              0.03446867432445287
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 473,
+                "triple_intersection_positive": 119,
+                "triple_jaccard": 0.25158562367864695,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8171021377672208
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.29213483146067415
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.2834467120181406
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 459,
+                "triple_intersection_positive": 100,
+                "triple_jaccard": 0.2178649237472767,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7530266343825666
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.2634146341463415
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.2646370023419204
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 514,
+                "triple_intersection_positive": 262,
+                "triple_jaccard": 0.5097276264591439,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8123515439429929
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5734406438631791
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5670731707317073
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 500,
+                "triple_intersection_positive": 230,
+                "triple_jaccard": 0.46,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7481840193704601
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.523109243697479
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5618448637316562
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "heldout_rows": 872,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0025184378027915955,
+              -0.0026189591735601425
+            ],
+            [
+              0.1753333802521229,
+              0.03149836886674166
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 514,
+                "triple_intersection_positive": 138,
+                "triple_jaccard": 0.26848249027237353,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8675496688741722
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.3118712273641851
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.2857142857142857
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 495,
+                "triple_intersection_positive": 128,
+                "triple_jaccard": 0.2585858585858586,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8497757847533632
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.298728813559322
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.288135593220339
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 551,
+                "triple_intersection_positive": 309,
+                "triple_jaccard": 0.5607985480943739,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8640350877192983
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.6108007448789572
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5981132075471698
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 529,
+                "triple_intersection_positive": 295,
+                "triple_jaccard": 0.55765595463138,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8463251670378619
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.6062378167641326
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.6137254901960785
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "heldout_rows": 872,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0002812948077917099,
+              -9.47713851928711e-05
+            ],
+            [
+              0.17472177565097813,
+              0.036740149073302746
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 560,
+                "triple_intersection_positive": 130,
+                "triple_jaccard": 0.23214285714285715,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8080808080808081
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.288135593220339
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.26003824091778205
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 545,
+                "triple_intersection_positive": 120,
+                "triple_jaccard": 0.22018348623853212,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8008213552361396
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.26666666666666666
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.25393700787401574
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 594,
+                "triple_intersection_positive": 304,
+                "triple_jaccard": 0.5117845117845118,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8101010101010101
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5818815331010453
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5646017699115045
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 573,
+                "triple_intersection_positive": 289,
+                "triple_jaccard": 0.5043630017452007,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8028747433264887
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5662431941923775
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5716911764705882
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "heldout_rows": 872,
+          "supported": true,
+          "training_offsets_dex": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.003383766859769821,
+              0.0006067994982004166
+            ],
+            [
+              0.17350314602255823,
+              0.03521460447460413
+            ]
+          ],
+          "agreement": {
+            "raw": {
+              "iron_only": {
+                "triple_union_positive": 539,
+                "triple_intersection_positive": 145,
+                "triple_jaccard": 0.2690166975881262,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8362068965517241
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.3238095238095238
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.3013698630136986
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 520,
+                "triple_intersection_positive": 132,
+                "triple_jaccard": 0.25384615384615383,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7995642701525054
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.3034623217922607
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.3006134969325153
+                  }
+                }
+              }
+            },
+            "calibrated": {
+              "iron_only": {
+                "triple_union_positive": 545,
+                "triple_intersection_positive": 292,
+                "triple_jaccard": 0.5357798165137615,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.8315334773218143
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.6108007448789572
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.5828571428571429
+                  }
+                }
+              },
+              "iron_calcium": {
+                "triple_union_positive": 525,
+                "triple_intersection_positive": 272,
+                "triple_jaccard": 0.518095238095238,
+                "pairs": {
+                  "GALAH_APOGEE": {
+                    "jaccard": 0.7947598253275109
+                  },
+                  "GALAH_Gaia": {
+                    "jaccard": 0.5941176470588235
+                  },
+                  "APOGEE_Gaia": {
+                    "jaccard": 0.594059405940594
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "ra_cut_degrees": [
+        82.32469474999999,
+        98.9655835,
+        129.87404175
+      ],
+      "equal_fold_agreement": {
+        "raw": {
+          "iron_only": {
+            "triple_jaccard": 0.2553069171705009,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.8322348778184813,
+              "GALAH_Gaia": 0.30398779396368053,
+              "APOGEE_Gaia": 0.28264227541597675
+            }
+          },
+          "iron_calcium": {
+            "triple_jaccard": 0.23762010560445532,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.8007970111311437,
+              "GALAH_Gaia": 0.2830681090411477,
+              "APOGEE_Gaia": 0.2768307750921976
+            }
+          }
+        },
+        "calibrated": {
+          "iron_only": {
+            "triple_jaccard": 0.5295226257129477,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.829505279771279,
+              "GALAH_Gaia": 0.5942309166805346,
+              "APOGEE_Gaia": 0.578161322761881
+            }
+          },
+          "iron_calcium": {
+            "triple_jaccard": 0.5100285486179547,
+            "pairwise_jaccard": {
+              "GALAH_APOGEE": 0.7980359387655803,
+              "GALAH_Gaia": 0.5724269754282032,
+              "APOGEE_Gaia": 0.5853302340847293
+            }
+          }
+        }
+      },
+      "registered_replication": false
+    }
+  },
+  "synthetic_assertions": 7,
+  "runtime_seconds": 3.9847158000047784
+}

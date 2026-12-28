@@ -93,3 +93,10 @@ No new dataset was downloaded or reanalyzed; no full-text systematic review or e
 | S48 | [ROARS](https://arxiv.org/abs/2502.11134) and [GRRIS](https://arxiv.org/abs/2410.09881) | Paper abstracts | Astronomical precedents for resource-constrained follow-up and distributed telescope scheduling. Their performance numbers do not enter the ASAP replay. |
 
 [Survey acknowledgments, licenses, exact source manifests and reproduction commands](../results/nebulae/README.md)
+
+## External field for masked-line validation
+
+| ID | Source | Reading level | Use |
+|---|---|---|---|
+| S49 | [CEERS DR0.7](https://ceers.github.io/dr07.html) and [STScI programme 1345](https://www.stsci.edu/jwst/science-execution/approved-programs/dd-ers/program-1345) | Release documentation and programme record | Candidate independent sky field and primary source for medium-grating reductions and aperture metadata. The published CSV endpoints timed out during the session. |
+| S50 | [DAWN NIRSpec archive](https://dawn-cph.github.io/dja/spectroscopy/nirspec/) and [API](https://dawn-cph.github.io/dja/general/api_summary/) | Archive documentation and two extraction-metadata queries | Secondary reduction view and metadata access check. Two local coordinate queries returned CEERS prism entries only. |

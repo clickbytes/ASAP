@@ -1,0 +1,514 @@
+{
+  "protocol": "P-0027",
+  "scope": "fixed IllustrisTNG-to-Astrid simulation-family transfer; not observational validation",
+  "training_boxes": [
+    0,
+    1,
+    2
+  ],
+  "transfer_boxes": [
+    6,
+    7,
+    8
+  ],
+  "input_sha256": {
+    "IllustrisTNG_training": {
+      "camels-tng-cv0-tree.hdf5": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+      "camels-tng-cv1-tree.hdf5": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+      "camels-tng-cv2-tree.hdf5": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4"
+    },
+    "Astrid_transfer": {
+      "camels-astrid-cv6-tree.hdf5": "c68c29da42940ece12b3fad0deb10efb4b16aba12343b78d9eff86f4c1be87bb",
+      "camels-astrid-cv7-tree.hdf5": "ea1701c13ab0a5ab3c1aade9725411a2a5ffb1694d4eae367d5abffc91e7f0f7",
+      "camels-astrid-cv8-tree.hdf5": "2c06b2d188fb6e8951eb98a56ecdb63deca5e80eccac9c5409247e0fb83c7235"
+    }
+  },
+  "verified_schema": {
+    "IllustrisTNG_training": [
+      {
+        "file": "camels-tng-cv0-tree.hdf5",
+        "rows": 129014,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      },
+      {
+        "file": "camels-tng-cv1-tree.hdf5",
+        "rows": 135975,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      },
+      {
+        "file": "camels-tng-cv2-tree.hdf5",
+        "rows": 135940,
+        "snapshot_count": 34,
+        "snapshot_range": [
+          0,
+          33
+        ],
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ]
+      }
+    ],
+    "Astrid_transfer": [
+      {
+        "file": "camels-astrid-cv6-tree.hdf5",
+        "rows": 731124,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      {
+        "file": "camels-astrid-cv7-tree.hdf5",
+        "rows": 730928,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      },
+      {
+        "file": "camels-astrid-cv8-tree.hdf5",
+        "rows": 748142,
+        "snapshot_count": 91,
+        "snapshot_range": [
+          0,
+          90
+        ],
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ]
+      }
+    ]
+  },
+  "element_field_sources": {
+    "IllustrisTNG": "https://www.tng-project.org/data/docs/specifications/",
+    "Astrid": "https://astrid.psc.edu/data-structure/"
+  },
+  "departure_horizons": {
+    "24": {
+      "tng_departure_snapshot": 24,
+      "astrid_departure_snapshot": 72,
+      "astrid_target_snapshot": 90,
+      "results": {
+        "training_counts": [
+          {
+            "target_rows": 2469,
+            "missing_link": 263,
+            "skipped_snapshot": 5,
+            "eligible_departures": 272,
+            "unavailable_target": 78,
+            "departure_selection": 1929,
+            "scored": 194,
+            "target_availability_fraction": 0.7132352941176471
+          },
+          {
+            "target_rows": 2572,
+            "missing_link": 283,
+            "skipped_snapshot": 2,
+            "eligible_departures": 288,
+            "unavailable_target": 83,
+            "departure_selection": 1999,
+            "scored": 205,
+            "target_availability_fraction": 0.7118055555555556
+          },
+          {
+            "target_rows": 2568,
+            "missing_link": 294,
+            "skipped_snapshot": 10,
+            "eligible_departures": 273,
+            "unavailable_target": 68,
+            "departure_selection": 1991,
+            "scored": 205,
+            "target_availability_fraction": 0.7509157509157509
+          }
+        ],
+        "heldout_boxes": [
+          {
+            "cv": 6,
+            "counts": {
+              "target_rows": 5918,
+              "missing_link": 342,
+              "skipped_snapshot": 18,
+              "eligible_departures": 295,
+              "departure_selection": 5263,
+              "unavailable_target": 112,
+              "scored": 183,
+              "target_availability_fraction": 0.6203389830508474
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.2123248928205985,
+                "signed_error_dex": 0.20062461754066885
+              },
+              "persistence": {
+                "mae_dex": 0.1258280879327146,
+                "signed_error_dex": -0.0716348870733091
+              },
+              "mass_sfr": {
+                "mae_dex": 0.20274112774872585,
+                "signed_error_dex": 0.20003396782680852
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.17702106350695912,
+                "signed_error_dex": 0.1731599238393987
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.16818320724369099,
+                "signed_error_dex": 0.15980842971649928
+              }
+            }
+          },
+          {
+            "cv": 7,
+            "counts": {
+              "target_rows": 5900,
+              "missing_link": 329,
+              "skipped_snapshot": 16,
+              "eligible_departures": 289,
+              "unavailable_target": 116,
+              "departure_selection": 5266,
+              "scored": 173,
+              "target_availability_fraction": 0.5986159169550173
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.18712527395323925,
+                "signed_error_dex": 0.1697816951835022
+              },
+              "persistence": {
+                "mae_dex": 0.13219616392556052,
+                "signed_error_dex": -0.08043441370729781
+              },
+              "mass_sfr": {
+                "mae_dex": 0.18104953905990953,
+                "signed_error_dex": 0.17846911044652666
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.15776774779853137,
+                "signed_error_dex": 0.15276957319623047
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.14461336346935458,
+                "signed_error_dex": 0.1315374547408147
+              }
+            }
+          },
+          {
+            "cv": 8,
+            "counts": {
+              "target_rows": 6315,
+              "missing_link": 368,
+              "skipped_snapshot": 13,
+              "eligible_departures": 325,
+              "unavailable_target": 117,
+              "departure_selection": 5609,
+              "scored": 208,
+              "target_availability_fraction": 0.64
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.2091807850842355,
+                "signed_error_dex": 0.19893095534809202
+              },
+              "persistence": {
+                "mae_dex": 0.13003141520984313,
+                "signed_error_dex": -0.088342644161515
+              },
+              "mass_sfr": {
+                "mae_dex": 0.19860544587509846,
+                "signed_error_dex": 0.196277669326252
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.17543445178897385,
+                "signed_error_dex": 0.16780861373972009
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.16163466211659883,
+                "signed_error_dex": 0.14841377163505337
+              }
+            }
+          }
+        ],
+        "training_ranks": {
+          "mass_sfr": 3,
+          "mass_sfr_oxygen": 4,
+          "mass_sfr_oxygen_gas": 5
+        },
+        "equal_box_mean_mae_dex": {
+          "training_median": 0.20287698395269108,
+          "persistence": 0.12935188902270608,
+          "mass_sfr": 0.1941320375612446,
+          "mass_sfr_oxygen": 0.1700744210314881,
+          "mass_sfr_oxygen_gas": 0.15814374427654812
+        },
+        "candidate_gain_dex": 0.011930676754939981,
+        "candidate_positive_boxes": 3,
+        "support_met": true,
+        "gate_met": true,
+        "heldout_family": "Astrid",
+        "heldout_box_ids": [
+          6,
+          7,
+          8
+        ],
+        "training_family": "IllustrisTNG",
+        "transport_gain_over_persistence_dex": -0.04072253200878203,
+        "transport_positive_boxes": 0,
+        "transport_gate_met": false,
+        "secondary_gas_increment_gate_met": true
+      }
+    },
+    "29": {
+      "tng_departure_snapshot": 29,
+      "astrid_departure_snapshot": 82,
+      "astrid_target_snapshot": 90,
+      "results": {
+        "training_counts": [
+          {
+            "target_rows": 2469,
+            "missing_link": 160,
+            "skipped_snapshot": 6,
+            "eligible_departures": 283,
+            "unavailable_target": 47,
+            "departure_selection": 2020,
+            "scored": 236,
+            "target_availability_fraction": 0.833922261484099
+          },
+          {
+            "target_rows": 2572,
+            "skipped_snapshot": 7,
+            "missing_link": 184,
+            "eligible_departures": 296,
+            "unavailable_target": 45,
+            "departure_selection": 2085,
+            "scored": 251,
+            "target_availability_fraction": 0.847972972972973
+          },
+          {
+            "target_rows": 2568,
+            "skipped_snapshot": 12,
+            "missing_link": 172,
+            "departure_selection": 2105,
+            "eligible_departures": 279,
+            "unavailable_target": 33,
+            "scored": 246,
+            "target_availability_fraction": 0.8817204301075269
+          }
+        ],
+        "heldout_boxes": [
+          {
+            "cv": 6,
+            "counts": {
+              "target_rows": 5918,
+              "missing_link": 212,
+              "skipped_snapshot": 26,
+              "eligible_departures": 262,
+              "departure_selection": 5418,
+              "unavailable_target": 61,
+              "scored": 201,
+              "target_availability_fraction": 0.767175572519084
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.20843762724068815,
+                "signed_error_dex": 0.19268442378706663
+              },
+              "persistence": {
+                "mae_dex": 0.07093793249774351,
+                "signed_error_dex": -0.021979010260363536
+              },
+              "mass_sfr": {
+                "mae_dex": 0.19754176715725857,
+                "signed_error_dex": 0.1947740656905726
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.12038287978633747,
+                "signed_error_dex": 0.10645426427139287
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.10635291391205341,
+                "signed_error_dex": 0.07844242795287615
+              }
+            }
+          },
+          {
+            "cv": 7,
+            "counts": {
+              "target_rows": 5900,
+              "missing_link": 193,
+              "skipped_snapshot": 18,
+              "eligible_departures": 240,
+              "departure_selection": 5449,
+              "unavailable_target": 50,
+              "scored": 190,
+              "target_availability_fraction": 0.7916666666666666
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.19067538470366466,
+                "signed_error_dex": 0.1687994322328693
+              },
+              "persistence": {
+                "mae_dex": 0.07168121830370439,
+                "signed_error_dex": -0.014652032588073871
+              },
+              "mass_sfr": {
+                "mae_dex": 0.18979343180947986,
+                "signed_error_dex": 0.1876837538747449
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.11495461983299521,
+                "signed_error_dex": 0.10693555981633948
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.09908890890115013,
+                "signed_error_dex": 0.07506981454341541
+              }
+            }
+          },
+          {
+            "cv": 8,
+            "counts": {
+              "target_rows": 6315,
+              "missing_link": 199,
+              "skipped_snapshot": 12,
+              "departure_selection": 5796,
+              "eligible_departures": 308,
+              "unavailable_target": 71,
+              "scored": 237,
+              "target_availability_fraction": 0.7694805194805194
+            },
+            "metrics": {
+              "training_median": {
+                "mae_dex": 0.21152343598679607,
+                "signed_error_dex": 0.19803809602707112
+              },
+              "persistence": {
+                "mae_dex": 0.07144646076054148,
+                "signed_error_dex": -0.03202696630481261
+              },
+              "mass_sfr": {
+                "mae_dex": 0.20244225916901262,
+                "signed_error_dex": 0.20049315929915007
+              },
+              "mass_sfr_oxygen": {
+                "mae_dex": 0.12138928431228231,
+                "signed_error_dex": 0.10601510794672629
+              },
+              "mass_sfr_oxygen_gas": {
+                "mae_dex": 0.10551851431867869,
+                "signed_error_dex": 0.07899333100253145
+              }
+            }
+          }
+        ],
+        "training_ranks": {
+          "mass_sfr": 3,
+          "mass_sfr_oxygen": 4,
+          "mass_sfr_oxygen_gas": 5
+        },
+        "equal_box_mean_mae_dex": {
+          "training_median": 0.20354548264371627,
+          "persistence": 0.07135520385399645,
+          "mass_sfr": 0.19659248604525034,
+          "mass_sfr_oxygen": 0.118908927977205,
+          "mass_sfr_oxygen_gas": 0.10365344571062741
+        },
+        "candidate_gain_dex": 0.015255482266577585,
+        "candidate_positive_boxes": 3,
+        "support_met": true,
+        "gate_met": true,
+        "heldout_family": "Astrid",
+        "heldout_box_ids": [
+          6,
+          7,
+          8
+        ],
+        "training_family": "IllustrisTNG",
+        "transport_gain_over_persistence_dex": -0.04755372412320854,
+        "transport_positive_boxes": 0,
+        "transport_gate_met": false,
+        "secondary_gas_increment_gate_met": true
+      }
+    }
+  },
+  "interpretation_limit": "Differences include feedback prescription, output cadence, and progenitor samples."
+}

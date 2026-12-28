@@ -1,0 +1,828 @@
+{
+  "protocol": "P-0047",
+  "scheduled_events": 325,
+  "source_hashes": {
+    "des-sn5yr-HEAD.fits.gz": "4396d427c1a1f064be4f9cb81669d0179bbbbaacca0b009391ab2e0aaccdbfb5",
+    "des-sn5yr-PHOT.fits.gz": "10248f0364e90f88626ef19cf5ecf052500bbcbfd27f14f8b94cf8ffbc7dd01c"
+  },
+  "selected_real_flux_values_read": false,
+  "supported_pairs": 32,
+  "pairs": [
+    {
+      "seed": 47000,
+      "coefficient_estimates_by_input_0_1": [
+        0.1287796006540522,
+        1.0515153359803138
+      ],
+      "detected_events_by_input_0_1": [
+        280,
+        282
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 16,
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 45,
+          "low_observed_support": 26
+        },
+        {
+          "invalid_fit_or_bound": 21,
+          "insufficient_peak_bracketing": 48,
+          "no_supported_band": 43,
+          "low_observed_support": 22
+        }
+      ]
+    },
+    {
+      "seed": 47001,
+      "coefficient_estimates_by_input_0_1": [
+        0.008786611745741385,
+        0.9839430781926319
+      ],
+      "detected_events_by_input_0_1": [
+        275,
+        275
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 48,
+          "invalid_fit_or_bound": 18,
+          "no_supported_band": 50,
+          "low_observed_support": 41
+        },
+        {
+          "insufficient_peak_bracketing": 53,
+          "invalid_fit_or_bound": 21,
+          "no_supported_band": 50,
+          "low_observed_support": 31
+        }
+      ]
+    },
+    {
+      "seed": 47002,
+      "coefficient_estimates_by_input_0_1": [
+        0.0010116786986834703,
+        1.0188763756725456
+      ],
+      "detected_events_by_input_0_1": [
+        279,
+        279
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 18,
+          "insufficient_peak_bracketing": 45,
+          "no_supported_band": 46,
+          "low_observed_support": 38
+        },
+        {
+          "invalid_fit_or_bound": 23,
+          "insufficient_peak_bracketing": 40,
+          "no_supported_band": 46,
+          "low_observed_support": 34
+        }
+      ]
+    },
+    {
+      "seed": 47003,
+      "coefficient_estimates_by_input_0_1": [
+        -0.023552522977608365,
+        0.9661310770137741
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        280
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 53,
+          "no_supported_band": 49,
+          "low_observed_support": 32,
+          "invalid_fit_or_bound": 16
+        },
+        {
+          "insufficient_peak_bracketing": 49,
+          "no_supported_band": 45,
+          "low_observed_support": 25,
+          "invalid_fit_or_bound": 22
+        }
+      ]
+    },
+    {
+      "seed": 47004,
+      "coefficient_estimates_by_input_0_1": [
+        -0.22056397694710347,
+        0.8573735238281218
+      ],
+      "detected_events_by_input_0_1": [
+        280,
+        279
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "no_supported_band": 45,
+          "insufficient_peak_bracketing": 48,
+          "low_observed_support": 34
+        },
+        {
+          "invalid_fit_or_bound": 19,
+          "no_supported_band": 46,
+          "insufficient_peak_bracketing": 52,
+          "low_observed_support": 28
+        }
+      ]
+    },
+    {
+      "seed": 47005,
+      "coefficient_estimates_by_input_0_1": [
+        -0.17095502446342367,
+        0.8267331124292355
+      ],
+      "detected_events_by_input_0_1": [
+        275,
+        278
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 55,
+          "no_supported_band": 50,
+          "low_observed_support": 36,
+          "invalid_fit_or_bound": 12
+        },
+        {
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 47,
+          "low_observed_support": 31,
+          "invalid_fit_or_bound": 14
+        }
+      ]
+    },
+    {
+      "seed": 47006,
+      "coefficient_estimates_by_input_0_1": [
+        -0.024116612952119133,
+        0.9613409013814561
+      ],
+      "detected_events_by_input_0_1": [
+        280,
+        281
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 54,
+          "no_supported_band": 45,
+          "invalid_fit_or_bound": 15,
+          "low_observed_support": 24
+        },
+        {
+          "invalid_fit_or_bound": 15,
+          "insufficient_peak_bracketing": 53,
+          "no_supported_band": 44,
+          "low_observed_support": 19
+        }
+      ]
+    },
+    {
+      "seed": 47007,
+      "coefficient_estimates_by_input_0_1": [
+        -0.039730186881825856,
+        1.0055867608907327
+      ],
+      "detected_events_by_input_0_1": [
+        272,
+        276
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 58,
+          "invalid_fit_or_bound": 16,
+          "no_supported_band": 53,
+          "low_observed_support": 35
+        },
+        {
+          "insufficient_peak_bracketing": 53,
+          "invalid_fit_or_bound": 19,
+          "no_supported_band": 49,
+          "low_observed_support": 29
+        }
+      ]
+    },
+    {
+      "seed": 47008,
+      "coefficient_estimates_by_input_0_1": [
+        -0.07907083442295704,
+        0.9100504305775827
+      ],
+      "detected_events_by_input_0_1": [
+        271,
+        274
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 16,
+          "insufficient_peak_bracketing": 57,
+          "no_supported_band": 54,
+          "low_observed_support": 35
+        },
+        {
+          "invalid_fit_or_bound": 21,
+          "insufficient_peak_bracketing": 54,
+          "no_supported_band": 51,
+          "low_observed_support": 24
+        }
+      ]
+    },
+    {
+      "seed": 47009,
+      "coefficient_estimates_by_input_0_1": [
+        -0.01852960286728585,
+        1.0174794470399136
+      ],
+      "detected_events_by_input_0_1": [
+        273,
+        276
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 20,
+          "insufficient_peak_bracketing": 56,
+          "no_supported_band": 52,
+          "low_observed_support": 28
+        },
+        {
+          "invalid_fit_or_bound": 23,
+          "insufficient_peak_bracketing": 55,
+          "no_supported_band": 49,
+          "low_observed_support": 22
+        }
+      ]
+    },
+    {
+      "seed": 47010,
+      "coefficient_estimates_by_input_0_1": [
+        0.04010997726536909,
+        0.9630199860397076
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        280
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 20,
+          "insufficient_peak_bracketing": 43,
+          "no_supported_band": 49,
+          "low_observed_support": 27
+        },
+        {
+          "invalid_fit_or_bound": 26,
+          "insufficient_peak_bracketing": 43,
+          "no_supported_band": 45,
+          "low_observed_support": 25
+        }
+      ]
+    },
+    {
+      "seed": 47011,
+      "coefficient_estimates_by_input_0_1": [
+        -0.013401862980650834,
+        1.0018695963229192
+      ],
+      "detected_events_by_input_0_1": [
+        277,
+        280
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 19,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 48,
+          "low_observed_support": 36
+        },
+        {
+          "insufficient_peak_bracketing": 45,
+          "no_supported_band": 45,
+          "low_observed_support": 25,
+          "invalid_fit_or_bound": 27
+        }
+      ]
+    },
+    {
+      "seed": 47012,
+      "coefficient_estimates_by_input_0_1": [
+        -0.11531753768147947,
+        0.8138587157541812
+      ],
+      "detected_events_by_input_0_1": [
+        277,
+        281
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 48,
+          "low_observed_support": 41,
+          "invalid_fit_or_bound": 12
+        },
+        {
+          "insufficient_peak_bracketing": 49,
+          "no_supported_band": 44,
+          "low_observed_support": 32,
+          "invalid_fit_or_bound": 15
+        }
+      ]
+    },
+    {
+      "seed": 47013,
+      "coefficient_estimates_by_input_0_1": [
+        -0.07760723594167006,
+        0.9222614535040625
+      ],
+      "detected_events_by_input_0_1": [
+        274,
+        282
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 17,
+          "no_supported_band": 51,
+          "insufficient_peak_bracketing": 50,
+          "low_observed_support": 40
+        },
+        {
+          "invalid_fit_or_bound": 19,
+          "no_supported_band": 43,
+          "low_observed_support": 33,
+          "insufficient_peak_bracketing": 44
+        }
+      ]
+    },
+    {
+      "seed": 47014,
+      "coefficient_estimates_by_input_0_1": [
+        -0.03419174818968824,
+        0.9091010574843783
+      ],
+      "detected_events_by_input_0_1": [
+        277,
+        275
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "no_supported_band": 48,
+          "insufficient_peak_bracketing": 48,
+          "low_observed_support": 34
+        },
+        {
+          "invalid_fit_or_bound": 29,
+          "no_supported_band": 50,
+          "insufficient_peak_bracketing": 47,
+          "low_observed_support": 28
+        }
+      ]
+    },
+    {
+      "seed": 47015,
+      "coefficient_estimates_by_input_0_1": [
+        -0.010505734346379251,
+        0.992924062121592
+      ],
+      "detected_events_by_input_0_1": [
+        280,
+        281
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 42,
+          "no_supported_band": 45,
+          "low_observed_support": 38,
+          "invalid_fit_or_bound": 18
+        },
+        {
+          "insufficient_peak_bracketing": 44,
+          "no_supported_band": 44,
+          "low_observed_support": 30,
+          "invalid_fit_or_bound": 23
+        }
+      ]
+    },
+    {
+      "seed": 47016,
+      "coefficient_estimates_by_input_0_1": [
+        0.0593861460200605,
+        0.9711211773083638
+      ],
+      "detected_events_by_input_0_1": [
+        278,
+        279
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 14,
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 47,
+          "low_observed_support": 32
+        },
+        {
+          "invalid_fit_or_bound": 25,
+          "insufficient_peak_bracketing": 42,
+          "no_supported_band": 46,
+          "low_observed_support": 28
+        }
+      ]
+    },
+    {
+      "seed": 47017,
+      "coefficient_estimates_by_input_0_1": [
+        0.12402803545254332,
+        1.0556999194969376
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        276
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "insufficient_peak_bracketing": 55,
+          "no_supported_band": 49,
+          "low_observed_support": 34
+        },
+        {
+          "invalid_fit_or_bound": 16,
+          "insufficient_peak_bracketing": 58,
+          "no_supported_band": 49,
+          "low_observed_support": 29
+        }
+      ]
+    },
+    {
+      "seed": 47018,
+      "coefficient_estimates_by_input_0_1": [
+        -0.0011096064312390904,
+        1.0087561881912628
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        273
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "insufficient_peak_bracketing": 57,
+          "no_supported_band": 49,
+          "low_observed_support": 33
+        },
+        {
+          "invalid_fit_or_bound": 28,
+          "no_supported_band": 52,
+          "insufficient_peak_bracketing": 57,
+          "low_observed_support": 25
+        }
+      ]
+    },
+    {
+      "seed": 47019,
+      "coefficient_estimates_by_input_0_1": [
+        -0.10319592981351548,
+        0.9041817444653596
+      ],
+      "detected_events_by_input_0_1": [
+        284,
+        280
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 45,
+          "no_supported_band": 41,
+          "low_observed_support": 36,
+          "invalid_fit_or_bound": 13
+        },
+        {
+          "insufficient_peak_bracketing": 44,
+          "no_supported_band": 45,
+          "low_observed_support": 32,
+          "invalid_fit_or_bound": 20
+        }
+      ]
+    },
+    {
+      "seed": 47020,
+      "coefficient_estimates_by_input_0_1": [
+        0.18527793001108844,
+        1.0923216065762233
+      ],
+      "detected_events_by_input_0_1": [
+        278,
+        278
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 19,
+          "insufficient_peak_bracketing": 49,
+          "no_supported_band": 47,
+          "low_observed_support": 32
+        },
+        {
+          "invalid_fit_or_bound": 26,
+          "insufficient_peak_bracketing": 43,
+          "no_supported_band": 47,
+          "low_observed_support": 25
+        }
+      ]
+    },
+    {
+      "seed": 47021,
+      "coefficient_estimates_by_input_0_1": [
+        -0.010475685909635001,
+        0.9074948666795554
+      ],
+      "detected_events_by_input_0_1": [
+        277,
+        277
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 14,
+          "insufficient_peak_bracketing": 55,
+          "no_supported_band": 48,
+          "low_observed_support": 33
+        },
+        {
+          "invalid_fit_or_bound": 16,
+          "insufficient_peak_bracketing": 58,
+          "no_supported_band": 48,
+          "low_observed_support": 27
+        }
+      ]
+    },
+    {
+      "seed": 47022,
+      "coefficient_estimates_by_input_0_1": [
+        0.04736331573575641,
+        1.0233741299857813
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        278
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 49,
+          "low_observed_support": 29
+        },
+        {
+          "invalid_fit_or_bound": 20,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 47,
+          "low_observed_support": 25
+        }
+      ]
+    },
+    {
+      "seed": 47023,
+      "coefficient_estimates_by_input_0_1": [
+        0.007956883579425622,
+        1.0206817627546065
+      ],
+      "detected_events_by_input_0_1": [
+        282,
+        281
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 15,
+          "insufficient_peak_bracketing": 48,
+          "no_supported_band": 43,
+          "low_observed_support": 29
+        },
+        {
+          "invalid_fit_or_bound": 16,
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 44,
+          "low_observed_support": 27
+        }
+      ]
+    },
+    {
+      "seed": 47024,
+      "coefficient_estimates_by_input_0_1": [
+        0.0055512315717926135,
+        0.973607529241756
+      ],
+      "detected_events_by_input_0_1": [
+        279,
+        277
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 47,
+          "invalid_fit_or_bound": 15,
+          "no_supported_band": 46,
+          "low_observed_support": 32
+        },
+        {
+          "insufficient_peak_bracketing": 45,
+          "invalid_fit_or_bound": 23,
+          "no_supported_band": 48,
+          "low_observed_support": 28
+        }
+      ]
+    },
+    {
+      "seed": 47025,
+      "coefficient_estimates_by_input_0_1": [
+        -0.11805792947159569,
+        0.8882048060937512
+      ],
+      "detected_events_by_input_0_1": [
+        277,
+        278
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 18,
+          "no_supported_band": 48,
+          "low_observed_support": 37,
+          "insufficient_peak_bracketing": 52
+        },
+        {
+          "insufficient_peak_bracketing": 40,
+          "invalid_fit_or_bound": 29,
+          "no_supported_band": 47,
+          "low_observed_support": 30
+        }
+      ]
+    },
+    {
+      "seed": 47026,
+      "coefficient_estimates_by_input_0_1": [
+        0.015337902666090293,
+        0.9419833978491853
+      ],
+      "detected_events_by_input_0_1": [
+        276,
+        281
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 17,
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 49,
+          "low_observed_support": 31
+        },
+        {
+          "invalid_fit_or_bound": 25,
+          "insufficient_peak_bracketing": 46,
+          "no_supported_band": 44,
+          "low_observed_support": 26
+        }
+      ]
+    },
+    {
+      "seed": 47027,
+      "coefficient_estimates_by_input_0_1": [
+        -0.1087509284719671,
+        0.8715198970810981
+      ],
+      "detected_events_by_input_0_1": [
+        280,
+        277
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 60,
+          "no_supported_band": 45,
+          "low_observed_support": 27,
+          "invalid_fit_or_bound": 14
+        },
+        {
+          "insufficient_peak_bracketing": 57,
+          "invalid_fit_or_bound": 25,
+          "no_supported_band": 48,
+          "low_observed_support": 22
+        }
+      ]
+    },
+    {
+      "seed": 47028,
+      "coefficient_estimates_by_input_0_1": [
+        0.16202865214564344,
+        1.1598548841857461
+      ],
+      "detected_events_by_input_0_1": [
+        281,
+        280
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 19,
+          "insufficient_peak_bracketing": 45,
+          "no_supported_band": 44,
+          "low_observed_support": 33
+        },
+        {
+          "invalid_fit_or_bound": 25,
+          "insufficient_peak_bracketing": 42,
+          "no_supported_band": 45,
+          "low_observed_support": 30
+        }
+      ]
+    },
+    {
+      "seed": 47029,
+      "coefficient_estimates_by_input_0_1": [
+        0.07253106405783318,
+        1.048673522177925
+      ],
+      "detected_events_by_input_0_1": [
+        272,
+        275
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 54,
+          "no_supported_band": 53,
+          "low_observed_support": 28,
+          "invalid_fit_or_bound": 18
+        },
+        {
+          "insufficient_peak_bracketing": 56,
+          "no_supported_band": 50,
+          "low_observed_support": 24,
+          "invalid_fit_or_bound": 16
+        }
+      ]
+    },
+    {
+      "seed": 47030,
+      "coefficient_estimates_by_input_0_1": [
+        -0.005491538078203355,
+        0.9903477975701648
+      ],
+      "detected_events_by_input_0_1": [
+        273,
+        279
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 52,
+          "low_observed_support": 35,
+          "invalid_fit_or_bound": 15
+        },
+        {
+          "insufficient_peak_bracketing": 49,
+          "no_supported_band": 46,
+          "low_observed_support": 28,
+          "invalid_fit_or_bound": 16
+        }
+      ]
+    },
+    {
+      "seed": 47031,
+      "coefficient_estimates_by_input_0_1": [
+        -0.11550845072306545,
+        0.8232395983791582
+      ],
+      "detected_events_by_input_0_1": [
+        274,
+        279
+      ],
+      "failure_counts_by_input_0_1": [
+        {
+          "invalid_fit_or_bound": 19,
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 51,
+          "low_observed_support": 31
+        },
+        {
+          "invalid_fit_or_bound": 20,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 46,
+          "low_observed_support": 27
+        }
+      ]
+    }
+  ],
+  "median_estimates_by_input_0_1": [
+    -0.010490710128007126,
+    0.9723643532750599
+  ],
+  "quartiles_by_input_0_1": [
+    [
+      -0.0779731355619918,
+      0.021530921315909994
+    ],
+    [
+      0.9086995097831726,
+      1.0178286791980715
+    ]
+  ],
+  "median_paired_difference": 0.9872893896670575,
+  "gate_met": true
+}

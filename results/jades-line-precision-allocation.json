@@ -1,0 +1,200 @@
+{
+  "protocol": "P-0112",
+  "status": "scored",
+  "pins": {
+    "protocol": "P-0112",
+    "inputs": {
+      "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+      "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+      "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+      ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+      "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a",
+      "results/jades-shaped-photoionization.json": "2cd2a1df54344dd9756457a72c57230721212e92df042883f8dd83a08cfc61e0"
+    }
+  },
+  "observed_flux_read": false,
+  "restored_p0101_mae_within_1e_10": true,
+  "extra_units_nominal": 9,
+  "designs": {
+    "single_zone": {
+      "10": {
+        "baseline": {
+          "mae_dex": 0.13784371415774388,
+          "median_signed_bias_dex": 0.008999824523835187,
+          "median_profile_span_dex": 0.08300018310599988,
+          "mean_effective_extra_line_units": 0.0,
+          "gain_over_baseline_mae_dex": 0.0,
+          "gain_over_even_all_mae_dex": -0.02905727922917123
+        },
+        "blue_excitation": {
+          "mae_dex": 0.12874475220839646,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.07199983596799964,
+          "mean_effective_extra_line_units": 8.390625,
+          "gain_over_baseline_mae_dex": 0.009098961949347423,
+          "gain_over_even_all_mae_dex": -0.019958317279823806
+        },
+        "red_lines": {
+          "mae_dex": 0.1046770532925811,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.04999999999999938,
+          "mean_effective_extra_line_units": 8.84375,
+          "gain_over_baseline_mae_dex": 0.033166660865162775,
+          "gain_over_even_all_mae_dex": 0.004109381635991546
+        },
+        "anchors": {
+          "mae_dex": 0.13326553106304656,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.04999999999999982,
+          "mean_effective_extra_line_units": 9.0,
+          "gain_over_baseline_mae_dex": 0.004578183094697319,
+          "gain_over_even_all_mae_dex": -0.02447909613447391
+        },
+        "even_all": {
+          "mae_dex": 0.10878643492857265,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.025000000000000355,
+          "mean_effective_extra_line_units": 8.744791666666666,
+          "gain_over_baseline_mae_dex": 0.02905727922917123,
+          "gain_over_even_all_mae_dex": 0.0
+        }
+      },
+      "30": {
+        "baseline": {
+          "mae_dex": 0.09310412307577638,
+          "median_signed_bias_dex": 0.022999763488476432,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 0.0,
+          "gain_over_baseline_mae_dex": 0.0,
+          "gain_over_even_all_mae_dex": -0.010078130165746213
+        },
+        "blue_excitation": {
+          "mae_dex": 0.08898954391477552,
+          "median_signed_bias_dex": 0.022999763488476432,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.390625,
+          "gain_over_baseline_mae_dex": 0.004114579161000859,
+          "gain_over_even_all_mae_dex": -0.005963551004745354
+        },
+        "red_lines": {
+          "mae_dex": 0.08598950703934131,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.84375,
+          "gain_over_baseline_mae_dex": 0.0071146160364350675,
+          "gain_over_even_all_mae_dex": -0.0029635141293111456
+        },
+        "anchors": {
+          "mae_dex": 0.08973952631150257,
+          "median_signed_bias_dex": 0.019999313354164272,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 9.0,
+          "gain_over_baseline_mae_dex": 0.0033645967642738084,
+          "gain_over_even_all_mae_dex": -0.006713533401472405
+        },
+        "even_all": {
+          "mae_dex": 0.08302599291003017,
+          "median_signed_bias_dex": 0.022999763488476432,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.744791666666666,
+          "gain_over_baseline_mae_dex": 0.010078130165746213,
+          "gain_over_even_all_mae_dex": 0.0
+        }
+      }
+    },
+    "mixture": {
+      "10": {
+        "baseline": {
+          "mae_dex": 0.18429559912317273,
+          "median_signed_bias_dex": 0.0015550824805385943,
+          "median_profile_span_dex": 0.07500000000000018,
+          "mean_effective_extra_line_units": 0.0,
+          "gain_over_baseline_mae_dex": 0.0,
+          "gain_over_even_all_mae_dex": -0.0061618445758316875
+        },
+        "blue_excitation": {
+          "mae_dex": 0.1840492047609418,
+          "median_signed_bias_dex": 0.010033069005285,
+          "median_profile_span_dex": 0.04700002670299952,
+          "mean_effective_extra_line_units": 8.390625,
+          "gain_over_baseline_mae_dex": 0.0002463943622309228,
+          "gain_over_even_all_mae_dex": -0.005915450213600765
+        },
+        "red_lines": {
+          "mae_dex": 0.19306708285407667,
+          "median_signed_bias_dex": -0.0008148476853406805,
+          "median_profile_span_dex": 0.025000000000000355,
+          "mean_effective_extra_line_units": 8.84375,
+          "gain_over_baseline_mae_dex": -0.008771483730903945,
+          "gain_over_even_all_mae_dex": -0.014933328306735633
+        },
+        "anchors": {
+          "mae_dex": 0.18125374678389403,
+          "median_signed_bias_dex": 0.004201801073268285,
+          "median_profile_span_dex": 0.04399986267099987,
+          "mean_effective_extra_line_units": 9.0,
+          "gain_over_baseline_mae_dex": 0.0030418523392787,
+          "gain_over_even_all_mae_dex": -0.0031199922365529875
+        },
+        "even_all": {
+          "mae_dex": 0.17813375454734104,
+          "median_signed_bias_dex": 0.0002775519894244738,
+          "median_profile_span_dex": 0.025000000000000355,
+          "mean_effective_extra_line_units": 8.744791666666666,
+          "gain_over_baseline_mae_dex": 0.0061618445758316875,
+          "gain_over_even_all_mae_dex": 0.0
+        }
+      },
+      "30": {
+        "baseline": {
+          "mae_dex": 0.16668595659152222,
+          "median_signed_bias_dex": -0.0002784357627927392,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 0.0,
+          "gain_over_baseline_mae_dex": 0.0,
+          "gain_over_even_all_mae_dex": 0.004633646460899032
+        },
+        "blue_excitation": {
+          "mae_dex": 0.17421689057006948,
+          "median_signed_bias_dex": -0.0005466417240667099,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.390625,
+          "gain_over_baseline_mae_dex": -0.007530933978547261,
+          "gain_over_even_all_mae_dex": -0.0028972875176482282
+        },
+        "red_lines": {
+          "mae_dex": 0.17472244772376047,
+          "median_signed_bias_dex": -0.021570444906123143,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.84375,
+          "gain_over_baseline_mae_dex": -0.008036491132238255,
+          "gain_over_even_all_mae_dex": -0.0034028446713392224
+        },
+        "anchors": {
+          "mae_dex": 0.16691495225837474,
+          "median_signed_bias_dex": -0.0024669873941842724,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 9.0,
+          "gain_over_baseline_mae_dex": -0.00022899566685252726,
+          "gain_over_even_all_mae_dex": 0.004404650794046505
+        },
+        "even_all": {
+          "mae_dex": 0.17131960305242125,
+          "median_signed_bias_dex": -0.00018004522851899907,
+          "median_profile_span_dex": 0.0,
+          "mean_effective_extra_line_units": 8.744791666666666,
+          "gain_over_baseline_mae_dex": -0.004633646460899032,
+          "gain_over_even_all_mae_dex": 0.0
+        }
+      }
+    }
+  },
+  "primary_targeted_depth_gates": {
+    "blue_excitation": false,
+    "red_lines": false,
+    "anchors": false
+  },
+  "synthetic_assertions": 5,
+  "runtime_seconds": 28.570579899998847
+}

@@ -4,6 +4,8 @@
 
 **Start with the gas clouds.** In 19 nearby galaxies, the inferred oxygen abundance changed when we added the light from ionized regions before estimating their abundances. How accurately could an observer recover that difference after visiting only half the fields? An existing optical image reduced the error by **45.1%** on 49 previously unseen MaNGA galaxies compared with allocation by field area. [Full study](iterations/I-0010.md) · [Open the calculation workbook](results/nebulae/nebular-research.xlsx)
 
+**Research report for 28 December 2026.** A fixed blend improved simulated forecasts of later galaxy composition. In 219 JADES spectra, a profile calibrated on another field predicted masked sulfur lines more accurately than spectral neighbors. For oxygen, neighbors had the lower mean error. The report follows these comparisons through the alternatives, uncertainty and remaining tests, including isotope clocks, supernova time profiles, Galactic analogues and geometry. [Findings and equations](docs/SESSION-FINDINGS.md) · [All 117 iteration records](docs/SESSION-REGISTER.md) · [Inputs and commit history](docs/SESSION-ARCHIVE.md)
+
 [Read the measurements](#what-changes-an-oxygen-measurement) · [Explore observing strategies](#which-field-should-we-observe-next) · [Run the analysis](#reproduce-a-result) · [Find a research branch](#research-map) · [Plan the next experiment](#continue-the-research)
 
 ## What changes an oxygen measurement?
@@ -60,6 +62,8 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
+[Six research flows](docs/DISTORTION-FLOWS.md) connect the next tests of clocks, sky patterns, chemical populations, gravity, structure across scales and measurement effects. Each diagram links prior evidence to controls, decision points and follow-up observations.
+
 ASAP began with a question about whether the stability of a nuclear state changes with cosmic epoch. Its primary observational question today concerns how *populations* of matter evolve. P0 states that question and B0 tests predictions against measured galaxy properties. H0–H6 label the physical hypotheses and their alternatives. [Master research document](docs/MASTER-RESEARCH.md) · [Hypotheses and falsification criteria](HYPOTHESIS.md)
 
 | Branch | Question and present evidence |
@@ -67,10 +71,12 @@ ASAP began with a question about whether the stability of a nuclear state change
 | **P0 / P0-M / B0 · Chemical populations** | How much do redshift, local environment and formation history tell us about a population at emission? The catalogue groups 57 candidate quantity families into 12 layers. The measured sensitivity to population selection motivates a comparison of group and isolated galaxies with matched coverage. [Parameter catalogue](docs/MATTER-EVOLUTION-PARAMETERS.md) · [Observational research tree](docs/RESEARCH-TREE.md) |
 | **H0–H3 · Nuclear stability** | H0 holds dimensionless nuclear physics fixed at matched state and environment. H1 includes measured charge-state effects such as bare-ion Re-187 decay. H2 asks about cosmic-epoch dependence, H3 about time since preparation of a specific state. Under the frozen linear-drift model, zero of three selected energy thresholds crossed. [Nuclear physics](docs/PHYSICS.md) · [Screen results](results/screen.json) |
 | **H4 · Material clocks** | What interval can a material record measure? Formation, renewal and reset allow different cosmic histories to produce the same mean tracer age. A clock needs an independently calibrated rate and starting event. [Inverse-time analysis](docs/INVERSE-TIME.md) |
-| **H5–H6 / P0-F · Geometry and structure** | Can independent clocks and multiscale tracers distinguish radial geometry from formation history? A local method recovered 76 of 400 strong synthetic signals. A pooled method recovered 400 of 400, but also accepted 400 of 400 controls with an indistinguishable formation history. The location of a center and the total extent remain open. [Tomography](docs/RADIAL-TOMOGRAPHY.md) · [Multiscale scan](docs/FRACTAL-FIELD.md) · [Benchmark](docs/B4F-CENTER-BENCHMARK.md) |
+| **H5–H6 / P0-F · Geometry and structure** | Can independent clocks and multiscale tracers distinguish a specified radial geometry from formation history? A local method recovered 76 of 400 strong synthetic signals. A pooled method recovered 400 of 400 and accepted all 400 controls with indistinguishable formation history. A center is a parameter of the tested radial models; standard FLRW cosmology has no preferred spatial center. [Tomography](docs/RADIAL-TOMOGRAPHY.md) · [Multiscale scan](docs/FRACTAL-FIELD.md) · [Benchmark](docs/B4F-CENTER-BENCHMARK.md) |
 | **Material-history extension · Prebiotic observations** | Which measurement could distinguish two material histories with similar present composition? A separate lake-particle exercise replayed 100 orders on the same measurements. Classifying possible emission or absorption signatures would require measured spectra and abiotic comparisons. [Pilot and proposed extension in Polish](asap-b0-pilot/RAPORT.md) |
 
 The interactive knowledge graph connects the pilot to related projects. Open the HTML locally after cloning, or import the GraphML into a graph viewer. The 16 repositories under `related/` are pinned research references. To inspect their direct snapshots, run `git submodule update --init`. The registry gives each project's role and exact commit. [Knowledge graph](graf-wiedzy.html) · [GraphML](graf-wiedzy.graphml) · [Submodule registry](docs/SUBMODULES.md) · [Dependency audit](docs/DEPENDENCIES.md) · [Local synthetic demonstrator](docs/index.html) · [Figure gallery](docs/figures/README.md)
+
+The [six-hour research flow](docs/SIX-HOUR-RESEARCH-FLOW.md) and [decision log](docs/SESSION-2026-12-28.md) track tests of galaxy oxygen forecasts, radionuclide histories, survey comparability, and geometric sensitivity. The [replay guide](docs/SESSION-REPLAY.md) records the exact input encoding for the late-session runs.
 
 ## Continue the research
 

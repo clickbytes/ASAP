@@ -1,0 +1,432 @@
+{
+  "protocol": "P-0088",
+  "scope": "synthetic photoionization-grid observation-operator inference; not observed galaxies",
+  "model_provenance": {
+    "package": "NebulaBayes",
+    "version": "0.9.9",
+    "photoionization_model": "MAPPINGS 5.1 H II-region grid",
+    "grid_sha256": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+    "grid_rows": 1296,
+    "grid_tensor_shape": [
+      12,
+      9,
+      12
+    ],
+    "axis_names": [
+      "12 + log O/H",
+      "log U",
+      "log P/k"
+    ],
+    "line_names": [
+      "Hbeta",
+      "Halpha",
+      "OIII5007",
+      "NII6583",
+      "OII3726_29",
+      "SII6716",
+      "SII6731",
+      "OIII4363",
+      "NeIII3869"
+    ]
+  },
+  "observation_operator": {
+    "attenuation": "log10 flux shift = -0.4 E(B-V) * 3.1 * (lambda_rest/5500 Angstrom)^(-1.2)",
+    "ebv_grid": [
+      0.0,
+      0.15,
+      0.3
+    ],
+    "nii6583_shift_dex_grid": [
+      -0.2,
+      0.0,
+      0.2
+    ],
+    "line_noise_sigma_dex": {
+      "Hbeta": 0.035,
+      "Halpha": 0.035,
+      "OIII5007": 0.035,
+      "NII6583": 0.035,
+      "OII3726_29": 0.035,
+      "SII6716": 0.035,
+      "SII6731": 0.035,
+      "OIII4363": 0.1,
+      "NeIII3869": 0.06
+    },
+    "o3n2_variance_dex2": 0.004900000000000001,
+    "gray_normalization": "profiled independently for candidate fit points in B and C; absent in O3N2 contrast A"
+  },
+  "case_generation": {
+    "seed": 80880,
+    "single_cases": 192,
+    "mixture_cases": 192,
+    "mixture_weights": [
+      [
+        0.2,
+        0.8
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.8,
+        0.2
+      ]
+    ],
+    "mixing": "linear Hbeta-normalized line flux; target is Hbeta-intrinsic-flux-weighted linear O/H, converted to dex",
+    "heldout_valid_pool_count": 442,
+    "unique_parent_counts_reported_by_sample": true,
+    "reused_parent_cases_receive_reciprocal_multiplicity_weights": true
+  },
+  "runtime_seconds": {
+    "tensor_and_fit_grid": 0.15425110000069253,
+    "case_fits": 15.087840200023493
+  },
+  "results": {
+    "single_zone": {
+      "n_cases": 192,
+      "unique_parent_count": 192,
+      "reused_case_count": 0,
+      "unique_component_parent_count": 192,
+      "unique_pair_count": null,
+      "eligible_pair_pool_count": null,
+      "metrics": {
+        "A": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.4890989929438802,
+          "median_signed_bias_dex": -0.13500022888216456,
+          "profile_acceptance_fraction": 0.9635416666666666,
+          "median_profile_span_dex": 1.7689996719359993,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 1.326137055766728e-07,
+          "median_standardized_residual_rms": 0.0003641616475916606,
+          "median_residual_by_line_dex": {
+            "O3N2_dex": 6.185146506076933e-07
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        },
+        "B": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.0818852911392502,
+          "median_signed_bias_dex": 0.022999763488476432,
+          "profile_acceptance_fraction": 0.19791666666666666,
+          "median_profile_span_dex": 0.024999999999999467,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 7.04197745587677,
+          "median_standardized_residual_rms": 1.0029939079630381,
+          "median_residual_by_line_dex": {
+            "Hbeta": -0.008720792897668875,
+            "Halpha": -0.0009595492778874219,
+            "OIII5007": 0.014297238581167653,
+            "NII6583": -0.006720727350527415,
+            "OII3726_29": -0.0001116960550521795,
+            "SII6716": 0.005494983588564789,
+            "SII6731": -0.00937362198453549
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        },
+        "C": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.06084362467124699,
+          "median_signed_bias_dex": 0.022999763488476432,
+          "profile_acceptance_fraction": 0.203125,
+          "median_profile_span_dex": 0.02499999999999858,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 12.444811951313808,
+          "median_standardized_residual_rms": 1.1759068345235995,
+          "median_residual_by_line_dex": {
+            "Hbeta": -0.013012026348257044,
+            "Halpha": -0.0029776166629820675,
+            "OIII5007": 0.01923647211068015,
+            "NII6583": -0.009096106076963258,
+            "OII3726_29": 1.7967499135768117e-05,
+            "SII6716": 0.007706367150984947,
+            "SII6731": -0.008320129840797684,
+            "OIII4363": 0.06442451430663125,
+            "NeIII3869": 0.02300325725126022
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        }
+      },
+      "noiseless_recovery": {
+        "A": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.5063073237738264,
+          "median_signed_bias_dex": -0.20900039672860515,
+          "profile_acceptance_fraction": 0.96875,
+          "median_profile_span_dex": 1.7689996719359993,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 8.781812673329353e-08,
+          "median_standardized_residual_rms": 0.0002963412336029084,
+          "median_residual_by_line_dex": {
+            "O3N2_dex": 2.1261580291920268e-06
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        },
+        "B": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.07135405540465976,
+          "median_signed_bias_dex": 0.023999786377395083,
+          "profile_acceptance_fraction": 0.16666666666666666,
+          "median_profile_span_dex": 0.02499999999999858,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 4.43118008895161,
+          "median_standardized_residual_rms": 0.7956291391050777,
+          "median_residual_by_line_dex": {
+            "Hbeta": -0.014807479666477002,
+            "Halpha": -0.00453645876862808,
+            "OIII5007": 0.006429412710170668,
+            "NII6583": 0.0025112885344192593,
+            "OII3726_29": -0.007189365978513234,
+            "SII6716": 0.007869742794562531,
+            "SII6731": -0.004425519500572496
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        },
+        "C": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.05390099585057237,
+          "median_signed_bias_dex": 0.008999824523835187,
+          "profile_acceptance_fraction": 0.171875,
+          "median_profile_span_dex": 0.02499999999999858,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 8.504711536356789,
+          "median_standardized_residual_rms": 0.9720946191004699,
+          "median_residual_by_line_dex": {
+            "Hbeta": -0.01903658403239612,
+            "Halpha": -0.006685022105698483,
+            "OIII5007": 0.02758124648661367,
+            "NII6583": 0.006015782257416169,
+            "OII3726_29": -0.005453104889733478,
+            "SII6716": 0.009280151811433962,
+            "SII6731": -0.008626840522031637,
+            "OIII4363": 0.07764470267521639,
+            "NeIII3869": 0.0025850550327620216
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        }
+      }
+    },
+    "mixture": {
+      "n_cases": 192,
+      "unique_parent_count": 192,
+      "reused_case_count": 0,
+      "unique_component_parent_count": 268,
+      "unique_pair_count": 192,
+      "eligible_pair_pool_count": 63936,
+      "metrics": {
+        "A": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.5471179821688347,
+          "median_signed_bias_dex": -0.33717359260676005,
+          "profile_acceptance_fraction": 1.0,
+          "median_profile_span_dex": 1.9629997253419997,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 8.732393458601865e-08,
+          "median_standardized_residual_rms": 0.00029550623442834274,
+          "median_residual_by_line_dex": {
+            "O3N2_dex": -3.5471995940561385e-07
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        },
+        "B": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.1736034818612379,
+          "median_signed_bias_dex": 0.04591863522298567,
+          "profile_acceptance_fraction": 0.07291666666666667,
+          "median_profile_span_dex": 0.025000000000000355,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 10.726305828009892,
+          "median_standardized_residual_rms": 1.2378729353214784,
+          "median_residual_by_line_dex": {
+            "Hbeta": 0.005505304230912944,
+            "Halpha": -0.008570134802795476,
+            "OIII5007": 0.006031106292474518,
+            "NII6583": -0.010387045222860682,
+            "OII3726_29": -0.01601014132626458,
+            "SII6716": 0.014839829187708861,
+            "SII6731": 0.005361699577440121
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        },
+        "C": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.14942871922795484,
+          "median_signed_bias_dex": -0.04408132663024489,
+          "profile_acceptance_fraction": 0.078125,
+          "median_profile_span_dex": 0.025000000000000355,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 28.55560302168785,
+          "median_standardized_residual_rms": 1.781248096191976,
+          "median_residual_by_line_dex": {
+            "Hbeta": 0.01418142124504261,
+            "Halpha": -0.0037563816175207043,
+            "OIII5007": -0.02125577614221645,
+            "NII6583": -0.004272716337858862,
+            "OII3726_29": -0.041981659274220054,
+            "SII6716": 0.03086116882188704,
+            "SII6731": 0.005163867888482873,
+            "OIII4363": 0.1810444686565228,
+            "NeIII3869": 0.01230958859627676
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same noise realization across A/B/C"
+        }
+      },
+      "noiseless_recovery": {
+        "A": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.5938901747213431,
+          "median_signed_bias_dex": -0.39481451962134173,
+          "profile_acceptance_fraction": 1.0,
+          "median_profile_span_dex": 1.9629997253419997,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 5.613192822005537e-08,
+          "median_standardized_residual_rms": 0.00023692177658471027,
+          "median_residual_by_line_dex": {
+            "O3N2_dex": -3.607542403694097e-08
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        },
+        "B": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.16582474333398797,
+          "median_signed_bias_dex": 0.03503306900528358,
+          "profile_acceptance_fraction": 0.09375,
+          "median_profile_span_dex": 0.02499999999999858,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 9.433912523545612,
+          "median_standardized_residual_rms": 1.1609055900795484,
+          "median_residual_by_line_dex": {
+            "Hbeta": 0.003995793055016348,
+            "Halpha": -0.005789363539123958,
+            "OIII5007": 0.00968571157091898,
+            "NII6583": -0.007560443516363653,
+            "OII3726_29": -0.01783555129305578,
+            "SII6716": 0.014305659251489428,
+            "SII6731": 0.004326071753702573
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        },
+        "C": {
+          "cases": 192,
+          "unique_parent_count": 192,
+          "reused_case_count": 0,
+          "point_estimate_rule": "median distinct O/H among solutions tied to global minimum within 1e-10",
+          "mae_dex": 0.14777335040003373,
+          "median_signed_bias_dex": -0.04558244254727306,
+          "profile_acceptance_fraction": 0.09375,
+          "median_profile_span_dex": 0.025000000000000355,
+          "median_disjoint_profile_components": 1.0,
+          "median_distinct_oh_ties": 1.0,
+          "median_tied_model_solution_count": 1.0,
+          "median_minimum_chi2": 23.239569908114905,
+          "median_standardized_residual_rms": 1.606914569675373,
+          "median_residual_by_line_dex": {
+            "Hbeta": 0.01183279941485334,
+            "Halpha": -0.010799140875720863,
+            "OIII5007": -0.0126888180141978,
+            "NII6583": -0.002229347941876833,
+            "OII3726_29": -0.03983273876858935,
+            "SII6716": 0.02962208408842791,
+            "SII6731": 0.002705878378976144,
+            "OIII4363": 0.16966603114427015,
+            "NeIII3869": 0.01597844765553026
+          },
+          "independence_unit": "unique parent spectrum or unique pair/weight configuration; repeated cases receive reciprocal parent multiplicity weights",
+          "mode": "same nuisance draws, noise set to zero"
+        }
+      }
+    },
+    "cross_method_checks": {
+      "single_zone": {
+        "b_minus_a_mae_dex": -0.40721370180463,
+        "c_mae_gain_over_b_dex": 0.021041666468003206,
+        "c_interval_span_nonincreasing": true,
+        "weak_lines_useful_for_this_sample": false
+      },
+      "mixture": {
+        "b_minus_a_mae_dex": -0.3735145003075968,
+        "c_mae_gain_over_b_dex": 0.024174762633283053,
+        "c_interval_span_nonincreasing": true,
+        "weak_lines_useful_for_this_sample": false
+      }
+    },
+    "weak_lines_useful_gate": false,
+    "holdout_policy": {
+      "heldout_rule": "odd interior sorted O/H node indices; both endpoints retained as anchors",
+      "fit_grid_spacing_dex": 0.025,
+      "profile_acceptance_delta_chi2": 1.0,
+      "tie_tolerance_chi2": 1e-10,
+      "ties": "report all distinct O/H values at the global minimum within tolerance; choose their median for point metrics",
+      "selection_seed": 80880,
+      "minimum_unique_valid_heldout_spectra": 64,
+      "actual_unique_valid_heldout_pool": 442
+    }
+  }
+}

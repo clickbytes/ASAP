@@ -1,0 +1,1026 @@
+{
+  "protocol": "P-0058",
+  "scope": "conditional TNG-to-Astrid oxygen forecast under a fixed gas-reservoir relaxation prior",
+  "input": {
+    "verified_inputs": [
+      {
+        "family": "IllustrisTNG",
+        "cv": 0,
+        "sha256": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+        "schema": {
+          "file": "camels-tng-cv0-tree.hdf5",
+          "rows": 129014,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe",
+            "other"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "IllustrisTNG",
+        "cv": 1,
+        "sha256": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+        "schema": {
+          "file": "camels-tng-cv1-tree.hdf5",
+          "rows": 135975,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe",
+            "other"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "IllustrisTNG",
+        "cv": 2,
+        "sha256": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+        "schema": {
+          "file": "camels-tng-cv2-tree.hdf5",
+          "rows": 135940,
+          "snapshot_count": 34,
+          "sfr_weighted_element_width": 10,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe",
+            "other"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 6,
+        "sha256": "c68c29da42940ece12b3fad0deb10efb4b16aba12343b78d9eff86f4c1be87bb",
+        "schema": {
+          "file": "camels-astrid-cv6-tree.hdf5",
+          "rows": 731124,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 7,
+        "sha256": "ea1701c13ab0a5ab3c1aade9725411a2a5ffb1694d4eae367d5abffc91e7f0f7",
+        "schema": {
+          "file": "camels-astrid-cv7-tree.hdf5",
+          "rows": 730928,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 8,
+        "sha256": "2c06b2d188fb6e8951eb98a56ecdb63deca5e80eccac9c5409247e0fb83c7235",
+        "schema": {
+          "file": "camels-astrid-cv8-tree.hdf5",
+          "rows": 748142,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 18,
+        "sha256": "198fabbbf3c730a450cc04cef098827d99541116c872faf5a52bd5b7f1c6224b",
+        "schema": {
+          "file": "camels-astrid-cv18-tree.hdf5",
+          "rows": 745352,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 19,
+        "sha256": "5eee04f1af3c10d3335ea1f98a813a8a0265ed158a8693455e2b095f6b498694",
+        "schema": {
+          "file": "camels-astrid-cv19-tree.hdf5",
+          "rows": 745433,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      },
+      {
+        "family": "Astrid",
+        "cv": 20,
+        "sha256": "e4eea1ca73b66180f685585f25c5b5fa3f84813a3f6b47370aef5cef3dd25838",
+        "schema": {
+          "file": "camels-astrid-cv20-tree.hdf5",
+          "rows": 761310,
+          "snapshot_count": 91,
+          "sfr_weighted_element_width": 9,
+          "sfr_weighted_element_order": [
+            "H",
+            "He",
+            "C",
+            "N",
+            "O",
+            "Ne",
+            "Mg",
+            "Si",
+            "Fe"
+          ],
+          "descendant_id_shape_verified": true
+        }
+      }
+    ],
+    "astrid_boxes": {
+      "calibration": [
+        6,
+        7,
+        8
+      ],
+      "evaluation": [
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "training_boxes": [
+    0,
+    1,
+    2
+  ],
+  "calibration_boxes": [
+    6,
+    7,
+    8
+  ],
+  "evaluation_boxes": [
+    18,
+    19,
+    20
+  ],
+  "student_t_df": 5,
+  "minimum_scored_per_calibration_or_evaluation_box": 30,
+  "conditional_horizons": {
+    "24": {
+      "status": "scored",
+      "horizon_tng_departure_snapshot": 24,
+      "astrid_departure_snapshot": 72,
+      "target_snapshot": 90,
+      "departure_scale_factor": 0.65,
+      "elapsed_time_to_a1_gyr": 5.5364167475303026,
+      "depletion_time": {
+        "formula": "t_dep[Gyr]=10*Mgas_code/(h*SFR[Msun/yr])",
+        "gas_mass_code_units": "1e10 Msun/h",
+        "h": 0.6711,
+        "common_t_dep_gyr_median_of_available_tng_training": 52.27005849709532,
+        "individual_t_dep_source": "departure SubhaloMassType gas and departure SubhaloSFR only"
+      },
+      "training": {
+        "boxes": [
+          0,
+          1,
+          2
+        ],
+        "available_main_lineage_count": 604,
+        "counts_by_box": {
+          "0": {
+            "main_available": 194,
+            "main_unavailable": 78,
+            "secondary": 55,
+            "unresolved": 0,
+            "with_intermediate_skip": 3,
+            "target_sfr_zero": 78,
+            "ineligible_departures": 2687,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 327
+          },
+          "1": {
+            "main_available": 205,
+            "main_unavailable": 83,
+            "secondary": 56,
+            "unresolved": 0,
+            "with_intermediate_skip": 8,
+            "target_sfr_zero": 83,
+            "ineligible_departures": 2825,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 344
+          },
+          "2": {
+            "main_available": 205,
+            "main_unavailable": 68,
+            "secondary": 50,
+            "unresolved": 0,
+            "with_intermediate_skip": 7,
+            "target_sfr_zero": 68,
+            "ineligible_departures": 2830,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 323
+          }
+        },
+        "endpoint_ols_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr"
+        ],
+        "endpoint_ols_coefficients_intercept_then_features": [
+          8.843395433838882,
+          0.015851259034842382,
+          0.041894534833410706
+        ],
+        "joint_ols_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr",
+          "departure_oxygen_number_proxy"
+        ],
+        "joint_ols_coefficients_intercept_then_features": [
+          8.843395433838882,
+          0.007358878666902664,
+          0.04183122660766233,
+          0.018073702617041963
+        ],
+        "feature_centers_and_scales": {
+          "endpoint": {
+            "center": [
+              -0.45220991924968273,
+              -0.016315152902465668
+            ],
+            "population_scale": [
+              0.37688901955345844,
+              0.38279033252980416
+            ],
+            "rank": 3
+          },
+          "joint_ols": {
+            "center": [
+              -0.45220991924968273,
+              -0.016315152902465668,
+              8.80985477366884
+            ],
+            "population_scale": [
+              0.37688901955345844,
+              0.38279033252980416,
+              0.16113752341051027
+            ],
+            "rank": 4
+          }
+        }
+      },
+      "conditional_calibrations_equal_box_student_t5": {
+        "persistence": {
+          "location_offset_dex": 0.10050406020354963,
+          "scale_dex": 0.07332808883810829
+        },
+        "endpoint": {
+          "location_offset_dex": -0.17469681712117868,
+          "scale_dex": 0.10334482496022897
+        },
+        "joint_ols": {
+          "location_offset_dex": -0.14627134780366546,
+          "scale_dex": 0.0956041392619889
+        },
+        "common_tdep_relaxation": {
+          "location_offset_dex": 0.06191179025952209,
+          "scale_dex": 0.06664333002002296
+        },
+        "individual_tdep_relaxation": {
+          "location_offset_dex": 0.06934277561582114,
+          "scale_dex": 0.065293728282104
+        }
+      },
+      "calibration_counts": {
+        "6": {
+          "main_available": 183,
+          "main_unavailable": 112,
+          "secondary": 28,
+          "unresolved": 0,
+          "with_intermediate_skip": 21,
+          "ineligible_departures": 6930,
+          "target_sfr_zero": 112,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 323
+        },
+        "7": {
+          "main_available": 173,
+          "main_unavailable": 116,
+          "secondary": 28,
+          "unresolved": 0,
+          "with_intermediate_skip": 14,
+          "ineligible_departures": 6894,
+          "target_sfr_zero": 116,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 317
+        },
+        "8": {
+          "main_available": 208,
+          "main_unavailable": 117,
+          "secondary": 51,
+          "unresolved": 0,
+          "with_intermediate_skip": 28,
+          "ineligible_departures": 7391,
+          "target_sfr_zero": 117,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 376
+        }
+      },
+      "evaluation_counts": {
+        "18": {
+          "main_available": 237,
+          "main_unavailable": 91,
+          "secondary": 44,
+          "unresolved": 0,
+          "with_intermediate_skip": 17,
+          "ineligible_departures": 7425,
+          "target_sfr_zero": 91,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 372
+        },
+        "19": {
+          "main_available": 185,
+          "main_unavailable": 110,
+          "secondary": 56,
+          "unresolved": 0,
+          "with_intermediate_skip": 30,
+          "ineligible_departures": 7403,
+          "target_sfr_zero": 110,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 351
+        },
+        "20": {
+          "main_available": 229,
+          "main_unavailable": 111,
+          "secondary": 67,
+          "unresolved": 0,
+          "with_intermediate_skip": 30,
+          "ineligible_departures": 7431,
+          "target_sfr_zero": 111,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 407
+        }
+      },
+      "evaluation_per_box": [
+        {
+          "astrid_cv": 18,
+          "eligible_departures": 372,
+          "available_labels": 237,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.5337849876991656,
+              "mae_dex": 0.12482437342098063,
+              "width_80_dex": 0.21644751329389708,
+              "coverage_80": 0.7637130801687764
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.6353782777530481,
+              "mae_dex": 0.11011387980266321,
+              "width_80_dex": 0.3050499573747201,
+              "coverage_80": 0.8396624472573839
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.6608501846739734,
+              "mae_dex": 0.10755010158523581,
+              "width_80_dex": 0.2822012482767275,
+              "coverage_80": 0.8396624472573839
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6867403311771634,
+              "mae_dex": 0.10501462373107741,
+              "width_80_dex": 0.1967156554741952,
+              "coverage_80": 0.7932489451476793
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.6569432538307779,
+              "mae_dex": 0.11578962392764158,
+              "width_80_dex": 0.19273194411967443,
+              "coverage_80": 0.7890295358649789
+            }
+          }
+        },
+        {
+          "astrid_cv": 19,
+          "eligible_departures": 351,
+          "available_labels": 185,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.6935624221698329,
+              "mae_dex": 0.09886442470348217,
+              "width_80_dex": 0.21644751329389708,
+              "coverage_80": 0.7837837837837838
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.6324339426606207,
+              "mae_dex": 0.10662760958395348,
+              "width_80_dex": 0.3050499573747201,
+              "coverage_80": 0.8702702702702703
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.6916065092212642,
+              "mae_dex": 0.10075568681943695,
+              "width_80_dex": 0.2822012482767275,
+              "coverage_80": 0.8594594594594595
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.8058829276287817,
+              "mae_dex": 0.09105216195069647,
+              "width_80_dex": 0.1967156554741952,
+              "coverage_80": 0.7891891891891892
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.7845037549473888,
+              "mae_dex": 0.09121079474493837,
+              "width_80_dex": 0.19273194411967443,
+              "coverage_80": 0.7783783783783784
+            }
+          }
+        },
+        {
+          "astrid_cv": 20,
+          "eligible_departures": 407,
+          "available_labels": 229,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.8000110254802371,
+              "mae_dex": 0.08436106314534603,
+              "width_80_dex": 0.21644751329389708,
+              "coverage_80": 0.7903930131004366
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.7469115003532253,
+              "mae_dex": 0.08972785869910935,
+              "width_80_dex": 0.3050499573747201,
+              "coverage_80": 0.8820960698689956
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.8035645046580743,
+              "mae_dex": 0.08499057756029765,
+              "width_80_dex": 0.2822012482767275,
+              "coverage_80": 0.8951965065502183
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9135906010281772,
+              "mae_dex": 0.07615683199389443,
+              "width_80_dex": 0.1967156554741952,
+              "coverage_80": 0.8034934497816594
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9297628130965769,
+              "mae_dex": 0.0752076329314328,
+              "width_80_dex": 0.19273194411967443,
+              "coverage_80": 0.7991266375545851
+            }
+          }
+        }
+      ],
+      "equal_box_mean_metrics": {
+        "conditional_density_loss_nats_per_available_label": {
+          "persistence": -0.6757861451164118,
+          "endpoint": -0.6715745735889648,
+          "joint_ols": -0.718673732851104,
+          "common_tdep_relaxation": -0.8020712866113741,
+          "individual_tdep_relaxation": -0.7904032739582479
+        },
+        "mae_dex": {
+          "persistence": 0.10268328708993628,
+          "endpoint": 0.10215644936190867,
+          "joint_ols": 0.09776545532165681,
+          "common_tdep_relaxation": 0.09074120589188944,
+          "individual_tdep_relaxation": 0.09406935053467091
+        },
+        "width_80_dex": {
+          "persistence": 0.21644751329389708,
+          "endpoint": 0.3050499573747201,
+          "joint_ols": 0.2822012482767275,
+          "common_tdep_relaxation": 0.1967156554741952,
+          "individual_tdep_relaxation": 0.19273194411967443
+        },
+        "coverage_80": {
+          "persistence": 0.7792966256843323,
+          "endpoint": 0.8640095957988833,
+          "joint_ols": 0.8647728044223539,
+          "common_tdep_relaxation": 0.7953105280395093,
+          "individual_tdep_relaxation": 0.7888448505993141
+        }
+      },
+      "material_gas_structured_improvement": {
+        "versus_calibrated_persistence": {
+          "better_model": "individual_tdep_relaxation",
+          "reference_model": "persistence",
+          "per_box_gain_nats_per_available_label": [
+            0.12315826613161229,
+            0.0909413327775559,
+            0.12975178761633988
+          ],
+          "equal_box_gain_nats_per_available_label": 0.11461712884183602,
+          "box_wins": 3,
+          "passed": true
+        },
+        "versus_calibrated_common_timescale_relaxation": {
+          "better_model": "individual_tdep_relaxation",
+          "reference_model": "common_tdep_relaxation",
+          "per_box_gain_nats_per_available_label": [
+            -0.02979707734638548,
+            -0.02137917268139289,
+            0.016172212068399694
+          ],
+          "equal_box_gain_nats_per_available_label": -0.011668012653126225,
+          "box_wins": 1,
+          "passed": false
+        },
+        "passed_only_if_both_contrasts_pass": false
+      },
+      "models_share_identical_case_rows": true
+    },
+    "29": {
+      "status": "scored",
+      "horizon_tng_departure_snapshot": 29,
+      "astrid_departure_snapshot": 82,
+      "target_snapshot": 90,
+      "departure_scale_factor": 0.827,
+      "elapsed_time_to_a1_gyr": 2.637163435156413,
+      "depletion_time": {
+        "formula": "t_dep[Gyr]=10*Mgas_code/(h*SFR[Msun/yr])",
+        "gas_mass_code_units": "1e10 Msun/h",
+        "h": 0.6711,
+        "common_t_dep_gyr_median_of_available_tng_training": 71.77935806209607,
+        "individual_t_dep_source": "departure SubhaloMassType gas and departure SubhaloSFR only"
+      },
+      "training": {
+        "boxes": [
+          0,
+          1,
+          2
+        ],
+        "available_main_lineage_count": 733,
+        "counts_by_box": {
+          "0": {
+            "main_available": 236,
+            "main_unavailable": 47,
+            "secondary": 18,
+            "unresolved": 0,
+            "with_intermediate_skip": 2,
+            "target_sfr_zero": 47,
+            "ineligible_departures": 2345,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 301
+          },
+          "1": {
+            "main_available": 251,
+            "main_unavailable": 45,
+            "secondary": 24,
+            "unresolved": 0,
+            "with_intermediate_skip": 3,
+            "target_sfr_zero": 45,
+            "ineligible_departures": 2455,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 320
+          },
+          "2": {
+            "main_available": 246,
+            "main_unavailable": 33,
+            "secondary": 17,
+            "unresolved": 0,
+            "ineligible_departures": 2476,
+            "with_intermediate_skip": 2,
+            "target_sfr_zero": 33,
+            "reverse_duplicate_sources": 0,
+            "main_forward_only": 0,
+            "main_reverse_only": 0,
+            "eligible": 296
+          }
+        },
+        "endpoint_ols_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr"
+        ],
+        "endpoint_ols_coefficients_intercept_then_features": [
+          8.822893580965703,
+          0.03744381717534628,
+          0.05686733410779414
+        ],
+        "joint_ols_columns": [
+          "departure_log_stellar_mass",
+          "departure_log_sfr",
+          "departure_oxygen_number_proxy"
+        ],
+        "joint_ols_coefficients_intercept_then_features": [
+          8.822893580965701,
+          -0.0011634215065757653,
+          0.061093528502775156,
+          0.0720797664393264
+        ],
+        "feature_centers_and_scales": {
+          "endpoint": {
+            "center": [
+              -0.4149921985470589,
+              -0.19727931111868896
+            ],
+            "population_scale": [
+              0.3947080142351107,
+              0.46274319314131823
+            ],
+            "rank": 3
+          },
+          "joint_ols": {
+            "center": [
+              -0.4149921985470589,
+              -0.19727931111868896,
+              8.821508254827869
+            ],
+            "population_scale": [
+              0.3947080142351107,
+              0.46274319314131823,
+              0.17772218322335792
+            ],
+            "rank": 4
+          }
+        }
+      },
+      "conditional_calibrations_equal_box_student_t5": {
+        "persistence": {
+          "location_offset_dex": 0.039701459566627406,
+          "scale_dex": 0.04240555638272056
+        },
+        "endpoint": {
+          "location_offset_dex": -0.17635910736923144,
+          "scale_dex": 0.09695852030099307
+        },
+        "joint_ols": {
+          "location_offset_dex": -0.0966850955946228,
+          "scale_dex": 0.06713996125869959
+        },
+        "common_tdep_relaxation": {
+          "location_offset_dex": 0.030435160993160792,
+          "scale_dex": 0.04050186746130302
+        },
+        "individual_tdep_relaxation": {
+          "location_offset_dex": 0.031303204108908744,
+          "scale_dex": 0.03759928199978371
+        }
+      },
+      "calibration_counts": {
+        "6": {
+          "main_available": 201,
+          "main_unavailable": 61,
+          "secondary": 5,
+          "unresolved": 0,
+          "with_intermediate_skip": 7,
+          "ineligible_departures": 6122,
+          "target_sfr_zero": 61,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 267
+        },
+        "7": {
+          "main_available": 190,
+          "main_unavailable": 50,
+          "secondary": 8,
+          "unresolved": 0,
+          "with_intermediate_skip": 6,
+          "ineligible_departures": 6191,
+          "target_sfr_zero": 50,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 248
+        },
+        "8": {
+          "main_available": 237,
+          "main_unavailable": 71,
+          "secondary": 17,
+          "unresolved": 0,
+          "ineligible_departures": 6540,
+          "with_intermediate_skip": 11,
+          "target_sfr_zero": 71,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 325
+        }
+      },
+      "evaluation_counts": {
+        "18": {
+          "main_available": 269,
+          "main_unavailable": 63,
+          "secondary": 12,
+          "unresolved": 0,
+          "ineligible_departures": 6567,
+          "with_intermediate_skip": 6,
+          "target_sfr_zero": 63,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 344
+        },
+        "19": {
+          "main_available": 214,
+          "main_unavailable": 52,
+          "secondary": 17,
+          "unresolved": 0,
+          "ineligible_departures": 6520,
+          "with_intermediate_skip": 10,
+          "target_sfr_zero": 52,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 283
+        },
+        "20": {
+          "main_available": 265,
+          "main_unavailable": 63,
+          "secondary": 23,
+          "unresolved": 0,
+          "with_intermediate_skip": 7,
+          "ineligible_departures": 6516,
+          "target_sfr_zero": 63,
+          "reverse_duplicate_sources": 0,
+          "main_forward_only": 0,
+          "main_reverse_only": 0,
+          "eligible": 351
+        }
+      },
+      "evaluation_per_box": [
+        {
+          "astrid_cv": 18,
+          "eligible_departures": 344,
+          "available_labels": 269,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -1.0876464052894406,
+              "mae_dex": 0.06908822942933325,
+              "width_80_dex": 0.1251713684935689,
+              "coverage_80": 0.7472118959107806
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.8483998536458477,
+              "mae_dex": 0.0807159089906142,
+              "width_80_dex": 0.2861990670197207,
+              "coverage_80": 0.9070631970260223
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -1.0799930229149493,
+              "mae_dex": 0.06696099733911441,
+              "width_80_dex": 0.19818159572081676,
+              "coverage_80": 0.8847583643122676
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.1457990604141168,
+              "mae_dex": 0.06440080731763186,
+              "width_80_dex": 0.11955212026748085,
+              "coverage_80": 0.758364312267658
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.1162196298420404,
+              "mae_dex": 0.06655663897676646,
+              "width_80_dex": 0.11098436110146848,
+              "coverage_80": 0.7434944237918215
+            }
+          }
+        },
+        {
+          "astrid_cv": 19,
+          "eligible_departures": 283,
+          "available_labels": 214,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -0.9747894959589958,
+              "mae_dex": 0.0759522673262392,
+              "width_80_dex": 0.1251713684935689,
+              "coverage_80": 0.780373831775701
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.705203341199174,
+              "mae_dex": 0.10059980000891602,
+              "width_80_dex": 0.2861990670197207,
+              "coverage_80": 0.8785046728971962
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -0.932442646358866,
+              "mae_dex": 0.08131073517859795,
+              "width_80_dex": 0.19818159572081676,
+              "coverage_80": 0.8317757009345794
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.0113162675555232,
+              "mae_dex": 0.0734777311536021,
+              "width_80_dex": 0.11955212026748085,
+              "coverage_80": 0.7850467289719626
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -0.9944360018263145,
+              "mae_dex": 0.07342412788371683,
+              "width_80_dex": 0.11098436110146848,
+              "coverage_80": 0.7570093457943925
+            }
+          }
+        },
+        {
+          "astrid_cv": 20,
+          "eligible_departures": 351,
+          "available_labels": 265,
+          "scores": {
+            "persistence": {
+              "conditional_density_loss_nats_per_available_label": -1.291899255947365,
+              "mae_dex": 0.054299608961913506,
+              "width_80_dex": 0.1251713684935689,
+              "coverage_80": 0.7849056603773585
+            },
+            "endpoint": {
+              "conditional_density_loss_nats_per_available_label": -0.8102646643933833,
+              "mae_dex": 0.08436762776570207,
+              "width_80_dex": 0.2861990670197207,
+              "coverage_80": 0.8754716981132076
+            },
+            "joint_ols": {
+              "conditional_density_loss_nats_per_available_label": -1.1153756362150158,
+              "mae_dex": 0.06195675788832545,
+              "width_80_dex": 0.19818159572081676,
+              "coverage_80": 0.8415094339622642
+            },
+            "common_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3325440674640274,
+              "mae_dex": 0.05233081447731021,
+              "width_80_dex": 0.11955212026748085,
+              "coverage_80": 0.7849056603773585
+            },
+            "individual_tdep_relaxation": {
+              "conditional_density_loss_nats_per_available_label": -1.3217599008707055,
+              "mae_dex": 0.051793527924778635,
+              "width_80_dex": 0.11098436110146848,
+              "coverage_80": 0.7509433962264151
+            }
+          }
+        }
+      ],
+      "equal_box_mean_metrics": {
+        "conditional_density_loss_nats_per_available_label": {
+          "persistence": -1.1181117190652672,
+          "endpoint": -0.7879559530794683,
+          "joint_ols": -1.042603768496277,
+          "common_tdep_relaxation": -1.1632197984778891,
+          "individual_tdep_relaxation": -1.1441385108463535
+        },
+        "mae_dex": {
+          "persistence": 0.06644670190582865,
+          "endpoint": 0.08856111225507744,
+          "joint_ols": 0.07007616346867927,
+          "common_tdep_relaxation": 0.06340311764951471,
+          "individual_tdep_relaxation": 0.06392476492842064
+        },
+        "width_80_dex": {
+          "persistence": 0.1251713684935689,
+          "endpoint": 0.2861990670197207,
+          "joint_ols": 0.19818159572081676,
+          "common_tdep_relaxation": 0.11955212026748085,
+          "individual_tdep_relaxation": 0.11098436110146848
+        },
+        "coverage_80": {
+          "persistence": 0.7708304626879467,
+          "endpoint": 0.8870131893454755,
+          "joint_ols": 0.852681166403037,
+          "common_tdep_relaxation": 0.7761055672056596,
+          "individual_tdep_relaxation": 0.7504823886042097
+        }
+      },
+      "material_gas_structured_improvement": {
+        "versus_calibrated_persistence": {
+          "better_model": "individual_tdep_relaxation",
+          "reference_model": "persistence",
+          "per_box_gain_nats_per_available_label": [
+            0.028573224552599807,
+            0.019646505867318753,
+            0.029860644923340507
+          ],
+          "equal_box_gain_nats_per_available_label": 0.026026791781086356,
+          "box_wins": 3,
+          "passed": true
+        },
+        "versus_calibrated_common_timescale_relaxation": {
+          "better_model": "individual_tdep_relaxation",
+          "reference_model": "common_tdep_relaxation",
+          "per_box_gain_nats_per_available_label": [
+            -0.02957943057207646,
+            -0.016880265729208643,
+            -0.010784166593321931
+          ],
+          "equal_box_gain_nats_per_available_label": -0.019081287631535677,
+          "box_wins": 0,
+          "passed": false
+        },
+        "passed_only_if_both_contrasts_pass": false
+      },
+      "models_share_identical_case_rows": true
+    }
+  },
+  "causal_limitations": [
+    "The SFR-weighted O/H label and total bound gas mass form a simplifying reservoir proxy.",
+    "The endpoint is a TNG-trained conditional OLS prior; t_dep is not fitted to individual feedback or inflow histories.",
+    "Merger, replenishment, outflow, yield, environment, and feedback histories are not modeled.",
+    "All results are conditional on this archived simulation-label definition, not an observed abundance forecast."
+  ],
+  "runtime_seconds": 9.770154099998763
+}

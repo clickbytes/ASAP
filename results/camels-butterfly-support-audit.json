@@ -1,0 +1,154 @@
+{
+  "protocol": "P-0123",
+  "pins": {
+    "protocol": "P-0123",
+    "inputs": {
+      "analysis/camels-butterfly-particle-overlap.py": "1463f562e608c4824df103093b15546ffcbf4a683a8be130b82ebe477cc49568",
+      "research/camels-butterfly-particle-input-hashes.json": "a53ca2f3dfcb74cfd321f124e5d3ed8c2e2349361570ba2aafcfd5e8652792a8",
+      "results/camels-butterfly-particle-overlap.json": "ca03f560795dad47b00468d791d82e588fd797b1746208acf9672a915ef67571"
+    }
+  },
+  "outcome_comparison_performed": false,
+  "synthetic_assertions": 1,
+  "audits": [
+    {
+      "realizations": [
+        0,
+        1
+      ],
+      "cohort_counts": [
+        {
+          "eligible": 346,
+          "eligible_with_64_ids": 343
+        },
+        {
+          "eligible": 348,
+          "eligible_with_64_ids": 344
+        }
+      ],
+      "stages": {
+        "mutual_maximum": {
+          "pairs": 2299,
+          "eligible_first": 337,
+          "eligible_second": 341,
+          "eligible_both": 304,
+          "eligible_either": 374
+        },
+        "jaccard": {
+          "pairs": 380,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "position": {
+          "pairs": 378,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "mass": {
+          "pairs": 368,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        }
+      }
+    },
+    {
+      "realizations": [
+        2,
+        3
+      ],
+      "cohort_counts": [
+        {
+          "eligible": 348,
+          "eligible_with_64_ids": 342
+        },
+        {
+          "eligible": 349,
+          "eligible_with_64_ids": 348
+        }
+      ],
+      "stages": {
+        "mutual_maximum": {
+          "pairs": 2255,
+          "eligible_first": 340,
+          "eligible_second": 347,
+          "eligible_both": 309,
+          "eligible_either": 378
+        },
+        "jaccard": {
+          "pairs": 358,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "position": {
+          "pairs": 355,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "mass": {
+          "pairs": 339,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        }
+      }
+    },
+    {
+      "realizations": [
+        4,
+        5
+      ],
+      "cohort_counts": [
+        {
+          "eligible": 348,
+          "eligible_with_64_ids": 342
+        },
+        {
+          "eligible": 346,
+          "eligible_with_64_ids": 340
+        }
+      ],
+      "stages": {
+        "mutual_maximum": {
+          "pairs": 2252,
+          "eligible_first": 341,
+          "eligible_second": 339,
+          "eligible_both": 315,
+          "eligible_either": 365
+        },
+        "jaccard": {
+          "pairs": 373,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "position": {
+          "pairs": 368,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        },
+        "mass": {
+          "pairs": 355,
+          "eligible_first": 0,
+          "eligible_second": 0,
+          "eligible_both": 0,
+          "eligible_either": 0
+        }
+      }
+    }
+  ],
+  "runtime_seconds": 9.157701999996789
+}

@@ -1,0 +1,2642 @@
+{
+  "protocol": "P-0091",
+  "status": "scored_prior_cohort_sensitivity",
+  "scope": "explicitly reused P-0085 Astrid CV9-11 cohort; not independent replication",
+  "prior_information": {
+    "P0085_result_sha256": "2b6d8e600c2301a895872b9969ceb774061c7f175cbc1f1afe09ec1fb41c5e7e",
+    "P0085_source_dependency_sha256": {
+      "analysis/camels-midpoint-worldline-update.py": "c9b115631d17367319e3e7aedd46eaf9a6ca3ff19fc6a2110a855e7580c61388",
+      "analysis/camels-depletion-relaxation.py": "91273d059b12aa18879bf9053e8a0956cd42a1a837e98418fa3d27d062e76575",
+      "analysis/camels-two-part-oxygen.py": "fcb751935e887182603e6ff9f987e2d10519bad0ea4bbaf85c389e470438355d",
+      "analysis/camels-astrid-availability.py": "5bfd0586d0d3caabd4c01fb130e33435451e8c899727e2d6cd573156d3742df2",
+      "analysis/camels-descendant-oxygen.py": "f2b3a606303c9cc67af0543f45f7fb1e171ce6a01bb1be9b1886957e096b5bc0",
+      "analysis/camels-descendant-distribution.py": "60e68d66fca30530f7bdde281be4c8f3551cbed9498a371bcdfafab2642911d3"
+    },
+    "P0085_input_hashes_matched_saved_result": true,
+    "P0085_reference_protocol": "P-0085"
+  },
+  "noise_model": {
+    "distribution": "independent mean-zero Gaussian additive error in midpoint O/H proxy, dex",
+    "candidate_only": true,
+    "noise_levels_dex": [
+      0.0,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "draws_per_lineage": 32,
+    "seeds_are_separate_not_combined": [
+      91032,
+      91033
+    ],
+    "eligibility_and_lineage_rows_unchanged": true
+  },
+  "baseline": "P-0085 clean direct early-to-final model and unchanged calibration",
+  "calibration": "per sigma, equal-box Student-t5 median/MAD on CV6-8 draw-level candidate residuals",
+  "evaluation": "CV9-11, average over draws within each lineage and equally across boxes",
+  "evaluation_boxes": [
+    9,
+    10,
+    11
+  ],
+  "lineage_counts": [
+    155,
+    126,
+    153
+  ],
+  "seed_runs": [
+    {
+      "seed": 91032,
+      "generator": "NumPy PCG64 with SeedSequence([seed, role_stream_code, CV_box])",
+      "role_stream_codes": {
+        "calibration": 1,
+        "evaluation": 2
+      },
+      "draws_per_lineage": 32,
+      "same_standard_draws_scaled_across_noise_levels": true,
+      "direct_calibration_held_fixed_across_noise_levels": true,
+      "sigma_zero_p0085_reproduction": {
+        "passed": true,
+        "tolerance": 1e-10,
+        "max_abs_metric_difference": {
+          "midpoint_oxygen_only": {
+            "conditional_density_loss_nats_per_available_label": 0.0,
+            "coverage_80": 0.0,
+            "mae_dex": 0.0,
+            "width_80_dex": 0.0
+          },
+          "direct_early_to_final": {
+            "conditional_density_loss_nats_per_available_label": 0.0,
+            "coverage_80": 0.0,
+            "mae_dex": 0.0,
+            "width_80_dex": 0.0
+          }
+        },
+        "max_abs_calibration_difference": {
+          "midpoint_oxygen_only": {
+            "location_offset_dex": 0.0,
+            "scale_dex": 0.0
+          },
+          "direct_early_to_final": {
+            "location_offset_dex": 0.0,
+            "scale_dex": 0.0
+          }
+        }
+      },
+      "levels": [
+        {
+          "sigma_midpoint_oxygen_dex": 0.0,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.1548200642886313,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.16901079021494175,
+            0.2583980358794836,
+            0.037051366771468475
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6602985507546951,
+                "mae_dex": 0.0938428164788134,
+                "coverage_80": 0.7483870967741936,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.16901079021494175,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.622801821095365,
+                "mae_dex": 0.09807531335189264,
+                "coverage_80": 0.7777777777777778,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.2583980358794836,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.7154915665201221,
+                "mae_dex": 0.08863081737892242,
+                "coverage_80": 0.7843137254901961,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.037051366771468475,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04618120108315793,
+            "scale_dex": 0.07108203718415436
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.01,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.1412848354281488,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.1507050847080899,
+            0.24566354922200206,
+            0.0274858723543544
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6419928452478433,
+                "mae_dex": 0.09467635360836363,
+                "coverage_80": 0.74375,
+                "width_80_dex": 0.20493850826094773
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.1507050847080899,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6100673344378834,
+                "mae_dex": 0.09850492003337813,
+                "coverage_80": 0.7668650793650793,
+                "width_80_dex": 0.20493850826094773
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.24566354922200206,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.7059260721030081,
+                "mae_dex": 0.08861909727456094,
+                "coverage_80": 0.7606209150326797,
+                "width_80_dex": 0.20493850826094773
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.0274858723543544,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04795788106924448,
+            "scale_dex": 0.06942906809792342
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.02,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.12811458570765313,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.13506223892235353,
+            0.23198978496922273,
+            0.01729173323138311
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6263499994621069,
+                "mae_dex": 0.09609499814372309,
+                "coverage_80": 0.7441532258064516,
+                "width_80_dex": 0.20733678209755188
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.13506223892235353,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5963935701851041,
+                "mae_dex": 0.09962536781807323,
+                "coverage_80": 0.7596726190476191,
+                "width_80_dex": 0.20733678209755188
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.23198978496922273,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6957319329800368,
+                "mae_dex": 0.08923824262510667,
+                "coverage_80": 0.7608251633986928,
+                "width_80_dex": 0.20733678209755188
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.01729173323138311,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04859861228241513,
+            "scale_dex": 0.0702415553114394
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.03,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.11223501609530719,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.11803063780209849,
+            0.21491494777626585,
+            0.0037594627075572262
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6093183983418519,
+                "mae_dex": 0.09807206327399706,
+                "coverage_80": 0.7443548387096774,
+                "width_80_dex": 0.21383115056301094
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.11803063780209849,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5793187329921472,
+                "mae_dex": 0.10129576524903477,
+                "coverage_80": 0.7584325396825397,
+                "width_80_dex": 0.21383115056301094
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.21491494777626585,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6821996624562109,
+                "mae_dex": 0.09053007849365777,
+                "coverage_80": 0.7579656862745098,
+                "width_80_dex": 0.21383115056301094
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.0037594627075572262,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.048676713498062796,
+            "scale_dex": 0.07244171746870091
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.04,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.09229529230861709,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.09761724974054259,
+            0.19357247203099426,
+            -0.014303844845685587
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.588905010280296,
+                "mae_dex": 0.1005779489158469,
+                "coverage_80": 0.7441532258064516,
+                "width_80_dex": 0.2229577161585654
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.09761724974054259,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5579762572468756,
+                "mae_dex": 0.10361106028417653,
+                "coverage_80": 0.7624007936507936,
+                "width_80_dex": 0.2229577161585654
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.19357247203099426,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6641363549029681,
+                "mae_dex": 0.09235739553716774,
+                "coverage_80": 0.7559232026143791,
+                "width_80_dex": 0.2229577161585654
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.014303844845685587,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04850753879967762,
+            "scale_dex": 0.07553361537315473
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.05,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.07193928849200332,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.07816592658136284,
+            0.17164963945669987,
+            -0.03399770056205276
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5694536871211162,
+                "mae_dex": 0.10350307348780097,
+                "coverage_80": 0.7495967741935484,
+                "width_80_dex": 0.23705628673717177
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.07816592658136284,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5360534246725812,
+                "mae_dex": 0.10650485312611388,
+                "coverage_80": 0.7671130952380951,
+                "width_80_dex": 0.23705628673717177
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.17164963945669987,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6444424991866009,
+                "mae_dex": 0.0947057186888974,
+                "coverage_80": 0.7600081699346405,
+                "width_80_dex": 0.23705628673717177
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.03399770056205276,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.047714020861024053,
+            "scale_dex": 0.08030992913229985
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.06,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.04671132533919351,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.05400369671415822,
+            0.14511543340181388,
+            -0.05898515409839156
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5452914572539116,
+                "mae_dex": 0.10676749457106742,
+                "coverage_80": 0.7562499999999999,
+                "width_80_dex": 0.25175573446922056
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.05400369671415822,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5095192186176952,
+                "mae_dex": 0.10980707446916965,
+                "coverage_80": 0.7708333333333333,
+                "width_80_dex": 0.25175573446922056
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.14511543340181388,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6194550456502621,
+                "mae_dex": 0.09751850161841974,
+                "coverage_80": 0.7675653594771241,
+                "width_80_dex": 0.25175573446922056
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.05898515409839156,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04674025948464511,
+            "scale_dex": 0.08528980805427772
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.07,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.018615617639120896,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.027330357947791095,
+            0.11593098957876874,
+            -0.08741449460919715
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5186181184875445,
+                "mae_dex": 0.11020399422062227,
+                "coverage_80": 0.7612903225806451,
+                "width_80_dex": 0.2676493469887928
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.027330357947791095,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4803347747946501,
+                "mae_dex": 0.11342440263646647,
+                "coverage_80": 0.7728174603174602,
+                "width_80_dex": 0.2676493469887928
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.11593098957876874,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5910257051394565,
+                "mae_dex": 0.10075040784972604,
+                "coverage_80": 0.770016339869281,
+                "width_80_dex": 0.2676493469887928
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.08741449460919715,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04538190978279211,
+            "scale_dex": 0.09067424612454186
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.08,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.011791396373020754,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.0021422961564026566,
+            0.08501079968314851,
+            -0.11824269264580811
+          ],
+          "per_box_signs": [
+            "negative",
+            "positive",
+            "negative"
+          ],
+          "wins": 1,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4891454643833507,
+                "mae_dex": 0.1139775981524156,
+                "coverage_80": 0.7655241935483872,
+                "width_80_dex": 0.2852847004976492
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.0021422961564026566,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.44941458489902986,
+                "mae_dex": 0.11733664884720277,
+                "coverage_80": 0.7757936507936507,
+                "width_80_dex": 0.2852847004976492
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.08501079968314851,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5601975071028455,
+                "mae_dex": 0.10433863772702451,
+                "coverage_80": 0.7769607843137254,
+                "width_80_dex": 0.2852847004976492
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.11824269264580811,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04429684653136157,
+            "scale_dex": 0.09664875120944426
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.09,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.04491917949437024,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.03497971316598608,
+            0.0517989286883237,
+            -0.15157675400544834
+          ],
+          "per_box_signs": [
+            "negative",
+            "positive",
+            "negative"
+          ],
+          "wins": 1,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4563080473737673,
+                "mae_dex": 0.11807290427961956,
+                "coverage_80": 0.7673387096774194,
+                "width_80_dex": 0.3025865499907342
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.03497971316598608,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.41620271390420505,
+                "mae_dex": 0.12151641644405739,
+                "coverage_80": 0.7767857142857142,
+                "width_80_dex": 0.3025865499907342
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.0517989286883237,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5268634457432053,
+                "mae_dex": 0.10823191568843209,
+                "coverage_80": 0.7806372549019608,
+                "width_80_dex": 0.3025865499907342
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.15157675400544834,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04367101967167386,
+            "scale_dex": 0.10251027180344541
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.1,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.07918713391528799,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.06893661167578785,
+            0.017611172547056464,
+            -0.1862359626171326
+          ],
+          "per_box_signs": [
+            "negative",
+            "positive",
+            "negative"
+          ],
+          "wins": 1,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4223511488639655,
+                "mae_dex": 0.12239330881975763,
+                "coverage_80": 0.7713709677419355,
+                "width_80_dex": 0.3199363066140539
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.06893661167578785,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.3820149577629378,
+                "mae_dex": 0.12591863154212798,
+                "coverage_80": 0.7760416666666666,
+                "width_80_dex": 0.3199363066140539
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.017611172547056464,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.49220423713152106,
+                "mae_dex": 0.11242098279441334,
+                "coverage_80": 0.7828839869281046,
+                "width_80_dex": 0.3199363066140539
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.1862359626171326,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.0429243674806532,
+            "scale_dex": 0.10838802237509043
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.15,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.25243043996297576,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.24198799328558462,
+            -0.15235793427264446,
+            -0.3629453923306983
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.24929976725416875,
+                "mae_dex": 0.14638514780867465,
+                "coverage_80": 0.7846774193548387,
+                "width_80_dex": 0.4147211919838599
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.24198799328558462,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.21204585094323689,
+                "mae_dex": 0.15041849817372738,
+                "coverage_80": 0.7862103174603174,
+                "width_80_dex": 0.4147211919838599
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.15235793427264446,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.3154948074179554,
+                "mae_dex": 0.1358221478112635,
+                "coverage_80": 0.7908496732026145,
+                "width_80_dex": 0.4147211919838599
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.3629453923306983,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.03946147838984615,
+            "scale_dex": 0.14049924596521618
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.2,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.4151735843675853,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.4060273829506619,
+            -0.30929554074931787,
+            -0.5301978294027762
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.08526037758909147,
+                "mae_dex": 0.17309465201550758,
+                "coverage_80": 0.7981854838709678,
+                "width_80_dex": 0.5194893854122482
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.4060273829506619,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.0551082444665635,
+                "mae_dex": 0.1773858803846106,
+                "coverage_80": 0.796875,
+                "width_80_dex": 0.5194893854122482
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.30929554074931787,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.14824237034587753,
+                "mae_dex": 0.1615030229631007,
+                "coverage_80": 0.8057598039215687,
+                "width_80_dex": 0.5194893854122482
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.5301978294027762,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.037099060444742094,
+            "scale_dex": 0.17599261467254604
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.3,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.6922946448405839,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.6852687808230895,
+            -0.5755170601223549,
+            -0.8160980935763071
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.19398102028333608,
+                "mae_dex": 0.2294884060984609,
+                "coverage_80": 0.8163306451612903,
+                "width_80_dex": 0.7356475054383724
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.6852687808230895,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.21111327490647352,
+                "mae_dex": 0.23343477366708393,
+                "coverage_80": 0.8157242063492063,
+                "width_80_dex": 0.7356475054383724
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.5755170601223549,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.13765789382765345,
+                "mae_dex": 0.21577983922073923,
+                "coverage_80": 0.8263888888888888,
+                "width_80_dex": 0.7356475054383724
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.8160980935763071,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.03194177458907177,
+            "scale_dex": 0.249222662859018
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        }
+      ],
+      "largest_contiguous_passing_sigma_dex": 0.07,
+      "nonmonotone_gate_levels_are_all_reported": true
+    },
+    {
+      "seed": 91033,
+      "generator": "NumPy PCG64 with SeedSequence([seed, role_stream_code, CV_box])",
+      "role_stream_codes": {
+        "calibration": 1,
+        "evaluation": 2
+      },
+      "draws_per_lineage": 32,
+      "same_standard_draws_scaled_across_noise_levels": true,
+      "direct_calibration_held_fixed_across_noise_levels": true,
+      "sigma_zero_p0085_reproduction": {
+        "passed": true,
+        "tolerance": 1e-10,
+        "max_abs_metric_difference": {
+          "midpoint_oxygen_only": {
+            "conditional_density_loss_nats_per_available_label": 0.0,
+            "coverage_80": 0.0,
+            "mae_dex": 0.0,
+            "width_80_dex": 0.0
+          },
+          "direct_early_to_final": {
+            "conditional_density_loss_nats_per_available_label": 0.0,
+            "coverage_80": 0.0,
+            "mae_dex": 0.0,
+            "width_80_dex": 0.0
+          }
+        },
+        "max_abs_calibration_difference": {
+          "midpoint_oxygen_only": {
+            "location_offset_dex": 0.0,
+            "scale_dex": 0.0
+          },
+          "direct_early_to_final": {
+            "location_offset_dex": 0.0,
+            "scale_dex": 0.0
+          }
+        }
+      },
+      "levels": [
+        {
+          "sigma_midpoint_oxygen_dex": 0.0,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.1548200642886313,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.16901079021494175,
+            0.2583980358794836,
+            0.037051366771468475
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6602985507546951,
+                "mae_dex": 0.0938428164788134,
+                "coverage_80": 0.7483870967741936,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.16901079021494175,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.622801821095365,
+                "mae_dex": 0.09807531335189264,
+                "coverage_80": 0.7777777777777778,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.2583980358794836,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.7154915665201221,
+                "mae_dex": 0.08863081737892242,
+                "coverage_80": 0.7843137254901961,
+                "width_80_dex": 0.20981768967608416
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.037051366771468475,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04618120108315793,
+            "scale_dex": 0.07108203718415436
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.01,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.14065848086616445,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.1491393014434242,
+            0.24622200421722862,
+            0.026614136937840538
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6404270619831776,
+                "mae_dex": 0.09473495369183016,
+                "coverage_80": 0.7423387096774194,
+                "width_80_dex": 0.20397131341355418
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.1491393014434242,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.61062578943311,
+                "mae_dex": 0.09850716291294442,
+                "coverage_80": 0.7686011904761905,
+                "width_80_dex": 0.20397131341355418
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.24622200421722862,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.7050543366864942,
+                "mae_dex": 0.08869001990737523,
+                "coverage_80": 0.7604166666666666,
+                "width_80_dex": 0.20397131341355418
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.026614136937840538,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04839597960225106,
+            "scale_dex": 0.06910140182625259
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.02,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.1266202668891003,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.13191606109604975,
+            0.23270630152837823,
+            0.015238438042872948
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6232038216358031,
+                "mae_dex": 0.09618062524470006,
+                "coverage_80": 0.7377016129032259,
+                "width_80_dex": 0.20576225310296078
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.13191606109604975,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5971100867442596,
+                "mae_dex": 0.09965624195946679,
+                "coverage_80": 0.7633928571428571,
+                "width_80_dex": 0.20576225310296078
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.23270630152837823,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6936786377915266,
+                "mae_dex": 0.0894274503770516,
+                "coverage_80": 0.7559232026143791,
+                "width_80_dex": 0.20576225310296078
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.015238438042872948,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.049515015293541964,
+            "scale_dex": 0.06970813637658296
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.03,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.11249265693257343,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.11760695647664493,
+            0.217707871085414,
+            0.002163143235661358
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "positive"
+          ],
+          "wins": 3,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6088947170163983,
+                "mae_dex": 0.09802997910147176,
+                "coverage_80": 0.7393145161290323,
+                "width_80_dex": 0.21311065615719382
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.11760695647664493,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5821116563012954,
+                "mae_dex": 0.10135141221143651,
+                "coverage_80": 0.765625,
+                "width_80_dex": 0.21311065615719382
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.217707871085414,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.680603342984315,
+                "mae_dex": 0.09085730260490885,
+                "coverage_80": 0.7544934640522876,
+                "width_80_dex": 0.21311065615719382
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.002163143235661358,
+              "candidate_wins_vs_direct": true
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04940622685684026,
+            "scale_dex": 0.07219762837295149
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.04,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.09578539528118662,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.10260971101664046,
+            0.19948243664627496,
+            -0.014735961819355547
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5938974715563938,
+                "mae_dex": 0.10026151946351347,
+                "coverage_80": 0.7443548387096774,
+                "width_80_dex": 0.22396115262612326
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.10260971101664046,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5638862218621563,
+                "mae_dex": 0.10355793760176696,
+                "coverage_80": 0.7653769841269841,
+                "width_80_dex": 0.22396115262612326
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.19948243664627496,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6637042379292981,
+                "mae_dex": 0.09286050129093443,
+                "coverage_80": 0.7577614379084967,
+                "width_80_dex": 0.22396115262612326
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.014735961819355547,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.048415299609919416,
+            "scale_dex": 0.07587355958095245
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.05,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.0744622977153958,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.08311510116018123,
+            0.1767861647150536,
+            -0.03651437272904745
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5744028616999346,
+                "mae_dex": 0.10296081606361482,
+                "coverage_80": 0.7506048387096774,
+                "width_80_dex": 0.23683760046574473
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.08311510116018123,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5411899499309349,
+                "mae_dex": 0.10634092418735455,
+                "coverage_80": 0.769593253968254,
+                "width_80_dex": 0.23683760046574473
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.1767861647150536,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.6419258270196062,
+                "mae_dex": 0.09535741516925061,
+                "coverage_80": 0.7632761437908496,
+                "width_80_dex": 0.23683760046574473
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.03651437272904745,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04733032876146481,
+            "scale_dex": 0.08023584259697845
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.06,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.04912744923090142,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.05912651439079647,
+            0.15047754898623344,
+            -0.06222171568432566
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5504142749305498,
+                "mae_dex": 0.10608868904473034,
+                "coverage_80": 0.7556451612903226,
+                "width_80_dex": 0.2516899408705478
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.05912651439079647,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5148813342021148,
+                "mae_dex": 0.10958845941067734,
+                "coverage_80": 0.7743055555555556,
+                "width_80_dex": 0.2516899408705478
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.15047754898623344,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.616218484064328,
+                "mae_dex": 0.09833933022693689,
+                "coverage_80": 0.7685866013071896,
+                "width_80_dex": 0.2516899408705478
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.06222171568432566,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.0465177151534899,
+            "scale_dex": 0.0852675184988329
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.07,
+          "equal_box_gain_vs_direct_nats_per_available_label": 0.019753751066956298,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.030703078307015297,
+            0.12045602234139119,
+            -0.0918978474475376
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": true,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5219908388467687,
+                "mae_dex": 0.10965214285196709,
+                "coverage_80": 0.7588709677419355,
+                "width_80_dex": 0.2669379213364934
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.030703078307015297,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.48485980755727254,
+                "mae_dex": 0.11322850646699197,
+                "coverage_80": 0.7735615079365079,
+                "width_80_dex": 0.2669379213364934
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.12045602234139119,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5865423523011161,
+                "mae_dex": 0.10172318629192462,
+                "coverage_80": 0.7728758169934641,
+                "width_80_dex": 0.2669379213364934
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.0918978474475376,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04592545534089432,
+            "scale_dex": 0.0904332293411211
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.08,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.011393082318516268,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            0.0010105724252147952,
+            0.08876645999782784,
+            -0.12395627937859144
+          ],
+          "per_box_signs": [
+            "positive",
+            "positive",
+            "negative"
+          ],
+          "wins": 2,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.49229833296496817,
+                "mae_dex": 0.11339958172331013,
+                "coverage_80": 0.7631048387096775,
+                "width_80_dex": 0.283149440705792
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.0010105724252147952,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4531702452137092,
+                "mae_dex": 0.11714127045019733,
+                "coverage_80": 0.7740575396825397,
+                "width_80_dex": 0.283149440705792
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.08876645999782784,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5544839203700622,
+                "mae_dex": 0.10546121693500127,
+                "coverage_80": 0.775531045751634,
+                "width_80_dex": 0.283149440705792
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.12395627937859144,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.04482319672459134,
+            "scale_dex": 0.09592536789435326
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.09,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.04528972671824716,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.0321042078384845,
+            0.05461238759638026,
+            -0.15837735991263724
+          ],
+          "per_box_signs": [
+            "negative",
+            "positive",
+            "negative"
+          ],
+          "wins": 1,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.45918355270126887,
+                "mae_dex": 0.11748733199317012,
+                "coverage_80": 0.7679435483870968,
+                "width_80_dex": 0.29867780652141823
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.0321042078384845,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4190161728122616,
+                "mae_dex": 0.12130272758921092,
+                "coverage_80": 0.7767857142857143,
+                "width_80_dex": 0.29867780652141823
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.05461238759638026,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.5200628398360164,
+                "mae_dex": 0.1094837753897201,
+                "coverage_80": 0.7728758169934641,
+                "width_80_dex": 0.29867780652141823
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.15837735991263724,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.044175777267621896,
+            "scale_dex": 0.10118606768577464
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.1,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.0784896974209892,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.0640271983227148,
+            0.02135757970292229,
+            -0.19279947364317507
+          ],
+          "per_box_signs": [
+            "negative",
+            "positive",
+            "negative"
+          ],
+          "wins": 1,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.42726056221703856,
+                "mae_dex": 0.12168867816056934,
+                "coverage_80": 0.7727822580645161,
+                "width_80_dex": 0.31732172675700665
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.0640271983227148,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.38576136491880364,
+                "mae_dex": 0.12570806424822506,
+                "coverage_80": 0.7817460317460316,
+                "width_80_dex": 0.31732172675700665
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": 0.02135757970292229,
+              "candidate_wins_vs_direct": true
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.4856407261054786,
+                "mae_dex": 0.11372665244317048,
+                "coverage_80": 0.7759395424836601,
+                "width_80_dex": 0.31732172675700665
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.19279947364317507,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.042939639115557426,
+            "scale_dex": 0.10750225500768451
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.15,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.2512709571139034,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.23438184237222343,
+            -0.14914400155322743,
+            -0.3702870274162594
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.25690591816752995,
+                "mae_dex": 0.14537600769864784,
+                "coverage_80": 0.7887096774193548,
+                "width_80_dex": 0.41773539502479295
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.23438184237222343,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.21525978366265391,
+                "mae_dex": 0.15016576115323213,
+                "coverage_80": 0.7958829365079365,
+                "width_80_dex": 0.41773539502479295
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.14914400155322743,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.30815317233239425,
+                "mae_dex": 0.13723059117874442,
+                "coverage_80": 0.7920751633986928,
+                "width_80_dex": 0.41773539502479295
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.3702870274162594,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.03929738135085259,
+            "scale_dex": 0.141520397675384
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.2,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.4157584114344573,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.3984526872367766,
+            -0.31013411437835936,
+            -0.5386884326882359
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.09283507330297676,
+                "mae_dex": 0.17145870305690156,
+                "coverage_80": 0.7981854838709677,
+                "width_80_dex": 0.5203631052296619
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.3984526872367766,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.05426967083752198,
+                "mae_dex": 0.1771853320052246,
+                "coverage_80": 0.8045634920634921,
+                "width_80_dex": 0.5203631052296619
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.31013411437835936,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": -0.13975176706041778,
+                "mae_dex": 0.1631960629784069,
+                "coverage_80": 0.8016748366013071,
+                "width_80_dex": 0.5203631052296619
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.5386884326882359,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.037223114146190284,
+            "scale_dex": 0.17628861347343747
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        },
+        {
+          "sigma_midpoint_oxygen_dex": 0.3,
+          "equal_box_gain_vs_direct_nats_per_available_label": -0.6949013315265352,
+          "per_box_gain_vs_direct_nats_per_available_label": [
+            -0.6772817136189393,
+            -0.5826170617719199,
+            -0.8248052191887465
+          ],
+          "per_box_signs": [
+            "negative",
+            "negative",
+            "negative"
+          ],
+          "wins": 0,
+          "gate_threshold_nats_per_available_label": 0.01,
+          "minimum_winning_boxes": 2,
+          "gate_passed": false,
+          "per_box_metrics": [
+            {
+              "cv": 9,
+              "lineages_in_denominator": 155,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.18599395307918598,
+                "mae_dex": 0.2269345658204876,
+                "coverage_80": 0.8165322580645161,
+                "width_80_dex": 0.7336534940841319
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+                "mae_dex": 0.11234768266133939,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7741935483870968
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.6772817136189393,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 10,
+              "lineages_in_denominator": 126,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.21821327655603848,
+                "mae_dex": 0.2340670256927776,
+                "coverage_80": 0.814484126984127,
+                "width_80_dex": 0.7336534940841319
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+                "mae_dex": 0.12245772274107071,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7698412698412699
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.5826170617719199,
+              "candidate_wins_vs_direct": false
+            },
+            {
+              "cv": 11,
+              "lineages_in_denominator": 153,
+              "noise_draws_per_lineage": 32,
+              "candidate_scores_mean_over_noise_draws": {
+                "conditional_density_loss_nats_per_available_label": 0.1463650194400929,
+                "mae_dex": 0.21798229575768907,
+                "coverage_80": 0.8198529411764706,
+                "width_80_dex": 0.7336534940841319
+              },
+              "direct_early_baseline_scores": {
+                "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+                "mae_dex": 0.09346915987605134,
+                "width_80_dex": 0.25529822856023265,
+                "coverage_80": 0.7973856209150327
+              },
+              "candidate_gain_vs_direct_nats_per_available_label": -0.8248052191887465,
+              "candidate_wins_vs_direct": false
+            }
+          ],
+          "candidate_equal_box_calibration": {
+            "location_offset_dex": 0.03386141120197017,
+            "scale_dex": 0.24854713168980835
+          },
+          "direct_calibration_unchanged_from_p0085": {
+            "location_offset_dex": 0.07991407579271659,
+            "scale_dex": 0.08648993420708548
+          }
+        }
+      ],
+      "largest_contiguous_passing_sigma_dex": 0.07,
+      "nonmonotone_gate_levels_are_all_reported": true
+    }
+  ],
+  "monte_carlo_seed_sensitivity_not_pooled": [
+    {
+      "sigma_midpoint_oxygen_dex": 0.0,
+      "seed_91032_gain": 0.1548200642886313,
+      "seed_91033_gain": 0.1548200642886313,
+      "gain_difference_seed_91033_minus_91032": 0.0,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.01,
+      "seed_91032_gain": 0.1412848354281488,
+      "seed_91033_gain": 0.14065848086616445,
+      "gain_difference_seed_91033_minus_91032": -0.0006263545619843436,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.02,
+      "seed_91032_gain": 0.12811458570765313,
+      "seed_91033_gain": 0.1266202668891003,
+      "gain_difference_seed_91033_minus_91032": -0.001494318818552831,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.03,
+      "seed_91032_gain": 0.11223501609530719,
+      "seed_91033_gain": 0.11249265693257343,
+      "gain_difference_seed_91033_minus_91032": 0.00025764083726624587,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.04,
+      "seed_91032_gain": 0.09229529230861709,
+      "seed_91033_gain": 0.09578539528118662,
+      "gain_difference_seed_91033_minus_91032": 0.0034901029725695337,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.05,
+      "seed_91032_gain": 0.07193928849200332,
+      "seed_91033_gain": 0.0744622977153958,
+      "gain_difference_seed_91033_minus_91032": 0.002523009223392478,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.06,
+      "seed_91032_gain": 0.04671132533919351,
+      "seed_91033_gain": 0.04912744923090142,
+      "gain_difference_seed_91033_minus_91032": 0.002416123891707908,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.07,
+      "seed_91032_gain": 0.018615617639120896,
+      "seed_91033_gain": 0.019753751066956298,
+      "gain_difference_seed_91033_minus_91032": 0.001138133427835402,
+      "gate_passed_seed_91032": true,
+      "gate_passed_seed_91033": true
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.08,
+      "seed_91032_gain": -0.011791396373020754,
+      "seed_91033_gain": -0.011393082318516268,
+      "gain_difference_seed_91033_minus_91032": 0.0003983140545044863,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.09,
+      "seed_91032_gain": -0.04491917949437024,
+      "seed_91033_gain": -0.04528972671824716,
+      "gain_difference_seed_91033_minus_91032": -0.00037054722387691585,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.1,
+      "seed_91032_gain": -0.07918713391528799,
+      "seed_91033_gain": -0.0784896974209892,
+      "gain_difference_seed_91033_minus_91032": 0.0006974364942987921,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.15,
+      "seed_91032_gain": -0.25243043996297576,
+      "seed_91033_gain": -0.2512709571139034,
+      "gain_difference_seed_91033_minus_91032": 0.0011594828490723574,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.2,
+      "seed_91032_gain": -0.4151735843675853,
+      "seed_91033_gain": -0.4157584114344573,
+      "gain_difference_seed_91033_minus_91032": -0.0005848270668720179,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    },
+    {
+      "sigma_midpoint_oxygen_dex": 0.3,
+      "seed_91032_gain": -0.6922946448405839,
+      "seed_91033_gain": -0.6949013315265352,
+      "gain_difference_seed_91033_minus_91032": -0.0026066866859513205,
+      "gate_passed_seed_91032": false,
+      "gate_passed_seed_91033": false
+    }
+  ],
+  "threshold_rule": "largest grid sigma in the contiguous prefix from zero for which each level meets the 0.01 nats/label and at-least-two-of-three-box gate",
+  "interpretation_limit": "This injected homoscedastic Gaussian error is a sensitivity model, not an observed measurement process or independent validation.",
+  "runtime_seconds": 36.89322969998466
+}

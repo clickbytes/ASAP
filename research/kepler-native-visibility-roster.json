@@ -1,0 +1,8 @@
+{
+  "protocol": "P-0066",
+  "roster_sha256": "9cf50ee72ed3e77405091d82d86a701908d7b86a1a4be960f7ee157fd5364d97",
+  "targets_per_proxy_class": 32,
+  "analytical_parent_manifest": "research/kepler-visibility-input-hashes.json",
+  "native_archive": "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/",
+  "archive_input_documentation": "https://exoplanetarchive.ipac.caltech.edu/docs/KSCI-19101-002.pdf"
+}

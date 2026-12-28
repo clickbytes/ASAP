@@ -1,0 +1,674 @@
+{
+  "protocol": "P-0040",
+  "stage": "full_audit",
+  "snapshot_mapping_legacy_to_group": {
+    "24": 72,
+    "29": 82
+  },
+  "field_tolerance": {
+    "rtol": 1e-06,
+    "atol": 1e-09
+  },
+  "max_per_field_mismatch_fraction": 0.01,
+  "source_sha256": {
+    "camels-tng-cv12-tree.hdf5": "70b3b0e4d6c4a95a34beddc3779c399b631d55b5fd944ac46198bcc93607b413",
+    "camels-tng-cv13-tree.hdf5": "1e13ae3b6710469e42a2ed8100138867fd9d5d1bfc76a9b4a1d578d18244e669",
+    "camels-tng-cv14-tree.hdf5": "b4000ca921b10ccdb9fdd458b7f4d9cb82759f7331cbe17d75f0df61d80bc137",
+    "camels-tng-cv12-groups-072.hdf5": "d64c4f9a11c81ab8d2e0e596a7be56a2bda5641f4cdbcfbd6b2f12db43a95f33",
+    "camels-tng-cv12-groups-082.hdf5": "0ca19eccd04bca6ce602e1eed85c566210251f3a7b1971eccab79adbcb5c34a5",
+    "camels-tng-cv13-groups-072.hdf5": "d7a986716038e8e398c0fb3de0c202dd63561bdaf0b3a42aa0a666f41ac238bb",
+    "camels-tng-cv13-groups-082.hdf5": "0fb66b0b19417c0018ad40cb43ae38a6df747c2af723f0b81207d637ef543fd3",
+    "camels-tng-cv14-groups-072.hdf5": "630146c5650d5be991c545062f47379cf784662529bd63fe84e1cf9661958626",
+    "camels-tng-cv14-groups-082.hdf5": "64c5fbb8f4fa0a9aeb2397dbaf78cc005cb297eeb71c3f2d12d0607d0f448117"
+  },
+  "horizons": {
+    "24": {
+      "boxes": [
+        {
+          "box": 12,
+          "legacy_departure": 24,
+          "group_snapshot": 72,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.6505079852691187,
+            "Redshift": 0.5372601453713048,
+            "Nsubgroups_Total": 18248,
+            "Nsubgroups_ThisFile": 18248,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 3012,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3012,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 3012,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3012,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 3012,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3012,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 3012,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3012,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 3012,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3012,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 312,
+            "matched_catalog_eligible": 312,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 312,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 3012
+          },
+          "i0039_counts": {
+            "main_available": 183,
+            "eligible": 312
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 183,
+            "identified_fraction_of_catalog_eligible": 0.5865384615384616,
+            "absent_status_sensitivity_range": [
+              0.5865384615384616,
+              0.5865384615384616
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        },
+        {
+          "box": 13,
+          "legacy_departure": 24,
+          "group_snapshot": 72,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.6505079852691187,
+            "Redshift": 0.5372601453713048,
+            "Nsubgroups_Total": 20001,
+            "Nsubgroups_ThisFile": 20001,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 3269,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3269,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 3269,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3269,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 3269,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3269,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 3269,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3269,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 3269,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3269,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 350,
+            "matched_catalog_eligible": 350,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 350,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 3269
+          },
+          "i0039_counts": {
+            "main_available": 214,
+            "eligible": 350
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 214,
+            "identified_fraction_of_catalog_eligible": 0.6114285714285714,
+            "absent_status_sensitivity_range": [
+              0.6114285714285714,
+              0.6114285714285714
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        },
+        {
+          "box": 14,
+          "legacy_departure": 24,
+          "group_snapshot": 72,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.6505079852691187,
+            "Redshift": 0.5372601453713048,
+            "Nsubgroups_Total": 18959,
+            "Nsubgroups_ThisFile": 18959,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 3143,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3143,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 3143,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3143,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 3143,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3143,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 3143,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3143,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 3143,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 3143,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 299,
+            "matched_catalog_eligible": 299,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 299,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 3143
+          },
+          "i0039_counts": {
+            "main_available": 171,
+            "eligible": 299
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 171,
+            "identified_fraction_of_catalog_eligible": 0.5719063545150501,
+            "absent_status_sensitivity_range": [
+              0.5719063545150501,
+              0.5719063545150501
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        }
+      ],
+      "overall": {
+        "identified_fraction_of_catalog_eligible": 0.5910509885535901,
+        "absent_status_sensitivity_range": [
+          0.5910509885535901,
+          0.5910509885535901
+        ],
+        "catalog_eligible": 961,
+        "main_available_numerator_from_i0039": 568,
+        "eligible_absent_from_tree": 0,
+        "absent_rows_interpretation": "fate_unclassified"
+      }
+    },
+    "29": {
+      "boxes": [
+        {
+          "box": 12,
+          "legacy_departure": 29,
+          "group_snapshot": 82,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.8263664085897725,
+            "Redshift": 0.21011695248665796,
+            "Nsubgroups_Total": 17224,
+            "Nsubgroups_ThisFile": 17224,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 2677,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2677,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 2677,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2677,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 2677,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2677,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 2677,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2677,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 2677,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2677,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 279,
+            "matched_catalog_eligible": 279,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 279,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 2677
+          },
+          "i0039_counts": {
+            "main_available": 222,
+            "eligible": 279
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 222,
+            "identified_fraction_of_catalog_eligible": 0.7956989247311828,
+            "absent_status_sensitivity_range": [
+              0.7956989247311828,
+              0.7956989247311828
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        },
+        {
+          "box": 13,
+          "legacy_departure": 29,
+          "group_snapshot": 82,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.8263664085897725,
+            "Redshift": 0.21011695248665796,
+            "Nsubgroups_Total": 19019,
+            "Nsubgroups_ThisFile": 19019,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 2946,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2946,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 2946,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2946,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 2946,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2946,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 2946,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2946,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 2946,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2946,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 323,
+            "matched_catalog_eligible": 323,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 323,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 2946
+          },
+          "i0039_counts": {
+            "main_available": 255,
+            "eligible": 323
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 255,
+            "identified_fraction_of_catalog_eligible": 0.7894736842105263,
+            "absent_status_sensitivity_range": [
+              0.7894736842105263,
+              0.7894736842105263
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        },
+        {
+          "box": 14,
+          "legacy_departure": 29,
+          "group_snapshot": 82,
+          "group_catalog_header": {
+            "BoxSize": 25000.0,
+            "Time": 0.8263664085897725,
+            "Redshift": 0.21011695248665796,
+            "Nsubgroups_Total": 17847,
+            "Nsubgroups_ThisFile": 17847,
+            "NumFiles": 1,
+            "version_metadata": {
+              "Git_commit": "4ab97a2c5659df3e83e01c53f8142816fc0db675",
+              "Git_date": "Tue May 3 10:27:55 2016 +0200"
+            }
+          },
+          "payload_compatible": true,
+          "field_comparisons": {
+            "gas_mass": {
+              "compared_tree_records": 2732,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2732,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "stellar_mass": {
+              "compared_tree_records": 2732,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2732,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "sfr": {
+              "compared_tree_records": 2732,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2732,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "hydrogen_sfr_weighted": {
+              "compared_tree_records": 2732,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2732,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            },
+            "oxygen_sfr_weighted": {
+              "compared_tree_records": 2732,
+              "mismatch_count": 0,
+              "mismatch_fraction": 0.0,
+              "absolute_difference_summary": {
+                "finite_count": 2732,
+                "mean": 0.0,
+                "median": 0.0,
+                "p95": 0.0,
+                "max": 0.0
+              }
+            }
+          },
+          "denominator_audit": {
+            "catalog_eligible": 281,
+            "matched_catalog_eligible": 281,
+            "eligible_absent_from_tree": 0,
+            "tree_eligible": 281,
+            "shared_row_eligibility_discrepancies": 0,
+            "tree_records_at_departure": 2732
+          },
+          "i0039_counts": {
+            "main_available": 215,
+            "eligible": 281
+          },
+          "eligible_count_reconciles_with_i0039": true,
+          "availability_transfer": {
+            "status": "aggregate_numerator_reconciled",
+            "main_available_numerator_from_i0039": 215,
+            "identified_fraction_of_catalog_eligible": 0.7651245551601423,
+            "absent_status_sensitivity_range": [
+              0.7651245551601423,
+              0.7651245551601423
+            ],
+            "absent_rows_interpretation": "fate_unclassified"
+          }
+        }
+      ],
+      "overall": {
+        "identified_fraction_of_catalog_eligible": 0.7836919592298981,
+        "absent_status_sensitivity_range": [
+          0.7836919592298981,
+          0.7836919592298981
+        ],
+        "catalog_eligible": 883,
+        "main_available_numerator_from_i0039": 692,
+        "eligible_absent_from_tree": 0,
+        "absent_rows_interpretation": "fate_unclassified"
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "aligned_10_angstrom_grid": {
+    "aligned_interval_angstrom": [
+      4000.0,
+      6800.0
+    ],
+    "bin_width_angstrom": 10.0,
+    "fraction_raw_energy_removed": 0.9951533761482998,
+    "fractional_difference_rms": 0.1429176068713162,
+    "gate_scope": "model contrast only; no telescope detectability or real-population inference",
+    "illustrative_gate_passed": true,
+    "illustrative_rms_gate": 0.005,
+    "n_pixels": 280,
+    "raw_difference_energy": 5.719123859070742,
+    "residual_energy": 0.027718442106199982,
+    "residual_max_abs": 0.057121037024316035,
+    "residual_rms": 0.009949594770319611
+  },
+  "archive": "sMILES_SSPs_UniversalKroupa.tar.gz",
+  "dataset": {
+    "data_url": "https://data.lancashire.ac.uk/id/eprint/388/",
+    "dataset_doi": "10.17030/uclan.data.00000388",
+    "file_name": "sMILES_SSPs_UniversalKroupa.tar.gz",
+    "license": "Creative Commons Attribution-Noncommercial 4.0 (CC BY-NC 4.0)",
+    "model_reference": "Knowles et al. 2023, MNRAS 523, 3450–3470, doi:10.1093/mnras/stad1647",
+    "readme_url": "https://data.lancashire.ac.uk/id/eprint/388/1/ATK_sMILES_SSP_Grid_README_UCLanData.pdf",
+    "title": "sMILES SSPs — Universal Kroupa IMF"
+  },
+  "mode": "sMILES model calculation",
+  "native_common_grid": {
+    "fraction_raw_energy_removed": 0.991740354196813,
+    "fractional_difference_rms": 0.14355763718887496,
+    "n_pixels": 3111,
+    "raw_difference_energy": 64.11396185243103,
+    "residual_energy": 0.5295586159401295,
+    "residual_max_abs": 0.10774032772733666,
+    "residual_rms": 0.013046890385958297
+  },
+  "pairing_definition": {
+    "component_renormalization": false,
+    "crossed": [
+      [
+        "young",
+        "metal-poor"
+      ],
+      [
+        "old",
+        "metal-rich"
+      ]
+    ],
+    "formed_mass_weights": [
+      0.5,
+      0.5
+    ],
+    "old_poor": [
+      "old",
+      "metal-poor"
+    ],
+    "young_rich": [
+      "young",
+      "metal-rich"
+    ]
+  },
+  "schema": "asap-smiles-pairing/1",
+  "scope": "P-0013 deterministic model contrast; not a telescope or population result",
+  "selection": {
+    "alpha_fe_dex": 0.0,
+    "imf": "Universal Kroupa",
+    "input_files": [
+      {
+        "age_gyr": 3.0,
+        "archive_member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "role": "young_rich",
+        "sha256": "8b85d6f6841a4ff600341669de4a3a046f2114353ace3421c1e1de037cc8443a"
+      },
+      {
+        "age_gyr": 9.0,
+        "archive_member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "role": "old_poor",
+        "sha256": "87e3f3fa9e21b97e32307700fb288276689c53d2f5858bbb83622a046968ea6e"
+      },
+      {
+        "age_gyr": 3.0,
+        "archive_member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "role": "young_poor",
+        "sha256": "8c6da4d38eed40e88bf90ec2bdc0781402c3b447d4922505e4a933768f343602"
+      },
+      {
+        "age_gyr": 9.0,
+        "archive_member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "role": "old_rich",
+        "sha256": "6b3dcffc8c7c913a4daf37597698df4bbd6c762c747c8ef4d13667a92a178669"
+      }
+    ],
+    "selected_ages_gyr": {
+      "old": 9.0,
+      "young": 3.0
+    },
+    "selected_metallicities_mh_dex": {
+      "metal_poor": -0.35,
+      "metal_rich": 0.15
+    },
+    "target_ages_gyr": [
+      3.0,
+      9.0
+    ],
+    "target_metallicities_mh_dex": [
+      -0.45,
+      0.15
+    ],
+    "tie_rule": "closest value; lower value breaks equal-distance ties",
+    "total_metallicity_coordinate": "[M/H]_SSP, not [Fe/H]"
+  }
+}

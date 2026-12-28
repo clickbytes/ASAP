@@ -1,0 +1,114 @@
+{
+  "protocol": "P-0103",
+  "metadata_counts": {
+    "native_rows": 69,
+    "redshift_range": 5,
+    "host_quality": 1,
+    "eligible": 63
+  },
+  "metadata_columns": [
+    "TNSname",
+    "redshift",
+    "redshift_type",
+    "ra",
+    "dec",
+    "secure_host",
+    "survey"
+  ],
+  "measured_dispersion_outcomes_accessed": false,
+  "source_pins": {
+    "protocol": "P-0103",
+    "source_url": "https://github.com/liamconnor/frb_baryon_connor2024/blob/main/data/frbsample_connor0924.csv",
+    "inputs": {
+      "analysis/radial-remote-dipole.py": "441a9a53388f021a57a7be6b9b3122c7f63a5b45208e8e9c0538250d79046915",
+      "analysis/radial-bao-transport.py": "2e9ce56cbfe286dbf2249280dee4e48857805bef8c88da298b4bc431037fbeaa",
+      "analysis/curvature-ltb.py": "37d399c2f47f5c8fa035998353bf37a1bb580c1f52123cd60868215ed9c083bc",
+      ".git/asap-session-inputs/frbsample_connor0924.csv": "d3458b33864623ec148d08944bea631f440dce8c0bdaf24de2c3fb9c20f93148"
+    }
+  },
+  "status": "scored",
+  "redshift_summary": {
+    "minimum": 0.0337,
+    "median": 0.271,
+    "maximum": 1.015,
+    "maximum_absolute": 1.015
+  },
+  "survey_counts": {
+    "CHIME": 3,
+    "DSA-110": 37,
+    "ASKAP": 17,
+    "MeerKAT": 2,
+    "Arecibo": 1,
+    "FAST": 1,
+    "Parkes": 1,
+    "DSA-10": 1
+  },
+  "flat_independent_quadrature_max_difference_pc_cm3": 1.474136013257521e-08,
+  "required_matched_electron_density_relative_to_flat": {
+    "minimum": 1.00010869574916,
+    "median": 1.0056929369347298,
+    "maximum": 1.0144504995706842,
+    "maximum_absolute": 1.0144504995706842
+  },
+  "unadjusted_curved_dust_electron_density_relative_to_flat": {
+    "minimum": 0.9329829033866309,
+    "median": 0.9829948961051536,
+    "maximum": 0.9996546152459678,
+    "maximum_absolute": 0.9996546152459678
+  },
+  "fractional_reweighting_relative_to_curved_dust": {
+    "minimum": 0.0004542373898615004,
+    "median": 0.02309070059215057,
+    "maximum": 0.08293954014865257,
+    "maximum_absolute": 0.08293954014865257
+  },
+  "scenarios": {
+    "homogeneous": {
+      "raw_curved_minus_flat_pc_cm3": {
+        "minimum": -10.147866221755521,
+        "median": -0.5711193556265357,
+        "maximum": -0.001167098465664651,
+        "maximum_absolute": 10.147866221755521
+      },
+      "projected_norms": {
+        "diagonal": {
+          "fixed": 0.18885377622550775,
+          "normalization_host_and_offset_free": 0.006129243945210135,
+          "full_tilt_free": 0.005750296848210196,
+          "reciprocal_full_tilt_free": 0.00590612441836325
+        },
+        "survey_correlated": {
+          "fixed": 0.17480878313929396,
+          "normalization_host_and_offset_free": 0.006091043974352208,
+          "full_tilt_free": 0.005715833545803483,
+          "reciprocal_full_tilt_free": 0.0058707115810461225
+        }
+      }
+    },
+    "dust": {
+      "raw_curved_minus_flat_pc_cm3": {
+        "minimum": -50.17753581459499,
+        "median": -2.2869491638362547,
+        "maximum": -0.004895531469102821,
+        "maximum_absolute": 50.17753581459499
+      },
+      "projected_norms": {
+        "diagonal": {
+          "fixed": 0.8701124623516668,
+          "normalization_host_and_offset_free": 0.036000962760263336,
+          "full_tilt_free": 0.012661533890229181,
+          "reciprocal_full_tilt_free": 0.012144942534258692
+        },
+        "survey_correlated": {
+          "fixed": 0.8141539641852505,
+          "normalization_host_and_offset_free": 0.03580181989282397,
+          "full_tilt_free": 0.012584972326639328,
+          "reciprocal_full_tilt_free": 0.012068930898554361
+        }
+      }
+    }
+  },
+  "full_dust_survey_correlated_gate_passes": false,
+  "synthetic_assertions": 5,
+  "runtime_seconds": 0.5860357999918051
+}

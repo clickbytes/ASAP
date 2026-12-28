@@ -1,0 +1,9 @@
+{
+  "protocol": "P-0095",
+  "inputs": {
+    "results/radial-remote-dipole.json": "66514a578ec9b46418643f61366481613576b428b7ff44e54b7552c5d2846b70",
+    "analysis/radial-remote-dipole.py": "441a9a53388f021a57a7be6b9b3122c7f63a5b45208e8e9c0538250d79046915",
+    "analysis/radial-bao-transport.py": "2e9ce56cbfe286dbf2249280dee4e48857805bef8c88da298b4bc431037fbeaa",
+    "analysis/curvature-ltb.py": "37d399c2f47f5c8fa035998353bf37a1bb580c1f52123cd60868215ed9c083bc"
+  }
+}

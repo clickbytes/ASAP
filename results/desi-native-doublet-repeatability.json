@@ -1,0 +1,54 @@
+{
+  "protocol": "P-0037",
+  "variant": "native-camera-range",
+  "metadata_rows": 160,
+  "selection_counts": {
+    "query_error": 0,
+    "none": 97,
+    "ambiguous_desi": 4,
+    "ambiguous_sdss": 0,
+    "matched": 59
+  },
+  "matched_spectra_retrieved": 56,
+  "native_catalog_rows_returned": 63,
+  "wavelength_conventions": "DESI DR1 vacuum barycentric native B/R/Z camera; SDSS archived vacuum log wavelength; SDSS catalogue z used for both rest frames",
+  "native_integrity_method": "SHA-256 for each requested byte range plus source URL, total length, ETag and Last-Modified; no full coadd file hash",
+  "instrument_exclusions_nonexclusive": {
+    "desi_native:line_1_line_support_below_10": 42,
+    "sdss:line_1_line_support_below_10": 31,
+    "sdss:line_1_insufficient_pixels": 3,
+    "sdss:line_1_rank_deficient_fit": 1
+  },
+  "summary": {
+    "pairs": 12,
+    "plates": 12,
+    "mean_offsets_ppm": {
+      "sdss": -1867.1296345710298,
+      "desi": -561.4920037284679
+    },
+    "mean_desi_minus_sdss_ppm": 1305.6376308425622,
+    "median_desi_minus_sdss_ppm": 1777.3248807677057,
+    "quartiles_desi_minus_sdss_ppm": [
+      -8.145494960642964,
+      2263.977132574452
+    ],
+    "decision": "insufficient_support"
+  },
+  "source_sha256": {
+    "sdss-replay.zip": "a098852dd385e22373918cd5448321e4e027b45cdd31d3b018281c8253068147",
+    "desi-sdss-replay-match-candidates.json": "d40862aa00fd321bb60dbdbb53c73c400a6c391b0c274ffffdb71e0d9fe00a5d",
+    "native_catalog_query_response": "0222e53d77eeb1f34de3f6fb88c0b142df6f64fe8d58a03c0a4de754054c0dfd"
+  },
+  "native_acquisition_failure_counts": {
+    "camera_edge": 3
+  },
+  "native_query_metadata": {
+    "url": "https://datalab.noirlab.edu/query/query",
+    "batch_size": 10,
+    "query_sql_sha256": "a39d8be61ca6ebc29e2c89d5010f2f81f7b73375e4bf4101104d8370de096a06",
+    "sha256": "0222e53d77eeb1f34de3f6fb88c0b142df6f64fe8d58a03c0a4de754054c0dfd",
+    "response_bytes": 4775
+  },
+  "unresolved_native_target_count": 0,
+  "local_full_report_sha256": "2004f8f559fe4cfced969756b35614f506e7a9f9d2a7af7f75102cbd2bdd81ce"
+}

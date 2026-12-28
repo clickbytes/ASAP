@@ -1,0 +1,104 @@
+{
+  "protocol": "P-0082",
+  "mode": "score",
+  "source_sha256": {
+    "past_ii": "c4a60ee1fb4931233f792f9f424ace2801f943c97c2d318b368c00db4b89f069",
+    "kepler_dr25_stellar": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18",
+    "kepler_dr25_koi": "d7d7821029d5245ddbe5dada09bc4809b33c099e126a1d3f1c87200bb20e00e7"
+  },
+  "roster": {
+    "pair_count": 4115,
+    "roster_sha256": "052e4d575cccb5529484a0e89809165b6d622f0156038057f7a9d4426c1c3f89",
+    "roster_file_sha256": "66d3d014b375f18e749daa344b35fe93ee35e20b80743d8cea895017c8339cbd"
+  },
+  "koi_reader": {
+    "header_columns": 6,
+    "selected_fields": [
+      "kepid",
+      "kepoi_name",
+      "koi_pdisposition",
+      "koi_score",
+      "koi_period",
+      "koi_prad"
+    ],
+    "data_rows": 8054,
+    "row_count_pin_verified": true
+  },
+  "candidate_validation": {
+    "unique_candidate_ids": 8054,
+    "candidate_disposition_rows": 4034,
+    "candidate_disposition_rows_with_nonfinite_or_missing_numeric_fields": 5,
+    "main_eligible_candidate_rows": null,
+    "outcome_rows_for_non_candidate_dispositions_numeric_fields_parsed": false
+  },
+  "main_predicate": {
+    "disposition": "CANDIDATE",
+    "score_inclusive": [
+      0.9,
+      1.0
+    ],
+    "period_days_inclusive": [
+      5.0,
+      30.0
+    ],
+    "radius_earth_inclusive": [
+      2.0,
+      4.0
+    ]
+  },
+  "main": {
+    "pair_count": 4115,
+    "four_matched_binary_cells": {
+      "both_positive": 1,
+      "proxy_only_positive": 35,
+      "control_only_positive": 23,
+      "neither_positive": 4056
+    },
+    "proxy_positive_systems": 36,
+    "control_positive_systems": 24,
+    "proxy_yield": 0.008748481166464156,
+    "control_yield": 0.005832320777642771,
+    "proxy_minus_control_yield": 0.0029161603888213854,
+    "proxy_over_control_yield_ratio": 1.5,
+    "paired_bootstrap_95_percentile_interval": [
+      -0.0007290400972053463,
+      0.006561360874848116
+    ],
+    "paired_bootstrap_draws": 20000,
+    "paired_bootstrap_seed": 820082026,
+    "discordant_pairs": 58,
+    "at_least_20_discordant_pairs": true,
+    "interval_excludes_zero": false,
+    "absolute_difference_at_least_0_005": false,
+    "detected_yield_association_gate": false
+  },
+  "sensitivity_score_ge_0_80_same_roster": {
+    "pair_count": 4115,
+    "four_matched_binary_cells": {
+      "both_positive": 1,
+      "proxy_only_positive": 35,
+      "control_only_positive": 23,
+      "neither_positive": 4056
+    },
+    "proxy_positive_systems": 36,
+    "control_positive_systems": 24,
+    "proxy_yield": 0.008748481166464156,
+    "control_yield": 0.005832320777642771,
+    "proxy_minus_control_yield": 0.0029161603888213854,
+    "proxy_over_control_yield_ratio": 1.5,
+    "paired_bootstrap_95_percentile_interval": [
+      -0.0007290400972053463,
+      0.006561360874848116
+    ],
+    "paired_bootstrap_draws": 20000,
+    "paired_bootstrap_seed": 820082026,
+    "discordant_pairs": 58,
+    "at_least_20_discordant_pairs": true,
+    "interval_excludes_zero": false,
+    "absolute_difference_at_least_0_005": false,
+    "detected_yield_association_gate": false
+  },
+  "interpretation_limit": "descriptive detected-candidate yield in the chemically selected compact-planet sample; not occurrence, completeness, causation, or intrinsic planet absence",
+  "candidate_ids_written": false,
+  "KIC_values_written": false
+}

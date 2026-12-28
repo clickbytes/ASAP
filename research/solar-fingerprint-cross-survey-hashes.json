@@ -1,0 +1,63 @@
+{
+  "protocol": "P-0069",
+  "sources": {
+    "galah_dr4": {
+      "file": "galah-dr4-allstar.fits",
+      "sha256": "97911d4436a42c77eb6d8c2116eecfb28fa927be83302aa66bbeb58d95889693",
+      "source_url": "https://cloud.datacentral.org.au/teamdata/GALAH/public/GALAH_DR4/catalogs/galah_dr4_allstar_240705.fits",
+      "permitted_columns": [
+        "gaiadr3_source_id",
+        "ra",
+        "dec",
+        "snr_px_ccd3",
+        "flag_red",
+        "flag_sp",
+        "flag_sp_fit",
+        "teff",
+        "logg",
+        "fe_h",
+        "flag_fe_h",
+        "mg_fe",
+        "flag_mg_fe",
+        "si_fe",
+        "flag_si_fe",
+        "ca_fe",
+        "flag_ca_fe",
+        "ni_fe",
+        "flag_ni_fe",
+        "c_fe",
+        "flag_c_fe",
+        "o_fe",
+        "flag_o_fe"
+      ]
+    },
+    "apogee_dr17": {
+      "file": "apogee-dr17-allstarlite.fits",
+      "sha256": "979592c332f1b82be319c026c42b0b0b9d3089715eb5d1049dfb85f19d9136cb",
+      "source_url": "https://data.sdss.org/sas/dr17/apogee/spectro/aspcap/dr17/synspec_rev1/allStarLite-dr17-synspec_rev1.fits",
+      "permitted_columns": [
+        "GAIAEDR3_SOURCE_ID",
+        "RA",
+        "DEC",
+        "SNR",
+        "ASPCAPFLAG",
+        "TEFF",
+        "LOGG",
+        "FE_H",
+        "FE_H_FLAG",
+        "MG_FE",
+        "MG_FE_FLAG",
+        "SI_FE",
+        "SI_FE_FLAG",
+        "CA_FE",
+        "CA_FE_FLAG",
+        "NI_FE",
+        "NI_FE_FLAG",
+        "C_FE",
+        "C_FE_FLAG",
+        "O_FE",
+        "O_FE_FLAG"
+      ]
+    }
+  }
+}

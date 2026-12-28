@@ -1,0 +1,292 @@
+{
+  "ame_beta_minus_ground_state_pairs": [
+    {
+      "absolute_tolerance_keV": 0.001,
+      "covariance": "not supplied; diagonal-only quadrature and conservative absolute sum are both shown",
+      "daughter": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": "  14931.218921",
+          "status": "numeric",
+          "value": 14931.218921
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.000022",
+          "status": "numeric",
+          "value": 2.2e-05
+        },
+        "nuclide": "He-3"
+      },
+      "mass_difference_uncertainty_conservative_sum_keV": 4.7000000000000004e-05,
+      "mass_difference_uncertainty_diagonal_only_keV": 3.330165161069343e-05,
+      "mass_excess_difference_keV": 18.592070000000604,
+      "pair": "H-3 to He-3",
+      "parent": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": "  14949.810991",
+          "status": "numeric",
+          "value": 14949.810991
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.000025",
+          "status": "numeric",
+          "value": 2.5e-05
+        },
+        "nuclide": "H-3",
+        "tabulated_beta_energy_keV": {
+          "estimated": false,
+          "raw": "     18.59207",
+          "status": "numeric",
+          "value": 18.59207
+        },
+        "tabulated_beta_energy_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.00002",
+          "status": "numeric",
+          "value": 2e-05
+        },
+        "tabulated_beta_type": "B-"
+      },
+      "residual_keV": 6.039613253960852e-13,
+      "tabulated_parent_beta_energy_keV": 18.59207
+    },
+    {
+      "absolute_tolerance_keV": 0.001,
+      "covariance": "not supplied; diagonal-only quadrature and conservative absolute sum are both shown",
+      "daughter": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": "   2863.41673 ",
+          "status": "numeric",
+          "value": 2863.41673
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.00026 ",
+          "status": "numeric",
+          "value": 0.00026
+        },
+        "nuclide": "N-14"
+      },
+      "mass_difference_uncertainty_conservative_sum_keV": 0.00401,
+      "mass_difference_uncertainty_diagonal_only_keV": 0.003759002527267041,
+      "mass_excess_difference_keV": 156.47645999999986,
+      "pair": "C-14 to N-14",
+      "parent": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": "   3019.89319 ",
+          "status": "numeric",
+          "value": 3019.89319
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.00375 ",
+          "status": "numeric",
+          "value": 0.00375
+        },
+        "nuclide": "C-14",
+        "tabulated_beta_energy_keV": {
+          "estimated": false,
+          "raw": "    156.4765 ",
+          "status": "numeric",
+          "value": 156.4765
+        },
+        "tabulated_beta_energy_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.0037 ",
+          "status": "numeric",
+          "value": 0.0037
+        },
+        "tabulated_beta_type": "B-"
+      },
+      "residual_keV": -4.0000000126383384e-05,
+      "tabulated_parent_beta_energy_keV": 156.4765
+    },
+    {
+      "absolute_tolerance_keV": 0.001,
+      "covariance": "not supplied; diagonal-only quadrature and conservative absolute sum are both shown",
+      "daughter": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": " -41219.000   ",
+          "status": "numeric",
+          "value": -41219.0
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.736   ",
+          "status": "numeric",
+          "value": 0.736
+        },
+        "nuclide": "Os-187"
+      },
+      "mass_difference_uncertainty_conservative_sum_keV": 1.472,
+      "mass_difference_uncertainty_diagonal_only_keV": 1.040861181906598,
+      "mass_excess_difference_keV": 2.4689999999973224,
+      "pair": "Re-187 to Os-187",
+      "parent": {
+        "mass_excess_keV": {
+          "estimated": false,
+          "raw": " -41216.531   ",
+          "status": "numeric",
+          "value": -41216.531
+        },
+        "mass_excess_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.736   ",
+          "status": "numeric",
+          "value": 0.736
+        },
+        "nuclide": "Re-187",
+        "tabulated_beta_energy_keV": {
+          "estimated": false,
+          "raw": "      2.4692 ",
+          "status": "numeric",
+          "value": 2.4692
+        },
+        "tabulated_beta_energy_uncertainty_keV": {
+          "estimated": false,
+          "raw": "    0.0010 ",
+          "status": "numeric",
+          "value": 0.001
+        },
+        "tabulated_beta_type": "B-"
+      },
+      "residual_keV": -0.00020000000267739182,
+      "tabulated_parent_beta_energy_keV": 2.4692
+    }
+  ],
+  "input_sha256": {
+    "mass_1.mas26.txt": "475e2b8e092ccb12855a2e0f56e51bbc72af797aaa385f173ad5afb4ec0ebe45",
+    "nubase_1.mas26.txt": "ba2a259fac030247542495f1c76b5c69f78e998e9a8ada517d66afb5f6a0ece5"
+  },
+  "interpretation_limits": [
+    "A mass-difference check validates the neutral-atom table convention; it does not establish a decay width, selection rule, or ionized rate.",
+    "The U/Th calculation assumes fixed evaluated rates over the stated proper-time interval and is a precision budget, not evidence for rate variation.",
+    "Mass and half-life covariance is not reconstructed from the marginal uncertainties; the conservative absolute-sum bounds are shown where applicable.",
+    "The 0.10 dex production-ratio term is hypothetical and is not a measured uncertainty."
+  ],
+  "nubase_ground_states": {
+    "Re-187": {
+      "a": 187,
+      "element": "Re",
+      "half_life": {
+        "estimated_or_systematic_marker": false,
+        "raw_half_life": "  41.6   ",
+        "raw_uncertainty": "0.4    ",
+        "raw_unit": "Gy",
+        "status": "numeric",
+        "supported_unit": true,
+        "uncertainty": 0.4,
+        "uncertainty_gyr": 0.4,
+        "uncertainty_status": "numeric",
+        "unit": "Gy",
+        "value": 41.6,
+        "value_gyr": 41.6
+      },
+      "state": 0,
+      "z": 75
+    },
+    "Th-232": {
+      "a": 232,
+      "element": "Th",
+      "half_life": {
+        "estimated_or_systematic_marker": false,
+        "raw_half_life": "  14.0   ",
+        "raw_uncertainty": "0.1    ",
+        "raw_unit": "Gy",
+        "status": "numeric",
+        "supported_unit": true,
+        "uncertainty": 0.1,
+        "uncertainty_gyr": 0.1,
+        "uncertainty_status": "numeric",
+        "unit": "Gy",
+        "value": 14.0,
+        "value_gyr": 14.0
+      },
+      "state": 0,
+      "z": 90
+    },
+    "U-238": {
+      "a": 238,
+      "element": "U",
+      "half_life": {
+        "estimated_or_systematic_marker": false,
+        "raw_half_life": "   4.469 ",
+        "raw_uncertainty": "0.005  ",
+        "raw_unit": "Gy",
+        "status": "numeric",
+        "supported_unit": true,
+        "uncertainty": 0.005,
+        "uncertainty_gyr": 0.005,
+        "uncertainty_status": "numeric",
+        "unit": "Gy",
+        "value": 4.469,
+        "value_gyr": 4.469
+      },
+      "state": 0,
+      "z": 92
+    }
+  },
+  "protocol": "P-0024",
+  "references": [
+    {
+      "citation": "Chin. Phys. C 50(12), 120001 (2026)",
+      "doi": "10.1088/1674-1137/aebced",
+      "title": "The NUBASE2026 Evaluation of Fundamental Nuclear Physics Properties",
+      "url": "https://doi.org/10.1088/1674-1137/aebced"
+    },
+    {
+      "citation": "Chin. Phys. C 50(12), 120002 (2026)",
+      "doi": "10.1088/1674-1137/aebcec",
+      "title": "The AME2026 Atomic Mass Evaluation (I). Evaluation of input data and adjustment procedures",
+      "url": "https://doi.org/10.1088/1674-1137/aebcec"
+    },
+    {
+      "citation": "Chin. Phys. C 50(12), 120003 (2026)",
+      "doi": "10.1088/1674-1137/aebceb",
+      "title": "The AME2026 Atomic Mass Evaluation (II). Tables, graphs, and references",
+      "url": "https://doi.org/10.1088/1674-1137/aebceb"
+    }
+  ],
+  "status": "evaluated-input audit; no temporal-variation test",
+  "uranium_thorium_clock": {
+    "decay_constants_per_gyr": {
+      "Th-232": 0.049510512897138946,
+      "U-238": 0.1551011815976606
+    },
+    "elapsed_proper_time_gyr": 8.0,
+    "fixed_rate_log10_U238_over_Th232_change_dex": -0.3668595580568876,
+    "half_life_inputs_gyr": {
+      "Th-232": 14.0,
+      "U-238": 4.469
+    },
+    "linearized_half_life_error": {
+      "Th232_half_life_term_dex": 0.0012286938598529843,
+      "U238_half_life_term_dex": 0.0006029052343212188,
+      "conservative_absolute_sum_dex": 0.001831599094174203,
+      "covariance": "unspecified",
+      "diagonal_only_quadrature_dex": 0.0013686428762874371
+    },
+    "log10_U238_over_Th232_slope_dex_per_gyr": -0.04585744475711095,
+    "ratio_derived_age_uncertainty_gyr": {
+      "Th232_half_life_term": 0.02679377070311915,
+      "U238_half_life_term": 0.013147379613377357,
+      "abundance_ratio_measurement_0.09_dex": 1.9626039016498846,
+      "half_life_terms_conservative_absolute_sum": 0.03994115031649651,
+      "half_life_terms_diagonal_only_quadrature": 0.029845598321856053,
+      "hypothetical_production_ratio_0.10_dex": 2.1806710018332054,
+      "measurement_plus_hypothetical_production_conservative_sum": 4.14327490348309,
+      "measurement_plus_hypothetical_production_diagonal_only": 2.9337927829019534
+    },
+    "status": "computed",
+    "uncertainty_labels": {
+      "abundance_ratio_measurement": "0.09 dex, published CS 31082-001 example",
+      "production_ratio": "0.10 dex, hypothetical sensitivity input; not measured"
+    }
+  }
+}

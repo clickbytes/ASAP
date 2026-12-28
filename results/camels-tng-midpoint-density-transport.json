@@ -1,0 +1,369 @@
+{
+  "protocol": "P-0117",
+  "pins": {
+    "protocol": "P-0117",
+    "tree_files": {
+      "camels-tng-cv0-tree.hdf5": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+      "camels-tng-cv1-tree.hdf5": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+      "camels-tng-cv2-tree.hdf5": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+      "camels-tng-cv3-tree.hdf5": "3356c720e40f5e4a9fb395b79394913dccf5d1aa1186ead5b1637efbc4aa5282",
+      "camels-tng-cv4-tree.hdf5": "20fe124b9788d23d1da22fa8a8d482e747acc79a7ce3d5a4c6431f3ac7110d82",
+      "camels-tng-cv5-tree.hdf5": "515abb72c494e93028b61a78f4fbfe25a5a6f8cc5b005281b5dea57276be3321",
+      "camels-tng-cv9-tree.hdf5": "004171a5af222e2c01dd859d9f5885f08aa5a888ea30007a07e0151efacd53ed",
+      "camels-tng-cv10-tree.hdf5": "4ed4b80c8e343df1b0fc03718e02b94692ee77d8d2025c0054c6ccb0214f7851",
+      "camels-tng-cv11-tree.hdf5": "a630bd0d4b3f99926ecfc7edcac46bf2b72fc82f6987c8c4acbb12ff3859409d"
+    },
+    "code_and_manifest_inputs": {
+      "analysis/camels-midpoint-density-blend.py": "0c689841e8290ac3f7608a99677457fbe10131c40e9e79fd219fc48f271a5ccf",
+      "analysis/camels-selective-midpoint.py": "9ce82d24f6bd23a44dfe0e528ef97c15f1f1ff7d9e5805f2dda2da355ef414a9",
+      "analysis/camels-midpoint-photoionization.py": "b6a0d680de689e78754e3ae6aa4ec46fcf8553da813a14e669a07226f7af8d87",
+      "analysis/camels-midpoint-worldline-update.py": "c9b115631d17367319e3e7aedd46eaf9a6ca3ff19fc6a2110a855e7580c61388",
+      "research/nebula-bayes-hii-input-hashes.json": "21184c0ae1b2418af700325a1669e26995a6679cf55124c2d569b06f8836ab48"
+    }
+  },
+  "fixed_nine_line_mixture_weight": 0.4,
+  "supported_input_roles": {
+    "training": [
+      0,
+      1,
+      2
+    ],
+    "calibration": [
+      3,
+      4,
+      5
+    ],
+    "evaluation": [
+      9,
+      10,
+      11
+    ]
+  },
+  "common_retention": {
+    "calibration": [
+      {
+        "cv": 3,
+        "role": "calibration",
+        "input_lineages": 109,
+        "retained_common_lineages": 103,
+        "excluded_lineages": 6,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 6
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 4,
+        "role": "calibration",
+        "input_lineages": 143,
+        "retained_common_lineages": 140,
+        "excluded_lineages": 3,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 3
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 5,
+        "role": "calibration",
+        "input_lineages": 142,
+        "retained_common_lineages": 140,
+        "excluded_lineages": 2,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 2
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      }
+    ],
+    "evaluation": [
+      {
+        "cv": 9,
+        "role": "evaluation",
+        "input_lineages": 145,
+        "retained_common_lineages": 141,
+        "excluded_lineages": 4,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 4
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 10,
+        "role": "evaluation",
+        "input_lineages": 125,
+        "retained_common_lineages": 124,
+        "excluded_lineages": 1,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 1
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      },
+      {
+        "cv": 11,
+        "role": "evaluation",
+        "input_lineages": 131,
+        "retained_common_lineages": 128,
+        "excluded_lineages": 3,
+        "exclusion_reasons": {
+          "native_oh_range_no_extrapolation": 3
+        },
+        "draws_per_retained_lineage": 4,
+        "all_case_families_and_fit_arms_share_retained_rows": true
+      }
+    ]
+  },
+  "status": "scored",
+  "results": {
+    "by_box": [
+      {
+        "cv": 9,
+        "density_losses": {
+          "direct": -0.04916228282127512,
+          "always": -0.008488776597490803,
+          "fixed_blend": -0.07944942864446898
+        },
+        "gain_vs_direct": 0.03028714582319386,
+        "gain_vs_always": 0.07096065204697818
+      },
+      {
+        "cv": 10,
+        "density_losses": {
+          "direct": -0.10458224989645107,
+          "always": 0.01193855498640055,
+          "fixed_blend": -0.09681870771280154
+        },
+        "gain_vs_direct": -0.007763542183649524,
+        "gain_vs_always": 0.10875726269920209
+      },
+      {
+        "cv": 11,
+        "density_losses": {
+          "direct": -0.11272817346868022,
+          "always": -0.10669771456647774,
+          "fixed_blend": -0.16083458144515078
+        },
+        "gain_vs_direct": 0.04810640797647056,
+        "gain_vs_always": 0.05413686687867304
+      }
+    ],
+    "equal_box_mean_by_family": {
+      "direct": {
+        "single_zone": {
+          "log_loss_nats_per_label": -0.0888242353954688,
+          "coverage_80": 0.8489726321207961,
+          "width_80_dex": 0.5731390902661792
+        },
+        "mixture": {
+          "log_loss_nats_per_label": -0.0888242353954688,
+          "coverage_80": 0.8489726321207961,
+          "width_80_dex": 0.573139090266179
+        }
+      },
+      "always": {
+        "single_zone": {
+          "log_loss_nats_per_label": -0.06022609513974392,
+          "coverage_80": 0.8589448448104934,
+          "width_80_dex": 0.6462694517842588
+        },
+        "mixture": {
+          "log_loss_nats_per_label": -0.008605862311968075,
+          "coverage_80": 0.838384677895981,
+          "width_80_dex": 0.6462694517842588
+        }
+      },
+      "fixed_blend": {
+        "single_zone": {
+          "log_loss_nats_per_label": -0.1193472034848757,
+          "coverage_80": 0.877071834725082,
+          "width_80_dex": 0.6341169288729509
+        },
+        "mixture": {
+          "log_loss_nats_per_label": -0.10538794171673853,
+          "coverage_80": 0.8812661457141768,
+          "width_80_dex": 0.6373040018923334
+        }
+      }
+    },
+    "pooled_gain_nats_per_label": {
+      "direct": 0.0235433372053383,
+      "always": 0.0779515938749511
+    },
+    "wins_across_boxes": {
+      "direct": 2,
+      "always": 3
+    },
+    "registered_gate_passed": true
+  },
+  "calibration_weights": {
+    "cv_boxes": [
+      3,
+      4,
+      5
+    ],
+    "every_residual_draw_retained": true,
+    "lineage_counts": [
+      103,
+      140,
+      140
+    ],
+    "residual_draw_counts": [
+      824,
+      1120,
+      1120
+    ],
+    "total_weight_by_box": [
+      0.3333333333333333,
+      0.33333333333333326,
+      0.33333333333333326
+    ],
+    "lineage_weight_within_box": [
+      0.009708737864077669,
+      0.007142857142857143,
+      0.007142857142857143
+    ],
+    "equal_box_weighting_verified": true
+  },
+  "per_box_by_family": [
+    {
+      "cv": 9,
+      "lineages": 141,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.04916228282127512,
+            "coverage_80": 0.8085106382978723,
+            "width_80_dex": 0.5731390902661792
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.04916228282127512,
+            "coverage_80": 0.8085106382978723,
+            "width_80_dex": 0.573139090266179
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.04900660404349224,
+            "coverage_80": 0.8439716312056738,
+            "width_80_dex": 0.6462694517842589
+          },
+          "mixture": {
+            "log_loss_nats_per_label": 0.03202905084851063,
+            "coverage_80": 0.8315602836879432,
+            "width_80_dex": 0.6462694517842588
+          }
+        },
+        "fixed_blend": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.08783608108071334,
+            "coverage_80": 0.8581560283687943,
+            "width_80_dex": 0.633733451975761
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.07106277620822463,
+            "coverage_80": 0.8546099290780141,
+            "width_80_dex": 0.6418906914503135
+          }
+        }
+      }
+    },
+    {
+      "cv": 10,
+      "lineages": 124,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.10458224989645107,
+            "coverage_80": 0.8790322580645161,
+            "width_80_dex": 0.5731390902661792
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.10458224989645107,
+            "coverage_80": 0.8790322580645161,
+            "width_80_dex": 0.5731390902661792
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.005229857239449948,
+            "coverage_80": 0.8266129032258065,
+            "width_80_dex": 0.646269451784259
+          },
+          "mixture": {
+            "log_loss_nats_per_label": 0.029106967212251048,
+            "coverage_80": 0.8125,
+            "width_80_dex": 0.6462694517842588
+          }
+        },
+        "fixed_blend": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.10106013120567527,
+            "coverage_80": 0.8629032258064516,
+            "width_80_dex": 0.6324393474815992
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.09257728421992784,
+            "coverage_80": 0.8790322580645161,
+            "width_80_dex": 0.632978632411827
+          }
+        }
+      }
+    },
+    {
+      "cv": 11,
+      "lineages": 128,
+      "metrics": {
+        "direct": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.11272817346868022,
+            "coverage_80": 0.859375,
+            "width_80_dex": 0.573139090266179
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.11272817346868022,
+            "coverage_80": 0.859375,
+            "width_80_dex": 0.573139090266179
+          }
+        },
+        "always": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.12644182413628957,
+            "coverage_80": 0.90625,
+            "width_80_dex": 0.6462694517842587
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.0869536049966659,
+            "coverage_80": 0.87109375,
+            "width_80_dex": 0.6462694517842589
+          }
+        },
+        "fixed_blend": {
+          "single_zone": {
+            "log_loss_nats_per_label": -0.16914539816823848,
+            "coverage_80": 0.91015625,
+            "width_80_dex": 0.6361779871614923
+          },
+          "mixture": {
+            "log_loss_nats_per_label": -0.15252376472206308,
+            "coverage_80": 0.91015625,
+            "width_80_dex": 0.6370426818148596
+          }
+        }
+      }
+    }
+  ],
+  "direct_t5": [
+    0.0604249360927156,
+    0.19416806175057014
+  ],
+  "update_t5": [
+    0.052368653057106584,
+    0.21894316572752281
+  ],
+  "synthetic_assertions": 6,
+  "runtime_seconds": 147.0365102000069
+}

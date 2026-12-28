@@ -1,0 +1,1109 @@
+{
+  "protocol": "P-0062",
+  "published_log_values_and_quoted_errors_u_th_pb": [
+    [
+      -1.92,
+      0.11
+    ],
+    [
+      -0.98,
+      0.05
+    ],
+    [
+      -0.55,
+      0.15
+    ]
+  ],
+  "age_step_gyr": [
+    0.02,
+    0.005
+  ],
+  "scenarios": [
+    {
+      "production_log10_u_th_range": [
+        -0.26,
+        -0.06
+      ],
+      "nominal": {
+        "observed_u_over_th": 0.1148153621496883,
+        "observed_pb_over_th": 2.691534803926915,
+        "continuous_analytic": {
+          "minimum_mean_from_uranium_gyr": 14.799003146618514,
+          "maximum_mean_from_thorium_lead_only_gyr": 26.473301683109295,
+          "cap_gyr": 13.8,
+          "impossible_by_minimum_current_u_th": true
+        },
+        "by_step_gyr": {
+          "0.02": {
+            "feasible": false,
+            "reason": "grid constraints infeasible"
+          },
+          "0.005": {
+            "feasible": false,
+            "reason": "grid constraints infeasible"
+          }
+        },
+        "refinement_agreement": true
+      },
+      "sensitivity_corners": [
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 16.10479754190838,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 16.10479754190838,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 18.281121534058162,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 18.281121534058162,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 11.31688475917886,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                11.316887541089473,
+                13.646907687757388
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.6469639034265509,
+                0.999999999999978
+              ],
+              "max_constraint_residual": 2.19824158875781e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                11.316885069791564,
+                13.646907687758077
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.645742060716601,
+                0.9999999998271178
+              ],
+              "max_constraint_residual": 1.7288215303778998e-10
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 2.4712979094232423e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0012218427099498497,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 11.31688475917886,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                11.316887541089473,
+                13.799999999999628
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.6469639034265509,
+                0.999999999999978
+              ],
+              "max_constraint_residual": 2.6978419498391304e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                11.316885069791564,
+                13.80000000000182
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.645742060716601,
+                1.0
+              ],
+              "max_constraint_residual": 4.5044523666604164e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 2.4712979094232423e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0012218427099498497,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 13.493208751328643,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 13.493208751328643,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.493213496199061,
+                13.799999999999999
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.9612353364083596,
+                1.000000000000041
+              ],
+              "max_constraint_residual": 4.107825191113079e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.493209055377553,
+                13.800000000001614
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.9611011735789134,
+                0.999999999999995
+              ],
+              "max_constraint_residual": 1.4990786390001176e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.440821507856185e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.00013416282944611613,
+          "refinement_agreement": true
+        }
+      ],
+      "feasible_corners": 3,
+      "feasible_corner_envelope": {
+        "current_th_weighted_mean_gyr": [
+          11.316885069791564,
+          13.80000000000182
+        ],
+        "current_th_fraction_age_ge_8": [
+          0.645742060716601,
+          1.0
+        ]
+      }
+    },
+    {
+      "production_log10_u_th_range": [
+        -0.4,
+        -0.2
+      ],
+      "nominal": {
+        "observed_u_over_th": 0.1148153621496883,
+        "observed_pb_over_th": 2.691534803926915,
+        "continuous_analytic": {
+          "minimum_mean_from_uranium_gyr": 11.752149557608819,
+          "maximum_mean_from_thorium_lead_only_gyr": 26.473301683109295,
+          "cap_gyr": 13.8,
+          "impossible_by_minimum_current_u_th": false
+        },
+        "by_step_gyr": {
+          "0.02": {
+            "feasible": true,
+            "current_th_weighted_mean_gyr": [
+              11.752154602871782,
+              13.799999999999912
+            ],
+            "current_th_fraction_age_ge_8": [
+              0.7157363208115387,
+              1.0000000000000169
+            ],
+            "max_constraint_residual": 1.2762013668066174e-13
+          },
+          "0.005": {
+            "feasible": true,
+            "current_th_weighted_mean_gyr": [
+              11.752149881746274,
+              13.800000000008371
+            ],
+            "current_th_fraction_age_ge_8": [
+              0.7147524964732025,
+              1.0000000000002012
+            ],
+            "max_constraint_residual": 9.32254273777744e-13
+          }
+        },
+        "current_th_weighted_mean_gyr_maximum_refinement_change": 4.721125508311275e-06,
+        "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0009838243383362144,
+        "refinement_agreement": true
+      },
+      "sensitivity_corners": [
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 13.057943952898684,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.057945904052993,
+                13.79999999999891
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.904032931176376,
+                1.00000000000004
+              ],
+              "max_constraint_residual": 1.1982081993267002e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.057944273097132,
+                13.800000000000257
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.9037007932885629,
+                1.000000000000087
+              ],
+              "max_constraint_residual": 5.762612609316875e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 1.6309558610316799e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0003321378878130554,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 13.057943952898684,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.057945904052993,
+                13.800000000003752
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.904032931176376,
+                1.00000000000004
+              ],
+              "max_constraint_residual": 2.717825964282383e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                13.057944273097132,
+                13.800000000011252
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.9037007932885629,
+                1.000000000000087
+              ],
+              "max_constraint_residual": 8.15347789284715e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 1.6309558610316799e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0003321378878130554,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 15.234267945048467,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 15.234267945048467,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": true
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            },
+            "0.005": {
+              "feasible": false,
+              "reason": "grid constraints infeasible"
+            }
+          },
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 8.270031170169165,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.27003646019029,
+                13.24631506501315
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.06572754480327402,
+                1.0000000000000127
+              ],
+              "max_constraint_residual": 4.4325654258159375e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.270031178363114,
+                13.246315065009334
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.06249406811471886,
+                1.0000000000001346
+              ],
+              "max_constraint_residual": 1.3455903058456897e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 5.281827176517595e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0032334766885551564,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 8.270031170169165,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.27003646019029,
+                13.246315065011576
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.06572754480327402,
+                1.0000000000000127
+              ],
+              "max_constraint_residual": 5.773159728050814e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.270031178363114,
+                13.246315065039825
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.06249406811471886,
+                1.0000000000001346
+              ],
+              "max_constraint_residual": 7.005507285384738e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 5.281827176517595e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0032334766885551564,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 10.446355162318948,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.446359750208378,
+                13.155323436953152
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.4995428857055625,
+                1.000000000000016
+              ],
+              "max_constraint_residual": 1.912359159916832e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.44635542362488,
+                13.155323436953369
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.4978108252089787,
+                1.0000000000001945
+              ],
+              "max_constraint_residual": 1.9451107391432743e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.326583498581726e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0017320604965838093,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 10.446355162318948,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.446359750208378,
+                13.799999999999805
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.4995428857055625,
+                1.000000000000016
+              ],
+              "max_constraint_residual": 6.7390537594747e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.44635542362488,
+                13.79999999999971
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.4978108252089787,
+                1.0000000000001945
+              ],
+              "max_constraint_residual": 5.18557419226795e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.326583498581726e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0017320604965838093,
+          "refinement_agreement": true
+        }
+      ],
+      "feasible_corners": 6,
+      "feasible_corner_envelope": {
+        "current_th_weighted_mean_gyr": [
+          8.270031178363114,
+          13.800000000011252
+        ],
+        "current_th_fraction_age_ge_8": [
+          0.06249406811471886,
+          1.0000000000001945
+        ]
+      }
+    },
+    {
+      "production_log10_u_th_range": [
+        -0.6,
+        -0.1
+      ],
+      "nominal": {
+        "observed_u_over_th": 0.1148153621496883,
+        "observed_pb_over_th": 2.691534803926915,
+        "continuous_analytic": {
+          "minimum_mean_from_uranium_gyr": 7.399501573309256,
+          "maximum_mean_from_thorium_lead_only_gyr": 26.473301683109295,
+          "cap_gyr": 13.8,
+          "impossible_by_minimum_current_u_th": false
+        },
+        "by_step_gyr": {
+          "0.02": {
+            "feasible": true,
+            "current_th_weighted_mean_gyr": [
+              7.399502087338143,
+              13.80000000000246
+            ],
+            "current_th_fraction_age_ge_8": [
+              0.0,
+              0.9999999999999708
+            ],
+            "max_constraint_residual": 1.780797731498751e-13
+          },
+          "0.005": {
+            "feasible": true,
+            "current_th_weighted_mean_gyr": [
+              7.399501691994647,
+              13.8
+            ],
+            "current_th_fraction_age_ge_8": [
+              0.0,
+              1.0000000000000306
+            ],
+            "max_constraint_residual": 3.064215547965432e-14
+          }
+        },
+        "current_th_weighted_mean_gyr_maximum_refinement_change": 3.953434957182367e-07,
+        "current_th_fraction_age_ge_8_maximum_refinement_change": 5.984102102729594e-14,
+        "refinement_agreement": true
+      },
+      "sensitivity_corners": [
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 8.705295968599122,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.705300088776955,
+                13.800000000001491
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.160659907600212,
+                0.9999999999999706
+              ],
+              "max_constraint_residual": 8.847783616872107e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.705296042255746,
+                13.800000000001294
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.1577549877265193,
+                1.0000000000000149
+              ],
+              "max_constraint_residual": 3.5237091022821687e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.046521208778131e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0029049198736927073,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.10000000000000005,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 8.705295968599122,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.705300088776955,
+                13.800000000001491
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.160659907600212,
+                0.9999999999999706
+              ],
+              "max_constraint_residual": 8.847783616872107e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                8.705296042255746,
+                13.80000000000673
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.1577549877265193,
+                1.0000000000000149
+              ],
+              "max_constraint_residual": 9.12797615271188e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.046521208778131e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0029049198736927073,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 10.881619960748905,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.881621536332618,
+                13.800000000001665
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.5749503418642598,
+                0.9999999999999647
+              ],
+              "max_constraint_residual": 4.5015380312207753e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.881620250417932,
+                13.800000000004175
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.5734792633224313,
+                0.9999999999999608
+              ],
+              "max_constraint_residual": 3.0242475190789264e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 1.2859146867327809e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0014710785418284855,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            -1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.07943282347242818,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 10.881619960748905,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.881621536332618,
+                13.800000000001665
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.5749503418642598,
+                0.9999999999999647
+              ],
+              "max_constraint_residual": 4.5015380312207753e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                10.881620250417932,
+                13.800000000004626
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.5734792633224313,
+                0.9999999999999608
+              ],
+              "max_constraint_residual": 1.7020967968406353e-12
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 1.2859146867327809e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 0.0014710785418284855,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            -1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 2.1379620895022318,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 3.9173831858696033,
+            "maximum_mean_from_thorium_lead_only_gyr": 23.18008231611169,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                3.9173855916239257,
+                13.634214169501394
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                0.9999999999999734
+              ],
+              "max_constraint_residual": 2.6645352591003757e-14
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                3.917383515779013,
+                13.63421416950565
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                1.0000000000000182
+              ],
+              "max_constraint_residual": 4.134470543704083e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 2.075844912852176e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 4.4853010194856324e-14,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            -1,
+            1
+          ],
+          "observed_u_over_th": 0.16595869074375613,
+          "observed_pb_over_th": 4.265795188015927,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 3.9173831858696033,
+            "maximum_mean_from_thorium_lead_only_gyr": 33.672952298675206,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                3.9173855916239257,
+                13.800000000003008
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                0.9999999999999734
+              ],
+              "max_constraint_residual": 4.16833234595515e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                3.917383515779013,
+                13.799999999999779
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                1.0000000000000182
+              ],
+              "max_constraint_residual": 9.197087535994797e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 2.075844912852176e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 4.4853010194856324e-14,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            -1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 1.698243652461744,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 6.093707178019388,
+            "maximum_mean_from_thorium_lead_only_gyr": 20.119889852868916,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                6.093711740476801,
+                13.269273878438431
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                0.9999999999999719
+              ],
+              "max_constraint_residual": 1.3811174426336947e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                6.093707431547324,
+                13.269273878442455
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                1.0000000000000264
+              ],
+              "max_constraint_residual": 5.475619957451272e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.308929476337653e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 5.4511950509095186e-14,
+          "refinement_agreement": true
+        },
+        {
+          "signs_u_th_pb": [
+            1,
+            1,
+            1
+          ],
+          "observed_u_over_th": 0.13182567385564073,
+          "observed_pb_over_th": 3.3884415613920247,
+          "continuous_analytic": {
+            "minimum_mean_from_uranium_gyr": 6.093707178019388,
+            "maximum_mean_from_thorium_lead_only_gyr": 29.97860717650832,
+            "cap_gyr": 13.8,
+            "impossible_by_minimum_current_u_th": false
+          },
+          "by_step_gyr": {
+            "0.02": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                6.093711740476801,
+                13.800000000002072
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                0.9999999999999719
+              ],
+              "max_constraint_residual": 2.579325641960395e-13
+            },
+            "0.005": {
+              "feasible": true,
+              "current_th_weighted_mean_gyr": [
+                6.093707431547324,
+                13.799999999991929
+              ],
+              "current_th_fraction_age_ge_8": [
+                0.0,
+                1.0000000000000264
+              ],
+              "max_constraint_residual": 5.848654893725325e-13
+            }
+          },
+          "current_th_weighted_mean_gyr_maximum_refinement_change": 4.308929476337653e-06,
+          "current_th_fraction_age_ge_8_maximum_refinement_change": 5.4511950509095186e-14,
+          "refinement_agreement": true
+        }
+      ],
+      "feasible_corners": 8,
+      "feasible_corner_envelope": {
+        "current_th_weighted_mean_gyr": [
+          3.917383515779013,
+          13.80000000000673
+        ],
+        "current_th_fraction_age_ge_8": [
+          0.0,
+          1.0000000000000264
+        ]
+      }
+    }
+  ]
+}
