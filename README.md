@@ -4,6 +4,8 @@
 
 **Start with the gas clouds.** In 19 nearby galaxies, the inferred oxygen abundance changed when we added the light from ionized regions before estimating their abundances. How accurately could an observer recover that difference after visiting only half the fields? An existing optical image reduced the error by **45.1%** on 49 previously unseen MaNGA galaxies compared with allocation by field area. [Full study](iterations/I-0010.md) · [Open the calculation workbook](results/nebulae/nebular-research.xlsx)
 
+**Research report for 28 December 2026.** A fixed blend improved simulated forecasts of later galaxy composition. In 219 JADES spectra, a profile calibrated on another field predicted masked sulfur lines more accurately than spectral neighbors. For oxygen, neighbors had the lower mean error. The report follows these comparisons through the alternatives, uncertainty and remaining tests, including isotope clocks, supernova time profiles, Galactic analogues and geometry. [Findings and equations](docs/SESSION-FINDINGS.md) · [All 117 iteration records](docs/SESSION-REGISTER.md) · [Inputs and commit history](docs/SESSION-ARCHIVE.md)
+
 [Read the measurements](#what-changes-an-oxygen-measurement) · [Explore observing strategies](#which-field-should-we-observe-next) · [Run the analysis](#reproduce-a-result) · [Find a research branch](#research-map) · [Plan the next experiment](#continue-the-research)
 
 ## What changes an oxygen measurement?

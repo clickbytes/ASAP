@@ -70,3 +70,9 @@ The [SDSS contextual bandit replay](docs/BANDIT-TENSOR.md) adds a population cub
 The [project guide](README.md) connects each research question to its measurement, data, replay and next test. Its field-budget table reports the two existing MaNGA evaluations at all three recorded budgets. The [NGC 628 example](results/nebulae/README.md#three-observing-orders-for-ngc-628) illustrates the error after nine visits in each of three reproducible orders. Each example was checked against the individual PHANGS catalogue fluxes. The last scientific iteration is I-0010.
 
 Verification from the repository root on Windows took 25.8 s for `python -B analysis/nebulae/reproduce.py` (25 products), 2.8 s for `python -B analysis/nebulae/verify.py`, and 3.1 s for `node tools/check.mjs` (156 numerical assertions). Both documentation pages rendered with all 112 local destinations and 11 section fragments resolved.
+
+## 2026-12-28 — I-0011 through I-0127
+
+The [research report](docs/SESSION-FINDINGS.md) covers galaxy forecasts, masked spectral lines, isotope exposure, supernova timing, Galactic analogues and observer geometry. It includes the conditional gains in two simulation suites, the different oxygen and sulfur outcomes in JADES, failed instrument transfer and the limits of the planet and geometry comparisons.
+
+The [experiment register](docs/SESSION-REGISTER.md) links 117 iteration records to 112 protocols, 123 analysis files and 123 results. The [archive](docs/SESSION-ARCHIVE.md) traces the original six-hour session through 57 input records and 280 commits, including repairs. The retrospective documents the existing experiment decisions through I-0127.
