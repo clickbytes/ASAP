@@ -10,7 +10,7 @@
     "iterations": ["iterations/I-0133.md", "iterations/I-0134.md", "iterations/I-0135.md", "iterations/I-0136.md", "iterations/I-0137.md", "iterations/I-0138.md", "iterations/I-0139.md", "iterations/I-0140.md", "iterations/I-0141.md"],
     "claims": "C-0074 to C-0086",
     "protocols": {"rejected_draft": "protocols/P-0143.md", "preregistered_and_run": "protocols/P-0144.md"},
-    "results": ["results/sdss-selection-stress.json", "results/nebular-baselines.json", "results/mixing-indicators.json", "results/aperture-term.json", "results/calibration-check.json", "results/doublet-check.json", "results/doublet-absorption.json", "results/p0144.json", "results/p0144-psf.json"],
+    "results": ["results/sdss-selection-stress.json", "results/nebular-baselines.json", "results/mixing-indicators.json", "results/aperture-term.json", "results/calibration-check.json", "results/doublet-check.json", "results/doublet-absorption.json", "results/p0144.json", "results/p0144-psf.json", "results/p0144-desi-radii.json"],
     "status": "Exploratory except P-0144, which is preregistered on development data and reads undetermined. SDSS sign not identified under the selection-robust estimand; mixing sign depends on the indicator; near-versus-far GAMA transfer not feasible; DESI covariate gate passes; [O III] offset is analysis-dependent.",
     "next": "docs/NEXT-STEPS.md"
   },
