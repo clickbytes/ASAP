@@ -1,0 +1,538 @@
+{
+  "protocol": "P-0116",
+  "pins": {
+    "protocol": "P-0116",
+    "inputs": {
+      "analysis/des-observer-time-width.py": "fc4b57d11b8b94971d295ca8bcddc059807ebbd0d9349e49e53aafa25a8a2dd3",
+      "results/des-observer-time-width.json": "bf38287da7466fad35b127e8aaa14fe25a2caf54328d926a4dd596328e87e4b9",
+      ".git/asap-session-inputs/des-sn5yr-HEAD.fits.gz": "4396d427c1a1f064be4f9cb81669d0179bbbbaacca0b009391ab2e0aaccdbfb5",
+      ".git/asap-session-inputs/des-sn5yr-PHOT.fits.gz": "10248f0364e90f88626ef19cf5ecf052500bbcbfd27f14f8b94cf8ffbc7dd01c",
+      "analysis/des-rise-decline.py": "52315ddd9890da46803daff6076ca77f46738f04954da053c023c17bd0ed7be7",
+      "analysis/des-cadence-injection.py": "8ecc1b5869f13794b216ecc7d6dffd931c8e33ab6cb5aa80a0d0ed53d10e1710"
+    }
+  },
+  "scheduled_events": 325,
+  "trials": [
+    {
+      "common_fixed_shape": {
+        "events": 279,
+        "band_fits": 435,
+        "recovered_shape_slope": 0.07895951729140128,
+        "true_on_retained_shape_slope": -2.2072848048256575e-17,
+        "fitting_component_slope": 0.07895951729140131,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 60,
+          "no_supported_band": 46,
+          "low_observed_support": 27,
+          "invalid_fit_or_bound": 16
+        }
+      },
+      "common_heterogeneous": {
+        "events": 279,
+        "band_fits": 437,
+        "recovered_shape_slope": 0.01264553115454557,
+        "true_on_retained_shape_slope": -0.006616217931367659,
+        "fitting_component_slope": 0.01926174908591323,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 59,
+          "no_supported_band": 46,
+          "low_observed_support": 26,
+          "invalid_fit_or_bound": 16
+        }
+      },
+      "seed": 11600
+    },
+    {
+      "common_fixed_shape": {
+        "events": 277,
+        "band_fits": 441,
+        "recovered_shape_slope": -0.09668261120860108,
+        "true_on_retained_shape_slope": 3.846144116784102e-17,
+        "fitting_component_slope": -0.09668261120860112,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 21,
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 48,
+          "low_observed_support": 25
+        }
+      },
+      "common_heterogeneous": {
+        "events": 280,
+        "band_fits": 443,
+        "recovered_shape_slope": -0.01695591087133458,
+        "true_on_retained_shape_slope": 0.07876952852288056,
+        "fitting_component_slope": -0.09572543939421514,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 20,
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 45,
+          "low_observed_support": 25
+        }
+      },
+      "seed": 11601
+    },
+    {
+      "common_fixed_shape": {
+        "events": 278,
+        "band_fits": 435,
+        "recovered_shape_slope": -0.055127434416452244,
+        "true_on_retained_shape_slope": -1.3167352249871482e-17,
+        "fitting_component_slope": -0.05512743441645223,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 50,
+          "invalid_fit_or_bound": 26,
+          "no_supported_band": 47,
+          "low_observed_support": 27
+        }
+      },
+      "common_heterogeneous": {
+        "events": 278,
+        "band_fits": 433,
+        "recovered_shape_slope": -0.04357383625791478,
+        "true_on_retained_shape_slope": 0.02909824813724348,
+        "fitting_component_slope": -0.07267208439515827,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 24,
+          "no_supported_band": 47,
+          "low_observed_support": 27,
+          "insufficient_peak_bracketing": 54
+        }
+      },
+      "seed": 11602
+    },
+    {
+      "common_fixed_shape": {
+        "events": 286,
+        "band_fits": 440,
+        "recovered_shape_slope": -0.16086694754432712,
+        "true_on_retained_shape_slope": 3.581852275549088e-18,
+        "fitting_component_slope": -0.16086694754432712,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 17,
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 39,
+          "low_observed_support": 30
+        }
+      },
+      "common_heterogeneous": {
+        "events": 284,
+        "band_fits": 440,
+        "recovered_shape_slope": -0.2080005980964502,
+        "true_on_retained_shape_slope": -0.056206954177082345,
+        "fitting_component_slope": -0.15179364391936784,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 21,
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 41,
+          "low_observed_support": 27
+        }
+      },
+      "seed": 11603
+    },
+    {
+      "common_fixed_shape": {
+        "events": 278,
+        "band_fits": 443,
+        "recovered_shape_slope": -0.010997516601819362,
+        "true_on_retained_shape_slope": -1.4642008220250315e-17,
+        "fitting_component_slope": -0.010997516601819348,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 47,
+          "invalid_fit_or_bound": 21,
+          "low_observed_support": 23
+        }
+      },
+      "common_heterogeneous": {
+        "events": 276,
+        "band_fits": 441,
+        "recovered_shape_slope": -0.018508026710263865,
+        "true_on_retained_shape_slope": -0.0249684249637045,
+        "fitting_component_slope": 0.006460398253440636,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 49,
+          "invalid_fit_or_bound": 24,
+          "low_observed_support": 23
+        }
+      },
+      "seed": 11604
+    },
+    {
+      "common_fixed_shape": {
+        "events": 281,
+        "band_fits": 443,
+        "recovered_shape_slope": -0.025102943979147193,
+        "true_on_retained_shape_slope": -2.100794427518675e-17,
+        "fitting_component_slope": -0.025102943979147172,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 48,
+          "no_supported_band": 44,
+          "invalid_fit_or_bound": 21,
+          "low_observed_support": 26
+        }
+      },
+      "common_heterogeneous": {
+        "events": 283,
+        "band_fits": 445,
+        "recovered_shape_slope": 0.04124661124997393,
+        "true_on_retained_shape_slope": 0.008797805407217656,
+        "fitting_component_slope": 0.03244880584275628,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 49,
+          "no_supported_band": 42,
+          "invalid_fit_or_bound": 20,
+          "low_observed_support": 24
+        }
+      },
+      "seed": 11605
+    },
+    {
+      "common_fixed_shape": {
+        "events": 279,
+        "band_fits": 439,
+        "recovered_shape_slope": -0.15465202134086345,
+        "true_on_retained_shape_slope": -1.7247626543946295e-17,
+        "fitting_component_slope": -0.15465202134086342,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 46,
+          "low_observed_support": 26,
+          "invalid_fit_or_bound": 22
+        }
+      },
+      "common_heterogeneous": {
+        "events": 276,
+        "band_fits": 437,
+        "recovered_shape_slope": -0.07700564526929415,
+        "true_on_retained_shape_slope": 0.08629946156393375,
+        "fitting_component_slope": -0.1633051068332279,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 52,
+          "no_supported_band": 49,
+          "low_observed_support": 26,
+          "invalid_fit_or_bound": 23
+        }
+      },
+      "seed": 11606
+    },
+    {
+      "common_fixed_shape": {
+        "events": 277,
+        "band_fits": 428,
+        "recovered_shape_slope": -0.02645699520149427,
+        "true_on_retained_shape_slope": 5.945712522192601e-17,
+        "fitting_component_slope": -0.02645699520149433,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 61,
+          "no_supported_band": 48,
+          "low_observed_support": 25,
+          "invalid_fit_or_bound": 24
+        }
+      },
+      "common_heterogeneous": {
+        "events": 276,
+        "band_fits": 429,
+        "recovered_shape_slope": 0.013114547045988472,
+        "true_on_retained_shape_slope": -0.015119933109901547,
+        "fitting_component_slope": 0.02823448015589002,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 58,
+          "no_supported_band": 49,
+          "low_observed_support": 26,
+          "invalid_fit_or_bound": 25
+        }
+      },
+      "seed": 11607
+    },
+    {
+      "common_fixed_shape": {
+        "events": 281,
+        "band_fits": 438,
+        "recovered_shape_slope": -0.06834720886701608,
+        "true_on_retained_shape_slope": -2.299130710878354e-17,
+        "fitting_component_slope": -0.06834720886701605,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 55,
+          "no_supported_band": 44,
+          "low_observed_support": 28,
+          "invalid_fit_or_bound": 17
+        }
+      },
+      "common_heterogeneous": {
+        "events": 281,
+        "band_fits": 441,
+        "recovered_shape_slope": 0.010415462979411606,
+        "true_on_retained_shape_slope": 0.12222004291171601,
+        "fitting_component_slope": -0.1118045799323044,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 51,
+          "no_supported_band": 44,
+          "low_observed_support": 28,
+          "invalid_fit_or_bound": 18
+        }
+      },
+      "seed": 11608
+    },
+    {
+      "common_fixed_shape": {
+        "events": 280,
+        "band_fits": 443,
+        "recovered_shape_slope": -0.0022298001324267047,
+        "true_on_retained_shape_slope": -4.8805153225169436e-17,
+        "fitting_component_slope": -0.0022298001324266557,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 18,
+          "insufficient_peak_bracketing": 52,
+          "no_supported_band": 45,
+          "low_observed_support": 25
+        }
+      },
+      "common_heterogeneous": {
+        "events": 278,
+        "band_fits": 443,
+        "recovered_shape_slope": -0.09052043792876321,
+        "true_on_retained_shape_slope": -0.0211865561312151,
+        "fitting_component_slope": -0.06933388179754811,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 22,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 47,
+          "low_observed_support": 26
+        }
+      },
+      "seed": 11609
+    },
+    {
+      "common_fixed_shape": {
+        "events": 275,
+        "band_fits": 436,
+        "recovered_shape_slope": 0.18388037965886098,
+        "true_on_retained_shape_slope": -2.848657999237426e-17,
+        "fitting_component_slope": 0.183880379658861,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 53,
+          "no_supported_band": 50,
+          "invalid_fit_or_bound": 22,
+          "low_observed_support": 27
+        }
+      },
+      "common_heterogeneous": {
+        "events": 277,
+        "band_fits": 437,
+        "recovered_shape_slope": 0.22876899749215532,
+        "true_on_retained_shape_slope": 0.029159947846308255,
+        "fitting_component_slope": 0.19960904964584705,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 52,
+          "no_supported_band": 48,
+          "low_observed_support": 28,
+          "invalid_fit_or_bound": 21
+        }
+      },
+      "seed": 11610
+    },
+    {
+      "common_fixed_shape": {
+        "events": 282,
+        "band_fits": 438,
+        "recovered_shape_slope": -0.13343413503741022,
+        "true_on_retained_shape_slope": 6.356398020697356e-17,
+        "fitting_component_slope": -0.13343413503741028,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 50,
+          "invalid_fit_or_bound": 24,
+          "no_supported_band": 43,
+          "low_observed_support": 26
+        }
+      },
+      "common_heterogeneous": {
+        "events": 281,
+        "band_fits": 435,
+        "recovered_shape_slope": -0.20530941051213025,
+        "true_on_retained_shape_slope": -0.05442631856331583,
+        "fitting_component_slope": -0.1508830919488144,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 52,
+          "invalid_fit_or_bound": 24,
+          "no_supported_band": 44,
+          "low_observed_support": 27
+        }
+      },
+      "seed": 11611
+    },
+    {
+      "common_fixed_shape": {
+        "events": 275,
+        "band_fits": 435,
+        "recovered_shape_slope": 0.08358318018811857,
+        "true_on_retained_shape_slope": -2.9350203543501796e-17,
+        "fitting_component_slope": 0.0835831801881186,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 58,
+          "invalid_fit_or_bound": 19,
+          "no_supported_band": 50,
+          "low_observed_support": 26
+        }
+      },
+      "common_heterogeneous": {
+        "events": 274,
+        "band_fits": 434,
+        "recovered_shape_slope": 0.04724606993457288,
+        "true_on_retained_shape_slope": -0.05802697993915909,
+        "fitting_component_slope": 0.10527304987373197,
+        "failed_fit_counts": {
+          "insufficient_peak_bracketing": 57,
+          "invalid_fit_or_bound": 18,
+          "no_supported_band": 51,
+          "low_observed_support": 29
+        }
+      },
+      "seed": 11612
+    },
+    {
+      "common_fixed_shape": {
+        "events": 280,
+        "band_fits": 449,
+        "recovered_shape_slope": -0.024839510266407343,
+        "true_on_retained_shape_slope": -1.6827180793341823e-17,
+        "fitting_component_slope": -0.024839510266407325,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 19,
+          "insufficient_peak_bracketing": 47,
+          "no_supported_band": 45,
+          "low_observed_support": 23
+        }
+      },
+      "common_heterogeneous": {
+        "events": 277,
+        "band_fits": 440,
+        "recovered_shape_slope": -0.07371617875224658,
+        "true_on_retained_shape_slope": -0.04689052090624705,
+        "fitting_component_slope": -0.02682565784599953,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 26,
+          "insufficient_peak_bracketing": 50,
+          "no_supported_band": 48,
+          "low_observed_support": 22
+        }
+      },
+      "seed": 11613
+    },
+    {
+      "common_fixed_shape": {
+        "events": 281,
+        "band_fits": 442,
+        "recovered_shape_slope": 0.04991536277495747,
+        "true_on_retained_shape_slope": 1.2604709284126088e-17,
+        "fitting_component_slope": 0.04991536277495746,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 22,
+          "no_supported_band": 44,
+          "low_observed_support": 27,
+          "insufficient_peak_bracketing": 47
+        }
+      },
+      "common_heterogeneous": {
+        "events": 277,
+        "band_fits": 437,
+        "recovered_shape_slope": 0.031405476662334716,
+        "true_on_retained_shape_slope": 0.13738867164866542,
+        "fitting_component_slope": -0.1059831949863307,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 25,
+          "no_supported_band": 48,
+          "low_observed_support": 28,
+          "insufficient_peak_bracketing": 48
+        }
+      },
+      "seed": 11614
+    },
+    {
+      "common_fixed_shape": {
+        "events": 275,
+        "band_fits": 438,
+        "recovered_shape_slope": -0.08071892365511776,
+        "true_on_retained_shape_slope": -4.899166315451893e-18,
+        "fitting_component_slope": -0.08071892365511776,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 23,
+          "no_supported_band": 50,
+          "low_observed_support": 27,
+          "insufficient_peak_bracketing": 50
+        }
+      },
+      "common_heterogeneous": {
+        "events": 274,
+        "band_fits": 438,
+        "recovered_shape_slope": -0.07902147564602323,
+        "true_on_retained_shape_slope": 0.005622984791420072,
+        "fitting_component_slope": -0.0846444604374433,
+        "failed_fit_counts": {
+          "invalid_fit_or_bound": 23,
+          "no_supported_band": 51,
+          "low_observed_support": 27,
+          "insufficient_peak_bracketing": 50
+        }
+      },
+      "seed": 11615
+    }
+  ],
+  "populations_have_common_time_dilation": true,
+  "actual_flux_values_read": false,
+  "I0107_reference_point_shape_slope": -0.5181172248069267,
+  "synthetic_assertions": 4,
+  "runtime_seconds": 67.14710390000255,
+  "paired_trials_supported": 16,
+  "summary": {
+    "common_fixed_shape": {
+      "recovered_shape_slope": {
+        "median": -0.02577996959032073,
+        "p05_p95": [
+          -0.15620575289172936,
+          0.10865748005580417
+        ]
+      },
+      "true_on_retained_shape_slope": {
+        "median": -1.5734594506796067e-17,
+        "p05_p95": [
+          -3.4213940963918703e-17,
+          6.048383896818789e-17
+        ]
+      },
+      "fitting_component_slope": {
+        "median": -0.02577996959032075,
+        "p05_p95": [
+          -0.15620575289172933,
+          0.1086574800558042
+        ]
+      },
+      "trials_reaching_observed_point": 0
+    },
+    "common_heterogeneous": {
+      "recovered_shape_slope": {
+        "median": -0.017731968790799222,
+        "p05_p95": [
+          -0.20598220740821024,
+          0.09262680182396849
+        ]
+      },
+      "true_on_retained_shape_slope": {
+        "median": -0.0004966165699737935,
+        "p05_p95": [
+          -0.05666196061760153,
+          0.12601220009595338
+        ]
+      },
+      "fitting_component_slope": {
+        "median": -0.0710029830963532,
+        "p05_p95": [
+          -0.15467150964783286,
+          0.12885704981676074
+        ]
+      },
+      "trials_reaching_observed_point": 0
+    }
+  },
+  "registered_large_mechanism_gate_passed": false
+}

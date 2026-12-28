@@ -46,7 +46,7 @@ For the [I-0010 nebular results](../iterations/I-0010.md), run the [native or pa
 
 ## 2026-12-28 session handoff
 
-Read the [decision graph](SIX-HOUR-RESEARCH-FLOW.md#adaptive-decisions-at-0841-utc) and [time-stamped log](SESSION-2026-12-28.md) for the updated task queue. The earlier atomic-reference request now has an evaluated release check in [I-0027](../iterations/I-0027.md). The most advanced primary branch uses standard-physics population forecasts with explicitly checked descendant labels, independent simulation phases, and calibration of observation noise. Telescope data require an observation operator before they can be used to compare against native abundance labels. The geometry designs now have checked independent relativistic observables but remain below their registered sensitivity limits. Keep these records with the accepted and failed scopes.
+Read the [decision graph](SIX-HOUR-RESEARCH-FLOW.md#final-decision-queue) and [time-stamped log](SESSION-2026-12-28.md) for the updated task queue. The earlier atomic-reference request now has an evaluated release check in [I-0027](../iterations/I-0027.md). The most advanced primary branch uses standard-physics population forecasts with explicitly checked descendant labels, independent simulation phases, and calibration of observation noise. Telescope data require an observation operator before they can be used to compare against native abundance labels. The geometry designs now have checked independent relativistic observables but remain below their registered sensitivity limits. Keep these records with the accepted and failed scopes.
 
 ### Reproduce the current evidence before adding another hypothesis
 

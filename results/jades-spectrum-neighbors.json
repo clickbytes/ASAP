@@ -1,0 +1,152 @@
+{
+  "protocol": "P-0122",
+  "status": "scored",
+  "same_observations_as_p0120": true,
+  "pins": {
+    "protocol": "P-0122",
+    "inputs": {
+      "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+      "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+      "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+      ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+      "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a",
+      "analysis/jades-masked-line-closure.py": "99b22575c91f7e4741c8bc78125c82df8bfc8527cbbbf487f98cfa0535e80e6c",
+      "analysis/jades-masked-sulfur-closure.py": "105d0e4fb288d464f925a85441173b375915abf2ba4bb6af30ba7198b7079c5b",
+      "results/jades-masked-line-closure.json": "5d07fa5aae792ca1f2b78be96587e769cd299336bd49a6aec73f1cfd1b6853bd",
+      "results/jades-masked-sulfur-closure.json": "9859129514e264db8f45c10a65a9b2da133808596d1b2179e08ac9c22e67a376",
+      "analysis/jades-masked-line-calibration.py": "2dcb8478c98b3f1974e9d4da20809480da7a11ed4015859aa05af40a2a9bf410",
+      "results/jades-masked-line-calibration.json": "2485142cba22acb645bb4f65fe443b90ff360eae70b8e19cca52af807a774ec8"
+    }
+  },
+  "results": {
+    "oxygen": {
+      "cells": [
+        {
+          "field": "GN",
+          "redshift_bin": "low",
+          "targets": 67,
+          "donor_rows": 84,
+          "physical_mae": 2.099224294720969,
+          "neighbor_mae": 2.1177826269651256,
+          "blend_mae": 2.092640382075457,
+          "physical_gain": 0.01855833224415689,
+          "paired_bootstrap_95": [
+            -0.05423458988751608,
+            0.08914892289043895
+          ]
+        },
+        {
+          "field": "GN",
+          "redshift_bin": "middle",
+          "targets": 31,
+          "donor_rows": 37,
+          "physical_mae": 2.2430809733791537,
+          "neighbor_mae": 2.144327388608749,
+          "blend_mae": 2.148866564499709,
+          "physical_gain": -0.09875358477040418,
+          "paired_bootstrap_95": [
+            -0.22161175530813235,
+            0.021030777409963983
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "low",
+          "targets": 84,
+          "donor_rows": 67,
+          "physical_mae": 11.810890873670838,
+          "neighbor_mae": 11.77711601694119,
+          "blend_mae": 11.781926291270418,
+          "physical_gain": -0.033774856729649194,
+          "paired_bootstrap_95": [
+            -0.09969376640747515,
+            0.03072328672843265
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "middle",
+          "targets": 37,
+          "donor_rows": 31,
+          "physical_mae": 0.5255609344457898,
+          "neighbor_mae": 0.47958252285208813,
+          "blend_mae": 0.49502063084164205,
+          "physical_gain": -0.045978411593701425,
+          "paired_bootstrap_95": [
+            -0.1012868616368788,
+            0.009305030362476732
+          ]
+        }
+      ],
+      "mean_physical_gain": -0.039987130212399476,
+      "physical_wins": 1,
+      "gate_met": false
+    },
+    "sulfur": {
+      "cells": [
+        {
+          "field": "GN",
+          "redshift_bin": "low",
+          "targets": 67,
+          "donor_rows": 84,
+          "physical_mae": 0.22858497005524384,
+          "neighbor_mae": 0.24590360869921085,
+          "blend_mae": 0.22728977151541252,
+          "physical_gain": 0.017318638643967002,
+          "paired_bootstrap_95": [
+            -0.019396641064933075,
+            0.05523576830568022
+          ]
+        },
+        {
+          "field": "GN",
+          "redshift_bin": "middle",
+          "targets": 31,
+          "donor_rows": 37,
+          "physical_mae": 0.12083762064142894,
+          "neighbor_mae": 0.15705218803317025,
+          "blend_mae": 0.1321145534980464,
+          "physical_gain": 0.03621456739174128,
+          "paired_bootstrap_95": [
+            0.00652388255683598,
+            0.07028929257701635
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "low",
+          "targets": 84,
+          "donor_rows": 67,
+          "physical_mae": 0.18290156594126422,
+          "neighbor_mae": 0.20636070270601423,
+          "blend_mae": 0.18368610016817363,
+          "physical_gain": 0.023459136764749953,
+          "paired_bootstrap_95": [
+            -0.007904576457522603,
+            0.057466013400549236
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "middle",
+          "targets": 37,
+          "donor_rows": 31,
+          "physical_mae": 0.1387964094457684,
+          "neighbor_mae": 0.2968873337476867,
+          "blend_mae": 0.21260522277664923,
+          "physical_gain": 0.1580909243019184,
+          "paired_bootstrap_95": [
+            0.03571828752521143,
+            0.3728618734783199
+          ]
+        }
+      ],
+      "mean_physical_gain": 0.05877081677559416,
+      "physical_wins": 4,
+      "gate_met": true
+    }
+  },
+  "synthetic_assertions": 4,
+  "runtime_seconds": 4.332159800018417
+}
