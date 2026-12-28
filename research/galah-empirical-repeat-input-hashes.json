@@ -1,0 +1,7 @@
+{
+  "protocol": "P-0111",
+  "inputs": {
+    "analysis/galah-repeat-chemical-tag.py": "726174cf42a73dd2c1d92f5ff6d451d03d62eeeeac9c11e698efb6b48605e9bb",
+    "research/galah-repeat-chemical-tag-input-hashes.json": "a4abad018ee649d024f176c7f0e994c5271a6291583b862fbd16757b4fcb3e76"
+  }
+}
