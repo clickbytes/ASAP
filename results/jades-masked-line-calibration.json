@@ -1,0 +1,201 @@
+{
+  "protocol": "P-0120",
+  "status": "scored",
+  "pins": {
+    "protocol": "P-0120",
+    "inputs": {
+      "analysis/jades-oxygen-line-support.py": "5c4a1bb4b767eaab144dfb3c4ee31028877b8114529551ceaedd48c85ec29e88",
+      "analysis/jades-paired-oxygen-proxy.py": "80ce3dc507fd6ab2843180f78af2cee938ada76bc7af5f734b40905cf032572e",
+      "analysis/nebular-oxygen-observation-operator.py": "07ee4d8a868e43393375875ab1a4574678fc86688938614cd84af194e1a551f2",
+      ".git/asap-session-inputs/jades-dr4-combined.fits": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+      ".git/asap-session-inputs/nebula-bayes-hii-grid.fits.gz": "78a400412888ca56a81bc35c9abda12a8192829a2a3db1d5b5cb06373cb4bc81",
+      "analysis/jades-shaped-photoionization.py": "e81b735943bfefcfb365e1da59ccd08ea03adacd6a40996dc6c5cf99fedcbf8a",
+      "analysis/jades-masked-line-closure.py": "99b22575c91f7e4741c8bc78125c82df8bfc8527cbbbf487f98cfa0535e80e6c",
+      "analysis/jades-masked-sulfur-closure.py": "105d0e4fb288d464f925a85441173b375915abf2ba4bb6af30ba7198b7079c5b",
+      "results/jades-masked-line-closure.json": "5d07fa5aae792ca1f2b78be96587e769cd299336bd49a6aec73f1cfd1b6853bd",
+      "results/jades-masked-sulfur-closure.json": "9859129514e264db8f45c10a65a9b2da133808596d1b2179e08ac9c22e67a376"
+    }
+  },
+  "same_observations_as_prior": true,
+  "results": {
+    "oxygen": {
+      "cells": [
+        {
+          "field": "GN",
+          "redshift_bin": "low",
+          "targets": 67,
+          "donor_rows": 84,
+          "support_met": true,
+          "calibration_intercept": 1.709232256650703,
+          "calibration_nonnegative_slope": 0.35000000000000003,
+          "donor_median": 2.5569727242041735,
+          "heldout_rank_correlation": 0.2590390294516721,
+          "original_model_mae": 2.441690447273466,
+          "opposite_field_median_mae": 2.208557794931902,
+          "affine_corrected_model_mae": 2.099224294720969,
+          "gain_over_opposite_field_median": 0.10933350021093304,
+          "gain_over_raw_model": 0.34246615255249757,
+          "bootstrap_gain_over_median_95": [
+            0.02366536693572824,
+            0.1942867800551774
+          ]
+        },
+        {
+          "field": "GN",
+          "redshift_bin": "middle",
+          "targets": 31,
+          "donor_rows": 37,
+          "support_met": true,
+          "calibration_intercept": 0.9051524417013768,
+          "calibration_nonnegative_slope": 0.65,
+          "donor_median": 1.6469957612394333,
+          "heldout_rank_correlation": 0.40403225806451615,
+          "original_model_mae": 2.547132823766323,
+          "opposite_field_median_mae": 2.222417606924361,
+          "affine_corrected_model_mae": 2.2430809733791537,
+          "gain_over_opposite_field_median": -0.020663366454792532,
+          "gain_over_raw_model": 0.30405185038717014,
+          "bootstrap_gain_over_median_95": [
+            -0.1716710933878172,
+            0.13135445893245692
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "low",
+          "targets": 84,
+          "donor_rows": 67,
+          "support_met": true,
+          "calibration_intercept": 1.6721000823194532,
+          "calibration_nonnegative_slope": 0.25,
+          "donor_median": 2.0488581762989475,
+          "heldout_rank_correlation": 0.4486989976713577,
+          "original_model_mae": 12.190099539494316,
+          "opposite_field_median_mae": 11.944106044623098,
+          "affine_corrected_model_mae": 11.810890873670838,
+          "gain_over_opposite_field_median": 0.13321517095226015,
+          "gain_over_raw_model": 0.3792086658234761,
+          "bootstrap_gain_over_median_95": [
+            0.07526697000012574,
+            0.1888252938817063
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "middle",
+          "targets": 37,
+          "donor_rows": 31,
+          "support_met": true,
+          "calibration_intercept": 1.328947691969171,
+          "calibration_nonnegative_slope": 0.30000000000000004,
+          "donor_median": 1.6637030036684397,
+          "heldout_rank_correlation": 0.549786628733997,
+          "original_model_mae": 0.7242288429564954,
+          "opposite_field_median_mae": 0.6126350225604171,
+          "affine_corrected_model_mae": 0.5255609344457898,
+          "gain_over_opposite_field_median": 0.08707408811462745,
+          "gain_over_raw_model": 0.1986679085107056,
+          "bootstrap_gain_over_median_95": [
+            0.015730019592596844,
+            0.1530655849772077
+          ]
+        }
+      ],
+      "common_support": true,
+      "equal_cell_gain_over_baseline": 0.07723984820575702,
+      "cells_improved": 3,
+      "tracer_gate_passes": true
+    },
+    "sulfur": {
+      "cells": [
+        {
+          "field": "GN",
+          "redshift_bin": "low",
+          "targets": 67,
+          "donor_rows": 84,
+          "support_met": true,
+          "calibration_intercept": 0.18453725193930165,
+          "calibration_nonnegative_slope": 2.0,
+          "donor_median": 0.6005223261719015,
+          "heldout_rank_correlation": 0.8149094101684093,
+          "original_model_mae": 0.4940137855590849,
+          "opposite_field_median_mae": 0.34260769416214637,
+          "affine_corrected_model_mae": 0.22858497005524384,
+          "gain_over_opposite_field_median": 0.11402272410690246,
+          "gain_over_raw_model": 0.265428815503841,
+          "bootstrap_gain_over_median_95": [
+            0.06744728788118282,
+            0.162592731821424
+          ]
+        },
+        {
+          "field": "GN",
+          "redshift_bin": "middle",
+          "targets": 31,
+          "donor_rows": 37,
+          "support_met": true,
+          "calibration_intercept": 0.14849393868647753,
+          "calibration_nonnegative_slope": 2.0,
+          "donor_median": 0.34199858156836793,
+          "heldout_rank_correlation": 0.6225806451612904,
+          "original_model_mae": 0.2847111348473278,
+          "opposite_field_median_mae": 0.18884045784262526,
+          "affine_corrected_model_mae": 0.12083762064142894,
+          "gain_over_opposite_field_median": 0.0680028372011963,
+          "gain_over_raw_model": 0.16387351420589888,
+          "bootstrap_gain_over_median_95": [
+            0.010273066348575234,
+            0.12870442123250864
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "low",
+          "targets": 84,
+          "donor_rows": 67,
+          "support_met": true,
+          "calibration_intercept": 0.1658948030214944,
+          "calibration_nonnegative_slope": 1.9000000000000001,
+          "donor_median": 0.5609170595594423,
+          "heldout_rank_correlation": 0.814052850055685,
+          "original_model_mae": 0.4625298364365894,
+          "opposite_field_median_mae": 0.30166541724774365,
+          "affine_corrected_model_mae": 0.18290156594126422,
+          "gain_over_opposite_field_median": 0.11876385130647941,
+          "gain_over_raw_model": 0.2796282704953252,
+          "bootstrap_gain_over_median_95": [
+            0.07944273411490775,
+            0.16255727753616195
+          ]
+        },
+        {
+          "field": "GS",
+          "redshift_bin": "middle",
+          "targets": 37,
+          "donor_rows": 31,
+          "support_met": true,
+          "calibration_intercept": 0.155446186754553,
+          "calibration_nonnegative_slope": 2.0,
+          "donor_median": 0.34126601268062035,
+          "heldout_rank_correlation": 0.7560455192034138,
+          "original_model_mae": 0.3730073274015514,
+          "opposite_field_median_mae": 0.3350907918504121,
+          "affine_corrected_model_mae": 0.1387964094457684,
+          "gain_over_opposite_field_median": 0.19629438240464359,
+          "gain_over_raw_model": 0.23421091795578294,
+          "bootstrap_gain_over_median_95": [
+            0.06542832056686193,
+            0.41623995258587093
+          ]
+        }
+      ],
+      "common_support": true,
+      "equal_cell_gain_over_baseline": 0.12427094875480545,
+      "cells_improved": 4,
+      "tracer_gate_passes": true
+    }
+  },
+  "joint_gate_passes": true,
+  "synthetic_assertions": 3,
+  "runtime_seconds": 4.779962400003569
+}
