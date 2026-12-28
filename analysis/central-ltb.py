@@ -158,13 +158,18 @@ def integrate_central_ray(omega_m, nonuniform, rtol, atol, target_redshifts=TARG
 
     distances = []
     for target in target_redshifts:
-        radius = brentq(
-            lambda value: float(solution.sol(value)[1] - target),
-            0.0,
-            r_end,
-            xtol=2e-14,
-            rtol=8.881784197001252e-16,
-        )
+        # The integrator already root-found the final redshift. Interpolating
+        # there can round to either side of the endpoint and lose the bracket.
+        if target == target_redshifts[-1]:
+            radius = r_end
+        else:
+            radius = brentq(
+                lambda value: float(solution.sol(value)[1] - target),
+                0.0,
+                r_end,
+                xtol=2e-14,
+                rtol=8.881784197001252e-16,
+            )
         coordinate_time, actual_redshift = solution.sol(radius)
         local = radial_state(radius, float(coordinate_time), omega_m, nonuniform)
         distances.append({
@@ -197,7 +202,7 @@ def eds_distance(redshift):
 
 
 def maximum_relative_error(left, right):
-    return max(abs(a - b) / abs(b) for a, b in zip(left, right))
+    return float(max(abs(a - b) / abs(b) for a, b in zip(left, right)))
 
 
 def distance_vector(integration):

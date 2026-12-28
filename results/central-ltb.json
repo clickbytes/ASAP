@@ -1,0 +1,212 @@
+{
+  "schema": "asap-central-lambda-ltb/1",
+  "scope": "synthetic central-observer solver verification in the parabolic LambdaLTB branch; no observational fitting or off-axis inference",
+  "units": "c=H0=1; distances in Hubble-distance units and times in Hubble-time units",
+  "equations": {
+    "mass_gauge": "2GM=Omega_m*r^3",
+    "energy_function": "E(r)=0",
+    "R": "r*a(t-t_B(r))",
+    "R_r": "a-r*t_B_prime*a_dot",
+    "R_tr": "a_dot-r*t_B_prime*a_ddot",
+    "incoming_central_null_ray": [
+      "dt/dr=-R_r",
+      "dz/dr=(1+z)*R_tr"
+    ],
+    "distance": "D_L=(1+z)^2*R"
+  },
+  "tolerances": {
+    "standard": {
+      "rtol": 1e-08,
+      "atol": 1e-10
+    },
+    "tight": {
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "homogeneous_controls": {
+    "1.0": {
+      "omega_m": 1.0,
+      "omega_lambda": 0.0,
+      "t0": 0.6666666666666669,
+      "target_redshifts": [
+        0.01,
+        0.1,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "independent_flat_FLRW_distances": [
+        0.010024875775821947,
+        0.10238230365969693,
+        0.5505102572168219,
+        1.17157287525381,
+        1.8377223398316205
+      ],
+      "tolerance_runs": {
+        "standard": {
+          "rtol": 1e-08,
+          "atol": 1e-10,
+          "distances": [
+            0.010024875775821923,
+            0.10238230366056529,
+            0.5505102569925601,
+            1.1715728778265828,
+            1.837722340516828
+          ],
+          "max_relative_error_vs_independent_flat_FLRW": 2.195999018044085e-09,
+          "integration_steps": 6,
+          "rhs_evaluations": 89,
+          "max_relative_error_vs_independent_EdS_closed_form": 2.1959988285171595e-09
+        },
+        "tight": {
+          "rtol": 1e-11,
+          "atol": 1e-13,
+          "distances": [
+            0.010024875775821923,
+            0.10238230365970055,
+            0.550510257217673,
+            1.1715728752556884,
+            1.8377223398329083
+          ],
+          "max_relative_error_vs_independent_flat_FLRW": 1.6033977888561191e-12,
+          "integration_steps": 10,
+          "rhs_evaluations": 137,
+          "max_relative_error_vs_independent_EdS_closed_form": 1.6032082619307222e-12
+        }
+      }
+    },
+    "0.3": {
+      "omega_m": 0.3,
+      "omega_lambda": 0.7,
+      "t0": 0.964099381639469,
+      "target_redshifts": [
+        0.01,
+        0.1,
+        0.5,
+        1.0,
+        1.5
+      ],
+      "independent_flat_FLRW_distances": [
+        0.010077226342482794,
+        0.10747767226129977,
+        0.661476502430917,
+        1.5428541328556222,
+        2.547344800418163
+      ],
+      "tolerance_runs": {
+        "standard": {
+          "rtol": 1e-08,
+          "atol": 1e-10,
+          "distances": [
+            0.010077226342482768,
+            0.10747767226125408,
+            0.6614765015701418,
+            1.542854129829715,
+            2.5473448044046254
+          ],
+          "max_relative_error_vs_independent_flat_FLRW": 1.9612400408197893e-09,
+          "integration_steps": 6,
+          "rhs_evaluations": 77
+        },
+        "tight": {
+          "rtol": 1e-11,
+          "atol": 1e-13,
+          "distances": [
+            0.010077226342482768,
+            0.10747767226125408,
+            0.6614765024310961,
+            1.5428541328561338,
+            2.5473448004157984
+          ],
+          "max_relative_error_vs_independent_flat_FLRW": 9.283293891205423e-13,
+          "integration_steps": 9,
+          "rhs_evaluations": 122
+        }
+      }
+    }
+  },
+  "nonuniform_bang_time_control": {
+    "omega_m": 0.3,
+    "bang_time_profile": "-0.03*r^2/(1+r^2)",
+    "target_redshifts": [
+      0.01,
+      0.1,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "tolerance_runs": {
+      "standard": {
+        "rtol": 1e-08,
+        "atol": 1e-10,
+        "distances": [
+          0.010077240059822143,
+          0.10749313431368435,
+          0.6636909644462935,
+          1.5560622997440978,
+          2.575032587400441
+        ],
+        "distance_fractional_deviation_vs_homogeneous": [
+          1.3612217175662522e-06,
+          0.00014386292575241377,
+          0.0033477561292627467,
+          0.008560865610820256,
+          0.01086927336171084
+        ],
+        "diagnostics": {
+          "minimum_proper_age": 0.2522669900338185,
+          "minimum_R_r": 0.3683221955333149,
+          "minimum_scaled_density_8piG": 0.8999999999999999,
+          "minimum_dz_dr": 1.0
+        },
+        "integration_steps": 6,
+        "rhs_evaluations": 77
+      },
+      "tight": {
+        "rtol": 1e-11,
+        "atol": 1e-13,
+        "distances": [
+          0.010077240059822143,
+          0.10749313431368435,
+          0.6636909643865021,
+          1.5560622995374147,
+          2.5750325880282863
+        ],
+        "distance_fractional_deviation_vs_homogeneous": [
+          1.3612217175662522e-06,
+          0.00014386292575241377,
+          0.0033477560388719407,
+          0.008560865476858748,
+          0.010869273608181462
+        ],
+        "diagnostics": {
+          "minimum_proper_age": 0.24996768665099356,
+          "minimum_R_r": 0.3661050451765476,
+          "minimum_scaled_density_8piG": 0.8999999999999999,
+          "minimum_dz_dr": 1.0
+        },
+        "integration_steps": 10,
+        "rhs_evaluations": 137
+      }
+    },
+    "max_relative_distance_change_on_tolerance_refinement": 2.4382034394406836e-10
+  },
+  "failure_checks": [
+    "proper age T=t-t_B must remain positive",
+    "R_r must remain positive",
+    "scaled density 8*pi*G*rho must remain nonnegative",
+    "dz/dr must remain positive and the accepted redshift mesh strictly increasing",
+    "the final requested redshift must be reached"
+  ],
+  "protocol_checks": {
+    "homogeneous_max_relative_error_vs_flat_FLRW_below_1e-6": true,
+    "eds_homogeneous_max_relative_error_below_1e-6": true,
+    "nonuniform_tolerance_refinement_below_1e-6": true
+  },
+  "limits": [
+    "A central observer sees no angular direction in this spherically symmetric model; the calculation cannot infer a center displacement.",
+    "The nonuniform bang-time profile is a decaying-mode verification fixture, not a viable cosmology claim.",
+    "Off-axis null geodesics and beam optics remain unimplemented."
+  ]
+}
