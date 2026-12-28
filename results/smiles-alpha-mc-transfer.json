@@ -1,0 +1,1068 @@
+{
+  "alpha_mc_singular_values": [
+    57.768796767098145,
+    7.650320396055394,
+    4.479070245566547,
+    1.336293487185887,
+    0.6800897671566424,
+    0.22309552847694672,
+    0.14265529897842333,
+    0.04262957425765882,
+    0.022942291162687926
+  ],
+  "common_grid": {
+    "n_10_angstrom_bins": 280,
+    "prebin_grid_angstrom": [
+      3950.0,
+      6850.0
+    ],
+    "prebin_step_angstrom": 1.0,
+    "smoothing": "Gaussian native-LSF approximation; additional width in quadrature",
+    "target_fwhm_angstrom": 5.0,
+    "vacuum_wavelength_interval_angstrom": [
+      4000.0,
+      6800.0
+    ]
+  },
+  "inputs": {
+    "alpha_mc_metadata": {
+      "axes": {
+        "ssp_afe": [
+          -0.2,
+          0.0,
+          0.2,
+          0.4,
+          0.6
+        ],
+        "ssp_lg_age_gyr": {
+          "maximum": 1.3000000000000007,
+          "minimum": -4.0,
+          "n": 107,
+          "selected": [
+            0.0,
+            0.5,
+            0.8000000000000007,
+            0.9499999999999993
+          ]
+        },
+        "ssp_lgmet": {
+          "maximum": -1.2328282715969863,
+          "minimum": -4.232828271596986,
+          "n": 13,
+          "selected": [
+            -2.4828282715969863,
+            -1.9828282715969863,
+            -1.7328282715969863,
+            -1.4828282715969863
+          ]
+        },
+        "ssp_wave": {
+          "maximum_angstrom": 99595854.86327352,
+          "minimum_angstrom": 99.99999999999994,
+          "n": 10992
+        }
+      },
+      "axis_order": "(afe, met, age, wave)",
+      "conversion": "[Fe/H] = ssp_lgmet - log10(0.0185) at [alpha/Fe]=0",
+      "dataset_attributes": {
+        "ssp_afe": {},
+        "ssp_flux": {},
+        "ssp_lg_age_gyr": {},
+        "ssp_lgmet": {},
+        "ssp_wave": {}
+      },
+      "declared_md5": "9498110ad91f35f5ce58ec21c40b4e59",
+      "declared_sha256": "f6af03d813569f5982891d969f030d9345278a60de907b90b2a910d56af32a16",
+      "file": "amist_c3k_hr_krou_afe.h5",
+      "flux_dtype": "float64",
+      "flux_shape": [
+        5,
+        13,
+        107,
+        10992
+      ],
+      "license": "CC BY 4.0",
+      "md5": "9498110ad91f35f5ce58ec21c40b4e59",
+      "model": "alpha-MC, MIST v2.5 + C3K v2.3, Kroupa IMF",
+      "resolution_metadata": {
+        "attributes": {},
+        "dtype": "float64",
+        "shape": [
+          10992
+        ]
+      },
+      "root_attributes": {
+        "description": "FSPS alpha-enhanced SSP interpolation grids",
+        "flux_axis_order": "(afe, met, age, wave)",
+        "fsps_kwargs_json": "{\"source_fits\": \"ssp_final_mistv2.5_c3kv2.3vt10allfal_250722.fits\", \"provider\": \"M. J. Park (2025-07-22)\", \"zsun_reference\": 0.0185, \"feh_to_logZ\": \"log10 Z = [Fe/H] + log10(Zsun)\", \"imf_name\": \"Kroupa\"}",
+        "imf_type": 2,
+        "isoc_type": "MIST v2.5 (aMIST, alpha-variable)",
+        "resolution_source": "grid 2-pixel sampling floor derived from ssp_wave (sigma_v = 0.8493 c dlambda/lambda)",
+        "schema_version": "2.1",
+        "spec_library": "C3K v2.3 high-res (c3k_hr, vt=10 km/s)",
+        "units_afe": "[alpha/Fe] (dex)",
+        "units_flux": "L_sun Hz^-1 M_sun^-1",
+        "units_lg_age_gyr": "log10(age/Gyr)",
+        "units_lgmet": "log10(absolute_total_metallicity)",
+        "units_resolution": "sigma_v [km/s]; NaN = unknown",
+        "units_wave": "Angstrom",
+        "wave_max": 99595854.863,
+        "wave_min": 100.0
+      },
+      "selected_feh_dex": [
+        -0.75,
+        -0.25,
+        0.0,
+        0.25
+      ],
+      "selected_indices": {
+        "age_indices_in_frozen_order": [
+          80,
+          90,
+          96,
+          99
+        ],
+        "alpha_zero_index": 1,
+        "metallicity_indices_in_frozen_order": [
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "selected_log_age_yr": [
+        9.0,
+        9.5,
+        9.8,
+        9.95
+      ],
+      "sha256": "f6af03d813569f5982891d969f030d9345278a60de907b90b2a910d56af32a16",
+      "size_bytes": 611781248,
+      "ssp_flux_values_opened": false,
+      "zenodo_doi": "10.5281/zenodo.22937956"
+    },
+    "frozen_grid_pairing": {
+      "alpha_fe_dex": 0.0,
+      "alpha_mc_feh_dex": [
+        -0.75,
+        -0.25,
+        0.0,
+        0.25
+      ],
+      "alpha_mc_log_age_years": [
+        9.0,
+        9.5,
+        9.8,
+        9.95
+      ],
+      "metallicity_pairs": [
+        {
+          "absolute_Z_difference_alpha_minus_smiles": -0.0010419511068481065,
+          "alpha_mc_absolute_Z": 0.0032898169085720072,
+          "alpha_mc_feh_dex": -0.75,
+          "relative_delta_alpha_minus_smiles_dex": -0.09,
+          "smiles_absolute_Z": 0.004331768015420114,
+          "smiles_mh_dex": -0.66
+        },
+        {
+          "absolute_Z_difference_alpha_minus_smiles": 0.001558979391432385,
+          "alpha_mc_absolute_Z": 0.010403314516021457,
+          "alpha_mc_feh_dex": -0.25,
+          "relative_delta_alpha_minus_smiles_dex": 0.1,
+          "smiles_absolute_Z": 0.008844335124589072,
+          "smiles_mh_dex": -0.35
+        },
+        {
+          "absolute_Z_difference_alpha_minus_smiles": -0.009468243383530538,
+          "alpha_mc_absolute_Z": 0.0185,
+          "alpha_mc_feh_dex": 0.0,
+          "relative_delta_alpha_minus_smiles_dex": -0.15,
+          "smiles_absolute_Z": 0.027968243383530537,
+          "smiles_mh_dex": 0.15
+        },
+        {
+          "absolute_Z_difference_alpha_minus_smiles": -0.003131907914757606,
+          "alpha_mc_absolute_Z": 0.03289816908572007,
+          "alpha_mc_feh_dex": 0.25,
+          "relative_delta_alpha_minus_smiles_dex": -0.01,
+          "smiles_absolute_Z": 0.036030077000477674,
+          "smiles_mh_dex": 0.26
+        }
+      ],
+      "solar_Z": {
+        "alpha_MC": 0.0185,
+        "sMILES": 0.0198
+      }
+    },
+    "sMILES_archive": {
+      "dataset_doi": "10.17030/uclan.data.00000388",
+      "file": "sMILES_SSPs_UniversalKroupa.tar.gz",
+      "license": "Creative Commons Attribution-Noncommercial 4.0 (CC BY-NC 4.0)",
+      "selection": {
+        "ages_gyr": [
+          1.0,
+          3.0,
+          6.0,
+          9.0
+        ],
+        "alpha_fe_dex": 0.0,
+        "imf": "Universal Kroupa",
+        "metallicities_mh_dex": [
+          -0.66,
+          -0.35,
+          0.15,
+          0.26
+        ],
+        "nodes": [
+          {
+            "age_gyr": 1.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T01.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.66
+          },
+          {
+            "age_gyr": 1.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T01.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.35
+          },
+          {
+            "age_gyr": 1.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T01.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.15
+          },
+          {
+            "age_gyr": 1.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T01.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.26
+          },
+          {
+            "age_gyr": 3.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T03.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.66
+          },
+          {
+            "age_gyr": 3.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T03.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.35
+          },
+          {
+            "age_gyr": 3.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T03.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.15
+          },
+          {
+            "age_gyr": 3.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T03.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.26
+          },
+          {
+            "age_gyr": 6.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T06.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.66
+          },
+          {
+            "age_gyr": 6.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T06.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.35
+          },
+          {
+            "age_gyr": 6.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T06.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.15
+          },
+          {
+            "age_gyr": 6.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T06.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.26
+          },
+          {
+            "age_gyr": 9.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T09.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.66
+          },
+          {
+            "age_gyr": 9.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T09.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": -0.35
+          },
+          {
+            "age_gyr": 9.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T09.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.15
+          },
+          {
+            "age_gyr": 9.0,
+            "flux_bytes_opened": false,
+            "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T09.0000_iTp0.00_ACFep00_aFep00.fits",
+            "member_size_bytes": 37440,
+            "metallicity_mh_dex": 0.26
+          }
+        ]
+      },
+      "sha256": "a5ec86efd5fdb690a49b0e88f58358b0e5a828955f4feff81038c236d717ea3d",
+      "size_bytes": 85932418
+    },
+    "sMILES_selected_members": [
+      {
+        "age_gyr": 1.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T01.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.66,
+        "sha256": "2376510de4e0d0188e409ad25b2b0dd2cbcb543701d8a15f2135c3ee7375ce64"
+      },
+      {
+        "age_gyr": 1.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T01.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "sha256": "0e62b4428c8cb1e406ae1286d8e91e47d5fea6d8d04aa06a42355979683e12fe"
+      },
+      {
+        "age_gyr": 1.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T01.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "sha256": "302690c57365b6ea8917c482604d5d75a37f5aedbd78a56a683c437ffbccbfd7"
+      },
+      {
+        "age_gyr": 1.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T01.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.26,
+        "sha256": "4dc5863a1dd57d6908fdb8da1527152baeb45f5bb0eedcc79de14a4d9a425951"
+      },
+      {
+        "age_gyr": 3.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.66,
+        "sha256": "12fcf828504d5efffc1b784924fc4980905d510919d9e952a466c6f9ee54e445"
+      },
+      {
+        "age_gyr": 3.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "sha256": "8c6da4d38eed40e88bf90ec2bdc0781402c3b447d4922505e4a933768f343602"
+      },
+      {
+        "age_gyr": 3.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "sha256": "8b85d6f6841a4ff600341669de4a3a046f2114353ace3421c1e1de037cc8443a"
+      },
+      {
+        "age_gyr": 3.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T03.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.26,
+        "sha256": "779df1c267a1524c36b7ca7bfd0bf1201160443c5c32f3f40c1d01a67b9a7c40"
+      },
+      {
+        "age_gyr": 6.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T06.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.66,
+        "sha256": "340cd065ff0f9f651266485129f7f9f7d915b965521b9f0d108b3dafc5ef74fd"
+      },
+      {
+        "age_gyr": 6.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T06.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "sha256": "0a5ed4f10126a367e29d94574131d2d9fa33407ae155c93382969404831b2b4a"
+      },
+      {
+        "age_gyr": 6.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T06.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "sha256": "66ab21d690b299dce53787bdc721c7b036f38d864453f27fc5d90d0e53177deb"
+      },
+      {
+        "age_gyr": 6.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T06.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.26,
+        "sha256": "0976e807e996b83abd18e5af739560c42fdc68502df23b2acd73ab81312bfb05"
+      },
+      {
+        "age_gyr": 9.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.66T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.66,
+        "sha256": "40036fb2b2d112254a6863b522dc54ca4c07383706d513f642f00a01c23003b9"
+      },
+      {
+        "age_gyr": 9.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zm0.35T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": -0.35,
+        "sha256": "87e3f3fa9e21b97e32307700fb288276689c53d2f5858bbb83622a046968ea6e"
+      },
+      {
+        "age_gyr": 9.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.15T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.15,
+        "sha256": "6b3dcffc8c7c913a4daf37597698df4bbd6c762c747c8ef4d13667a92a178669"
+      },
+      {
+        "age_gyr": 9.0,
+        "member": "Universal_Kroupa/aFep00/Mku1.30Zp0.26T09.0000_iTp0.00_ACFep00_aFep00.fits",
+        "metallicity_mh_dex": 0.26,
+        "sha256": "0bf8120e72e24c625351214777e990754f6d1ebea1b8a4d17636ad9f4e8d594a"
+      }
+    ]
+  },
+  "mode": "model calculation",
+  "noise_and_nuisance": {
+    "correlated_fractional_sigma": 0.002,
+    "correlation_length_angstrom": 20.0,
+    "nuisance_templates": [
+      "constant",
+      "centered_scaled_wavelength",
+      "centered_scaled_wavelength_squared"
+    ],
+    "snr_per_10_angstrom_bin": 50.0
+  },
+  "resolution_approximations": {
+    "air_to_vacuum_flux_density": "wavelengths are converted and flux density is linearly interpolated without a Jacobian; this small coordinate-density correction is an approximation",
+    "alpha_mc_metadata_note": "ssp_resolution is a two-pixel sampling floor, not a measured LSF",
+    "alpha_mc_native_fwhm": "wavelength / 3000 in the usable optical range",
+    "kernel_note": "both native LSFs approximated as Gaussian per frozen P-0019",
+    "smiles_native_fwhm_angstrom": 2.5
+  },
+  "sMILES_selected_modes_recomputed_after_resolution_matching": {
+    "strongest": [
+      [
+        -0.5545823188702615,
+        -0.2803508704532142,
+        0.3692427110196222,
+        0.4656904783038535
+      ],
+      [
+        0.10547579296513271,
+        0.09739474834900383,
+        -0.09042836584786901,
+        -0.1124421754662675
+      ],
+      [
+        0.21378178787970514,
+        0.09111772573776455,
+        -0.13342500038888602,
+        -0.17147451322858367
+      ],
+      [
+        0.2353247380254237,
+        0.09183839636644583,
+        -0.14538934478286716,
+        -0.18177378960900237
+      ]
+    ],
+    "weakest": [
+      [
+        0.0009358768298180012,
+        -0.002120777498050133,
+        0.008254971348676365,
+        -0.007070070680444213
+      ],
+      [
+        0.004261364144857463,
+        0.021250262102556604,
+        -0.039414672054615386,
+        0.013903045807201336
+      ],
+      [
+        -0.004271822254406206,
+        -0.07900208059800445,
+        0.5466775690087815,
+        -0.4634036661563708
+      ],
+      [
+        -0.0009254187202692166,
+        0.05987259599349801,
+        -0.5155178683028425,
+        0.4565706910296137
+      ]
+    ]
+  },
+  "schema": "asap-smiles-alpha-mc-transfer/1",
+  "scope": "P-0019 synthesis-family transfer diagnostic; no empirical recovery claim",
+  "smiles_singular_values": [
+    53.584158420959454,
+    5.03424033506177,
+    3.62325708088087,
+    1.0531196426298737,
+    0.9299237307896486,
+    0.5089963171582289,
+    0.2802090988645024,
+    0.1633682436277833,
+    0.09184097104410334
+  ],
+  "transfer_gate": {
+    "passed": true,
+    "strong_transferred_distance": 12.425959554718954,
+    "strong_transferred_distance_above_3": true,
+    "weak_transferred_distance": 0.09077952066768387,
+    "weak_transferred_distance_below_1": true
+  },
+  "transferred_mode_pairs": {
+    "alpha_mc_fixed_sMILES_modes": {
+      "strongest": {
+        "epsilon_largest_common_nonnegative_shift": 0.11269742628527829,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 2.7755575615628914E-17,
+          "metallicity": 2.7755575615628914E-17
+        },
+        "minus_min_weight": 0.010017881649595481,
+        "minus_weights": [
+          [
+            0.125,
+            0.0940948215569147,
+            0.020887296793489815,
+            0.010017881649595481
+          ],
+          [
+            0.050613149597430684,
+            0.05152386252736491,
+            0.07269104409423839,
+            0.075171943780966
+          ],
+          [
+            0.03840734271929193,
+            0.05223126682038608,
+            0.07753665414593972,
+            0.08182473631438228
+          ],
+          [
+            0.03597950768327739,
+            0.0521500490953343,
+            0.07888500496633208,
+            0.08298543825505622
+          ]
+        ],
+        "plus_min_weight": 0.0,
+        "plus_weights": [
+          [
+            0.0,
+            0.03090517844308529,
+            0.10411270320651018,
+            0.11498211835040452
+          ],
+          [
+            0.07438685040256932,
+            0.0734761374726351,
+            0.05230895590576161,
+            0.049828056219033995
+          ],
+          [
+            0.08659265728070807,
+            0.07276873317961392,
+            0.04746334585406029,
+            0.043175263685617714
+          ],
+          [
+            0.08902049231672261,
+            0.0728499509046657,
+            0.04611499503366792,
+            0.04201456174494377
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            -0.5545823188702615,
+            -0.2803508704532142,
+            0.3692427110196222,
+            0.4656904783038535
+          ],
+          [
+            0.10547579296513271,
+            0.09739474834900383,
+            -0.09042836584786901,
+            -0.1124421754662675
+          ],
+          [
+            0.21378178787970514,
+            0.09111772573776455,
+            -0.13342500038888602,
+            -0.17147451322858367
+          ],
+          [
+            0.2353247380254237,
+            0.09183839636644583,
+            -0.14538934478286716,
+            -0.18177378960900237
+          ]
+        ],
+        "whitened_projected_spectral_distance": 12.425959554718954
+      },
+      "weakest": {
+        "epsilon_largest_common_nonnegative_shift": 0.11432698823425849,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 0.0,
+          "metallicity": 0.0
+        },
+        "minus_min_weight": 0.0,
+        "minus_weights": [
+          [
+            0.06239300402068868,
+            0.06274246210406706,
+            0.061556233987745734,
+            0.06330829988749852
+          ],
+          [
+            0.06201281107154899,
+            0.0600705215346261,
+            0.06700616074824517,
+            0.06091050664557974
+          ],
+          [
+            0.06298838457261834,
+            0.07153206993901,
+            0.0,
+            0.11547954548837165
+          ],
+          [
+            0.06260580033514399,
+            0.05565494642229684,
+            0.1214376052640091,
+            0.010301647978550085
+          ]
+        ],
+        "plus_min_weight": 0.0035623947359909036,
+        "plus_weights": [
+          [
+            0.06260699597931131,
+            0.06225753789593294,
+            0.06344376601225427,
+            0.061691700112501476
+          ],
+          [
+            0.06298718892845101,
+            0.06492947846537389,
+            0.05799383925175483,
+            0.06408949335442027
+          ],
+          [
+            0.06201161542738166,
+            0.05346793006099,
+            0.125,
+            0.009520454511628348
+          ],
+          [
+            0.06239419966485602,
+            0.06934505357770315,
+            0.0035623947359909036,
+            0.11469835202144991
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            0.0009358768298180012,
+            -0.002120777498050133,
+            0.008254971348676365,
+            -0.007070070680444213
+          ],
+          [
+            0.004261364144857463,
+            0.021250262102556604,
+            -0.039414672054615386,
+            0.013903045807201336
+          ],
+          [
+            -0.004271822254406206,
+            -0.07900208059800445,
+            0.5466775690087815,
+            -0.4634036661563708
+          ],
+          [
+            -0.0009254187202692166,
+            0.05987259599349801,
+            -0.5155178683028425,
+            0.4565706910296137
+          ]
+        ],
+        "whitened_projected_spectral_distance": 0.09077952066768387
+      }
+    },
+    "alpha_mc_own_modes": {
+      "strongest": {
+        "epsilon_largest_common_nonnegative_shift": 0.09472964120094897,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 0.0,
+          "metallicity": 0.0
+        },
+        "minus_min_weight": 0.01721904496673214,
+        "minus_weights": [
+          [
+            0.125,
+            0.06930946538385907,
+            0.03847148964940879,
+            0.01721904496673214
+          ],
+          [
+            0.05102862306937622,
+            0.05980678533422589,
+            0.06711421623055973,
+            0.07205037536583815
+          ],
+          [
+            0.03824312481276682,
+            0.06043599458700025,
+            0.0716932609374728,
+            0.07962761966276014
+          ],
+          [
+            0.03572825211785695,
+            0.060447754694914806,
+            0.07272103318255868,
+            0.08110296000466956
+          ]
+        ],
+        "plus_min_weight": 0.0,
+        "plus_weights": [
+          [
+            0.0,
+            0.05569053461614094,
+            0.08652851035059121,
+            0.10778095503326786
+          ],
+          [
+            0.07397137693062378,
+            0.06519321466577412,
+            0.05788578376944027,
+            0.05294962463416185
+          ],
+          [
+            0.08675687518723318,
+            0.06456400541299975,
+            0.053306739062527204,
+            0.04537238033723986
+          ],
+          [
+            0.08927174788214305,
+            0.0645522453050852,
+            0.05227896681744132,
+            0.04389703999533044
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            -0.6597723712203176,
+            -0.07188315396882185,
+            0.25365355601442413,
+            0.4780019691747154
+          ],
+          [
+            0.12109596093887517,
+            0.02843053801988993,
+            -0.04870931814015472,
+            -0.10081718081861037
+          ],
+          [
+            0.2560642569708179,
+            0.02178837992874272,
+            -0.09704735308741674,
+            -0.18080528381214395
+          ],
+          [
+            0.28261215331062456,
+            0.021664236020189173,
+            -0.10789688478685265,
+            -0.19637950454396105
+          ]
+        ],
+        "whitened_projected_spectral_distance": 10.944834780715505
+      },
+      "weakest": {
+        "epsilon_largest_common_nonnegative_shift": 0.101934430259378,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 2.7755575615628914E-17,
+          "metallicity": 2.7755575615628914E-17
+        },
+        "minus_min_weight": 0.0,
+        "minus_weights": [
+          [
+            0.06234499901856639,
+            0.06300870776215602,
+            0.06275359023753238,
+            0.061892702981745214
+          ],
+          [
+            0.06174269598292506,
+            0.04856127449870909,
+            0.07667191677242279,
+            0.06302411274594306
+          ],
+          [
+            0.06827091126630432,
+            0.11102519863557385,
+            0.0,
+            0.07070389009812184
+          ],
+          [
+            0.05764139373220423,
+            0.027404819103561046,
+            0.11057449299004482,
+            0.054379294174189886
+          ]
+        ],
+        "plus_min_weight": 0.013974801364426151,
+        "plus_weights": [
+          [
+            0.0626550009814336,
+            0.06199129223784398,
+            0.062246409762467626,
+            0.0631072970182548
+          ],
+          [
+            0.06325730401707494,
+            0.07643872550129091,
+            0.048328083227577215,
+            0.061975887254056936
+          ],
+          [
+            0.056729088733695684,
+            0.013974801364426151,
+            0.125,
+            0.054296109901878165
+          ],
+          [
+            0.06735860626779577,
+            0.09759518089643895,
+            0.014425507009955173,
+            0.0706207058258101
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            0.0015205949652065415,
+            -0.004990539122665274,
+            -0.0024877780440534358,
+            0.00595772220151216
+          ],
+          [
+            0.007429325058745455,
+            0.136742074938007,
+            -0.1390297344710863,
+            -0.005141665525666139
+          ],
+          [
+            -0.05661395518295344,
+            -0.47604326145835807,
+            0.613139248838348,
+            -0.08048203219703656
+          ],
+          [
+            0.047664035159001424,
+            0.34429172564301636,
+            -0.47162173632320825,
+            0.07966597552119054
+          ]
+        ],
+        "whitened_projected_spectral_distance": 0.004677218757029836
+      }
+    },
+    "sMILES": {
+      "strongest": {
+        "epsilon_largest_common_nonnegative_shift": 0.11269742628527829,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 2.7755575615628914E-17,
+          "metallicity": 2.7755575615628914E-17
+        },
+        "minus_min_weight": 0.010017881649595481,
+        "minus_weights": [
+          [
+            0.125,
+            0.0940948215569147,
+            0.020887296793489815,
+            0.010017881649595481
+          ],
+          [
+            0.050613149597430684,
+            0.05152386252736491,
+            0.07269104409423839,
+            0.075171943780966
+          ],
+          [
+            0.03840734271929193,
+            0.05223126682038608,
+            0.07753665414593972,
+            0.08182473631438228
+          ],
+          [
+            0.03597950768327739,
+            0.0521500490953343,
+            0.07888500496633208,
+            0.08298543825505622
+          ]
+        ],
+        "plus_min_weight": 0.0,
+        "plus_weights": [
+          [
+            0.0,
+            0.03090517844308529,
+            0.10411270320651018,
+            0.11498211835040452
+          ],
+          [
+            0.07438685040256932,
+            0.0734761374726351,
+            0.05230895590576161,
+            0.049828056219033995
+          ],
+          [
+            0.08659265728070807,
+            0.07276873317961392,
+            0.04746334585406029,
+            0.043175263685617714
+          ],
+          [
+            0.08902049231672261,
+            0.0728499509046657,
+            0.04611499503366792,
+            0.04201456174494377
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            -0.5545823188702615,
+            -0.2803508704532142,
+            0.3692427110196222,
+            0.4656904783038535
+          ],
+          [
+            0.10547579296513271,
+            0.09739474834900383,
+            -0.09042836584786901,
+            -0.1124421754662675
+          ],
+          [
+            0.21378178787970514,
+            0.09111772573776455,
+            -0.13342500038888602,
+            -0.17147451322858367
+          ],
+          [
+            0.2353247380254237,
+            0.09183839636644583,
+            -0.14538934478286716,
+            -0.18177378960900237
+          ]
+        ],
+        "whitened_projected_spectral_distance": 12.077593487409494
+      },
+      "weakest": {
+        "epsilon_largest_common_nonnegative_shift": 0.11432698823425849,
+        "marginals_preserved_to_1e-12": true,
+        "max_marginal_difference": {
+          "age": 0.0,
+          "metallicity": 0.0
+        },
+        "minus_min_weight": 0.0,
+        "minus_weights": [
+          [
+            0.06239300402068868,
+            0.06274246210406706,
+            0.061556233987745734,
+            0.06330829988749852
+          ],
+          [
+            0.06201281107154899,
+            0.0600705215346261,
+            0.06700616074824517,
+            0.06091050664557974
+          ],
+          [
+            0.06298838457261834,
+            0.07153206993901,
+            0.0,
+            0.11547954548837165
+          ],
+          [
+            0.06260580033514399,
+            0.05565494642229684,
+            0.1214376052640091,
+            0.010301647978550085
+          ]
+        ],
+        "plus_min_weight": 0.0035623947359909036,
+        "plus_weights": [
+          [
+            0.06260699597931131,
+            0.06225753789593294,
+            0.06344376601225427,
+            0.061691700112501476
+          ],
+          [
+            0.06298718892845101,
+            0.06492947846537389,
+            0.05799383925175483,
+            0.06408949335442027
+          ],
+          [
+            0.06201161542738166,
+            0.05346793006099,
+            0.125,
+            0.009520454511628348
+          ],
+          [
+            0.06239419966485602,
+            0.06934505357770315,
+            0.0035623947359909036,
+            0.11469835202144991
+          ]
+        ],
+        "redistribution_mode": [
+          [
+            0.0009358768298180012,
+            -0.002120777498050133,
+            0.008254971348676365,
+            -0.007070070680444213
+          ],
+          [
+            0.004261364144857463,
+            0.021250262102556604,
+            -0.039414672054615386,
+            0.013903045807201336
+          ],
+          [
+            -0.004271822254406206,
+            -0.07900208059800445,
+            0.5466775690087815,
+            -0.4634036661563708
+          ],
+          [
+            -0.0009254187202692166,
+            0.05987259599349801,
+            -0.5155178683028425,
+            0.4565706910296137
+          ]
+        ],
+        "whitened_projected_spectral_distance": 0.020999803231970735
+      }
+    }
+  },
+  "weakest_unit_mode_absolute_dot_product": 0.7187026469450942
+}

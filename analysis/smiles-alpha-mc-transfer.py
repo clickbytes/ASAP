@@ -134,6 +134,29 @@ def hdf5_metadata(path: Path, *, verify_hashes: bool = True) -> dict[str, object
             for name in required
         }
 
+    axis_order = str(root_attrs.get("flux_axis_order", ""))
+    if axis_order.replace(" ", "") != "(afe,met,age,wave)":
+        raise InputError(f"unexpected alpha-MC flux axis order: {axis_order!r}")
+    if "MIST v2.5" not in str(root_attrs.get("isoc_type", "")):
+        raise InputError("alpha-MC file does not identify MIST v2.5 isochrones")
+    if "C3K v2.3" not in str(root_attrs.get("spec_library", "")):
+        raise InputError("alpha-MC file does not identify C3K v2.3 spectra")
+    if "L_sun Hz^-1 M_sun^-1" not in str(root_attrs.get("units_flux", "")):
+        raise InputError("alpha-MC flux units do not match luminosity per formed solar mass")
+    try:
+        fsps_metadata = json.loads(str(root_attrs["fsps_kwargs_json"]))
+    except (KeyError, json.JSONDecodeError, TypeError) as exc:
+        raise InputError("alpha-MC file has no parseable FSPS model metadata") from exc
+    if fsps_metadata.get("imf_name") != "Kroupa":
+        raise InputError(f"unexpected alpha-MC IMF: {fsps_metadata.get('imf_name')!r}")
+    if not math.isclose(
+        float(fsps_metadata.get("zsun_reference", float("nan"))),
+        ALPHA_MC_ZSUN,
+        rel_tol=0.0,
+        abs_tol=1e-12,
+    ):
+        raise InputError("alpha-MC solar metallicity metadata disagrees with P-0019")
+
     for name, axis in axes.items():
         if axis.ndim != 1 or axis.size == 0 or np.any(~np.isfinite(axis)):
             raise InputError(f"invalid alpha-MC axis {name}")
@@ -206,7 +229,7 @@ def hdf5_metadata(path: Path, *, verify_hashes: bool = True) -> dict[str, object
         "ssp_flux_values_opened": False,
         "flux_shape": list(flux_shape),
         "flux_dtype": flux_dtype,
-        "axis_order": decode_attr(root_attrs.get("flux_axis_order", "(afe,met,age,wave)")),
+        "axis_order": axis_order,
         "root_attributes": root_attrs,
         "dataset_attributes": dataset_attrs,
         "axes": axis_summary,
