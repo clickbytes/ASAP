@@ -36,7 +36,7 @@ def continuous_bounds(u, pb, q_lower):
     return {"minimum_mean_from_uranium_gyr": max(0, log(q_lower/u) / CHANGE),
             "maximum_mean_from_thorium_lead_only_gyr": log1p(pb) / L_TH,
             "cap_gyr": LIMIT_GYR,
-            "impossible_by_minimum_current_u_th": u < q_lower * np.exp(-CHANGE * LIMIT_GYR)}
+            "impossible_by_minimum_current_u_th": bool(u < q_lower * np.exp(-CHANGE * LIMIT_GYR))}
 
 
 def fit_box(ages, q, observed_u, max_pb):
