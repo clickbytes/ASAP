@@ -83,7 +83,7 @@ def query_batches(roster):
 
 def validated_rows(payload, allowed_ids):
     if not payload.strip():
-        return []
+        raise ValueError("Gaia query did not return a CSV header")
     reader = csv.DictReader(io.StringIO(payload.decode("utf-8-sig")))
     if tuple(reader.fieldnames or ()) != GAIA_COLUMNS:
         raise ValueError("Gaia response headers differ from the frozen allowlist")
@@ -103,13 +103,13 @@ def fetch_batch(item):
     ordinal, ids = item
     sql = f"SELECT {','.join(GAIA_COLUMNS)} FROM {ARCHIVE_TABLE} WHERE source_id IN ({','.join(map(str, ids))})"
     path = DATA / f"gaia-rvs-chem-batch-{ordinal:03d}.csv"
-    if path.exists():
+    if path.is_file() and path.stat().st_size:
         rows = validated_rows(path.read_bytes(), ids)
         return {"file": path.name, "sha256": digest(path), "rows": len(rows),
                 "query_sha256": hashlib.sha256(sql.encode("ascii")).hexdigest()}
     payload = None
     for attempt in range(4):
-        response = requests.get(ENDPOINT, params={"sql": sql, "fmt": "csv", "async": "false", "out": ""},
+        response = requests.get(ENDPOINT, params={"sql": sql, "ofmt": "csv", "async": "false"},
                                 headers={"X-DL-AuthToken": "anonymous.0.0.anon_access", "Accept": "text/csv"},
                                 timeout=45)
         if response.ok:
@@ -279,6 +279,12 @@ def self_test():
     np.testing.assert_array_equal(abundances(row), [0.1, 0, 0, 0, 0])
     sample = (",".join(GAIA_COLUMNS) + "\n" + ",".join(row.values())).encode()
     assert validated_rows(sample, [101]) == [row]
+    try:
+        validated_rows(b"", [101])
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("an empty transport body is not an authoritative empty result")
     distances = np.linspace(-0.2, 0.2, 240)
     g = np.column_stack((distances, np.zeros((240, 4))))
     a = g + 0.08
@@ -287,7 +293,7 @@ def self_test():
     assert not agreement(np.zeros((3, 4, 5)), np.arange(4))["support_met"]
     expected = fold_metrics(np.zeros((3, 3, 5)), prior.MAIN_ABUNDANCES)
     assert expected["triple_jaccard"] == 1
-    print("P-0084: nine synthetic assertions pass")
+    print("P-0084: ten synthetic assertions pass")
 
 
 def main():
