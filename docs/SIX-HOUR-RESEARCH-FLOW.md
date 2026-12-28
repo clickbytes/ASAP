@@ -1,0 +1,69 @@
+# Six-hour research session
+
+T+0 is the recorded start of the research run. This document schedules work. The planning commit contains no frozen predictions or new measurements. The primary P0/B0 question is how much information about a population survives observation. The geometry branch asks a separate question about observer position in a specified radial model.
+
+```mermaid
+flowchart TD
+    S[Record start UTC, base SHA, known results and available inputs] --> A[A · Radial geometry and competing formation history]
+    S --> B[B · Nuclear clocks and forward abundance forecast]
+    S --> C[C · Solar-neighbourhood reference and survey selection]
+    A --> P[Lead · Review feasibility and commit prediction protocols]
+    B --> P
+    C --> P
+    P --> D[D · Implement blind geometry and distance comparison]
+    P --> E[E · Implement clock tests and forecast validation]
+    P --> F[F · Implement degradation and analogue retrieval]
+    P --> X[Blocked branch · Document missing input and feasible control]
+    D --> K[Independent reviewer verifies frozen pipeline and blind custody]
+    E --> K
+    F --> K
+    K --> T[Custodian scores eligible held-out outcomes once]
+    T --> R[Cross-review frozen methods, errors and negative controls]
+    X --> R
+    R --> V[Lead · Replay from recorded inputs and reconcile discrepancies]
+    V --> G[Publish reviewed records and verify remote SHA]
+    G --> H[Handoff with evidence, limits and next decision]
+```
+
+## Team and timing
+
+Plan for six GPT-6 Luna workers at xhigh across two waves of three, with a separate integration lead. Each wave hands off written records, so later agents can reproduce the reasoning from the repository. Use separate worktrees for implementation. Each worker owns its branch files. The lead owns shared registries, integration and remote publication.
+
+| Elapsed | Work and ownership | Required handoff |
+|---|---|---|
+| 0:00–0:30 | Lead records UTC start and deadline, checks repository identity, inventories previously inspected cohorts, protocols and usable inputs. A/B/C read the relevant iteration and source records. | Base SHA, prior knowledge, available inputs and missing permissions or data. |
+| 0:30–1:15 | A specifies the two geometries and distance observable. B specifies clocks, production uncertainty and the forecast target. C defines the local reference, comparison samples and degradation operator. | Each author supplies the input contract, null, competing explanation, metric, split and failure criterion. |
+| 1:15–1:45 | Lead challenges feasibility. Review how a false signal could pass. Freeze each feasible protocol in a separate pre-result commit and publish the reviewed protocol checkpoint. | Protocol SHA per experiment, numeric decision gates, exclusions, seeds and blind assignments. Mark previously examined outcomes as exploratory. |
+| 1:45–3:30 | D/E/F implement only the frozen experiments and exercise development controls. Lead triages dependencies and records changes. | Reproducible command, fixture or source manifest, tested units and a development log. |
+| 3:30–4:30 | Run held-out evaluation once per eligible branch. Keep each prediction commit an ancestor of the result. Unavailable inputs trigger the documented synthetic control or a blocker record. | Denominators, errors and intervals, exclusions, null performance and failed gates, with synthetic and empirical results identified. |
+| 4:30–5:20 | Cross-review. D checks F's split and observation model. F checks E's independence and forecast scoring. E checks D's degeneracies and distance likelihood. | Review at an exact SHA, reproduction command, findings, disposition and unresolved limits. State any shared code or data. |
+| 5:20–6:00 | Lead reruns checks, reconciles review, publishes accepted work on the session branch and verifies the remote. | Iteration and state manifest, actual command runtimes, commit IDs, remote SHA and next actionable question. |
+
+At approximately ten-minute checkpoints the lead records meaningful changes in an English iteration log. Use one row per decision with UTC time, branch, dependency, evidence or failed attempt, owner and next action. Record actual working time separately from experiment count. At the deadline preserve incomplete work with its specific blocker.
+
+The lead acts as holdout custodian. Before implementation, give developers development data and a schema-only test interface. Keep held-out outcomes outside their working inputs. Before scoring, a cross-reviewer signs off the frozen code hash, assignments, cohort construction, features, selection and exclusions and checks the record of access. Previously inspected regions count as exploratory. If blind custody cannot be verified, record the limitation and withhold the confirmatory score.
+
+## Experiments and decisions
+
+| Question | First executable comparison | What determines the next step |
+|---|---|---|
+| **A → D. Can a clock map locate a radial symmetry centre?** | Generate a homogeneous null with a spatially varying formation history and a specified regular radial alternative. Include the exactly paired age fields from [I-0008](../iterations/I-0008.md). Fit candidate direction and proper distance on a stated time slice using discovery data. Freeze the fit and predict held-out distance moduli versus redshift and direction under both models. Account for sky mask, velocities, calibration and shared covariance. | Score false positives, interval coverage, distance error and gain from independent distances. Test the centred limit where direction is undefined. If a checked relativistic light-cone implementation is unavailable, deliver a labelled synthetic identifiability control and solver requirements. A quadratic age profile alone cannot support a physical distance estimate. |
+| **B → E. Do clocks agree?** | Start with a published star with U and Th detections. Record line measurements, production-ratio priors and external age evidence if available. Compare fixed-rate predictions with a prespecified dimensionless rate-ratio perturbation. Model shared abundances, upper limits and formation delay. Reproduce the fixed-rate case on synthetic inputs before evaluation. | Report rank or degeneracy, uncertainty and sensitivity to production assumptions. A disagreement attributable to the initial mixture leaves rate drift unresolved. Compare with [I-0002](../iterations/I-0002.md). |
+| **B → E. What would be there today?** | For one isotope propagate an emission-epoch abundance through source proper time to a specified cosmological slice. Compare closed decay, continuous production and material exchange. Check zero elapsed time, one half-life and a known injected source history. | Score interval coverage and error against a simple baseline at increasing forecast horizons. Use held-out later populations only if a defensible descendant selection exists. Report the original surviving material and total inventory separately. |
+| **C → F. Which regions resemble the solar neighbourhood?** | Define the local reference volume, tracer class and joint age–[Fe/H]–[Mg/Fe] distribution. Keep the modern reference and reconstructed birth environment separate. Match survey selection and reserve entire spatial regions for evaluation. | Report retrieval and false matches against an age-only or metallicity-only baseline. Record the effect of age errors, migration and dust. A match is evidence for similarity in the measured features. Planet occurrence would need a separate completeness-controlled outcome. |
+| **C → F. Which fingerprints survive distance?** | Observe the same reference populations under two specified observing conditions. Apply aperture, PSF, noise and selection as appropriate. For unresolved light use a spectral forward model. Include distinct histories with similar integrated spectra. | Estimate false-match rate versus distance or signal-to-noise and the incremental value of one additional measurement. Validate stars and gas separately. [I-0010](../iterations/I-0010.md) supplies a gas benchmark with previously examined hosts. |
+
+## Evidence and publication
+
+Before the freeze, reviewers check the following branch-specific dependencies.
+
+- A identifies the observable that breaks the formation–geometry degeneracy, a zero-gradient limit and a nonradial control. D holds out sky regions and simulator regimes as well as seeds. A successful distance test constrains the specified radial profile. A global size would require additional boundary or topology information.
+- Treat the exactly paired I-0008 fields as one shared-formation negative control. Both interpretations passed the old age-field fit in 400 of 400 trials. Require the independent distance likelihood to distinguish them before interpreting the fitted centre.
+- B checks whether the clocks have independently calibrated sensitivities after allowing for unknown production. E scores the gain over unconditional, redshift-only and environment-only predictions wherever those baselines apply. Carry source and sink uncertainty into the forecast.
+- Before freezing an empirical rate test, require independent constraints on production and elapsed time (including formation delay), and demonstrate that the response matrix identifies the proposed rate parameter with those nuisance terms free. Otherwise E delivers a synthetic degeneracy test or a documented data requirement. A single observed U/Th ratio cannot resolve these terms.
+- C keeps repeat spectra, images and derived labels from one system in the same partition. F checks that faint-source loss, dust and calibration errors are represented at the simulated distance and that withheld spectra and simulator truth cannot enter the predictors.
+
+1. Use [the observation protocol](OBSERVATION-PROTOCOL.md) for units, covariance and provenance. Record release, URL, checksum, licence, reading level and measured versus model-derived inputs. Preserve data that cannot be redistributed through retrieval instructions and hashes.
+2. Before evaluating held-out data, record baseline, estimand, prior knowledge, thresholds, assignment and uncertainty calculation in a new uniquely identified protocol. Review and commit it separately. If a method changes after inspection, preserve the original outcome and label the follow-up exploratory.
+3. Keep commands, input and output hashes, uncertainty, denominator, missing cases and falsifier in the iteration record. Update claims by dated notes and link accepted results to the state manifest. Preserve failed controls. Each reviewer records accept, revise or blocked with a reason.
+4. Before each commit or authenticated write run the repository identity guard. Run branch-specific checks and `node tools/check.mjs` before pushing. Record actual runtime and failures. Verify the pushed SHA with `git ls-remote`. Publish checkpoints on a topic branch and send reviewed changes through a pull request. A failed gate is publishable as a negative result with the supporting evidence.

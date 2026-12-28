@@ -5,6 +5,11 @@
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
   "latest_iteration": "I-0010",
+  "session_plan": {
+    "document": "docs/SIX-HOUR-RESEARCH-FLOW.md",
+    "status": "planned",
+    "duration_hours": 6
+  },
   "scientific_model_assertions": {
     "screen": 28,
     "inverse": 24,
