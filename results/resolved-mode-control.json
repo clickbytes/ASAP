@@ -1,0 +1,766 @@
+{
+  "schema": "asap-resolved-mode-control/1",
+  "title": "Synthetic classification sensitivity for the archived weak age-metallicity mode",
+  "status": "synthetic-only categorical likelihood experiment; no stellar survey outcomes",
+  "archivedWeights": {
+    "source": "results/smiles-redistribution.json#strongest_weakest_pairs.snr_50.weakest",
+    "sourceSha256WithNormalizedLineEndings": "9c8162bc43afa456e3086d1202062823b2e43e54a52b9a06be5bf546e5152390",
+    "snrPerBin": 50,
+    "shape": [
+      4,
+      4
+    ],
+    "plusTotalBeforeNormalization": 1.0000000000000002,
+    "minusTotalBeforeNormalization": 0.9999999999999998,
+    "plusWeights": [
+      [
+        0.06258032704218217,
+        0.0622946711285684,
+        0.06327274366289895,
+        0.061852258166350475
+      ],
+      [
+        0.0632217726413925,
+        0.06472751243163045,
+        0.05804347180713935,
+        0.0640072431198377
+      ],
+      [
+        0.06142484678614143,
+        0.053986005078104554,
+        0.125,
+        0.009589148135754032
+      ],
+      [
+        0.06277305353028391,
+        0.06899181136169659,
+        0.003683784529961709,
+        0.11455135057805779
+      ]
+    ],
+    "minusWeights": [
+      [
+        0.062419672957817834,
+        0.0627053288714316,
+        0.06172725633710104,
+        0.06314774183364953
+      ],
+      [
+        0.0617782273586075,
+        0.06027248756836954,
+        0.06695652819286066,
+        0.060992756880162306
+      ],
+      [
+        0.06357515321385858,
+        0.07101399492189545,
+        6.938893903907228e-18,
+        0.11541085186424596
+      ],
+      [
+        0.06222694646971609,
+        0.05600818863830341,
+        0.12131621547003829,
+        0.010448649421942208
+      ]
+    ],
+    "ageMarginalMaxDifference": 5.551115123125783e-17,
+    "metallicityMarginalMaxDifference": 0
+  },
+  "design": {
+    "modes": [
+      "joint_age_metallicity",
+      "age_only",
+      "metallicity_only"
+    ],
+    "labelAccuracyLevels": [
+      1,
+      0.8,
+      0.6,
+      0.25
+    ],
+    "errorAllocation": "For each feature, errors are uniform across the other three labels; feature errors are conditionally independent.",
+    "classPriors": "equal model probabilities",
+    "tieCredit": 0.5,
+    "sampleSizes": [
+      10,
+      30,
+      100,
+      300,
+      1000
+    ],
+    "replicatesPerTruthPerGridCell": 1000,
+    "seed": 271017,
+    "exactMarginalTieRule": "After verifying the archived marginal difference is <=1e-12, both marginal-control hypotheses use their normalized arithmetic-mean marginal, so float roundoff cannot break a true tie.",
+    "zeroProbabilityRule": "Only exact zero probabilities make a hypothesis impossible; no epsilon clipping is applied. Zero-count categories contribute nothing to log likelihood."
+  },
+  "results": [
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.952,
+      "minusTruthAccuracy": 0.962,
+      "balancedAccuracy": 0.957,
+      "observableCategoryTotalVariation": 0.2532516287359601,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.999,
+      "minusTruthAccuracy": 0.998,
+      "balancedAccuracy": 0.9984999999999999,
+      "observableCategoryTotalVariation": 0.2532516287359601,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 1,
+      "balancedAccuracy": 1,
+      "observableCategoryTotalVariation": 0.2532516287359601,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 1,
+      "balancedAccuracy": 1,
+      "observableCategoryTotalVariation": 0.2532516287359601,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 1,
+      "balancedAccuracy": 1,
+      "observableCategoryTotalVariation": 0.2532516287359601,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.772,
+      "minusTruthAccuracy": 0.797,
+      "balancedAccuracy": 0.7845,
+      "observableCategoryTotalVariation": 0.13619309812022745,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.919,
+      "minusTruthAccuracy": 0.913,
+      "balancedAccuracy": 0.916,
+      "observableCategoryTotalVariation": 0.13619309812022745,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.993,
+      "minusTruthAccuracy": 0.994,
+      "balancedAccuracy": 0.9935,
+      "observableCategoryTotalVariation": 0.13619309812022745,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 1,
+      "balancedAccuracy": 1,
+      "observableCategoryTotalVariation": 0.13619309812022745,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 1,
+      "balancedAccuracy": 1,
+      "observableCategoryTotalVariation": 0.13619309812022745,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.616,
+      "minusTruthAccuracy": 0.642,
+      "balancedAccuracy": 0.629,
+      "observableCategoryTotalVariation": 0.05515257692472015,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.729,
+      "minusTruthAccuracy": 0.706,
+      "balancedAccuracy": 0.7175,
+      "observableCategoryTotalVariation": 0.05515257692472015,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.845,
+      "minusTruthAccuracy": 0.869,
+      "balancedAccuracy": 0.857,
+      "observableCategoryTotalVariation": 0.05515257692472015,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.964,
+      "minusTruthAccuracy": 0.959,
+      "balancedAccuracy": 0.9615,
+      "observableCategoryTotalVariation": 0.05515257692472015,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 1,
+      "minusTruthAccuracy": 0.999,
+      "balancedAccuracy": 0.9995,
+      "observableCategoryTotalVariation": 0.05515257692472015,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "joint_age_metallicity",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "age_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 5.551115123125783e-17
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 1,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.8,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.6,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 10,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 30,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 100,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 300,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    },
+    {
+      "mode": "metallicity_only",
+      "correctPerFeatureLabelProbability": 0.25,
+      "sampleSize": 1000,
+      "replicatesPerTruth": 1000,
+      "plusTruthAccuracy": 0.5,
+      "minusTruthAccuracy": 0.5,
+      "balancedAccuracy": 0.5,
+      "observableCategoryTotalVariation": 0,
+      "rawMarginalMaxDifferenceBeforeExactTieCoalescing": 0
+    }
+  ],
+  "firstSampleSizeAtJointLabelAccuracy0_8ReachingBalancedAccuracy0_8": 30,
+  "uniformConfusionErasesJointContrast": true,
+  "limits": [
+    "Objects are sampled in proportion to formed mass from known archived 4x4 weights.",
+    "Misclassification is an assumed categorical channel, not calibrated stellar age or metallicity performance.",
+    "The sample-size threshold is conditional on known hypotheses, independent draws, these weights and idealized selection; it is not a survey requirement."
+  ]
+}
