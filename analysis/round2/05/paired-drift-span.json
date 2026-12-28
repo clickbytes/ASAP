@@ -1,0 +1,28 @@
+{
+  "scope": "saved same-source P-0077 template span arithmetic; common-unit unweighted norm is not survey significance",
+  "input_sha256": "0c2c734ca83758c01c27664e1db9a30320e2483fd331fb916039f7a16cff724d",
+  "angular_and_fractional_drift_units": "per observer proper year",
+  "results": [
+    {
+      "offset_c_over_H0": 0.1,
+      "rows": 25,
+      "linked_design_rank": 2,
+      "raw_angular_RMS_uas_per_year": 0.011491701707987632,
+      "angular_RMS_after_free_two_component_acceleration_uas_per_year": 0.004112006667494973,
+      "paired_template_norm_per_year": 3.9222646946151615e-13,
+      "paired_residual_norm_per_year": 3.8517394407857515e-13,
+      "illustrative_common_unit_unweighted_retained_fraction": 0.982019251804644
+    },
+    {
+      "offset_c_over_H0": 0.5,
+      "rows": 25,
+      "linked_design_rank": 2,
+      "raw_angular_RMS_uas_per_year": 0.04266449321824426,
+      "angular_RMS_after_free_two_component_acceleration_uas_per_year": 0.019494812711684826,
+      "paired_template_norm_per_year": 1.1861023074424969e-12,
+      "paired_residual_norm_per_year": 9.272515425844413e-13,
+      "illustrative_common_unit_unweighted_retained_fraction": 0.7817635433015926
+    }
+  ],
+  "elapsed_seconds": 0.01817019999725744
+}
