@@ -1,0 +1,20 @@
+{
+  "protocol": "P-0134",
+  "outcomes_accessed": false,
+  "synthetic": {
+    "crossing_plate_removed": true,
+    "disjoint_case": true,
+    "lost_stratum_detected": true
+  },
+  "rows": 79572,
+  "blocks": 101,
+  "all_metadata_folds_supported": true,
+  "failed_blocks": [],
+  "additional_training_rows_removed_range": [
+    14,
+    1023
+  ],
+  "rows_predicted_once_metadata": 79572,
+  "outcome_scoring_permitted_by_support": true,
+  "runtime_seconds": 120.09515770000871
+}

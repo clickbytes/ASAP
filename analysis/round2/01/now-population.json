@@ -1,0 +1,48 @@
+{
+  "kind": "synthetic_population_at_later_epoch",
+  "elapsed_proper_gyr": 5.0,
+  "initial_ratio235_238": 0.1,
+  "constant_fixed_yield_sources": [
+    {
+      "source238_per_initial238_per_gyr": 0,
+      "n238_per_initial238": 0.4603908497477673,
+      "n235_per_initial238": 0.0007277846168834388,
+      "ratio235_238": 0.0015807973101163231
+    },
+    {
+      "source238_per_initial238_per_gyr": 0.05,
+      "n238_per_initial238": 0.6343058385802486,
+      "n235_per_initial238": 0.005769112172544614,
+      "ratio235_238": 0.00909515855231205
+    },
+    {
+      "source238_per_initial238_per_gyr": 0.1,
+      "n238_per_initial238": 0.8082208274127298,
+      "n235_per_initial238": 0.010810439728205789,
+      "ratio235_238": 0.0133756015207033
+    },
+    {
+      "source238_per_initial238_per_gyr": 0.2,
+      "n238_per_initial238": 1.1560508050776923,
+      "n235_per_initial238": 0.02089309483952814,
+      "ratio235_238": 0.018072817170110462
+    }
+  ],
+  "arbitrary_nonnegative_fixed_yield_source_total238_bound": 1.0,
+  "ratio_envelope_arbitrary_source_timing": [
+    0.0015807973101163231,
+    0.06897316881592398
+  ],
+  "closed_ratio_half_life_corner_range": [
+    0.0015684055754816824,
+    0.001593258393562335
+  ],
+  "half_life_corner_status": "quoted-error deterministic sensitivity, not confidence interval",
+  "assumptions": [
+    "No transport or destruction beyond fixed alpha decay",
+    "Shared injected 235/238 ratio fixed to synthetic initial value",
+    "No observational abundance or redshift used",
+    "Local proper interval stipulated, not inferred"
+  ],
+  "runtime_seconds": 7.139999070204794e-05
+}

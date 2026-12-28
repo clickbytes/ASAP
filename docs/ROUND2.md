@@ -11,6 +11,37 @@
 | 05 scales | Curvature power | Require shared-formation controls |
 | 06 measurement | External field metadata | Verify aperture and wavelength support before flux access |
 
+## What changed the next experiment
+
+| Record | Evidence and limit | Next discriminating observation |
+|---|---|---|
+| [01 · Clocks](round2/01.md) | The [carbon pair](../analysis/round2/01/real-carbon-pair.md) has opposite isotope shifts. A mixture measurement requires exposure-level relative wavelength calibration. Stable carbon alone provides no decay age. | Link the actual science exposures to their calibrations and measure inter-order errors before fitting the isotope mixture. |
+| [02 · Direction](round2/02.md) | Arbitrary plate offsets preserve all eight angular modes algebraically but leave just 1.64–4.78% of each original centered mode norm in this footprint. This is a geometric conditioning test. | Use external calibration or repeat observations across plates. A common direction would still need competing velocity and selection models. |
+| [03 · Chemistry](round2/03.md) | The [SDSS association](../iterations/I-0129.md) falls below the registered size benchmark. Splitting catalogue roles reveals opposite signs in the original fit. | Validate the role definitions against a documented group finder, then compare predictive gains in a separate survey. |
+| [04 · Gravity](round2/04.md) | Endpoint rates do not determine elapsed proper time. Quantitative restrictions on intermediate histories shrink the allowed integral. | Obtain a dynamical bound or an independent integral. Report an interval over admissible histories. |
+| [05 · Scale](round2/05.md) | Improved synthetic curvature recovery also recovers a matched formation confounder. In the separate stellar analysis, dropping any one supported octant leaves a 5.45–7.22 percentage-point cross-survey discrepancy in the near-minus-far chemical tag contrast. | Require a different observable for geometry and joint stellar calibration for a local chemical fingerprint. Neither result identifies life. |
+| [06 · Measurement](round2/06.md) | Only 14 CEERS pointing/source rows meet both the prospective strict width and three-nod configuration requirements. The lower bound on usable spectra remains zero. A separate GAMA metadata join has 162,377 candidates before scientific cuts. | Verify source masks, common aperture response and prior-object exclusions. Freeze a separate survey protocol before reading line outcomes. |
+
+### Decision path
+
+```mermaid
+flowchart TD
+    A[Observed light and catalogue metadata] --> B{Which quantity is identified?}
+    B --> C[01 isotope ratio or light-curve shape]
+    B --> D[02 sky modes after calibration]
+    B --> E[03 chemical proxy conditional on selection]
+    C --> F[04 integrate a bounded local history]
+    D --> G[05 test scale recovery against formation twins]
+    E --> H[06 check independent measurement support]
+    F --> I{Can competing histories still agree?}
+    G --> I
+    H --> I
+    I -->|Yes| J[Publish the ambiguity and request a different observable]
+    I -->|No under stated assumptions| K[Freeze a prediction and test on independent data]
+    J --> A
+    K --> L[Retain failed tests and review transfer limits]
+```
+
 ## Log in UTC
 
 The [SDSS research record](../iterations/I-0129.md) separates the registered size benchmark from subsequent diagnostics. The other directions retain their own execution notes and limitations.
