@@ -43,7 +43,7 @@ def forward(start, ids, first_progenitors, snapshots, descendant_ids, index,
     return row, "secondary" if secondary else "main", skipped
 
 
-def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET):
+def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET, include_oxygen=False):
     ids, progenitors, snapshots, masses, sfr, elements = arrays
     index = {int(identifier): row for row, identifier in enumerate(ids)}
     if len(index) != len(ids):
@@ -51,6 +51,7 @@ def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET):
     counts = Counter({state: 0 for state in STATES})
     forward_main = set()
     features, labels = [], []
+    oxygen_targets = []
     strata = [Counter({state: 0 for state in STATES}) for _ in range(3)]
     for row in np.flatnonzero(snapshots == departure):
         gas, stellar = masses[row, [0, 4]]
@@ -82,6 +83,11 @@ def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET):
             CAMELS.oxygen_number_proxy(h, o), np.log10(float(gas) / float(stellar)),
         ])
         labels.append(state == "main_available")
+        if include_oxygen:
+            oxygen_targets.append(
+                CAMELS.oxygen_number_proxy(*elements[target, [0, 4]])
+                if state == "main_available" else np.nan
+            )
 
     reverse = set()
     for target in np.flatnonzero(snapshots == target_snapshot):
@@ -97,7 +103,8 @@ def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET):
     counts["eligible"] = len(labels)
     if sum(counts[state] for state in STATES) != len(labels):
         raise ValueError("departure state counts do not close")
-    return np.asarray(features, dtype=float).reshape(-1, 4), np.asarray(labels, dtype=float), dict(counts), strata
+    result = np.asarray(features, dtype=float).reshape(-1, 4), np.asarray(labels, dtype=float), dict(counts), strata
+    return (*result, np.asarray(oxygen_targets)) if include_oxygen else result
 
 
 def logistic(x, y):
