@@ -97,6 +97,7 @@ def integrate_offaxis_ray(
     target_redshifts=None,
     final_affine=None,
     state_provider=None,
+    observer_time=None,
 ):
     """Integrate one non-axial geodesic; target rays stop by z, neighbors by affine v."""
     displacement = float(displacement)
@@ -123,7 +124,9 @@ def integrate_offaxis_ray(
         if not np.isfinite(final_affine) or final_affine <= 0.0:
             raise ValueError("final affine parameter must be finite and positive")
 
-    t0 = CENTRAL.age_at_scale_factor_one(omega_m)
+    t0 = CENTRAL.age_at_scale_factor_one(omega_m) if observer_time is None else float(observer_time)
+    if not np.isfinite(t0) or t0 <= 0.0:
+        raise ValueError("observer coordinate time must be finite and positive")
     provider = state_provider or offaxis_radial_state
     initial_local = provider(displacement, t0, omega_m, nonuniform)
     areal_initial = initial_local["areal_radius"]
