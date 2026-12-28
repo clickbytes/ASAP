@@ -4,7 +4,7 @@ The analysis scripts read about 29.7 GB of inputs from `.git/asap-session-inputs
 
 ## Fetch and verify
 
-Python 3, standard library only. Run from the repository root.
+Python 3, standard library only. Run from the root of the main checkout; in a linked worktree `.git` is a file, so give another target directory.
 
 ```sh
 python -B tools/fetch-inputs.py .git/asap-session-inputs --list-groups

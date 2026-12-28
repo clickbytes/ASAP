@@ -4,7 +4,15 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0132",
+  "latest_iteration": "I-0135",
+  "stress_tests": {
+    "date": "2026-12-28",
+    "iterations": ["iterations/I-0133.md", "iterations/I-0134.md", "iterations/I-0135.md"],
+    "claims": "C-0074 to C-0080",
+    "results": ["results/sdss-selection-stress.json", "results/nebular-baselines.json"],
+    "status": "Exploratory reuse of development data and covariate counts. SDSS sign not identified under the selection-robust estimand; near-versus-far GAMA transfer not feasible; image value beyond geometry under realistic cost not established.",
+    "next": "Freeze selection-independent parent samples, aperture and cost model before any new outcomes."
+  },
   "round_two_followup": {
     "date": "2026-12-28",
     "iteration": "iterations/I-0132.md",
