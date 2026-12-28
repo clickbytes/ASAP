@@ -195,8 +195,10 @@ def parse_nubase_line(line: str) -> dict[str, Any]:
     a = int(a_text)
     z = int(z_state[:3])
     state = int(z_state[3])
-    element_bits = line[11:16].split()
-    element = element_bits[-1] if element_bits else None
+    designation = line[11:16].strip()
+    if not designation.startswith(str(a)):
+        raise ValueError(f"NUBASE A/element designation disagrees with mass number: {designation!r}")
+    element = designation[len(str(a)):].strip()
     half_life = parse_nubase_half_life(line[69:78], line[78:80], line[81:88])
     return {"a": a, "z": z, "state": state, "element": element, "half_life": half_life}
 
@@ -232,7 +234,7 @@ def parse_ame_number(raw: str) -> dict[str, Any]:
 
 
 def parse_ame_line(line: str) -> dict[str, Any]:
-    if len(line.rstrip("\r\n")) < 135:
+    if len(line.rstrip("\r\n")) < 105:
         raise ValueError("AME data row is shorter than the documented fixed-width fields")
     line = line.rstrip("\r\n")
     try:
@@ -467,7 +469,7 @@ def synthetic_nubase_line(a: int, z: int, state: int, symbol: str, t: str, unit:
     line = [" "] * 209
     _put(line, 0, 3, str(a), right=True)
     _put(line, 4, 8, f"{z:03d}{state}")
-    _put(line, 11, 16, f"{a} {symbol}")
+    _put(line, 11, 16, f"{a}{symbol}")
     _put(line, 69, 78, t, right=True)
     _put(line, 78, 80, unit)
     _put(line, 81, 88, uncertainty, right=True)

@@ -210,8 +210,9 @@ def run_protocol() -> dict[str, Any]:
                     max_comparison = max(max_comparison, abs(relative))
                     if not nonuniform:
                         reference = flat[OFFAXIS.TARGET_REDSHIFTS.tolist().index(distance_row["target_z"])]
-                        maximum_homogeneous_error = max(maximum_homogeneous_error,
-                                                        abs(curvature_distance - reference) / abs(reference))
+                        maximum_homogeneous_error = float(max(
+                            maximum_homogeneous_error, abs(curvature_distance - reference) / abs(reference)
+                        ))
                     maximum_refinement = max(maximum_refinement, distance_row["relative_refinement_change_D_A"])
                 maximum_p0020_relative_difference[f"{model_key}/d={displacement:g}/alpha={angle:g}"] = max_comparison
                 maximum_null_residual = max(maximum_null_residual, result["max_normalized_null_constraint_residual"])

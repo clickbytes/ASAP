@@ -1,0 +1,106 @@
+{
+  "schema": "asap-xcoldgass-hi-control/1",
+  "scope": "exploratory one-epoch xGASS-low and xCOLD GASS matched-pair description",
+  "sources": {
+    "xGASS_low_tables": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J%2FMNRAS%2F476%2F875",
+    "xGASS_paper": "https://doi.org/10.1093/mnras/sty089",
+    "xCOLD_GASS_catalogue": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/233/22",
+    "xCOLD_GASS_paper": "https://doi.org/10.3847/1538-4365/aa97e0",
+    "input_sha256": {
+      "xgass_a1": "9cd8fbb00c8f894a317049fcb28dc8d5dcf9309b18052835be8aed6d01ca7a43",
+      "xgass_a2": "79d25b556b97f701f1383db70bd7e089578c2192b8c52468f9856b2298092241",
+      "xgass_a3": "8787f054f99e446b92244481bbe49b4d1d488bd28874458d9719546a3660b37b",
+      "xcold": "1e5568be03f2a7244c4473d1e08bcc9c7c3dd4e27f443b308d3aaddb7c99c1ad"
+    }
+  },
+  "join_checks": {
+    "key": "exact integer GASS identifier",
+    "within_xgass_name_check": "trimmed SDSS identifiers match exactly",
+    "within_xgass_redshift_check": "absolute zSDSS difference <= 1e-5",
+    "max_absolute_zSDSS_difference": 0.0,
+    "cross_catalogue_check": "Separation <= 1 arcsecond and absolute zSDSS difference <= 1e-4",
+    "cross_catalogue_max_redshift_difference": 4.919985247850249e-05,
+    "cross_catalogue_max_separation_arcsec": 0.16971437839181872,
+    "cross_catalogue_sdss_name_disagreements_or_blanks": 55,
+    "xgass_a1_low_mass_rows": 208,
+    "xgass_a2_detection_rows": 120,
+    "xgass_a3_upper_limit_rows": 88,
+    "xgass_a2_quality_code_counts": {
+      "1": 100,
+      "2": 4,
+      "5": 16
+    },
+    "xgass_a2_quality_code_definitions": {
+      "1": "good detection; included",
+      "2": "marginal detection; excluded from H I values",
+      "5": "confused detection; excluded from H I values",
+      "other_non_1": "excluded from H I values"
+    },
+    "xcold_rows_exactly_joined_to_xgass_low": 88
+  },
+  "selection": {
+    "excluded_search_development_ids": 9,
+    "xCold_rows_not_in_xgass_low_a1": 436,
+    "not_star_forming_class": 33,
+    "invalid_matching_covariates": 0,
+    "eligible_exact_join_rows": 54,
+    "eligible_HI_state_counts": {
+      "HI_detection": 47,
+      "HI_quality_excluded": 4,
+      "HI_upper_limit": 3
+    }
+  },
+  "matching": {
+    "calipers_dex_from_I0026": {
+      "ZPP04_O3N2": 0.1,
+      "logMstar": 0.1,
+      "logSFR_BEST": 0.2
+    },
+    "algorithm": "all unique unordered eligible pairs satisfying each caliper; pair reuse is allowed",
+    "candidate_pair_count": 59,
+    "H_I_pair_state_counts": {
+      "HI_detection|HI_detection": 46,
+      "HI_detection|HI_quality_excluded": 10,
+      "HI_detection|HI_upper_limit": 3
+    },
+    "H_I_lower_bound_on_absolute_log_mass_difference_dex": {
+      "n": 49,
+      "median": 0.35000038146972656,
+      "p90": 0.9220001220703126,
+      "minimum": 0.010000228881835938,
+      "maximum": 1.3100004196166992
+    },
+    "strictly_positive_H_I_lower_bound_pair_count": 49,
+    "censoring_rule": "Q=1 table-A2 values are detections; table-A3 values are upper limits. For detection x and upper bound u, lower bound=max(0,x-u); two detections give exact |delta|; two upper limits give zero. Q!=1 detections are excluded, never recoded as limits.",
+    "CO_detection_pairs": {
+      "both_CO_detections_pair_count": 52,
+      "both_CO_detections_and_both_HI_Q1_detections": 39,
+      "both_CO_detections_and_at_least_one_HI_upper_limit": 3,
+      "both_CO_detections_and_at_least_one_HI_quality_excluded": 10,
+      "subset_counts_are_nonexclusive": true,
+      "exact_absolute_log_HI_difference_for_CO_and_HI_detection_pairs_dex": {
+        "n": 39,
+        "median": 0.26000022888183594,
+        "p90": 0.6800001144409181,
+        "minimum": 0.010000228881835938,
+        "maximum": 1.2899999618530273
+      },
+      "absolute_log_LCO_COR_difference_for_same_pairs_dex": {
+        "n": 39,
+        "median": 0.15147794056681185,
+        "p90": 0.4110398494907054,
+        "minimum": 0.0008557852547479428,
+        "maximum": 0.6674346015864856
+      }
+    }
+  },
+  "limits": [
+    "The xGASS-low appendix has 208 rows and is not the representative 1179-object xGASS sample.",
+    "This is a one-epoch cross-sectional comparison and cannot follow the same material through time.",
+    "The O3N2 abundance proxy is central-fiber and restricted to star-forming xCOLD GASS objects; it is not a global oxygen inventory.",
+    "Direct CO luminosity is reported without a CO-to-H2 conversion.",
+    "Overlapping matched pairs are dependent; summaries are descriptive and have no p-values or independent-pair confidence intervals.",
+    "No catalogue selection weights are applied to the overlapping-pair summaries.",
+    "No source object rows or identifiers are written to the JSON report."
+  ]
+}
