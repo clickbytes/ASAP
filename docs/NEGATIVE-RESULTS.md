@@ -1,5 +1,11 @@
 # Negative results and scope of exclusions
 
+## 2026-12-28 · Transfer, selection and tooling checks
+
+- [I-0134](../iterations/I-0134.md): GAMA DR4 spectra cannot support the near-versus-far oxygen comparison; 0 of 13 classes have enough galaxies on both sides with AAOmega spectra alone.
+- [I-0133](../iterations/I-0133.md): the SDSS sign reversal stays negative in 54 rebinned and re-cut variants, but its sign is not identified under a worst-case estimand without [O III]. The N2 indicator gives one third of the value.
+- [Correction to D06](round2/06.md): the GAMA portal truncated a bounded query; 178,590 should be 86,674.
+
 ## 2026-12-28 · After the two-hour session
 
 - [P-0141](../iterations/I-0132.md) reduced raw velocity errors with a reference common to all angles. Its contribution to centered velocities vanishes. Adding a redshift knot separately increased centered RMS by 3.39% at scale 1 and redshift 0.45.

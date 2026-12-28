@@ -1,0 +1,8 @@
+UTC 2026-12-28T13:03:51Z  Written before any GAMA count by class/shell.
+G2 (from brief, unchanged): >=8 of SDSS's 13 classes have >=30 galaxies in BOTH near (0.02<z<0.06) and far (0.14<=z<0.22).
+Classes: mass_bin=floor(4*logM), d_bin=floor(10*D4000), 13 pairs from wspolne-populacje.csv.
+Variant V1 (primary, literal): logM = StellarMasses logmstar + log10(fluxscale) (total); D = GAMA D4000N, numeric bins unchanged; NQ>2.
+Variant V2 (definition-harmonized): D4000N->wide D4000 and mass offset calibrated only on covariates of positional overlap with the SDSS development sample.
+Variant V3: logM = logmstar (aperture, no fluxscale).
+Samples: (a1) SpecObj best spectrum is AAOmega; (a2) any best-AAOmega spectrum per object (IS_SBEST); (b) best spectrum AAOmega or SDSS.
+Counts are upper bounds for the eventual line-selected sample: no emission-line quantity is queried.
