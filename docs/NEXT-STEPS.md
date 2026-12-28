@@ -10,7 +10,7 @@ Short navigation note for I-0133 to I-0141. All work reuses development data or 
 | Negative gas-mixing difference | Reproduces for O3N2 ([I-0010](../iterations/I-0010.md)) | Positive by construction with N2 and the same weights ([I-0136](../iterations/I-0136.md)) |
 | Image-guided field choice | Frozen numbers reproduce | The area-variance comparator can be worse than uniform choice; at equal pixel cost the gain spans zero ([I-0135](../iterations/I-0135.md)) |
 | Calibration on repeated exposures | Reproduces exactly | It is one constant offset: pipeline agreement, not accuracy ([I-0140](../iterations/I-0140.md)) |
-| [O III] spacing offset, −1,875 ppm | Reproduces | Depends on weighting and continuum; not evidence about α ([I-0139](../iterations/I-0139.md)) |
+| [O III] spacing offset, −1,875 ppm | Reproduces | Depends on weighting and continuum and goes away after stellar-continuum subtraction; not evidence about α ([I-0139](../iterations/I-0139.md)) |
 
 ## Next, in order of expected information
 
