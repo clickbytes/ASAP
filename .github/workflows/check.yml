@@ -1,0 +1,48 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      # Submodules stay uninitialized; the checks only read the gitlinks.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: asap-b0-pilot/requirements.txt
+      - run: python -m pip install -r asap-b0-pilot/requirements.txt
+      - name: Models, figures, links, submodule pins
+        run: node tools/check.mjs
+      - name: Round-two controls
+        run: python -B tools/check-round2.py
+      - name: Follow-up comparisons
+        run: python -B tools/check-followup.py
+      - name: SDSS contrast
+        run: python -B analysis/selection-distortion.py
+      - name: Nebular selections and traces
+        run: python -B analysis/nebulae/verify.py
+      - name: Nebular replay
+        run: python -B analysis/nebulae/reproduce.py
+      - name: Field-selection baselines
+        run: python -B analysis/p0143/nebular/run.py --out-dir "$RUNNER_TEMP/neb"
+      - name: Transfer power table
+        run: |
+          python -B analysis/p0143/transfer/power.py
+          git diff --exit-code --ignore-space-at-eol -- analysis/p0143/transfer

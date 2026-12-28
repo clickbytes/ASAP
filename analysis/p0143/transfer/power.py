@@ -41,4 +41,4 @@ if __name__=='__main__':
         for N in (50,100,150,200,300,500,1000):
             r=power(N,max(1000,3*N),-0.05,1.0,nmin=nmin,cov=cov)
             print(N,{k:round(float(v),4) for k,v in r.items()})
-    T=table([50,100,150,200,300,500,1000,3000]); print(T.to_string(index=False)); T.to_csv(HERE/'power_table.csv',index=False)
+    T=table([50,100,150,200,300,500,1000,3000]); print(T.to_string(index=False)); T.to_csv(HERE/'power_table.csv',index=False,lineterminator='\n')

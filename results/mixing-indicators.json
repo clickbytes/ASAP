@@ -1,0 +1,2009 @@
+{
+ "record": "I-0136",
+ "status": "post hoc, exploratory",
+ "unit": "dex",
+ "sign": "D = Y(summed flux) - weighted mean of Y(element flux)",
+ "surveys": {
+  "PHANGS": {
+   "O3N2_M13": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 0,
+     "negative": 19,
+     "median": -0.015979984778214273,
+     "ci95": [
+      -0.01872995868354721,
+      -0.01222509940597405
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.01850141838235902,
+       "ci95": [
+        -0.02152819220951479,
+        -0.013508849788966942
+       ]
+      },
+      "balmer": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0006346218219568622,
+       "ci95": [
+        0.00045873222243843003,
+        0.0008400392299918533
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0009788920610989784,
+       "ci95": [
+        0.0006878402620752322,
+        0.001681394374152098
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 0,
+     "negative": 19,
+     "median": -0.015979984778214273,
+     "ci95": [
+      -0.01872995868354721,
+      -0.01222509940597405
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.01850141838235902,
+       "ci95": [
+        -0.02152819220951479,
+        -0.013508849788966942
+       ]
+      },
+      "balmer": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0006346218219568622,
+       "ci95": [
+        0.00045873222243843003,
+        0.0008400392299918533
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0009788920610989784,
+       "ci95": [
+        0.0006878402620752322,
+        0.001681394374152098
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 8,
+     "negative": 11,
+     "median": -0.006338045284980609,
+     "ci95": [
+      -0.017667647859346047,
+      0.006946850059897258
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "O3N2_PP04": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 0,
+     "negative": 19,
+     "median": -0.023895304341255752,
+     "ci95": [
+      -0.0280074148539029,
+      -0.01828052247622125
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.00025353898161842384,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.027665672347452742,
+       "ci95": [
+        -0.032191689285255766,
+        -0.02020014921714683
+       ]
+      },
+      "balmer": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0009489672104027847,
+       "ci95": [
+        0.0006859547251415777,
+        0.0012561334280252012
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0014637638296807155,
+       "ci95": [
+        0.001028546186280721,
+        0.0025142345781713617
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 0,
+     "negative": 19,
+     "median": -0.023835623315815013,
+     "ci95": [
+      -0.027849424024550373,
+      -0.018260958190754906
+     ],
+     "rows": 23659,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.027253127947899643,
+       "ci95": [
+        -0.032191689285255766,
+        -0.02020014921714683
+       ]
+      },
+      "balmer": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0009489672104027847,
+       "ci95": [
+        0.0006866237634598349,
+        0.001258849902836694
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0014637638296807155,
+       "ci95": [
+        0.001028546186280721,
+        0.0025139487875729216
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 8,
+     "negative": 11,
+     "median": -0.009477450893427886,
+     "ci95": [
+      -0.02641891268687857,
+      0.01038781317367743
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.00025353898161842384,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "N2_M13": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.002113309029100563,
+     "ci95": [
+      0.0014849635564413433,
+      0.0036299261722341214
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.002113309029101533,
+       "ci95": [
+        0.001484963556442791,
+        0.0036299261722349033
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.002113309029100563,
+     "ci95": [
+      0.0014849635564413433,
+      0.0036299261722341214
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.002113309029101533,
+       "ci95": [
+        0.001484963556442791,
+        0.0036299261722349033
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 4,
+     "negative": 15,
+     "median": -0.012077268878453395,
+     "ci95": [
+      -0.016700496475234416,
+      -0.0057589644777849
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.0018335303841627848,
+     "ci95": [
+      0.0012234509158446372,
+      0.003166263750857823
+     ],
+     "rows": 20100,
+     "share_rows_outside_range": 9.950248756218905e-05,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0018335303841597041,
+       "ci95": [
+        0.0012234509158434673,
+        0.0031662637508581295
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04lin": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.00260732932162,
+     "ci95": [
+      0.001832097894313378,
+      0.004478480342367419
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.006803296006761039,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.002607329321618774,
+       "ci95": [
+        0.0018320978943125342,
+        0.004478480342367737
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.0025778057170917634,
+     "ci95": [
+      0.0018307690573600155,
+      0.0044669773723136075
+     ],
+     "rows": 23504,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0025778057170884336,
+       "ci95": [
+        0.001830769057361019,
+        0.004466977372310349
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 4,
+     "negative": 15,
+     "median": -0.014900526538356829,
+     "ci95": [
+      -0.020604508638276897,
+      -0.0071052159141551385
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.006803296006761039,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.002262147876562537,
+     "ci95": [
+      0.0015094524286407562,
+      0.003906429303007997
+     ],
+     "rows": 20100,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.002262147876560674,
+       "ci95": [
+        0.0015094524286380438,
+        0.003906429303006783
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04cub": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.001425458752429165,
+     "ci95": [
+      0.0011734411576469483,
+      0.0023913541412916572
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.006803296006761039,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0044405093111450356,
+       "ci95": [
+        0.003669287661983489,
+        0.007807185189831145
+       ]
+      },
+      "curvature": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.0030150505587158705,
+       "ci95": [
+        -0.005415831048539488,
+        -0.002410273364590765
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.0014057307687203036,
+     "ci95": [
+      0.0011734411576469483,
+      0.0023835867712538317
+     ],
+     "rows": 23504,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.004388917541961135,
+       "ci95": [
+        0.0036665284321752978,
+        0.007786499132443225
+       ]
+      },
+      "curvature": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.0029831867732408313,
+       "ci95": [
+        -0.005402912361189394,
+        -0.002408557775687825
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 2,
+     "negative": 17,
+     "median": -0.03178656149283121,
+     "ci95": [
+      -0.04190072581346982,
+      -0.016607484598418765
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.006803296006761039,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.0011764044111099992,
+     "ci95": [
+      0.0007745845511646365,
+      0.002169027833431869
+     ],
+     "rows": 20100,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.0037293917658267617,
+       "ci95": [
+        0.002411837066308209,
+        0.006860739916143999
+       ]
+      },
+      "curvature": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.0025529873547167625,
+       "ci95": [
+        -0.0046917120827121295,
+        -0.0016372525151435724
+       ]
+      }
+     }
+    }
+   },
+   "N2S2Ha_D16": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 1,
+     "negative": 18,
+     "median": -0.006428426171705581,
+     "ci95": [
+      -0.008749038744179316,
+      -0.003671170168885851
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.005781867127238826,
+       "ci95": [
+        0.004062757435808848,
+        0.009931226583776879
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.010290802489104856,
+       "ci95": [
+        -0.014554246539424831,
+        -0.008784328748284609
+       ]
+      },
+      "curvature": {
+       "n_hosts": 19,
+       "positive": 1,
+       "negative": 18,
+       "median": -0.0009978588180390435,
+       "ci95": [
+        -0.0019218675619661028,
+        -0.0006772209417103374
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 1,
+     "negative": 18,
+     "median": -0.006428426171705581,
+     "ci95": [
+      -0.008749038744179316,
+      -0.003671170168885851
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 19,
+       "positive": 19,
+       "negative": 0,
+       "median": 0.005781867127238826,
+       "ci95": [
+        0.004062757435808848,
+        0.009931226583776879
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 19,
+       "positive": 0,
+       "negative": 19,
+       "median": -0.010290802489104856,
+       "ci95": [
+        -0.014554246539424831,
+        -0.008784328748284609
+       ]
+      },
+      "curvature": {
+       "n_hosts": 19,
+       "positive": 1,
+       "negative": 18,
+       "median": -0.0009978588180390435,
+       "ci95": [
+        -0.0019218675619661028,
+        -0.0006772209417103374
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.0848129504925641,
+     "ci95": [
+      0.07210467090122563,
+      0.10881681323237657
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "Scal_PG16": {
+    "R_pub": {
+     "n_hosts": 19,
+     "positive": 5,
+     "negative": 14,
+     "median": -0.002060721483747585,
+     "ci95": [
+      -0.003269023688595496,
+      -2.608897989553327e-05
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.00012676949080921192,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_range": {
+     "n_hosts": 19,
+     "positive": 5,
+     "negative": 14,
+     "median": -0.002060721483747585,
+     "ci95": [
+      -0.003269023688595496,
+      -0.0001086301933383993
+     ],
+     "rows": 23662,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "W_equal": {
+     "n_hosts": 19,
+     "positive": 19,
+     "negative": 0,
+     "median": 0.032189200007410435,
+     "ci95": [
+      0.021224254972860734,
+      0.04834554042674988
+     ],
+     "rows": 23665,
+     "share_rows_outside_range": 0.00012676949080921192,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   }
+  },
+  "MaNGA": {
+   "O3N2_M13": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 2,
+     "negative": 40,
+     "median": -0.002669274428524382,
+     "ci95": [
+      -0.004250629297759545,
+      -0.0017668550188947307
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0038922006338181535,
+       "ci95": [
+        -0.0070299264476461985,
+        -0.003090194032188841
+       ]
+      },
+      "balmer": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.00035743569922652935,
+       "ci95": [
+        0.00029409494983052175,
+        0.0004722134911841831
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0006854165944174226,
+       "ci95": [
+        0.0004466324379503826,
+        0.0013239282508009705
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 2,
+     "negative": 40,
+     "median": -0.002669274428524382,
+     "ci95": [
+      -0.004250629297759545,
+      -0.0017668550188947307
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0038922006338181535,
+       "ci95": [
+        -0.0070299264476461985,
+        -0.003090194032188841
+       ]
+      },
+      "balmer": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.00035743569922652935,
+       "ci95": [
+        0.00029409494983052175,
+        0.0004722134911841831
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0006854165944174226,
+       "ci95": [
+        0.0004466324379503826,
+        0.0013239282508009705
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 25,
+     "negative": 17,
+     "median": 0.0013753246825656262,
+     "ci95": [
+      -0.0009649031687686461,
+      0.0032047385147269125
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "O3N2_PP04": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 2,
+     "negative": 40,
+     "median": -0.003991438397793701,
+     "ci95": [
+      -0.006356081192913976,
+      -0.002642026196476799
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.005820113097298175,
+       "ci95": [
+        -0.010512039547882168,
+        -0.004620850889254342
+       ]
+      },
+      "balmer": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0005344832885630347,
+       "ci95": [
+        0.0004397681492792849,
+        0.0007061136316772831
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0010249220103438095,
+       "ci95": [
+        0.0006678615894585161,
+        0.0019797057955902365
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 2,
+     "negative": 40,
+     "median": -0.003991438397793701,
+     "ci95": [
+      -0.006356081192913976,
+      -0.002642026196476799
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.005820113097298175,
+       "ci95": [
+        -0.010512039547882168,
+        -0.004620850889254342
+       ]
+      },
+      "balmer": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0005344832885630347,
+       "ci95": [
+        0.0004397681492792849,
+        0.0007061136316772831
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0010249220103438095,
+       "ci95": [
+        0.0006678615894585161,
+        0.0019797057955902365
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 25,
+     "negative": 17,
+     "median": 0.002056560272993835,
+     "ci95": [
+      -0.001442845859838599,
+      0.004792132358472756
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "N2_M13": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0014797311524334944,
+     "ci95": [
+      0.0009642251697803417,
+      0.0028582002423833686
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0014797311524338752,
+       "ci95": [
+        0.0009642251697807325,
+        0.002858200242383404
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0014797311524334944,
+     "ci95": [
+      0.0009642251697803417,
+      0.0028582002423833686
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0014797311524338752,
+       "ci95": [
+        0.0009642251697807325,
+        0.002858200242383404
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 25,
+     "negative": 17,
+     "median": 0.0010275677965774221,
+     "ci95": [
+      -0.0010711675785728403,
+      0.004752902852908747
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 43,
+     "positive": 43,
+     "negative": 0,
+     "median": 0.0017770839754955858,
+     "ci95": [
+      0.0010492735337770398,
+      0.002518053172785528
+     ],
+     "rows": 26398,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 43,
+       "positive": 43,
+       "negative": 0,
+       "median": 0.0017770839754943579,
+       "ci95": [
+        0.0010492735337761603,
+        0.0025180531727781916
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04lin": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0018256423309255254,
+     "ci95": [
+      0.0011896284562222803,
+      0.0035263509483955957
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.00048070620110999434,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0018256423309249105,
+       "ci95": [
+        0.0011896284562229816,
+        0.0035263509483951083
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0018256423309255254,
+     "ci95": [
+      0.0011896284562222803,
+      0.0035263509483955957
+     ],
+     "rows": 22872,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0018256423309249105,
+       "ci95": [
+        0.0011896284562229816,
+        0.0035263509483951083
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 25,
+     "negative": 17,
+     "median": 0.0012677784503232203,
+     "ci95": [
+      -0.0013215703891491515,
+      0.005863971052292527
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.00048070620110999434,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 43,
+     "positive": 43,
+     "negative": 0,
+     "median": 0.0021925062035350606,
+     "ci95": [
+      0.0012945582559549251,
+      0.0031066889794004737
+     ],
+     "rows": 26398,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 43,
+       "positive": 43,
+       "negative": 0,
+       "median": 0.0021925062035319997,
+       "ci95": [
+        0.0012945582559576,
+        0.0031066889794016646
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04cub": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0010166358975736145,
+     "ci95": [
+      0.0007844652152817488,
+      0.0016111749819680554
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.00048070620110999434,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0030771007654202265,
+       "ci95": [
+        0.002334708312707434,
+        0.005016563834407073
+       ]
+      },
+      "curvature": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0021021347157184067,
+       "ci95": [
+        -0.0034053888524390175,
+        -0.0015602127914773334
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 42,
+     "negative": 0,
+     "median": 0.0010166358975736145,
+     "ci95": [
+      0.0007844652152817488,
+      0.0016111749819680554
+     ],
+     "rows": 22872,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.0030771007654202265,
+       "ci95": [
+        0.002334708312707434,
+        0.005016563834407073
+       ]
+      },
+      "curvature": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0021021347157184067,
+       "ci95": [
+        -0.0034053888524390175,
+        -0.0015602127914773334
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 22,
+     "negative": 20,
+     "median": 0.0007389872578622558,
+     "ci95": [
+      -0.003997178239413479,
+      0.004569641714399886
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.00048070620110999434,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 43,
+     "positive": 43,
+     "negative": 0,
+     "median": 0.0010585685336010897,
+     "ci95": [
+      0.0008114920416772975,
+      0.0016590049356217662
+     ],
+     "rows": 26398,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 43,
+       "positive": 43,
+       "negative": 0,
+       "median": 0.0033734634705222533,
+       "ci95": [
+        0.002434813144528647,
+        0.005321855733178893
+       ]
+      },
+      "curvature": {
+       "n_hosts": 43,
+       "positive": 0,
+       "negative": 43,
+       "median": -0.0023148949369211635,
+       "ci95": [
+        -0.0036628507975571267,
+        -0.0016233211028513495
+       ]
+      }
+     }
+    }
+   },
+   "N2S2Ha_D16": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 20,
+     "negative": 22,
+     "median": -8.391672271734762e-05,
+     "ci95": [
+      -0.0012976302552116792,
+      0.003077961146489727
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.004048441940858048,
+       "ci95": [
+        0.0026380532783611384,
+        0.007819837892581434
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0038680075997621355,
+       "ci95": [
+        -0.004994648408851332,
+        -0.003266742978950632
+       ]
+      },
+      "curvature": {
+       "n_hosts": 42,
+       "positive": 17,
+       "negative": 25,
+       "median": -2.415970542101668e-05,
+       "ci95": [
+        -0.0001417916682867667,
+        1.0085068348112498e-05
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 20,
+     "negative": 22,
+     "median": -8.391672271734762e-05,
+     "ci95": [
+      -0.0012976302552116792,
+      0.003077961146489727
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 42,
+       "positive": 42,
+       "negative": 0,
+       "median": 0.004048441940858048,
+       "ci95": [
+        0.0026380532783611384,
+        0.007819837892581434
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 42,
+       "positive": 0,
+       "negative": 42,
+       "median": -0.0038680075997621355,
+       "ci95": [
+        -0.004994648408851332,
+        -0.003266742978950632
+       ]
+      },
+      "curvature": {
+       "n_hosts": 42,
+       "positive": 17,
+       "negative": 25,
+       "median": -2.415970542101668e-05,
+       "ci95": [
+        -0.0001417916682867667,
+        1.0085068348112498e-05
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 38,
+     "negative": 4,
+     "median": 0.023044579543777033,
+     "ci95": [
+      0.009611048124496868,
+      0.03263986619934922
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "Scal_PG16": {
+    "R_pub": {
+     "n_hosts": 42,
+     "positive": 33,
+     "negative": 9,
+     "median": 0.0016419692614828563,
+     "ci95": [
+      0.0005778129778555297,
+      0.0037948916833157043
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "R_range": {
+     "n_hosts": 42,
+     "positive": 33,
+     "negative": 9,
+     "median": 0.0016419692614828563,
+     "ci95": [
+      0.0005778129778555297,
+      0.0037948916833157043
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "W_equal": {
+     "n_hosts": 42,
+     "positive": 34,
+     "negative": 8,
+     "median": 0.011416827021415443,
+     "ci95": [
+      0.0047115267005732875,
+      0.015303290503811517
+     ],
+     "rows": 22883,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   }
+  },
+  "eCALIFA": {
+   "O3N2_M13": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 8,
+     "negative": 248,
+     "median": -0.010744851720040138,
+     "ci95": [
+      -0.012280917599154506,
+      -0.009519519877826177
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.013963139825634996,
+       "ci95": [
+        -0.015311854113898876,
+        -0.012344952068328138
+       ]
+      },
+      "balmer": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0007369614531833467,
+       "ci95": [
+        0.0006410448547162739,
+        0.0008885035226837814
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.001680325943065891,
+       "ci95": [
+        0.001352443045304502,
+        0.002023821456681938
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 256,
+     "positive": 8,
+     "negative": 248,
+     "median": -0.010744851720040138,
+     "ci95": [
+      -0.012280917599154506,
+      -0.009519519877826177
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.013963139825634996,
+       "ci95": [
+        -0.015311854113898876,
+        -0.012344952068328138
+       ]
+      },
+      "balmer": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0007369614531833467,
+       "ci95": [
+        0.0006410448547162739,
+        0.0008885035226837814
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.001680325943065891,
+       "ci95": [
+        0.001352443045304502,
+        0.002023821456681938
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 149,
+     "negative": 107,
+     "median": 0.0034554391866707945,
+     "ci95": [
+      0.0016332834712304845,
+      0.00615064631229334
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "O3N2_PP04": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 8,
+     "negative": 248,
+     "median": -0.01606706799258184,
+     "ci95": [
+      -0.018363988933318254,
+      -0.014234796078993917
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.020879461421510273,
+       "ci95": [
+        -0.022896230450689913,
+        -0.01845974141058413
+       ]
+      },
+      "balmer": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0011019984346666866,
+       "ci95": [
+        0.0009585717453701293,
+        0.0013286033984056544
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0025126369242106784,
+       "ci95": [
+        0.002022344740642246,
+        0.003026275075412244
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 256,
+     "positive": 8,
+     "negative": 248,
+     "median": -0.01606706799258184,
+     "ci95": [
+      -0.018363988933318254,
+      -0.014234796078993917
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "oxygen": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.020879461421510273,
+       "ci95": [
+        -0.022896230450689913,
+        -0.01845974141058413
+       ]
+      },
+      "balmer": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0011019984346666866,
+       "ci95": [
+        0.0009585717453701293,
+        0.0013286033984056544
+       ]
+      },
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0025126369242106784,
+       "ci95": [
+        0.002022344740642246,
+        0.003026275075412244
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 149,
+     "negative": 107,
+     "median": 0.005167011867919236,
+     "ci95": [
+      0.0024422930410903376,
+      0.009197228130529922
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "N2_M13": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 256,
+     "negative": 0,
+     "median": 0.0036276195593307747,
+     "ci95": [
+      0.002919760219302958,
+      0.004369184640125923
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.006600660066006601,
+     "hosts_pooled_outside_range": 3,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0036276195593291666,
+       "ci95": [
+        0.0029197602193022426,
+        0.004369184640126427
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 256,
+     "positive": 256,
+     "negative": 0,
+     "median": 0.0029743438090683583,
+     "ci95": [
+      0.0023944299418854342,
+      0.0037435400898377935
+     ],
+     "rows": 14147,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.002974343809069959,
+       "ci95": [
+        0.0023944299418854234,
+        0.00374354008983815
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 188,
+     "negative": 68,
+     "median": 0.00915725897894859,
+     "ci95": [
+      0.0073590683628479425,
+      0.012131436017441821
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.006600660066006601,
+     "hosts_pooled_outside_range": 3,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 258,
+     "positive": 258,
+     "negative": 0,
+     "median": 0.0027863034133002174,
+     "ci95": [
+      0.002203367827743108,
+      0.0036249861756463275
+     ],
+     "rows": 15071,
+     "share_rows_outside_range": 6.635259770420012e-05,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 258,
+       "positive": 258,
+       "negative": 0,
+       "median": 0.0027863034132995963,
+       "ci95": [
+        0.0022033678277437094,
+        0.0036249861756462243
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04lin": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 256,
+     "negative": 0,
+     "median": 0.004475634521250882,
+     "ci95": [
+      0.0036023015692698834,
+      0.005390552478077737
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.02942209114528474,
+     "hosts_pooled_outside_range": 8,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.0044756345212502695,
+       "ci95": [
+        0.0036023015692689996,
+        0.005390552478078059
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 248,
+     "positive": 248,
+     "negative": 0,
+     "median": 0.00353581381553969,
+     "ci95": [
+      0.0029133339370241984,
+      0.0046349966555054405
+     ],
+     "rows": 13654,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 248,
+       "positive": 248,
+       "negative": 0,
+       "median": 0.0035358138155387707,
+       "ci95": [
+        0.0029133339370243745,
+        0.004634996655504396
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 188,
+     "negative": 68,
+     "median": 0.011297916922079487,
+     "ci95": [
+      0.0090793700580587,
+      0.014967356125410447
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.02942209114528474,
+     "hosts_pooled_outside_range": 8,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 258,
+     "positive": 258,
+     "negative": 0,
+     "median": 0.0034376470683579186,
+     "ci95": [
+      0.00271844082643824,
+      0.004472385541379964
+     ],
+     "rows": 15071,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 258,
+       "positive": 258,
+       "negative": 0,
+       "median": 0.0034376470683566444,
+       "ci95": [
+        0.0027184408264370437,
+        0.004472385541381706
+       ]
+      }
+     }
+    }
+   },
+   "N2_PP04cub": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 256,
+     "negative": 0,
+     "median": 0.0023738421854044844,
+     "ci95": [
+      0.0020414973213576104,
+      0.0026183383453695086
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.02942209114528474,
+     "hosts_pooled_outside_range": 8,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.006917661893150573,
+       "ci95": [
+        0.0060746162205607135,
+        0.007880406606084023
+       ]
+      },
+      "curvature": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.004566062396928139,
+       "ci95": [
+        -0.005330142186652509,
+        -0.003875536649963429
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 248,
+     "positive": 248,
+     "negative": 0,
+     "median": 0.001976639734472485,
+     "ci95": [
+      0.0015343053507290705,
+      0.0022968183107927587
+     ],
+     "rows": 13654,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 248,
+       "positive": 248,
+       "negative": 0,
+       "median": 0.005901848977569735,
+       "ci95": [
+        0.004873933606500458,
+        0.006747371494363996
+       ]
+      },
+      "curvature": {
+       "n_hosts": 248,
+       "positive": 0,
+       "negative": 248,
+       "median": -0.003788803073651259,
+       "ci95": [
+        -0.0044889406663024545,
+        -0.0032039043324498806
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 176,
+     "negative": 80,
+     "median": 0.01289289485180678,
+     "ci95": [
+      0.008502870366362325,
+      0.01700412301255838
+     ],
+     "rows": 14241,
+     "share_rows_outside_range": 0.02942209114528474,
+     "hosts_pooled_outside_range": 8,
+     "terms": {}
+    },
+    "R_noO3": {
+     "n_hosts": 258,
+     "positive": 258,
+     "negative": 0,
+     "median": 0.0017403103451743007,
+     "ci95": [
+      0.0014913472292139573,
+      0.0021043589845834987
+     ],
+     "rows": 15071,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "ratio_mixing": {
+       "n_hosts": 258,
+       "positive": 258,
+       "negative": 0,
+       "median": 0.005491040308427841,
+       "ci95": [
+        0.0048238038365511215,
+        0.006545247775432195
+       ]
+      },
+      "curvature": {
+       "n_hosts": 258,
+       "positive": 1,
+       "negative": 257,
+       "median": -0.00349172592807534,
+       "ci95": [
+        -0.0043616870115190665,
+        -0.0030124696708817567
+       ]
+      }
+     }
+    }
+   },
+   "N2S2Ha_D16": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 124,
+     "negative": 132,
+     "median": -0.0003399635733973838,
+     "ci95": [
+      -0.0023723603533384965,
+      0.0016198208018654014
+     ],
+     "rows": 14225,
+     "share_rows_outside_range": 0.00421792618629174,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 256,
+       "positive": 256,
+       "negative": 0,
+       "median": 0.009924915850632179,
+       "ci95": [
+        0.00798826172553687,
+        0.011953786547878362
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 256,
+       "positive": 0,
+       "negative": 256,
+       "median": -0.009964302362231836,
+       "ci95": [
+        -0.010657577057676337,
+        -0.009058488285665411
+       ]
+      },
+      "curvature": {
+       "n_hosts": 256,
+       "positive": 84,
+       "negative": 172,
+       "median": -0.0002701681451761431,
+       "ci95": [
+        -0.000372869378204195,
+        -0.00013595751186947294
+       ]
+      }
+     }
+    },
+    "R_range": {
+     "n_hosts": 255,
+     "positive": 126,
+     "negative": 129,
+     "median": -0.00027562441072781496,
+     "ci95": [
+      -0.0023399061331141444,
+      0.0018211201713533853
+     ],
+     "rows": 14138,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {
+      "nitrogen": {
+       "n_hosts": 255,
+       "positive": 255,
+       "negative": 0,
+       "median": 0.009591538804633057,
+       "ci95": [
+        0.007908478797024538,
+        0.011880141157826707
+       ]
+      },
+      "sulphur": {
+       "n_hosts": 255,
+       "positive": 0,
+       "negative": 255,
+       "median": -0.009823061211272688,
+       "ci95": [
+        -0.010379925081634711,
+        -0.008981463121409627
+       ]
+      },
+      "curvature": {
+       "n_hosts": 255,
+       "positive": 85,
+       "negative": 170,
+       "median": -0.0002608893549552599,
+       "ci95": [
+        -0.0003523197980575734,
+        -0.00013421005670830738
+       ]
+      }
+     }
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 239,
+     "negative": 17,
+     "median": 0.06298902193873612,
+     "ci95": [
+      0.05729273146143665,
+      0.07138552751185401
+     ],
+     "rows": 14225,
+     "share_rows_outside_range": 0.00421792618629174,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    }
+   },
+   "Scal_PG16": {
+    "R_pub": {
+     "n_hosts": 256,
+     "positive": 192,
+     "negative": 64,
+     "median": 0.004091207266506025,
+     "ci95": [
+      0.003090454676605958,
+      0.00498522515609956
+     ],
+     "rows": 14225,
+     "share_rows_outside_range": 0.00070298769771529,
+     "hosts_pooled_outside_range": 1,
+     "terms": {}
+    },
+    "R_range": {
+     "n_hosts": 256,
+     "positive": 188,
+     "negative": 68,
+     "median": 0.0036168079859626445,
+     "ci95": [
+      0.002677046770440228,
+      0.004785518018771029
+     ],
+     "rows": 14215,
+     "share_rows_outside_range": 0.0,
+     "hosts_pooled_outside_range": 0,
+     "terms": {}
+    },
+    "W_equal": {
+     "n_hosts": 256,
+     "positive": 234,
+     "negative": 22,
+     "median": 0.0322905815657375,
+     "ci95": [
+      0.027615502378001366,
+      0.03636121192175601
+     ],
+     "rows": 14225,
+     "share_rows_outside_range": 0.00070298769771529,
+     "hosts_pooled_outside_range": 1,
+     "terms": {}
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# results/nebular-baselines.json records SHA-256 of these four inputs as CRLF bytes.
+# Check them out with CRLF on every platform so the recorded hashes reproduce.
+results/nebulae/holdout/legacy.json          text eol=crlf
+results/nebulae/holdout/legacy-fields.json   text eol=crlf
+results/nebulae/feedback/legacy.json         text eol=crlf
+results/nebulae/feedback/legacy-fields.json  text eol=crlf
