@@ -71,3 +71,37 @@ Before the freeze, reviewers check the following branch-specific dependencies.
 2. Before evaluating held-out data, record baseline, estimand, prior knowledge, thresholds, assignment and uncertainty calculation in a new uniquely identified protocol. Review and commit it separately. If a method changes after inspection, preserve the original outcome and label the follow-up exploratory.
 3. Keep commands, input and output hashes, uncertainty, denominator, missing cases and falsifier in the iteration record. Update claims by dated notes and link accepted results to the state manifest. Preserve failed controls. Each reviewer records accept, revise or blocked with a reason.
 4. Before each commit or authenticated write run the repository identity guard. Run branch-specific checks and `node tools/check.mjs` before pushing. Record actual runtime and failures. Verify the pushed SHA with `git ls-remote`. Publish checkpoints on a topic branch and send reviewed changes through a pull request. A failed gate is publishable as a negative result with the supporting evidence.
+
+## Adaptive decisions at 07:41 UTC
+
+```mermaid
+flowchart TD
+    Z["Separate emission epoch, observation operator and later population"] --> O["B0: test descendant composition in separately pinned simulation volumes"]
+    Z --> C["Clocks: test whether an observable independently identifies elapsed time"]
+    Z --> F["Fingerprint: measure reproducibility before making a target list"]
+    Z --> G["Geometry: specify a radial profile and independent observation"]
+    O --> O1["Astrophysical forecast: elapsed time and global gas give useful relative prediction"]
+    O1 --> O2["Compare Astrid and SIMBA; retain draw-level errors in residual calibration"]
+    O2 --> O3["Quantify what is gained by measuring intermediate chemistry or gas"]
+    O2 --> O4["Bridge to observation using attenuation, line excitation and beam mixing"]
+    C --> C1["Isotope production and retention remain uncertain"]
+    C1 --> C2["Require detectable lines and independent tracer or production constraints"]
+    G --> G1["Validate off-center templates against fresh geodesics"]
+    G1 --> G2["Check projected covariance after nuisance and compare discrete offsets"]
+    F --> F1["Cross-check abundance coordinates in different spectra"]
+    F1 --> F2["Evaluate injected recovery before interpreting matched Kepler candidate yield"]
+    O3 --> R["Review, retain failed gates, publish and verify"]
+    O4 --> R
+    C2 --> R
+    G2 --> R
+    F2 --> R
+```
+
+| Branch | Current decision | Evidence and informative follow-up |
+|---|---|---|
+| B0 time and chemistry | Prioritize calibrated population forecasts. Refreshing an observation and extrapolating from one emission event answer different questions. | Global relaxation improves in different hydrodynamic prescriptions, while the preferred per-object aperture changes between suites. Drawing residuals rather than collapsing them repairs simulated interval coverage. Test intermediate state value and then the operator mapping native O/H to real line flux. [I-0079](../iterations/I-0079.md), [I-0080](../iterations/I-0080.md), [P-0085](../protocols/P-0085.md), [P-0088](../protocols/P-0088.md). |
+| Nuclear clocks | Treat production, retention and detection as explicit latent variables. | The conditional fixed-rate closed cohort changes predictably; unresolved U absorption and the late Co-56 timing scale have large nuisance penalties. Seek independent evolved material constraints before adding time-dependent decay. [I-0031](../iterations/I-0031.md), [I-0063](../iterations/I-0063.md), [I-0078](../iterations/I-0078.md), [I-0088](../iterations/I-0088.md). |
+| Geometry | Advance a template only after direct interpolation checks and a survey response with declared covariance. | The refined d=0.5 synthetic angle template passes. ACT angular pairs and SDSS quasar coverage still lack the stipulated power. Test separation of two specified offsets after free amplitude and nuisance. [I-0083](../iterations/I-0083.md), [I-0084](../iterations/I-0084.md), [I-0087](../iterations/I-0087.md), [P-0086](../protocols/P-0086.md). |
+| Solar-like tags | Quantify agreement and detector recovery as two prerequisites to a credible search. | Multielement GALAH–APOGEE transfer improves but misses the absolute agreement gate. Matched Kepler yields have a confidence interval spanning zero. Gaia RVS spectral support and injected recovery remain separate checks. [I-0075](../iterations/I-0075.md), [I-0086](../iterations/I-0086.md), [P-0084](../protocols/P-0084.md), [P-0089](../protocols/P-0089.md). |
+
+Three concurrent Luna xhigh worker roles have been reused across protocol design, implementation and independent review, alongside lead scoring and publishing. The exact timing and additional work are in the [session log](SESSION-2026-12-28.md). The programme continues from the strongest remaining distinguishable question rather than moving every branch through an equal number of experiments.

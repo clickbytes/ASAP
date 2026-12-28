@@ -1,0 +1,1673 @@
+{
+  "protocol": "P-0085",
+  "status": "scored",
+  "training_boxes": [
+    0,
+    1,
+    2
+  ],
+  "calibration_boxes": [
+    6,
+    7,
+    8
+  ],
+  "evaluation_boxes": [
+    9,
+    10,
+    11
+  ],
+  "evaluation_overlap_note": "Astrid CV9-11 also appeared in earlier late-departure forecasts.",
+  "pinned_inputs_metadata": [
+    {
+      "family": "IllustrisTNG",
+      "cv": 0,
+      "role": "training",
+      "file": "camels-tng-cv0-tree.hdf5",
+      "sha256": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+      "schema": {
+        "file": "camels-tng-cv0-tree.hdf5",
+        "rows": 129014,
+        "snapshot_count": 34,
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "IllustrisTNG",
+      "cv": 1,
+      "role": "training",
+      "file": "camels-tng-cv1-tree.hdf5",
+      "sha256": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+      "schema": {
+        "file": "camels-tng-cv1-tree.hdf5",
+        "rows": 135975,
+        "snapshot_count": 34,
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "IllustrisTNG",
+      "cv": 2,
+      "role": "training",
+      "file": "camels-tng-cv2-tree.hdf5",
+      "sha256": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+      "schema": {
+        "file": "camels-tng-cv2-tree.hdf5",
+        "rows": 135940,
+        "snapshot_count": 34,
+        "sfr_weighted_element_width": 10,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe",
+          "other"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 6,
+      "role": "calibration",
+      "file": "camels-astrid-cv6-tree.hdf5",
+      "sha256": "c68c29da42940ece12b3fad0deb10efb4b16aba12343b78d9eff86f4c1be87bb",
+      "schema": {
+        "file": "camels-astrid-cv6-tree.hdf5",
+        "rows": 731124,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 7,
+      "role": "calibration",
+      "file": "camels-astrid-cv7-tree.hdf5",
+      "sha256": "ea1701c13ab0a5ab3c1aade9725411a2a5ffb1694d4eae367d5abffc91e7f0f7",
+      "schema": {
+        "file": "camels-astrid-cv7-tree.hdf5",
+        "rows": 730928,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 8,
+      "role": "calibration",
+      "file": "camels-astrid-cv8-tree.hdf5",
+      "sha256": "2c06b2d188fb6e8951eb98a56ecdb63deca5e80eccac9c5409247e0fb83c7235",
+      "schema": {
+        "file": "camels-astrid-cv8-tree.hdf5",
+        "rows": 748142,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 9,
+      "role": "evaluation",
+      "file": "camels-astrid-cv9-tree.hdf5",
+      "sha256": "a5b1fc1826c888613ea9bfe79fcd4f59136723ed69eab8eb12ba8f91db1a2c06",
+      "schema": {
+        "file": "camels-astrid-cv9-tree.hdf5",
+        "rows": 761347,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 10,
+      "role": "evaluation",
+      "file": "camels-astrid-cv10-tree.hdf5",
+      "sha256": "a0ba5442843b86ce45da50b4068128f2b55d15cf581e0ffdc894869a73a9c134",
+      "schema": {
+        "file": "camels-astrid-cv10-tree.hdf5",
+        "rows": 738699,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    },
+    {
+      "family": "Astrid",
+      "cv": 11,
+      "role": "evaluation",
+      "file": "camels-astrid-cv11-tree.hdf5",
+      "sha256": "91bac8563df8e7e54d71e3bcecc01b7484a2dce90e0bd342c2c69e3e12dc8b97",
+      "schema": {
+        "file": "camels-astrid-cv11-tree.hdf5",
+        "rows": 751249,
+        "snapshot_count": 91,
+        "sfr_weighted_element_width": 9,
+        "sfr_weighted_element_order": [
+          "H",
+          "He",
+          "C",
+          "N",
+          "O",
+          "Ne",
+          "Mg",
+          "Si",
+          "Fe"
+        ],
+        "descendant_id_shape_verified": true
+      }
+    }
+  ],
+  "result": {
+    "status": "scored",
+    "forecast_scored": true,
+    "epoch_triplet": {
+      "tng_training_snapshots": {
+        "early": 18,
+        "middle": 24,
+        "final": 33
+      },
+      "astrid_calibration_evaluation_snapshots": {
+        "early": 60,
+        "middle": 72,
+        "final": 90
+      },
+      "scale_factors": {
+        "early": 0.489,
+        "middle": 0.65,
+        "final": 1.0
+      },
+      "elapsed_calendar_gyr": {
+        "early_to_middle_gyr": 2.6928884332916665,
+        "middle_to_final_gyr": 5.5364167475303026,
+        "early_to_final_gyr": 8.229305180821969,
+        "lookback_at_scale_factor_gyr": {
+          "early": 8.229305180821969,
+          "middle": 5.5364167475303026,
+          "final": 0.0
+        },
+        "scale_factors": {
+          "early": 0.489,
+          "middle": 0.65,
+          "final": 1.0
+        }
+      }
+    },
+    "training_endpoint_sample": {
+      "common_triplet_rows_by_box": [
+        130,
+        148,
+        144
+      ],
+      "endpoint_fit_columns": [
+        "early_or_midpoint_log_stellar_mass",
+        "early_or_midpoint_log_global_sfr"
+      ],
+      "three_tng_only_ols_fits": [
+        "early_to_final",
+        "early_to_middle",
+        "middle_to_final"
+      ]
+    },
+    "equal_box_tng_common_depletion_times_gyr": {
+      "early_to_middle_and_direct_early_to_final_gyr": 29.26619268927034,
+      "middle_to_final_gyr": 48.83226310326843
+    },
+    "calibration_equal_box_student_t5": {
+      "direct_early_to_final": {
+        "location_offset_dex": 0.07991407579271659,
+        "scale_dex": 0.08648993420708548
+      },
+      "two_stage_no_midpoint_update": {
+        "location_offset_dex": 0.10718391944101135,
+        "scale_dex": 0.08505543814983317
+      },
+      "midpoint_oxygen_only": {
+        "location_offset_dex": 0.04618120108315793,
+        "scale_dex": 0.07108203718415436
+      },
+      "midpoint_mass_sfr_only": {
+        "location_offset_dex": 0.11090957055846751,
+        "scale_dex": 0.08428332470435929
+      },
+      "midpoint_oxygen_and_mass_sfr": {
+        "location_offset_dex": 0.051382036980932355,
+        "scale_dex": 0.06536141409911392
+      }
+    },
+    "support": {
+      "passed": true,
+      "roles": {
+        "training": [
+          {
+            "cv": 0,
+            "complete_lineages": 130,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 3500,
+              "middle_snapshot_native_rows": 3014,
+              "final_snapshot_native_rows": 2469,
+              "early_p0043_eligible": 315,
+              "middle_p0043_eligible": 327,
+              "direct_early_final_main_pairs": 229,
+              "direct_early_final_unique_pairs": 229,
+              "direct_early_final_available_labels": 131,
+              "early_middle_predictable_main_pairs": 240,
+              "early_middle_unique_predictable_pairs": 240,
+              "middle_final_main_pairs": 272,
+              "middle_final_unique_pairs": 272,
+              "middle_final_available_labels": 194,
+              "complete_common_triplets": 130,
+              "final_available_fraction_among_direct_unique_pairs": 0.5720524017467249,
+              "complete_triplet_fraction_among_early_eligible": 0.4126984126984127,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 240,
+                  "main_unavailable": 45,
+                  "secondary": 30,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 4,
+                  "ineligible_departures": 3185,
+                  "target_sfr_zero": 45,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 315
+                },
+                "middle_to_final": {
+                  "main_available": 194,
+                  "main_unavailable": 78,
+                  "secondary": 55,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 3,
+                  "target_sfr_zero": 78,
+                  "ineligible_departures": 2687,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 327
+                },
+                "early_to_final": {
+                  "main_available": 131,
+                  "main_unavailable": 98,
+                  "secondary": 86,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 9,
+                  "target_sfr_zero": 98,
+                  "ineligible_departures": 3185,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 315
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 229,
+                "early_middle_forward_reverse_concordant_and_predictable": 240,
+                "direct_early_final_secondary": 86,
+                "early_middle_secondary": 30,
+                "early_middle_reverse_or_predictor_mismatch": 45,
+                "direct_early_final_available": 131,
+                "middle_final_secondary": 55,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 71,
+                "common_missing_unique_direct_pair": 39,
+                "complete_common_triplets": 130,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 1,
+            "complete_lineages": 148,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 3727,
+              "middle_snapshot_native_rows": 3169,
+              "final_snapshot_native_rows": 2572,
+              "early_p0043_eligible": 359,
+              "middle_p0043_eligible": 344,
+              "direct_early_final_main_pairs": 251,
+              "direct_early_final_unique_pairs": 251,
+              "direct_early_final_available_labels": 149,
+              "early_middle_predictable_main_pairs": 255,
+              "early_middle_unique_predictable_pairs": 255,
+              "middle_final_main_pairs": 288,
+              "middle_final_unique_pairs": 288,
+              "middle_final_available_labels": 205,
+              "complete_common_triplets": 148,
+              "final_available_fraction_among_direct_unique_pairs": 0.5936254980079682,
+              "complete_triplet_fraction_among_early_eligible": 0.41225626740947074,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 255,
+                  "main_unavailable": 47,
+                  "secondary": 55,
+                  "unresolved": 2,
+                  "with_intermediate_skip": 3,
+                  "ineligible_departures": 3368,
+                  "target_sfr_zero": 47,
+                  "overshot_target": 2,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 359
+                },
+                "middle_to_final": {
+                  "main_available": 205,
+                  "main_unavailable": 83,
+                  "secondary": 56,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 8,
+                  "target_sfr_zero": 83,
+                  "ineligible_departures": 2825,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 344
+                },
+                "early_to_final": {
+                  "main_available": 149,
+                  "main_unavailable": 102,
+                  "secondary": 108,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 8,
+                  "target_sfr_zero": 102,
+                  "ineligible_departures": 3368,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 359
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 251,
+                "early_middle_forward_reverse_concordant_and_predictable": 255,
+                "direct_early_final_secondary": 108,
+                "early_middle_secondary": 55,
+                "early_middle_reverse_or_predictor_mismatch": 47,
+                "direct_early_final_available": 149,
+                "early_middle_overshot_target": 2,
+                "middle_final_secondary": 56,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_missing_unique_direct_pair": 38,
+                "common_final_label_unavailable": 69,
+                "complete_common_triplets": 148,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 2,
+            "complete_lineages": 144,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 3656,
+              "middle_snapshot_native_rows": 3153,
+              "final_snapshot_native_rows": 2568,
+              "early_p0043_eligible": 326,
+              "middle_p0043_eligible": 323,
+              "direct_early_final_main_pairs": 243,
+              "direct_early_final_unique_pairs": 243,
+              "direct_early_final_available_labels": 144,
+              "early_middle_predictable_main_pairs": 237,
+              "early_middle_unique_predictable_pairs": 237,
+              "middle_final_main_pairs": 273,
+              "middle_final_unique_pairs": 273,
+              "middle_final_available_labels": 205,
+              "complete_common_triplets": 144,
+              "final_available_fraction_among_direct_unique_pairs": 0.5925925925925926,
+              "complete_triplet_fraction_among_early_eligible": 0.44171779141104295,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 237,
+                  "main_unavailable": 47,
+                  "secondary": 41,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 3,
+                  "ineligible_departures": 3330,
+                  "target_sfr_zero": 47,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 326
+                },
+                "middle_to_final": {
+                  "main_available": 205,
+                  "main_unavailable": 68,
+                  "secondary": 50,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 7,
+                  "target_sfr_zero": 68,
+                  "ineligible_departures": 2830,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 323
+                },
+                "early_to_final": {
+                  "main_available": 144,
+                  "main_unavailable": 99,
+                  "secondary": 83,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 10,
+                  "target_sfr_zero": 99,
+                  "ineligible_departures": 3330,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 326
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 243,
+                "early_middle_forward_reverse_concordant_and_predictable": 237,
+                "direct_early_final_secondary": 83,
+                "early_middle_secondary": 41,
+                "early_middle_reverse_or_predictor_mismatch": 47,
+                "direct_early_final_available": 144,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 50,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_missing_unique_direct_pair": 34,
+                "common_final_label_unavailable": 59,
+                "complete_common_triplets": 144,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          }
+        ],
+        "calibration": [
+          {
+            "cv": 6,
+            "complete_lineages": 127,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 8652,
+              "middle_snapshot_native_rows": 7253,
+              "final_snapshot_native_rows": 5918,
+              "early_p0043_eligible": 326,
+              "middle_p0043_eligible": 323,
+              "direct_early_final_main_pairs": 243,
+              "direct_early_final_unique_pairs": 243,
+              "direct_early_final_available_labels": 129,
+              "early_middle_predictable_main_pairs": 235,
+              "early_middle_unique_predictable_pairs": 235,
+              "middle_final_main_pairs": 295,
+              "middle_final_unique_pairs": 295,
+              "middle_final_available_labels": 183,
+              "complete_common_triplets": 127,
+              "final_available_fraction_among_direct_unique_pairs": 0.5308641975308642,
+              "complete_triplet_fraction_among_early_eligible": 0.3895705521472393,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 238,
+                  "main_unavailable": 41,
+                  "secondary": 44,
+                  "unresolved": 3,
+                  "with_intermediate_skip": 25,
+                  "ineligible_departures": 8326,
+                  "overshot_target": 3,
+                  "target_sfr_zero": 41,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 326
+                },
+                "middle_to_final": {
+                  "main_available": 183,
+                  "main_unavailable": 112,
+                  "secondary": 28,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 21,
+                  "ineligible_departures": 6930,
+                  "target_sfr_zero": 112,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 323
+                },
+                "early_to_final": {
+                  "main_available": 129,
+                  "main_unavailable": 114,
+                  "secondary": 83,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 48,
+                  "ineligible_departures": 8326,
+                  "target_sfr_zero": 114,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 326
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 243,
+                "direct_early_final_available": 129,
+                "early_middle_forward_reverse_concordant_and_predictable": 235,
+                "direct_early_final_secondary": 83,
+                "early_middle_secondary": 44,
+                "early_middle_overshot_target": 3,
+                "early_middle_reverse_or_predictor_mismatch": 44,
+                "middle_final_secondary": 28,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 86,
+                "common_missing_unique_direct_pair": 22,
+                "complete_common_triplets": 127,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 7,
+            "complete_lineages": 135,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 8604,
+              "middle_snapshot_native_rows": 7211,
+              "final_snapshot_native_rows": 5900,
+              "early_p0043_eligible": 339,
+              "middle_p0043_eligible": 317,
+              "direct_early_final_main_pairs": 264,
+              "direct_early_final_unique_pairs": 264,
+              "direct_early_final_available_labels": 139,
+              "early_middle_predictable_main_pairs": 252,
+              "early_middle_unique_predictable_pairs": 252,
+              "middle_final_main_pairs": 289,
+              "middle_final_unique_pairs": 289,
+              "middle_final_available_labels": 173,
+              "complete_common_triplets": 135,
+              "final_available_fraction_among_direct_unique_pairs": 0.5265151515151515,
+              "complete_triplet_fraction_among_early_eligible": 0.39823008849557523,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 252,
+                  "main_unavailable": 51,
+                  "secondary": 35,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 23,
+                  "ineligible_departures": 8265,
+                  "target_sfr_zero": 51,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 339
+                },
+                "middle_to_final": {
+                  "main_available": 173,
+                  "main_unavailable": 116,
+                  "secondary": 28,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 14,
+                  "ineligible_departures": 6894,
+                  "target_sfr_zero": 116,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 317
+                },
+                "early_to_final": {
+                  "main_available": 139,
+                  "main_unavailable": 125,
+                  "secondary": 75,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 41,
+                  "ineligible_departures": 8265,
+                  "target_sfr_zero": 125,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 339
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 264,
+                "direct_early_final_available": 139,
+                "early_middle_forward_reverse_concordant_and_predictable": 252,
+                "direct_early_final_secondary": 75,
+                "early_middle_secondary": 35,
+                "early_middle_reverse_or_predictor_mismatch": 51,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 28,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 93,
+                "common_missing_unique_direct_pair": 24,
+                "complete_common_triplets": 135,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 8,
+            "complete_lineages": 146,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 9213,
+              "middle_snapshot_native_rows": 7767,
+              "final_snapshot_native_rows": 6315,
+              "early_p0043_eligible": 357,
+              "middle_p0043_eligible": 376,
+              "direct_early_final_main_pairs": 252,
+              "direct_early_final_unique_pairs": 252,
+              "direct_early_final_available_labels": 149,
+              "early_middle_predictable_main_pairs": 275,
+              "early_middle_unique_predictable_pairs": 275,
+              "middle_final_main_pairs": 325,
+              "middle_final_unique_pairs": 325,
+              "middle_final_available_labels": 208,
+              "complete_common_triplets": 146,
+              "final_available_fraction_among_direct_unique_pairs": 0.5912698412698413,
+              "complete_triplet_fraction_among_early_eligible": 0.40896358543417366,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 276,
+                  "main_unavailable": 32,
+                  "secondary": 48,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 22,
+                  "ineligible_departures": 8856,
+                  "target_sfr_zero": 32,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 357
+                },
+                "middle_to_final": {
+                  "main_available": 208,
+                  "main_unavailable": 117,
+                  "secondary": 51,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 28,
+                  "ineligible_departures": 7391,
+                  "target_sfr_zero": 117,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 376
+                },
+                "early_to_final": {
+                  "main_available": 149,
+                  "main_unavailable": 103,
+                  "secondary": 105,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 50,
+                  "ineligible_departures": 8856,
+                  "target_sfr_zero": 103,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 357
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 252,
+                "direct_early_final_available": 149,
+                "early_middle_forward_reverse_concordant_and_predictable": 275,
+                "direct_early_final_secondary": 105,
+                "early_middle_secondary": 48,
+                "early_middle_reverse_or_predictor_mismatch": 33,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 51,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 90,
+                "common_missing_unique_direct_pair": 39,
+                "complete_common_triplets": 146,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          }
+        ],
+        "evaluation": [
+          {
+            "cv": 9,
+            "complete_lineages": 155,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 9517,
+              "middle_snapshot_native_rows": 8066,
+              "final_snapshot_native_rows": 6529,
+              "early_p0043_eligible": 361,
+              "middle_p0043_eligible": 373,
+              "direct_early_final_main_pairs": 261,
+              "direct_early_final_unique_pairs": 261,
+              "direct_early_final_available_labels": 158,
+              "early_middle_predictable_main_pairs": 273,
+              "early_middle_unique_predictable_pairs": 273,
+              "middle_final_main_pairs": 320,
+              "middle_final_unique_pairs": 320,
+              "middle_final_available_labels": 214,
+              "complete_common_triplets": 155,
+              "final_available_fraction_among_direct_unique_pairs": 0.6053639846743295,
+              "complete_triplet_fraction_among_early_eligible": 0.4293628808864266,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 275,
+                  "main_unavailable": 29,
+                  "secondary": 56,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 24,
+                  "ineligible_departures": 9156,
+                  "target_sfr_zero": 29,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 361
+                },
+                "middle_to_final": {
+                  "main_available": 214,
+                  "main_unavailable": 106,
+                  "secondary": 53,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 25,
+                  "ineligible_departures": 7693,
+                  "target_sfr_zero": 106,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 373
+                },
+                "early_to_final": {
+                  "main_available": 158,
+                  "main_unavailable": 103,
+                  "secondary": 100,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 40,
+                  "ineligible_departures": 9156,
+                  "target_sfr_zero": 103,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 361
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 261,
+                "direct_early_final_available": 158,
+                "early_middle_forward_reverse_concordant_and_predictable": 273,
+                "direct_early_final_secondary": 100,
+                "early_middle_reverse_or_predictor_mismatch": 31,
+                "early_middle_secondary": 56,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 53,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 85,
+                "common_missing_unique_direct_pair": 33,
+                "complete_common_triplets": 155,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 10,
+            "complete_lineages": 126,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 8938,
+              "middle_snapshot_native_rows": 7644,
+              "final_snapshot_native_rows": 6313,
+              "early_p0043_eligible": 316,
+              "middle_p0043_eligible": 320,
+              "direct_early_final_main_pairs": 239,
+              "direct_early_final_unique_pairs": 239,
+              "direct_early_final_available_labels": 128,
+              "early_middle_predictable_main_pairs": 229,
+              "early_middle_unique_predictable_pairs": 229,
+              "middle_final_main_pairs": 292,
+              "middle_final_unique_pairs": 292,
+              "middle_final_available_labels": 183,
+              "complete_common_triplets": 126,
+              "final_available_fraction_among_direct_unique_pairs": 0.5355648535564853,
+              "complete_triplet_fraction_among_early_eligible": 0.3987341772151899,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 232,
+                  "main_unavailable": 48,
+                  "secondary": 35,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 26,
+                  "ineligible_departures": 8622,
+                  "target_sfr_zero": 48,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 316
+                },
+                "middle_to_final": {
+                  "main_available": 183,
+                  "main_unavailable": 109,
+                  "secondary": 27,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 11,
+                  "ineligible_departures": 7324,
+                  "target_sfr_zero": 109,
+                  "terminated": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 320
+                },
+                "early_to_final": {
+                  "main_available": 128,
+                  "main_unavailable": 111,
+                  "secondary": 77,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 42,
+                  "ineligible_departures": 8622,
+                  "target_sfr_zero": 111,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 316
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 239,
+                "direct_early_final_available": 128,
+                "early_middle_forward_reverse_concordant_and_predictable": 229,
+                "direct_early_final_secondary": 77,
+                "early_middle_secondary": 35,
+                "early_middle_reverse_or_predictor_mismatch": 51,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 27,
+                "middle_final_terminated": 1,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 79,
+                "common_missing_unique_direct_pair": 24,
+                "complete_common_triplets": 126,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          },
+          {
+            "cv": 11,
+            "complete_lineages": 153,
+            "minimum_complete_lineages": 30,
+            "aligned_prediction_and_label_shapes": true,
+            "unique_early_middle_final_identity": true,
+            "lineage_mismatches_on_shared_rows": 0,
+            "passed": true,
+            "prospective_counts": {
+              "early_snapshot_native_rows": 9051,
+              "middle_snapshot_native_rows": 7618,
+              "final_snapshot_native_rows": 6190,
+              "early_p0043_eligible": 366,
+              "middle_p0043_eligible": 365,
+              "direct_early_final_main_pairs": 255,
+              "direct_early_final_unique_pairs": 255,
+              "direct_early_final_available_labels": 157,
+              "early_middle_predictable_main_pairs": 276,
+              "early_middle_unique_predictable_pairs": 276,
+              "middle_final_main_pairs": 313,
+              "middle_final_unique_pairs": 313,
+              "middle_final_available_labels": 207,
+              "complete_common_triplets": 153,
+              "final_available_fraction_among_direct_unique_pairs": 0.615686274509804,
+              "complete_triplet_fraction_among_early_eligible": 0.4180327868852459,
+              "p0043_availability_accounting": {
+                "early_to_middle": {
+                  "main_available": 279,
+                  "main_unavailable": 38,
+                  "secondary": 48,
+                  "unresolved": 1,
+                  "with_intermediate_skip": 31,
+                  "ineligible_departures": 8685,
+                  "target_sfr_zero": 38,
+                  "overshot_target": 1,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 366
+                },
+                "middle_to_final": {
+                  "main_available": 207,
+                  "main_unavailable": 106,
+                  "secondary": 52,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 29,
+                  "ineligible_departures": 7253,
+                  "target_sfr_zero": 106,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 365
+                },
+                "early_to_final": {
+                  "main_available": 157,
+                  "main_unavailable": 98,
+                  "secondary": 111,
+                  "unresolved": 0,
+                  "with_intermediate_skip": 60,
+                  "ineligible_departures": 8685,
+                  "target_sfr_zero": 98,
+                  "reverse_duplicate_sources": 0,
+                  "main_forward_only": 0,
+                  "main_reverse_only": 0,
+                  "eligible": 366
+                }
+              },
+              "path_and_duplicate_exclusions": {
+                "direct_early_final_forward_reverse_concordant": 255,
+                "direct_early_final_available": 157,
+                "early_middle_forward_reverse_concordant_and_predictable": 276,
+                "direct_early_final_secondary": 111,
+                "early_middle_secondary": 48,
+                "early_middle_reverse_or_predictor_mismatch": 41,
+                "early_middle_overshot_target": 1,
+                "middle_final_secondary": 52,
+                "direct_pair_duplicate_or_nonunique": 0,
+                "early_middle_pair_duplicate_or_nonunique": 0,
+                "middle_final_pair_duplicate_or_nonunique": 0,
+                "common_final_label_unavailable": 80,
+                "common_missing_unique_direct_pair": 43,
+                "complete_common_triplets": 153,
+                "complete_triplet_lineage_mismatches": 0
+              },
+              "complete_triplet_lineage_mismatches": 0
+            }
+          }
+        ]
+      }
+    },
+    "evaluation_per_box": [
+      {
+        "cv": 9,
+        "complete_lineages": 155,
+        "prospective_counts": {
+          "early_snapshot_native_rows": 9517,
+          "middle_snapshot_native_rows": 8066,
+          "final_snapshot_native_rows": 6529,
+          "early_p0043_eligible": 361,
+          "middle_p0043_eligible": 373,
+          "direct_early_final_main_pairs": 261,
+          "direct_early_final_unique_pairs": 261,
+          "direct_early_final_available_labels": 158,
+          "early_middle_predictable_main_pairs": 273,
+          "early_middle_unique_predictable_pairs": 273,
+          "middle_final_main_pairs": 320,
+          "middle_final_unique_pairs": 320,
+          "middle_final_available_labels": 214,
+          "complete_common_triplets": 155,
+          "final_available_fraction_among_direct_unique_pairs": 0.6053639846743295,
+          "complete_triplet_fraction_among_early_eligible": 0.4293628808864266,
+          "p0043_availability_accounting": {
+            "early_to_middle": {
+              "main_available": 275,
+              "main_unavailable": 29,
+              "secondary": 56,
+              "unresolved": 1,
+              "with_intermediate_skip": 24,
+              "ineligible_departures": 9156,
+              "target_sfr_zero": 29,
+              "overshot_target": 1,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 361
+            },
+            "middle_to_final": {
+              "main_available": 214,
+              "main_unavailable": 106,
+              "secondary": 53,
+              "unresolved": 0,
+              "with_intermediate_skip": 25,
+              "ineligible_departures": 7693,
+              "target_sfr_zero": 106,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 373
+            },
+            "early_to_final": {
+              "main_available": 158,
+              "main_unavailable": 103,
+              "secondary": 100,
+              "unresolved": 0,
+              "with_intermediate_skip": 40,
+              "ineligible_departures": 9156,
+              "target_sfr_zero": 103,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 361
+            }
+          },
+          "path_and_duplicate_exclusions": {
+            "direct_early_final_forward_reverse_concordant": 261,
+            "direct_early_final_available": 158,
+            "early_middle_forward_reverse_concordant_and_predictable": 273,
+            "direct_early_final_secondary": 100,
+            "early_middle_reverse_or_predictor_mismatch": 31,
+            "early_middle_secondary": 56,
+            "early_middle_overshot_target": 1,
+            "middle_final_secondary": 53,
+            "direct_pair_duplicate_or_nonunique": 0,
+            "early_middle_pair_duplicate_or_nonunique": 0,
+            "middle_final_pair_duplicate_or_nonunique": 0,
+            "common_final_label_unavailable": 85,
+            "common_missing_unique_direct_pair": 33,
+            "complete_common_triplets": 155,
+            "complete_triplet_lineage_mismatches": 0
+          },
+          "complete_triplet_lineage_mismatches": 0
+        },
+        "scores": {
+          "direct_early_to_final": {
+            "conditional_density_loss_nats_per_available_label": -0.49128776053975337,
+            "mae_dex": 0.11234768266133939,
+            "width_80_dex": 0.25529822856023265,
+            "coverage_80": 0.7741935483870968
+          },
+          "two_stage_no_midpoint_update": {
+            "conditional_density_loss_nats_per_available_label": -0.43399801531902565,
+            "mae_dex": 0.11786334950033447,
+            "width_80_dex": 0.2510639288622321,
+            "coverage_80": 0.7354838709677419
+          },
+          "midpoint_oxygen_only": {
+            "conditional_density_loss_nats_per_available_label": -0.6602985507546951,
+            "mae_dex": 0.0938428164788134,
+            "width_80_dex": 0.20981768967608416,
+            "coverage_80": 0.7483870967741936
+          },
+          "midpoint_mass_sfr_only": {
+            "conditional_density_loss_nats_per_available_label": -0.44894591858857386,
+            "mae_dex": 0.11619502154080788,
+            "width_80_dex": 0.24878482902611646,
+            "coverage_80": 0.7354838709677419
+          },
+          "midpoint_oxygen_and_mass_sfr": {
+            "conditional_density_loss_nats_per_available_label": -0.6419751520507644,
+            "mae_dex": 0.09327935882324058,
+            "width_80_dex": 0.1929317369549876,
+            "coverage_80": 0.7290322580645161
+          }
+        }
+      },
+      {
+        "cv": 10,
+        "complete_lineages": 126,
+        "prospective_counts": {
+          "early_snapshot_native_rows": 8938,
+          "middle_snapshot_native_rows": 7644,
+          "final_snapshot_native_rows": 6313,
+          "early_p0043_eligible": 316,
+          "middle_p0043_eligible": 320,
+          "direct_early_final_main_pairs": 239,
+          "direct_early_final_unique_pairs": 239,
+          "direct_early_final_available_labels": 128,
+          "early_middle_predictable_main_pairs": 229,
+          "early_middle_unique_predictable_pairs": 229,
+          "middle_final_main_pairs": 292,
+          "middle_final_unique_pairs": 292,
+          "middle_final_available_labels": 183,
+          "complete_common_triplets": 126,
+          "final_available_fraction_among_direct_unique_pairs": 0.5355648535564853,
+          "complete_triplet_fraction_among_early_eligible": 0.3987341772151899,
+          "p0043_availability_accounting": {
+            "early_to_middle": {
+              "main_available": 232,
+              "main_unavailable": 48,
+              "secondary": 35,
+              "unresolved": 1,
+              "with_intermediate_skip": 26,
+              "ineligible_departures": 8622,
+              "target_sfr_zero": 48,
+              "overshot_target": 1,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 316
+            },
+            "middle_to_final": {
+              "main_available": 183,
+              "main_unavailable": 109,
+              "secondary": 27,
+              "unresolved": 1,
+              "with_intermediate_skip": 11,
+              "ineligible_departures": 7324,
+              "target_sfr_zero": 109,
+              "terminated": 1,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 320
+            },
+            "early_to_final": {
+              "main_available": 128,
+              "main_unavailable": 111,
+              "secondary": 77,
+              "unresolved": 0,
+              "with_intermediate_skip": 42,
+              "ineligible_departures": 8622,
+              "target_sfr_zero": 111,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 316
+            }
+          },
+          "path_and_duplicate_exclusions": {
+            "direct_early_final_forward_reverse_concordant": 239,
+            "direct_early_final_available": 128,
+            "early_middle_forward_reverse_concordant_and_predictable": 229,
+            "direct_early_final_secondary": 77,
+            "early_middle_secondary": 35,
+            "early_middle_reverse_or_predictor_mismatch": 51,
+            "early_middle_overshot_target": 1,
+            "middle_final_secondary": 27,
+            "middle_final_terminated": 1,
+            "direct_pair_duplicate_or_nonunique": 0,
+            "early_middle_pair_duplicate_or_nonunique": 0,
+            "middle_final_pair_duplicate_or_nonunique": 0,
+            "common_final_label_unavailable": 79,
+            "common_missing_unique_direct_pair": 24,
+            "complete_common_triplets": 126,
+            "complete_triplet_lineage_mismatches": 0
+          },
+          "complete_triplet_lineage_mismatches": 0
+        },
+        "scores": {
+          "direct_early_to_final": {
+            "conditional_density_loss_nats_per_available_label": -0.36440378521588135,
+            "mae_dex": 0.12245772274107071,
+            "width_80_dex": 0.25529822856023265,
+            "coverage_80": 0.7698412698412699
+          },
+          "two_stage_no_midpoint_update": {
+            "conditional_density_loss_nats_per_available_label": -0.33493879351308603,
+            "mae_dex": 0.12458236308539786,
+            "width_80_dex": 0.2510639288622321,
+            "coverage_80": 0.7777777777777778
+          },
+          "midpoint_oxygen_only": {
+            "conditional_density_loss_nats_per_available_label": -0.622801821095365,
+            "mae_dex": 0.09807531335189264,
+            "width_80_dex": 0.20981768967608416,
+            "coverage_80": 0.7777777777777778
+          },
+          "midpoint_mass_sfr_only": {
+            "conditional_density_loss_nats_per_available_label": -0.3627653070578232,
+            "mae_dex": 0.12151404411663966,
+            "width_80_dex": 0.24878482902611646,
+            "coverage_80": 0.7698412698412699
+          },
+          "midpoint_oxygen_and_mass_sfr": {
+            "conditional_density_loss_nats_per_available_label": -0.6474803343568323,
+            "mae_dex": 0.09460467599758267,
+            "width_80_dex": 0.1929317369549876,
+            "coverage_80": 0.7698412698412699
+          }
+        }
+      },
+      {
+        "cv": 11,
+        "complete_lineages": 153,
+        "prospective_counts": {
+          "early_snapshot_native_rows": 9051,
+          "middle_snapshot_native_rows": 7618,
+          "final_snapshot_native_rows": 6190,
+          "early_p0043_eligible": 366,
+          "middle_p0043_eligible": 365,
+          "direct_early_final_main_pairs": 255,
+          "direct_early_final_unique_pairs": 255,
+          "direct_early_final_available_labels": 157,
+          "early_middle_predictable_main_pairs": 276,
+          "early_middle_unique_predictable_pairs": 276,
+          "middle_final_main_pairs": 313,
+          "middle_final_unique_pairs": 313,
+          "middle_final_available_labels": 207,
+          "complete_common_triplets": 153,
+          "final_available_fraction_among_direct_unique_pairs": 0.615686274509804,
+          "complete_triplet_fraction_among_early_eligible": 0.4180327868852459,
+          "p0043_availability_accounting": {
+            "early_to_middle": {
+              "main_available": 279,
+              "main_unavailable": 38,
+              "secondary": 48,
+              "unresolved": 1,
+              "with_intermediate_skip": 31,
+              "ineligible_departures": 8685,
+              "target_sfr_zero": 38,
+              "overshot_target": 1,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 366
+            },
+            "middle_to_final": {
+              "main_available": 207,
+              "main_unavailable": 106,
+              "secondary": 52,
+              "unresolved": 0,
+              "with_intermediate_skip": 29,
+              "ineligible_departures": 7253,
+              "target_sfr_zero": 106,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 365
+            },
+            "early_to_final": {
+              "main_available": 157,
+              "main_unavailable": 98,
+              "secondary": 111,
+              "unresolved": 0,
+              "with_intermediate_skip": 60,
+              "ineligible_departures": 8685,
+              "target_sfr_zero": 98,
+              "reverse_duplicate_sources": 0,
+              "main_forward_only": 0,
+              "main_reverse_only": 0,
+              "eligible": 366
+            }
+          },
+          "path_and_duplicate_exclusions": {
+            "direct_early_final_forward_reverse_concordant": 255,
+            "direct_early_final_available": 157,
+            "early_middle_forward_reverse_concordant_and_predictable": 276,
+            "direct_early_final_secondary": 111,
+            "early_middle_secondary": 48,
+            "early_middle_reverse_or_predictor_mismatch": 41,
+            "early_middle_overshot_target": 1,
+            "middle_final_secondary": 52,
+            "direct_pair_duplicate_or_nonunique": 0,
+            "early_middle_pair_duplicate_or_nonunique": 0,
+            "middle_final_pair_duplicate_or_nonunique": 0,
+            "common_final_label_unavailable": 80,
+            "common_missing_unique_direct_pair": 43,
+            "complete_common_triplets": 153,
+            "complete_triplet_lineage_mismatches": 0
+          },
+          "complete_triplet_lineage_mismatches": 0
+        },
+        "scores": {
+          "direct_early_to_final": {
+            "conditional_density_loss_nats_per_available_label": -0.6784401997486537,
+            "mae_dex": 0.09346915987605134,
+            "width_80_dex": 0.25529822856023265,
+            "coverage_80": 0.7973856209150327
+          },
+          "two_stage_no_midpoint_update": {
+            "conditional_density_loss_nats_per_available_label": -0.6405729088138227,
+            "mae_dex": 0.09654702237700907,
+            "width_80_dex": 0.2510639288622321,
+            "coverage_80": 0.7973856209150327
+          },
+          "midpoint_oxygen_only": {
+            "conditional_density_loss_nats_per_available_label": -0.7154915665201221,
+            "mae_dex": 0.08863081737892242,
+            "width_80_dex": 0.20981768967608416,
+            "coverage_80": 0.7843137254901961
+          },
+          "midpoint_mass_sfr_only": {
+            "conditional_density_loss_nats_per_available_label": -0.6704078028843558,
+            "mae_dex": 0.09404963880518825,
+            "width_80_dex": 0.24878482902611646,
+            "coverage_80": 0.8104575163398693
+          },
+          "midpoint_oxygen_and_mass_sfr": {
+            "conditional_density_loss_nats_per_available_label": -0.7202356615672446,
+            "mae_dex": 0.0868260609838082,
+            "width_80_dex": 0.1929317369549876,
+            "coverage_80": 0.738562091503268
+          }
+        }
+      }
+    ],
+    "equal_box_mean_metrics": {
+      "conditional_density_loss_nats_per_available_label": {
+        "direct_early_to_final": -0.5113772485014295,
+        "two_stage_no_midpoint_update": -0.4698365725486448,
+        "midpoint_oxygen_only": -0.6661973127900608,
+        "midpoint_mass_sfr_only": -0.49403967617691763,
+        "midpoint_oxygen_and_mass_sfr": -0.6698970493249471
+      },
+      "mae_dex": {
+        "direct_early_to_final": 0.10942485509282047,
+        "two_stage_no_midpoint_update": 0.1129975783209138,
+        "midpoint_oxygen_only": 0.09351631573654283,
+        "midpoint_mass_sfr_only": 0.11058623482087859,
+        "midpoint_oxygen_and_mass_sfr": 0.09157003193487716
+      },
+      "coverage_80": {
+        "direct_early_to_final": 0.7804734797144665,
+        "two_stage_no_midpoint_update": 0.7702157565535175,
+        "midpoint_oxygen_only": 0.7701595333473891,
+        "midpoint_mass_sfr_only": 0.7719275523829604,
+        "midpoint_oxygen_and_mass_sfr": 0.7458118731363513
+      },
+      "width_80_dex": {
+        "direct_early_to_final": 0.25529822856023265,
+        "two_stage_no_midpoint_update": 0.2510639288622321,
+        "midpoint_oxygen_only": 0.20981768967608416,
+        "midpoint_mass_sfr_only": 0.24878482902611646,
+        "midpoint_oxygen_and_mass_sfr": 0.19293173695498758
+      }
+    },
+    "registered_midpoint_update_gates_vs_two_stage_no_update": {
+      "midpoint_oxygen_only": {
+        "candidate": "midpoint_oxygen_only",
+        "reference": "two_stage_no_midpoint_update",
+        "per_box_gain_nats_per_available_label": [
+          0.22630053543566947,
+          0.28786302758227894,
+          0.07491865770629946
+        ],
+        "per_box_signs": [
+          "positive",
+          "positive",
+          "positive"
+        ],
+        "equal_box_mean_gain_nats_per_available_label": 0.19636074024141595,
+        "box_wins": 3,
+        "minimum_gain_nats_per_available_label": 0.01,
+        "minimum_winning_boxes": 2,
+        "passed": true
+      },
+      "midpoint_mass_sfr_only": {
+        "candidate": "midpoint_mass_sfr_only",
+        "reference": "two_stage_no_midpoint_update",
+        "per_box_gain_nats_per_available_label": [
+          0.014947903269548202,
+          0.027826513544737197,
+          0.02983489407053308
+        ],
+        "per_box_signs": [
+          "positive",
+          "positive",
+          "positive"
+        ],
+        "equal_box_mean_gain_nats_per_available_label": 0.024203103628272826,
+        "box_wins": 3,
+        "minimum_gain_nats_per_available_label": 0.01,
+        "minimum_winning_boxes": 2,
+        "passed": true
+      },
+      "midpoint_oxygen_and_mass_sfr": {
+        "candidate": "midpoint_oxygen_and_mass_sfr",
+        "reference": "two_stage_no_midpoint_update",
+        "per_box_gain_nats_per_available_label": [
+          0.20797713673173873,
+          0.31254154084374625,
+          0.07966275275342194
+        ],
+        "per_box_signs": [
+          "positive",
+          "positive",
+          "positive"
+        ],
+        "equal_box_mean_gain_nats_per_available_label": 0.20006047677630232,
+        "box_wins": 3,
+        "minimum_gain_nats_per_available_label": 0.01,
+        "minimum_winning_boxes": 2,
+        "passed": true
+      }
+    },
+    "direct_early_vs_two_stage_no_update_fair_comparison": {
+      "candidate": "direct_early_to_final",
+      "reference": "two_stage_no_midpoint_update",
+      "per_box_gain_nats_per_available_label": [
+        0.05728974522072772,
+        0.029464991702795318,
+        0.03786729093483099
+      ],
+      "per_box_signs": [
+        "positive",
+        "positive",
+        "positive"
+      ],
+      "equal_box_mean_gain_nats_per_available_label": 0.04154067595278468,
+      "box_wins": 3,
+      "registered_decision_gate": false
+    },
+    "per_box_incremental_metrics_vs_two_stage_no_update": {
+      "midpoint_oxygen_only": [
+        {
+          "cv": 9,
+          "conditional_density_loss_gain_nats_per_available_label": 0.22630053543566947,
+          "mae_candidate_minus_no_update_dex": -0.024020533021521073,
+          "coverage_candidate_minus_no_update": 0.012903225806451646,
+          "width_candidate_minus_no_update_dex": -0.04124623918614795
+        },
+        {
+          "cv": 10,
+          "conditional_density_loss_gain_nats_per_available_label": 0.28786302758227894,
+          "mae_candidate_minus_no_update_dex": -0.02650704973350522,
+          "coverage_candidate_minus_no_update": 0.0,
+          "width_candidate_minus_no_update_dex": -0.04124623918614795
+        },
+        {
+          "cv": 11,
+          "conditional_density_loss_gain_nats_per_available_label": 0.07491865770629946,
+          "mae_candidate_minus_no_update_dex": -0.007916204998086651,
+          "coverage_candidate_minus_no_update": -0.013071895424836666,
+          "width_candidate_minus_no_update_dex": -0.04124623918614795
+        }
+      ],
+      "midpoint_mass_sfr_only": [
+        {
+          "cv": 9,
+          "conditional_density_loss_gain_nats_per_available_label": 0.014947903269548202,
+          "mae_candidate_minus_no_update_dex": -0.0016683279595265943,
+          "coverage_candidate_minus_no_update": 0.0,
+          "width_candidate_minus_no_update_dex": -0.0022790998361156556
+        },
+        {
+          "cv": 10,
+          "conditional_density_loss_gain_nats_per_available_label": 0.027826513544737197,
+          "mae_candidate_minus_no_update_dex": -0.003068318968758199,
+          "coverage_candidate_minus_no_update": -0.007936507936507908,
+          "width_candidate_minus_no_update_dex": -0.0022790998361156556
+        },
+        {
+          "cv": 11,
+          "conditional_density_loss_gain_nats_per_available_label": 0.02983489407053308,
+          "mae_candidate_minus_no_update_dex": -0.0024973835718208187,
+          "coverage_candidate_minus_no_update": 0.013071895424836555,
+          "width_candidate_minus_no_update_dex": -0.0022790998361156556
+        }
+      ],
+      "midpoint_oxygen_and_mass_sfr": [
+        {
+          "cv": 9,
+          "conditional_density_loss_gain_nats_per_available_label": 0.20797713673173873,
+          "mae_candidate_minus_no_update_dex": -0.024583990677093895,
+          "coverage_candidate_minus_no_update": -0.006451612903225823,
+          "width_candidate_minus_no_update_dex": -0.0581321919072445
+        },
+        {
+          "cv": 10,
+          "conditional_density_loss_gain_nats_per_available_label": 0.31254154084374625,
+          "mae_candidate_minus_no_update_dex": -0.02997768708781519,
+          "coverage_candidate_minus_no_update": -0.007936507936507908,
+          "width_candidate_minus_no_update_dex": -0.0581321919072445
+        },
+        {
+          "cv": 11,
+          "conditional_density_loss_gain_nats_per_available_label": 0.07966275275342194,
+          "mae_candidate_minus_no_update_dex": -0.009720961393200875,
+          "coverage_candidate_minus_no_update": -0.05882352941176472,
+          "width_candidate_minus_no_update_dex": -0.0581321919072445
+        }
+      ],
+      "direct_early_to_final": [
+        {
+          "cv": 9,
+          "conditional_density_loss_gain_nats_per_available_label": 0.05728974522072772,
+          "mae_candidate_minus_no_update_dex": -0.005515666838995084,
+          "coverage_candidate_minus_no_update": 0.03870967741935483,
+          "width_candidate_minus_no_update_dex": 0.004234299698000543
+        },
+        {
+          "cv": 10,
+          "conditional_density_loss_gain_nats_per_available_label": 0.029464991702795318,
+          "mae_candidate_minus_no_update_dex": -0.002124640344327147,
+          "coverage_candidate_minus_no_update": -0.007936507936507908,
+          "width_candidate_minus_no_update_dex": 0.004234299698000543
+        },
+        {
+          "cv": 11,
+          "conditional_density_loss_gain_nats_per_available_label": 0.03786729093483099,
+          "mae_candidate_minus_no_update_dex": -0.0030778625009577343,
+          "coverage_candidate_minus_no_update": 0.0,
+          "width_candidate_minus_no_update_dex": 0.004234299698000543
+        }
+      ]
+    },
+    "all_arms_share_same_complete_lineage_rows_and_final_labels": true,
+    "midpoint_updates_use_actual_middle_state_only": true,
+    "final_targets_used_only_for_lineage_availability_and_scoring": true,
+    "retrospective_selection_limitation": "Common triplet membership conditions on later simulation states and final-label availability; the midpoint arm is not a deployable forecast of target availability."
+  },
+  "runtime_seconds": 12.719492100004572
+}
