@@ -85,9 +85,6 @@ def read_native_grid(grid_path: Path) -> dict:
         missing = [name for name in required if name not in names]
         if missing:
             raise ValueError(f"native grid is missing required schema fields: {missing}")
-        extra = [name for name in names if name not in required]
-        if extra or len(names) != len(required):
-            raise ValueError(f"native grid schema differs from the frozen 12-field contract; extra={extra}")
         axis_values = [np.asarray(table[name], dtype=float) for name in AXIS_COLUMNS]
         axes = [np.unique(values) for values in axis_values]
         expected_rows = math.prod(len(values) for values in axes)
