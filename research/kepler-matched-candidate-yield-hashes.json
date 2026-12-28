@@ -1,0 +1,57 @@
+{
+  "protocol": "P-0082",
+  "roster": {
+    "file": "kepler-matched-candidate-yield-roster.json",
+    "sha256": "052e4d575cccb5529484a0e89809165b6d622f0156038057f7a9d4426c1c3f89",
+    "pair_count": 4115
+  },
+  "sources": {
+    "past_ii": {
+      "file": "past2-kepler-table3.tsv",
+      "sha256": "c4a60ee1fb4931233f792f9f424ace2801f943c97c2d318b368c00db4b89f069",
+      "source_url": "https://vizier.cfa.harvard.edu/cgi-bin/VizieR-3?-source=J%2FAJ%2F162%2F100%2Ftable3",
+      "permitted_columns": [
+        "KIC",
+        "Fe/H",
+        "a/Fe",
+        "TD/D",
+        "kmag"
+      ]
+    },
+    "kepler_dr25_stellar": {
+      "file": "kepler-dr25-design-stellar.csv",
+      "sha256": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18",
+      "source_url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&format=csv&select=kepid,teff,mass,radius,dutycycle,dataspan,rrmscdpp01p5,rrmscdpp03p0,rrmscdpp06p0,rrmscdpp09p0,rrmscdpp12p0,rrmscdpp15p0",
+      "permitted_columns": [
+        "kepid",
+        "teff",
+        "mass",
+        "radius",
+        "dutycycle",
+        "dataspan",
+        "rrmscdpp01p5",
+        "rrmscdpp03p0",
+        "rrmscdpp06p0",
+        "rrmscdpp09p0",
+        "rrmscdpp12p0",
+        "rrmscdpp15p0"
+      ]
+    },
+    "kepler_dr25_koi": {
+      "file": "kepler-dr25-koi.csv",
+      "sha256": "d7d7821029d5245ddbe5dada09bc4809b33c099e126a1d3f1c87200bb20e00e7",
+      "source_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT%20kepid%2Ckepoi_name%2Ckoi_pdisposition%2Ckoi_score%2Ckoi_period%2Ckoi_prad%20FROM%20q1_q17_dr25_koi%20ORDER%20BY%20kepoi_name&format=csv",
+      "permitted_columns": [
+        "kepid",
+        "kepoi_name",
+        "koi_pdisposition",
+        "koi_score",
+        "koi_period",
+        "koi_prad"
+      ],
+      "row_count": 8054,
+      "independent_count_query": "SELECT COUNT(*) AS archive_row_count FROM q1_q17_dr25_koi",
+      "independent_count_response_sha256": "9162cfe2c9565dc7fea72268f7d2a9215904b9c2084152c02bd05d0640624116"
+    }
+  }
+}
