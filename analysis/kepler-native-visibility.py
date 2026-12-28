@@ -462,6 +462,29 @@ def _describe(values: Iterable[float | None]) -> dict:
     }
 
 
+def keyed_p0048_population(past_rows: list[dict[str, str]],
+                           design_rows: list[dict[str, str]]) -> tuple[list[dict], dict]:
+    """Keep P-0048 eligibility while preserving its dropped join key for P-0066."""
+    past, past_counts = p48._unique_by_kic(past_rows, "KIC", "PAST-II")
+    design, design_counts = p48._unique_by_kic(design_rows, "kepid", "Kepler DR25 Stellar")
+    overlap_keys = sorted(set(past) & set(design))
+    population = []
+    for kic in overlap_keys:
+        eligible = p48._eligible(past[kic], design[kic])
+        if eligible is not None:
+            population.append({"KIC": int(kic), **eligible})
+    counts = {
+        "past": past_counts,
+        "kepler_stellar": design_counts,
+        "unique_kic_overlap": len(overlap_keys),
+        "eligible_joined_stars": len(population),
+        "solar_like_proxy_stars": sum(row["proxy_class"] == "solar_like" for row in population),
+        "remainder_stars": sum(row["proxy_class"] == "remainder" for row in population),
+        "planet_outcome_or_count_values_read": False,
+    }
+    return population, counts
+
+
 def summarize_scenario(target_results: list[dict], roster_count: int) -> dict:
     window_members = [row for row in target_results if row["window_comparison_usable"]]
     combined_members = [row for row in target_results if row["combined_comparison_usable"]]
@@ -525,7 +548,9 @@ def _verify_p0048_inputs(design_path: Path, past_path: Path,
                          "selected_fields": list(permitted)}
     past_rows, past_schema = p48.read_past(past_path)
     design_rows, design_schema = p48.read_design(design_path)
-    population, counts = p48.prepare_population(past_rows, design_rows)
+    # P-0048's public population records intentionally omit KIC after joining;
+    # this keyed adapter preserves its exact uniqueness and eligibility rules.
+    population, counts = keyed_p0048_population(past_rows, design_rows)
     return population, {
         "hashes": input_hashes,
         "source_metadata": metadata,
@@ -822,6 +847,16 @@ def self_test() -> dict:
         "https://exoplanetarchive.ipac.caltech.edu/data/KeplerData/000/000000/000000123/tps/kplr000000123_dr25_window.fits")
     assert not _official_archive_url(
         "https://example.invalid/data/KeplerData/kplr000000123_dr25_window.fits")
+    p0048_past_fixture = [{"KIC": "11", "Fe/H": "0", "a/Fe": "0", "TD/D": "0.01"}]
+    p0048_design_fixture = [{
+        "kepid": "11", "teff": "5772", "mass": "1", "radius": "1",
+        "dutycycle": "0.9", "dataspan": "1460",
+        **{name: "20" for name in p48.CDPP_COLUMNS},
+    }]
+    keyed_population, keyed_counts = keyed_p0048_population(
+        p0048_past_fixture, p0048_design_fixture)
+    assert len(keyed_population) == 1 and keyed_population[0]["KIC"] == 11
+    assert keyed_counts["eligible_joined_stars"] == 1
     fake_population = [
         {"KIC": 1, "proxy_class": "solar_like"},
         {"KIC": 2, "proxy_class": "solar_like"},
@@ -855,7 +890,7 @@ def self_test() -> dict:
     assert p0048_synthetic["real_design_rows_read"] is False
     assert p0048_synthetic["planet_fields_read"] is False
     return {
-        "synthetic_assertions": 27,
+        "synthetic_assertions": 29,
         "actual_native_products_opened": False,
         "real_roster_rows_scored": False,
         "planet_outcome_fields_read": False,
