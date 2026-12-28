@@ -1,0 +1,34 @@
+{
+  "protocol": "P-0083",
+  "source": {
+    "catalog": "VII/260/dr7qso",
+    "release": "SDSS DR7 quasar catalogue V",
+    "url": "https://portal.nersc.gov/cfs/cosmo/data/sdss/dr7/dr7qso.fit.gz",
+    "documentation_url": "https://classic.sdss.org/dr7/products/value_added/qsocat_dr7.php",
+    "source_sha256": "537e238f26b979601ed716b6ba32481a84ee16a9b22f2d778665352042b4eb8d",
+    "source_fields": [
+      "SDSSJ",
+      "RA",
+      "DEC",
+      "z",
+      "IMAG"
+    ],
+    "columns": [
+      "SDSS",
+      "RAdeg",
+      "DEdeg",
+      "z",
+      "imag"
+    ]
+  },
+  "metadata_file": {
+    "path": ".git/asap-session-inputs/sdss-dr7-quasar-astrometry.tsv",
+    "sha256": "b42568b76f49481dbd836ccef058f73782768ff477b321746259ca2756501ce8",
+    "size_bytes": 5634543,
+    "rows": 105783
+  },
+  "p0077_result": {
+    "path": "results/radial-fixed-worldline-drift.json",
+    "sha256": "0c2c734ca83758c01c27664e1db9a30320e2483fd331fb916039f7a16cff724d"
+  }
+}
