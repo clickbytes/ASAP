@@ -1,5 +1,5 @@
 """Prospective metadata eligibility ledger; no isolation claim or outcome score."""
-import argparse,contextlib,io,json,runpy,sys
+import argparse,contextlib,hashlib,io,json,runpy,sys
 from collections import Counter,defaultdict
 from pathlib import Path
 import numpy as np
@@ -7,8 +7,14 @@ from astropy.io import fits
 
 p=argparse.ArgumentParser();p.add_argument('stage',type=Path);args=p.parse_args()
 sys.argv=['spectrum-link.py',str(args.stage)]
-with contextlib.redirect_stdout(io.StringIO()):
+capture=io.StringIO()
+with contextlib.redirect_stdout(capture):
     data=runpy.run_path(str(Path(__file__).with_name('spectrum-link.py')),run_name='__main__')
+assert json.loads(capture.getvalue())==json.loads(Path(__file__).with_name('spectrum-coverage.json').read_text())
+registry=json.loads(Path(__file__).with_name('metadata-audit.json').read_text())['external']['files']
+for name in ('id.dat','lss.dat','group.dat'):
+    assert hashlib.sha256((args.stage/name).read_bytes()).hexdigest()==registry[name]['sha256']
+assert hashlib.sha256((args.stage/'collisions.nearest.fits').read_bytes()).hexdigest()== '84d65d671f5776830c5367f50e83ec09186d317c18b5a68d4bce4e59d5d67ab7'
 indices=data['indices']; shell=data['m'][:,3].astype(int)
 keep=data['position_single']&data['same']&(data['fixed']==0)&~data['nonself_mask']
 assert int(keep.sum())==107243

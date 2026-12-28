@@ -1,0 +1,8 @@
+{
+  "protocols/P-0128.md": "c160ec28b4066dd315a46df9f5c6a0c17c16e325936925b199be5d9b96dc7fb8",
+  "analysis/round2/03/multiplicity.py": "eae4ed0431534540e49898d8384efd6b746218c02ce13477886f0eb18c91afeb",
+  "analysis/round2/03/eligibility-ledger.py": "54146d9fc9b898f7a95cbb32597444f63c261681506c2f114cdacde7d50bc4b7",
+  "analysis/round2/03/spectrum-link.py": "9466f2471f4c2db25f842603716470fabcd659cf7ec1134e4c95af7a987887de",
+  "analysis/round2/03/spectrum-coverage.json": "70e4e01b4f110d28d2ff007f530de3a4f60eed69860879688657ef91980e5c82",
+  "analysis/round2/03/metadata-audit.json": "d9e67985df64022123ea6373f635b2d261cbe468f8ba8f90d42fb00118c04972"
+}
