@@ -1,0 +1,2900 @@
+{
+  "schema": "asap-axial-lambda-ltb/1",
+  "scope": "synthetic axial distances for a displaced observer in the P-0016 parabolic dust-plus-Lambda fixture",
+  "units": "c=H0=1; x, r, D_A and D_L in Hubble-distance units; t and affine v in Hubble-time units",
+  "equations": {
+    "signed_shell_radius": "r=abs(x)",
+    "observer": "x=d, t=T0, z=0, D_A=0, dD_A/dv=1",
+    "axial_null_ray": [
+      "dt/dv=-(1+z)",
+      "dx/dv=\u00b1(1+z)/R_r"
+    ],
+    "redshift": "dz/dv=(R_tr/R_r)*(1+z)^2",
+    "optical_equation": "d2D_A/dv2=-(4*pi*G*rho)*(1+z)^2*D_A; axial shear=0 by rotational symmetry around the ray",
+    "density_mapping": "central_ltb.radial_state()['scaled_density_8piG']=8*pi*G*rho",
+    "luminosity_distance": "D_L=(1+z)^2*D_A"
+  },
+  "omega_m": 0.3,
+  "omega_lambda": 0.7,
+  "bang_time_profiles": {
+    "homogeneous": "t_B(r)=0",
+    "nonuniform_fixture": "-0.03*r^2/(1+r^2)"
+  },
+  "observer_offsets_c_over_H0": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "target_redshifts": [
+    0.01,
+    0.1,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "tolerances": {
+    "standard": {
+      "rtol": 1e-08,
+      "atol": 1e-10
+    },
+    "tight": {
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "independent_flat_FLRW_distances": [
+    0.010077226342482794,
+    0.10747767226129977,
+    0.661476502430917,
+    1.5428541328556222,
+    2.547344800418163
+  ],
+  "max_relative_errors": {
+    "homogeneous_vs_flat_FLRW": 6.958518702251382e-09,
+    "d0_nonuniform_vs_central_P0016": 1.8669222228496392e-09,
+    "standard_vs_tight_refinement": 6.967474978902538e-09
+  },
+  "protocol_checks": {
+    "homogeneous_all_axes_match_flat_FLRW_below_1e-6": true,
+    "nonuniform_d0_matches_central_P0016_below_1e-6": true,
+    "all_standard_tight_refinements_below_1e-6": true
+  },
+  "axial_signed_contrast_outward_minus_inward_over_mean": {
+    "homogeneous/d=0/standard": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "homogeneous/d=0/tight": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "homogeneous/d=0.1/standard": [
+      0.0,
+      2.3005759098827783e-12,
+      3.0878220176761305e-11,
+      3.0135006810401565e-12,
+      1.0758160861477725e-12
+    ],
+    "homogeneous/d=0.1/tight": [
+      0.0,
+      2.3732719041582034e-13,
+      -2.213811320738286e-13,
+      -1.3869385394833777e-12,
+      9.84987990333994e-14
+    ],
+    "homogeneous/d=0.25/standard": [
+      0.0,
+      1.8761501919613754e-13,
+      1.340428348189669e-10,
+      1.3595221444923618e-11,
+      4.845094906217517e-12
+    ],
+    "homogeneous/d=0.25/tight": [
+      0.0,
+      1.9110132851768285e-14,
+      -5.590922585663704e-12,
+      -2.0124065163011727e-12,
+      8.315739316624858e-14
+    ],
+    "homogeneous/d=0.5/standard": [
+      0.0,
+      2.2338195678527092e-14,
+      -6.5281418770671615e-12,
+      -7.253471241400187e-13,
+      -3.772591169051249e-13
+    ],
+    "homogeneous/d=0.5/tight": [
+      0.0,
+      1.9368377890308466e-15,
+      -1.7859868281995917e-12,
+      -1.8178292717875172e-12,
+      1.1157386085199059e-13
+    ],
+    "nonuniform_fixture/d=0/standard": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nonuniform_fixture/d=0/tight": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nonuniform_fixture/d=0.1/standard": [
+      7.893031810992044e-05,
+      0.0008411372819487227,
+      0.0038288903083398976,
+      0.004818464770147847,
+      0.004615833887699464
+    ],
+    "nonuniform_fixture/d=0.1/tight": [
+      7.893031810992044e-05,
+      0.0008411373023767614,
+      0.0038288902915232697,
+      0.004818465029780067,
+      0.004615833915908198
+    ],
+    "nonuniform_fixture/d=0.25/standard": [
+      0.00016466640362935452,
+      0.0017615512889092321,
+      0.008426483340229949,
+      0.011133930543958365,
+      0.010869435212799691
+    ],
+    "nonuniform_fixture/d=0.25/tight": [
+      0.00016466640362969802,
+      0.0017615513871392001,
+      0.008426483238868751,
+      0.011133931068057887,
+      0.010869435274407962
+    ],
+    "nonuniform_fixture/d=0.5/standard": [
+      0.00018387752735188686,
+      0.001985558525416774,
+      0.01086337946797416,
+      0.016815736948615753,
+      0.017592048989180945
+    ],
+    "nonuniform_fixture/d=0.5/tight": [
+      0.00018387752735188686,
+      0.0019855588546294598,
+      0.010863379147055523,
+      0.016815737481965746,
+      0.017592049093086305
+    ]
+  },
+  "runs": {
+    "homogeneous": {
+      "0": {
+        "observer_offset_c_over_H0": 0.0,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.0,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.00987873929720904,
+                    "x": 0.009977451824365588,
+                    "r": 0.009977451824365588,
+                    "t": 0.9541714497197589,
+                    "proper_age": 0.9541714497197589,
+                    "D_A": 0.009878665172037239,
+                    "D_L": 0.010077226341995187,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08889128565072171,
+                    "x": 0.09770697478264363,
+                    "r": 0.09770697478264363,
+                    "t": 0.8709396826692415,
+                    "proper_age": 0.8709396826692415,
+                    "D_A": 0.0888245225321799,
+                    "D_L": 0.1074776722639377,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.299320302399267,
+                    "x": 0.44098433497611744,
+                    "r": 0.44098433497611744,
+                    "t": 0.6032408605530946,
+                    "proper_age": 0.6032408605530946,
+                    "D_A": 0.29398955620836803,
+                    "D_L": 0.6614765014688281,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41103975040986673,
+                    "x": 0.7714270663109596,
+                    "r": 0.7714270663109596,
+                    "t": 0.4117595509791605,
+                    "proper_age": 0.4117595509791605,
+                    "D_A": 0.3857135333810542,
+                    "D_L": 1.5428541335242167,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46105209726694657,
+                    "x": 1.0189379201075954,
+                    "r": 1.0189379201075954,
+                    "t": 0.30072977548265645,
+                    "proper_age": 0.30072977548265645,
+                    "D_A": 0.40757516827839957,
+                    "D_L": 2.5473448017399973,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27621470880235904,
+                  "minimum_R_r": 0.3770288464357874,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365885e-05
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.0,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297374203,
+                    "x": 0.009977451824240993,
+                    "r": 0.009977451824240993,
+                    "t": 0.9541714497199654,
+                    "proper_age": 0.9541714497199654,
+                    "D_A": 0.009878665172510341,
+                    "D_L": 0.0100772263424778,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565118587,
+                    "x": 0.09770697478344939,
+                    "r": 0.09770697478344939,
+                    "t": 0.8709396826677556,
+                    "proper_age": 0.8709396826677556,
+                    "D_A": 0.08882452253121403,
+                    "D_L": 0.107477672262769,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025460027,
+                    "x": 0.4409843349540074,
+                    "r": 0.4409843349540074,
+                    "t": 0.6032408605467348,
+                    "proper_age": 0.6032408605467348,
+                    "D_A": 0.29398955663592863,
+                    "D_L": 0.6614765024308394,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41103975037452534,
+                    "x": 0.7714270664284054,
+                    "r": 0.7714270664284054,
+                    "t": 0.41175955086756394,
+                    "proper_age": 0.41175955086756394,
+                    "D_A": 0.3857135332151508,
+                    "D_L": 1.5428541328606031,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4610520971938365,
+                    "x": 1.0189379201670816,
+                    "r": 1.0189379201670816,
+                    "t": 0.3007297754163555,
+                    "proper_age": 0.3007297754163555,
+                    "D_A": 0.40757516806709176,
+                    "D_L": 2.5473448004193235,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.29155336774212776,
+                  "minimum_R_r": 0.39145192291821046,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365884e-05
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 1.4543394299372713e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.0,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.00987873929720904,
+                    "x": -0.009977451824365588,
+                    "r": 0.009977451824365588,
+                    "t": 0.9541714497197589,
+                    "proper_age": 0.9541714497197589,
+                    "D_A": 0.009878665172037239,
+                    "D_L": 0.010077226341995187,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08889128565072171,
+                    "x": -0.09770697478264363,
+                    "r": 0.09770697478264363,
+                    "t": 0.8709396826692415,
+                    "proper_age": 0.8709396826692415,
+                    "D_A": 0.0888245225321799,
+                    "D_L": 0.1074776722639377,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.299320302399267,
+                    "x": -0.44098433497611744,
+                    "r": 0.44098433497611744,
+                    "t": 0.6032408605530946,
+                    "proper_age": 0.6032408605530946,
+                    "D_A": 0.29398955620836803,
+                    "D_L": 0.6614765014688281,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41103975040986673,
+                    "x": -0.7714270663109596,
+                    "r": 0.7714270663109596,
+                    "t": 0.4117595509791605,
+                    "proper_age": 0.4117595509791605,
+                    "D_A": 0.3857135333810542,
+                    "D_L": 1.5428541335242167,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46105209726694657,
+                    "x": -1.0189379201075954,
+                    "r": 1.0189379201075954,
+                    "t": 0.30072977548265645,
+                    "proper_age": 0.30072977548265645,
+                    "D_A": 0.40757516827839957,
+                    "D_L": 2.5473448017399973,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27621470880235904,
+                  "minimum_R_r": 0.3770288464357874,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365885e-05
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.0,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297374203,
+                    "x": -0.009977451824240993,
+                    "r": 0.009977451824240993,
+                    "t": 0.9541714497199654,
+                    "proper_age": 0.9541714497199654,
+                    "D_A": 0.009878665172510341,
+                    "D_L": 0.0100772263424778,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565118587,
+                    "x": -0.09770697478344939,
+                    "r": 0.09770697478344939,
+                    "t": 0.8709396826677556,
+                    "proper_age": 0.8709396826677556,
+                    "D_A": 0.08882452253121403,
+                    "D_L": 0.107477672262769,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025460027,
+                    "x": -0.4409843349540074,
+                    "r": 0.4409843349540074,
+                    "t": 0.6032408605467348,
+                    "proper_age": 0.6032408605467348,
+                    "D_A": 0.29398955663592863,
+                    "D_L": 0.6614765024308394,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41103975037452534,
+                    "x": -0.7714270664284054,
+                    "r": 0.7714270664284054,
+                    "t": 0.41175955086756394,
+                    "proper_age": 0.41175955086756394,
+                    "D_A": 0.3857135332151508,
+                    "D_L": 1.5428541328606031,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4610520971938365,
+                    "x": -1.0189379201670816,
+                    "r": 1.0189379201670816,
+                    "t": 0.3007297754163555,
+                    "proper_age": 0.3007297754163555,
+                    "D_A": 0.40757516806709176,
+                    "D_L": 2.5473448004193235,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.29155336774212776,
+                  "minimum_R_r": 0.39145192291821046,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365884e-05
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 1.4543394299372713e-09
+          }
+        }
+      },
+      "0.1": {
+        "observer_offset_c_over_H0": 0.1,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.1,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376276,
+                    "x": 0.1099774518242404,
+                    "r": 0.1099774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515245,
+                    "D_L": 0.010077226342482802,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128610605046,
+                    "x": 0.19770697500296863,
+                    "r": 0.19770697500296863,
+                    "t": 0.8709396824049599,
+                    "proper_age": 0.8709396824049599,
+                    "D_A": 0.08882452314698215,
+                    "D_L": 0.10747767300784843,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.2993203024997428,
+                    "x": 0.5409843349798804,
+                    "r": 0.5409843349798804,
+                    "t": 0.6032408605526902,
+                    "proper_age": 0.6032408605526902,
+                    "D_A": 0.29398955648826264,
+                    "D_L": 0.6614765020985909,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.4110397504142142,
+                    "x": 0.8714270663119514,
+                    "r": 0.8714270663119514,
+                    "t": 0.4117595509805669,
+                    "proper_age": 0.4117595509805669,
+                    "D_A": 0.385713533415183,
+                    "D_L": 1.542854133660732,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5000000000000002,
+                    "affine_v": 0.461052097238907,
+                    "x": 1.1189379200528102,
+                    "r": 1.1189379200528102,
+                    "t": 0.3007297755097798,
+                    "proper_age": 0.3007297755097798,
+                    "D_A": 0.4075751681756925,
+                    "D_L": 2.5473448010980784,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2705901234823667,
+                  "minimum_R_r": 0.3716944473607727,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00011778590753899339
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.1,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376276,
+                    "x": 0.1099774518242404,
+                    "r": 0.1099774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565172572,
+                    "x": 0.19770697478369734,
+                    "r": 0.19770697478369734,
+                    "t": 0.8709396826674585,
+                    "proper_age": 0.8709396826674585,
+                    "D_A": 0.08882452253194772,
+                    "D_L": 0.10747767226365676,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.2993203025456889,
+                    "x": 0.5409843349538408,
+                    "r": 0.5409843349538408,
+                    "t": 0.6032408605468778,
+                    "proper_age": 0.6032408605468778,
+                    "D_A": 0.2939895566352583,
+                    "D_L": 0.6614765024293311,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999998,
+                    "affine_v": 0.4110397503741946,
+                    "x": 0.8714270664278545,
+                    "r": 0.8714270664278545,
+                    "t": 0.41175955086790816,
+                    "proper_age": 0.41175955086790816,
+                    "D_A": 0.3857135332143334,
+                    "D_L": 1.542854132857333,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.4610520971938447,
+                    "x": 1.1189379201670826,
+                    "r": 1.1189379201670826,
+                    "t": 0.30072977541635654,
+                    "proper_age": 0.30072977541635654,
+                    "D_A": 0.4075751680671241,
+                    "D_L": 2.5473448004195256,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.28956364391797706,
+                  "minimum_R_r": 0.3895907493962625,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.0001177859075389934
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.924151323247717e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.1,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376276,
+                    "x": 0.09002254817575961,
+                    "r": 0.09002254817575961,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515245,
+                    "D_L": 0.010077226342482802,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08889128610589782,
+                    "x": 0.002293024997103779,
+                    "r": 0.002293024997103779,
+                    "t": 0.8709396824050472,
+                    "proper_age": 0.8709396824050472,
+                    "D_A": 0.08882452314677781,
+                    "D_L": 0.10747767300760117,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.29932030249712455,
+                    "x": -0.3409843349819123,
+                    "r": 0.3409843349819123,
+                    "t": 0.6032408605507036,
+                    "proper_age": 0.6032408605507036,
+                    "D_A": 0.29398955647918473,
+                    "D_L": 0.6614765020781657,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4110397504138348,
+                    "x": -0.671427066312729,
+                    "r": 0.671427066312729,
+                    "t": 0.41175955097987343,
+                    "proper_age": 0.41175955097987343,
+                    "D_A": 0.38571353341402065,
+                    "D_L": 1.5428541336560826,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5000000000000002,
+                    "affine_v": 0.4610520972384639,
+                    "x": -0.918937920053061,
+                    "r": 0.918937920053061,
+                    "t": 0.3007297755094903,
+                    "proper_age": 0.3007297755094903,
+                    "D_A": 0.4075751681752541,
+                    "D_L": 2.547344801095338,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.10240561312801673,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2706440380783633,
+                  "minimum_R_r": 0.37174570259179235,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00011778590753899339
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.1,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376276,
+                    "x": 0.09002254817575961,
+                    "r": 0.09002254817575961,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565170999,
+                    "x": 0.002293025216310335,
+                    "r": 0.002293025216310335,
+                    "t": 0.8709396826674674,
+                    "proper_age": 0.8709396826674674,
+                    "D_A": 0.08882452253192664,
+                    "D_L": 0.10747767226363125,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025457241,
+                    "x": -0.3409843349538489,
+                    "r": 0.3409843349538489,
+                    "t": 0.6032408605468649,
+                    "proper_age": 0.6032408605468649,
+                    "D_A": 0.29398955663532333,
+                    "D_L": 0.6614765024294775,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41103975037440676,
+                    "x": -0.6714270664282068,
+                    "r": 0.6714270664282068,
+                    "t": 0.41175955086768434,
+                    "proper_age": 0.41175955086768434,
+                    "D_A": 0.38571353321486823,
+                    "D_L": 1.542854132859473,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999996,
+                    "affine_v": 0.46105209719383294,
+                    "x": -0.9189379201670902,
+                    "r": 0.9189379201670902,
+                    "t": 0.3007297754163488,
+                    "proper_age": 0.3007297754163488,
+                    "D_A": 0.40757516806708405,
+                    "D_L": 2.5473448004192747,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.10240561337271131,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2907070313621683,
+                  "minimum_R_r": 0.3906606093816833,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.0001177859075389934
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.9220880745139655e-09
+          }
+        }
+      },
+      "0.25": {
+        "observer_offset_c_over_H0": 0.25,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.25,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009878739297376302,
+                    "x": 0.2599774518242404,
+                    "r": 0.2599774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515275,
+                    "D_L": 0.010077226342482832,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999996,
+                    "affine_v": 0.08889128610693674,
+                    "x": 0.34770697500333814,
+                    "r": 0.34770697500333814,
+                    "t": 0.8709396824044892,
+                    "proper_age": 0.8709396824044892,
+                    "D_A": 0.08882452314800689,
+                    "D_L": 0.10747767300908831,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.4999999999999999,
+                    "affine_v": 0.29932030250302627,
+                    "x": 0.6909843349775938,
+                    "r": 0.6909843349775938,
+                    "t": 0.6032408605546005,
+                    "proper_age": 0.6032408605546005,
+                    "D_A": 0.2939895564994094,
+                    "D_L": 0.6614765021236712,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.41103975041422486,
+                    "x": 1.0214270663112195,
+                    "r": 1.0214270663112195,
+                    "t": 0.41175955098104694,
+                    "proper_age": 0.41175955098104694,
+                    "D_A": 0.3857135334161435,
+                    "D_L": 1.542854133664574,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4610520972389652,
+                    "x": 1.2689379200529052,
+                    "r": 1.2689379200529052,
+                    "t": 0.30072977550974145,
+                    "proper_age": 0.30072977550974145,
+                    "D_A": 0.4075751681757872,
+                    "D_L": 2.54734480109867,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2704934661887023,
+                  "minimum_R_r": 0.3716025517294473,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012004462150838929
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.25,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009878739297376302,
+                    "x": 0.2599774518242404,
+                    "r": 0.2599774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515275,
+                    "D_L": 0.010077226342482832,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565170322,
+                    "x": 0.34770697478368595,
+                    "r": 0.34770697478368595,
+                    "t": 0.870939682667472,
+                    "proper_age": 0.870939682667472,
+                    "D_A": 0.08882452253191603,
+                    "D_L": 0.10747767226361842,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.29932030254570774,
+                    "x": 0.6909843349538507,
+                    "r": 0.6909843349538507,
+                    "t": 0.6032408605468699,
+                    "proper_age": 0.6032408605468699,
+                    "D_A": 0.2939895566353013,
+                    "D_L": 0.6614765024294279,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.41103975037416246,
+                    "x": 1.0214270664278073,
+                    "r": 1.0214270664278073,
+                    "t": 0.4117595508679378,
+                    "proper_age": 0.4117595508679378,
+                    "D_A": 0.38571353321424584,
+                    "D_L": 1.5428541328569834,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.46105209719384627,
+                    "x": 1.2689379201670807,
+                    "r": 1.2689379201670807,
+                    "t": 0.30072977541635754,
+                    "proper_age": 0.30072977541635754,
+                    "D_A": 0.40757516806713023,
+                    "D_L": 2.547344800419564,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.28936983727819593,
+                  "minimum_R_r": 0.38940931332036255,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.0001200446215083893
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.93604428200995e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.25,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009878739297376302,
+                    "x": 0.2400225481757596,
+                    "r": 0.2400225481757596,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515275,
+                    "D_L": 0.010077226342482832,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08889128610692425,
+                    "x": 0.1522930249966676,
+                    "r": 0.1522930249966676,
+                    "t": 0.8709396824044964,
+                    "proper_age": 0.8709396824044964,
+                    "D_A": 0.08882452314799019,
+                    "D_L": 0.10747767300906814,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.4999999999999999,
+                    "affine_v": 0.29932030249187863,
+                    "x": -0.1909843349864076,
+                    "r": 0.1909843349864076,
+                    "t": 0.6032408605460462,
+                    "proper_age": 0.6032408605460462,
+                    "D_A": 0.2939895564600022,
+                    "D_L": 0.661476502035005,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.4110397504127868,
+                    "x": -0.5214270663147338,
+                    "r": 0.5214270663147338,
+                    "t": 0.41175955097798367,
+                    "proper_age": 0.41175955097798367,
+                    "D_A": 0.38571353341089964,
+                    "D_L": 1.5428541336435986,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.46105209723724605,
+                    "x": -0.7689379200540726,
+                    "r": 0.7689379200540726,
+                    "t": 0.3007297755084728,
+                    "proper_age": 0.3007297755084728,
+                    "D_A": 0.40757516817381245,
+                    "D_L": 2.5473448010863278,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.2666369635707694,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27073748543165693,
+                  "minimum_R_r": 0.37183453492547786,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012004462150838929
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.25,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009878739297376302,
+                    "x": 0.2400225481757596,
+                    "r": 0.2400225481757596,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515275,
+                    "D_L": 0.010077226342482832,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565170194,
+                    "x": 0.15229302521631466,
+                    "r": 0.15229302521631466,
+                    "t": 0.8709396826674728,
+                    "proper_age": 0.8709396826674728,
+                    "D_A": 0.08882452253191433,
+                    "D_L": 0.10747767226361636,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025465391,
+                    "x": -0.19098433495443498,
+                    "r": 0.19098433495443498,
+                    "t": 0.6032408605463621,
+                    "proper_age": 0.6032408605463621,
+                    "D_A": 0.293989556636945,
+                    "D_L": 0.6614765024331262,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.41103975037447904,
+                    "x": -0.5214270664283841,
+                    "r": 0.5214270664283841,
+                    "t": 0.4117595508675683,
+                    "proper_age": 0.4117595508675683,
+                    "D_A": 0.38571353321502205,
+                    "D_L": 1.5428541328600882,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.500000000000003,
+                    "affine_v": 0.4610520971938298,
+                    "x": -0.768937920167116,
+                    "r": 0.768937920167116,
+                    "t": 0.30072977541633056,
+                    "proper_age": 0.30072977541633056,
+                    "D_A": 0.4075751680670953,
+                    "D_L": 2.547344800419352,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.2666369641286492,
+                "diagnostics": {
+                  "minimum_proper_age": 0.29257276950355504,
+                  "minimum_R_r": 0.39240438031745334,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.0001200446215083893
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.935875777122438e-09
+          }
+        }
+      },
+      "0.5": {
+        "observer_offset_c_over_H0": 0.5,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.5,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376279,
+                    "x": 0.5099774518242404,
+                    "r": 0.5099774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999996,
+                    "affine_v": 0.08889128610704454,
+                    "x": 0.5977069750033756,
+                    "r": 0.5977069750033756,
+                    "t": 0.8709396824044345,
+                    "proper_age": 0.8709396824044345,
+                    "D_A": 0.08882452314808693,
+                    "D_L": 0.10747767300918516,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.29932030250413183,
+                    "x": 0.9409843349767608,
+                    "r": 0.9409843349767608,
+                    "t": 0.6032408605552992,
+                    "proper_age": 0.6032408605552992,
+                    "D_A": 0.2939895565032225,
+                    "D_L": 0.6614765021322506,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.41103975041422924,
+                    "x": 1.2714270663110452,
+                    "r": 1.2714270663110452,
+                    "t": 0.4117595509811556,
+                    "proper_age": 0.4117595509811556,
+                    "D_A": 0.38571353341635484,
+                    "D_L": 1.5428541336654193,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46105209723898377,
+                    "x": 1.5189379200529638,
+                    "r": 1.5189379200529638,
+                    "t": 0.3007297755097092,
+                    "proper_age": 0.3007297755097092,
+                    "D_A": 0.40757516817579104,
+                    "D_L": 2.547344801098694,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2704650954255182,
+                  "minimum_R_r": 0.3715755771402098,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012083714586656536
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.5,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376279,
+                    "x": 0.5099774518242404,
+                    "r": 0.5099774518242404,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08889128565169364,
+                    "x": 0.5977069747836813,
+                    "r": 0.5977069747836813,
+                    "t": 0.8709396826674777,
+                    "proper_age": 0.8709396826674777,
+                    "D_A": 0.08882452253190254,
+                    "D_L": 0.1074776722636021,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025457161,
+                    "x": 0.9409843349538546,
+                    "r": 0.9409843349538546,
+                    "t": 0.6032408605468668,
+                    "proper_age": 0.6032408605468668,
+                    "D_A": 0.29398955663532134,
+                    "D_L": 0.661476502429473,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41103975037414975,
+                    "x": 1.2714270664277894,
+                    "r": 1.2714270664277894,
+                    "t": 0.4117595508679495,
+                    "proper_age": 0.4117595508679495,
+                    "D_A": 0.3857135332142114,
+                    "D_L": 1.5428541328568457,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.46105209719384677,
+                    "x": 1.5189379201670803,
+                    "r": 1.5189379201670803,
+                    "t": 0.30072977541635826,
+                    "proper_age": 0.30072977541635826,
+                    "D_A": 0.4075751680671328,
+                    "D_L": 2.54734480041958,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.28929001575992386,
+                  "minimum_R_r": 0.3893345789391316,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012083714586656536
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.93709727615564e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.5,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376279,
+                    "x": 0.49002254817575963,
+                    "r": 0.49002254817575963,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.0888912861070431,
+                    "x": 0.4022930249966251,
+                    "r": 0.4022930249966251,
+                    "t": 0.8709396824044351,
+                    "proper_age": 0.8709396824044351,
+                    "D_A": 0.08882452314808491,
+                    "D_L": 0.10747767300918276,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2993203025041431,
+                    "x": 0.05901566502441589,
+                    "r": 0.05901566502441589,
+                    "t": 0.6032408605563134,
+                    "proper_age": 0.6032408605563134,
+                    "D_A": 0.2939895565051417,
+                    "D_L": 0.6614765021365688,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4110397504140515,
+                    "x": -0.27142706631090263,
+                    "r": 0.27142706631090263,
+                    "t": 0.41175955098118977,
+                    "proper_age": 0.41175955098118977,
+                    "D_A": 0.3857135334166346,
+                    "D_L": 1.5428541336665385,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4610520972388154,
+                    "x": -0.5189379200529394,
+                    "r": 0.5189379200529394,
+                    "t": 0.3007297755096805,
+                    "proper_age": 0.3007297755096805,
+                    "D_A": 0.4075751681759448,
+                    "D_L": 2.547344801099655,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.5790546057860152,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27043901126402803,
+                  "minimum_R_r": 0.3715507760382223,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012083714586656536
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.5,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": false,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878739297376279,
+                    "x": 0.49002254817575963,
+                    "r": 0.49002254817575963,
+                    "t": 0.9541714497199666,
+                    "proper_age": 0.9541714497199666,
+                    "D_A": 0.009878665172515243,
+                    "D_L": 0.0100772263424828,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.0888912856516935,
+                    "x": 0.4022930252163189,
+                    "r": 0.4022930252163189,
+                    "t": 0.8709396826674777,
+                    "proper_age": 0.8709396826674777,
+                    "D_A": 0.08882452253190237,
+                    "D_L": 0.10747767226360189,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.29932030254596287,
+                    "x": 0.05901566504603638,
+                    "r": 0.05901566504603638,
+                    "t": 0.6032408605467655,
+                    "proper_age": 0.6032408605467655,
+                    "D_A": 0.29398955663584636,
+                    "D_L": 0.6614765024306544,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.4110397503744212,
+                    "x": -0.27142706642823206,
+                    "r": 0.27142706642823206,
+                    "t": 0.4117595508676683,
+                    "proper_age": 0.4117595508676683,
+                    "D_A": 0.3857135332149126,
+                    "D_L": 1.5428541328596503,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.46105209719383156,
+                    "x": -0.5189379201670887,
+                    "r": 0.5189379201670887,
+                    "t": 0.3007297754163493,
+                    "proper_age": 0.3007297754163493,
+                    "D_A": 0.40757516806708727,
+                    "D_L": 2.5473448004192956,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.5790546070031639,
+                "diagnostics": {
+                  "minimum_proper_age": 0.29080375404504616,
+                  "minimum_R_r": 0.3907510694918197,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 0.00012083714586656536
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 473
+              }
+            },
+            "max_relative_change_on_refinement": 6.937076874797609e-09
+          }
+        }
+      }
+    },
+    "nonuniform_fixture": {
+      "0": {
+        "observer_offset_c_over_H0": 0.0,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.0,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.010000000000000002,
+                    "affine_v": 0.009878752744234293,
+                    "x": 0.009977435612096033,
+                    "r": 0.009977435612096033,
+                    "t": 0.9541714361719545,
+                    "proper_age": 0.9541744223513245,
+                    "D_A": 0.009878678619117872,
+                    "D_L": 0.010077240059362141,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08890406518143747,
+                    "x": 0.0976933859156875,
+                    "r": 0.0976933859156875,
+                    "t": 0.8709259489321176,
+                    "proper_age": 0.8712095620586541,
+                    "D_A": 0.08883730108763899,
+                    "D_L": 0.1074931343160432,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.3003257458344458,
+                    "x": 0.4404367162945588,
+                    "r": 0.4404367162945588,
+                    "t": 0.6018774167546439,
+                    "proper_age": 0.606751462461805,
+                    "D_A": 0.29497376142543735,
+                    "D_L": 0.6636909632072341,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41478346975191055,
+                    "x": 0.7712249793593299,
+                    "r": 0.7712249793593299,
+                    "t": 0.4055866806321646,
+                    "proper_age": 0.41677540252677286,
+                    "D_A": 0.38901557506797574,
+                    "D_L": 1.556062300271903,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46718003780310474,
+                    "x": 1.0210010571260029,
+                    "r": 1.0210010571260029,
+                    "t": 0.28922592372393724,
+                    "proper_age": 0.3045376324621164,
+                    "D_A": 0.4120052141999923,
+                    "D_L": 2.575032588749952,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27486520539091774,
+                  "minimum_R_r": 0.38983808818017873,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365885e-05
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.0,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878752744398903,
+                    "x": 0.009977435612000683,
+                    "r": 0.009977435612000683,
+                    "t": 0.9541714361721152,
+                    "proper_age": 0.9541744223514851,
+                    "D_A": 0.009878678619563735,
+                    "D_L": 0.010077240059816967,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999995,
+                    "affine_v": 0.08890406518225077,
+                    "x": 0.09769338591653312,
+                    "r": 0.09769338591653312,
+                    "t": 0.8709259489306249,
+                    "proper_age": 0.8712095620571663,
+                    "D_A": 0.08883730108734293,
+                    "D_L": 0.10749313431568493,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.4999999999999999,
+                    "affine_v": 0.3003257460187357,
+                    "x": 0.440436716291858,
+                    "r": 0.440436716291858,
+                    "t": 0.6018774167381523,
+                    "proper_age": 0.6067514624452633,
+                    "D_A": 0.2949737619481768,
+                    "D_L": 0.6636909643833978,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4147834697105988,
+                    "x": 0.771224979457485,
+                    "r": 0.771224979457485,
+                    "t": 0.4055866805284047,
+                    "proper_age": 0.4167754024247988,
+                    "D_A": 0.38901557488335,
+                    "D_L": 1.5560622995334,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4671800377549251,
+                    "x": 1.0210010572313462,
+                    "r": 1.0210010572313462,
+                    "t": 0.2892259236321092,
+                    "proper_age": 0.30453763237183534,
+                    "D_A": 0.4120052140846058,
+                    "D_L": 2.575032588028786,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2898799200193609,
+                  "minimum_R_r": 0.4038803853985456,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365884e-05
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 1.772155694578064e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.0,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.010000000000000002,
+                    "affine_v": 0.009878752744234293,
+                    "x": -0.009977435612096033,
+                    "r": 0.009977435612096033,
+                    "t": 0.9541714361719545,
+                    "proper_age": 0.9541744223513245,
+                    "D_A": 0.009878678619117872,
+                    "D_L": 0.010077240059362141,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.08890406518143747,
+                    "x": -0.0976933859156875,
+                    "r": 0.0976933859156875,
+                    "t": 0.8709259489321176,
+                    "proper_age": 0.8712095620586541,
+                    "D_A": 0.08883730108763899,
+                    "D_L": 0.1074931343160432,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.3003257458344458,
+                    "x": -0.4404367162945588,
+                    "r": 0.4404367162945588,
+                    "t": 0.6018774167546439,
+                    "proper_age": 0.606751462461805,
+                    "D_A": 0.29497376142543735,
+                    "D_L": 0.6636909632072341,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41478346975191055,
+                    "x": -0.7712249793593299,
+                    "r": 0.7712249793593299,
+                    "t": 0.4055866806321646,
+                    "proper_age": 0.41677540252677286,
+                    "D_A": 0.38901557506797574,
+                    "D_L": 1.556062300271903,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46718003780310474,
+                    "x": -1.0210010571260029,
+                    "r": 1.0210010571260029,
+                    "t": 0.28922592372393724,
+                    "proper_age": 0.3045376324621164,
+                    "D_A": 0.4120052141999923,
+                    "D_L": 2.575032588749952,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27486520539091774,
+                  "minimum_R_r": 0.38983808818017873,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365885e-05
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.0,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009878752744398903,
+                    "x": -0.009977435612000683,
+                    "r": 0.009977435612000683,
+                    "t": 0.9541714361721152,
+                    "proper_age": 0.9541744223514851,
+                    "D_A": 0.009878678619563735,
+                    "D_L": 0.010077240059816967,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999995,
+                    "affine_v": 0.08890406518225077,
+                    "x": -0.09769338591653312,
+                    "r": 0.09769338591653312,
+                    "t": 0.8709259489306249,
+                    "proper_age": 0.8712095620571663,
+                    "D_A": 0.08883730108734293,
+                    "D_L": 0.10749313431568493,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.4999999999999999,
+                    "affine_v": 0.3003257460187357,
+                    "x": -0.440436716291858,
+                    "r": 0.440436716291858,
+                    "t": 0.6018774167381523,
+                    "proper_age": 0.6067514624452633,
+                    "D_A": 0.2949737619481768,
+                    "D_L": 0.6636909643833978,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4147834697105988,
+                    "x": -0.771224979457485,
+                    "r": 0.771224979457485,
+                    "t": 0.4055866805284047,
+                    "proper_age": 0.4167754024247988,
+                    "D_A": 0.38901557488335,
+                    "D_L": 1.5560622995334,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4671800377549251,
+                    "x": -1.0210010572313462,
+                    "r": 1.0210010572313462,
+                    "t": 0.2892259236321092,
+                    "proper_age": 0.30453763237183534,
+                    "D_A": 0.4120052140846058,
+                    "D_L": 2.575032588028786,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2898799200193609,
+                  "minimum_R_r": 0.4038803853985456,
+                  "minimum_scaled_density_8piG": 0.8999999999999999,
+                  "minimum_dz_dv": 1.0,
+                  "minimum_post_origin_D_A": 8.082493025365884e-05
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 1.772155694578064e-09
+          }
+        }
+      },
+      "0.1": {
+        "observer_offset_c_over_H0": 0.1,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.1,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009883114800299424,
+                    "x": 0.10997214981488555,
+                    "r": 0.10997214981488555,
+                    "t": 0.9541670516721754,
+                    "proper_age": 0.9545255324628044,
+                    "D_A": 0.009883040697455657,
+                    "D_L": 0.010081689815474516,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.0889791128432801,
+                    "x": 0.19761072874951857,
+                    "r": 0.19761072874951857,
+                    "t": 0.8708465913241101,
+                    "proper_age": 0.8719740635375509,
+                    "D_A": 0.08891236649022977,
+                    "D_L": 0.10758396345317803,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.3009832954226835,
+                    "x": 0.5399780680251083,
+                    "r": 0.5399780680251083,
+                    "t": 0.6010385478465021,
+                    "proper_age": 0.6078111166246527,
+                    "D_A": 0.29562477738768167,
+                    "D_L": 0.6651557491222837,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4158135513213331,
+                    "x": 0.8707654600322435,
+                    "r": 0.8707654600322435,
+                    "t": 0.40411800576721013,
+                    "proper_age": 0.4170554157898867,
+                    "D_A": 0.3899929065544062,
+                    "D_L": 1.5599716262176249,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4682412364031397,
+                    "x": 1.1205587953677396,
+                    "r": 1.1205587953677396,
+                    "t": 0.28769427063279324,
+                    "proper_age": 0.3043943467901747,
+                    "D_A": 0.41297538001087936,
+                    "D_L": 2.581096125067996,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2694740176309972,
+                  "minimum_R_r": 0.3843984593773411,
+                  "minimum_scaled_density_8piG": 0.8986699236223051,
+                  "minimum_dz_dv": 0.9996021073935579,
+                  "minimum_post_origin_D_A": 0.00011780967404228742
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.1,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009883114800299424,
+                    "x": 0.10997214981488555,
+                    "r": 0.10997214981488555,
+                    "t": 0.9541670516721754,
+                    "proper_age": 0.9545255324628044,
+                    "D_A": 0.009883040697455657,
+                    "D_L": 0.010081689815474516,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.0889791124109923,
+                    "x": 0.19761072854342232,
+                    "r": 0.19761072854342232,
+                    "t": 0.8708465915726971,
+                    "proper_age": 0.8719740637838744,
+                    "D_A": 0.08891236590027826,
+                    "D_L": 0.10758396273933671,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.3009832954264188,
+                    "x": 0.5399780680531581,
+                    "r": 0.5399780680531581,
+                    "t": 0.6010385477965617,
+                    "proper_age": 0.6078111165752571,
+                    "D_A": 0.29562477736762915,
+                    "D_L": 0.6651557490771656,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41581355107458906,
+                    "x": 0.8707654597646765,
+                    "r": 0.8707654597646765,
+                    "t": 0.4041180058975414,
+                    "proper_age": 0.4170554159156959,
+                    "D_A": 0.3899929059016462,
+                    "D_L": 1.5599716236065848,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999996,
+                    "affine_v": 0.4682412363513688,
+                    "x": 1.1205587954732703,
+                    "r": 1.1205587954732703,
+                    "t": 0.2876942705408432,
+                    "proper_age": 0.3043943466996191,
+                    "D_A": 0.41297537986689264,
+                    "D_L": 2.581096124168078,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2884617223513239,
+                  "minimum_R_r": 0.4023046075277883,
+                  "minimum_scaled_density_8piG": 0.8986699236223051,
+                  "minimum_dz_dv": 0.9996021073935579,
+                  "minimum_post_origin_D_A": 0.00011780967404228748
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.635201950295487e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.1,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009882334763509372,
+                    "x": 0.09002690698416212,
+                    "r": 0.09002690698416212,
+                    "t": 0.9541678369074645,
+                    "proper_age": 0.9544090274154615,
+                    "D_A": 0.009882260656693946,
+                    "D_L": 0.010080894095893494,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.0889043729729847,
+                    "x": 0.002308333461660539,
+                    "r": 0.002308333461660539,
+                    "t": 0.870926277263177,
+                    "proper_age": 0.8709264371144263,
+                    "D_A": 0.08883761042400572,
+                    "D_L": 0.10749350861304693,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2998406335794347,
+                    "x": -0.34072471462677706,
+                    "r": 0.34072471462677706,
+                    "t": 0.6025224220192118,
+                    "proper_age": 0.6056429495212559,
+                    "D_A": 0.2944950253908725,
+                    "D_L": 0.6626138071294632,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.4138242941524488,
+                    "x": -0.6714999837636106,
+                    "r": 0.6714999837636106,
+                    "t": 0.4070398674884969,
+                    "proper_age": 0.41636322046806956,
+                    "D_A": 0.3881182559425311,
+                    "D_L": 1.5524730237701243,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46613027427631876,
+                    "x": -0.9212061440507809,
+                    "r": 0.9212061440507809,
+                    "t": 0.290873478228278,
+                    "proper_age": 0.3046451632316171,
+                    "D_A": 0.41107354353766057,
+                    "D_L": 2.5692096471103785,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.1024216676102376,
+                "diagnostics": {
+                  "minimum_proper_age": 0.26854070831042115,
+                  "minimum_R_r": 0.38402721024889336,
+                  "minimum_scaled_density_8piG": 0.8986699236223051,
+                  "minimum_dz_dv": 0.9996021073935579,
+                  "minimum_post_origin_D_A": 0.00011780967404228742
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.1,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009882334763509372,
+                    "x": 0.09002690698416212,
+                    "r": 0.09002690698416212,
+                    "t": 0.9541678369074645,
+                    "proper_age": 0.9544090274154615,
+                    "D_A": 0.009882260656693946,
+                    "D_L": 0.010080894095893494,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08890437254101365,
+                    "x": 0.002308333666109219,
+                    "r": 0.002308333666109219,
+                    "t": 0.8709262775110131,
+                    "proper_age": 0.8709264373622908,
+                    "D_A": 0.08883760983273546,
+                    "D_L": 0.10749350789760992,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.2998406335851033,
+                    "x": -0.34072471465404136,
+                    "r": 0.34072471465404136,
+                    "t": 0.6025224219701595,
+                    "proper_age": 0.605642949472651,
+                    "D_A": 0.2944950253758491,
+                    "D_L": 0.6626138070956604,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.4138242938624367,
+                    "x": -0.6714999834153277,
+                    "r": 0.6714999834153277,
+                    "t": 0.4070398676690635,
+                    "proper_age": 0.41636322064197046,
+                    "D_A": 0.3881182551921402,
+                    "D_L": 1.5524730207685609,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5000000000000002,
+                    "affine_v": 0.4661302742240784,
+                    "x": -0.921206144157958,
+                    "r": 0.921206144157958,
+                    "t": 0.2908734781358075,
+                    "proper_age": 0.30464516314088,
+                    "D_A": 0.4110735433827408,
+                    "D_L": 2.5692096461421303,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.10242166784265067,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2885662763144632,
+                  "minimum_R_r": 0.4026879490502204,
+                  "minimum_scaled_density_8piG": 0.8986699236223051,
+                  "minimum_dz_dv": 0.9996021073935579,
+                  "minimum_post_origin_D_A": 0.00011780967404228748
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.655629992722469e-09
+          }
+        }
+      },
+      "0.25": {
+        "observer_offset_c_over_H0": 0.25,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.25,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009902312962563758,
+                    "x": 0.25994878129598337,
+                    "r": 0.25994878129598337,
+                    "t": 0.9541477568809567,
+                    "proper_age": 0.9560466437640305,
+                    "D_A": 0.00990223896778244,
+                    "D_L": 0.010101273971034866,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08919897127296017,
+                    "x": 0.3473647127925467,
+                    "r": 0.3473647127925467,
+                    "t": 0.8706152754106802,
+                    "proper_age": 0.8738453898641423,
+                    "D_A": 0.08913229459731749,
+                    "D_L": 0.10785007646275417,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.30210462226123974,
+                    "x": 0.6891125363115891,
+                    "r": 0.6891125363115891,
+                    "t": 0.5996484768628548,
+                    "proper_age": 0.6093077850242969,
+                    "D_A": 0.2967389425996973,
+                    "D_L": 0.6676626208493189,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.41731492261433933,
+                    "x": 1.0198836151860329,
+                    "r": 1.0198836151860329,
+                    "t": 0.40209235848238184,
+                    "proper_age": 0.41738764809864204,
+                    "D_A": 0.3914403548516415,
+                    "D_L": 1.565761419406566,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5000000000000002,
+                    "affine_v": 0.4697199456915161,
+                    "x": 1.2696422054485659,
+                    "r": 1.2696422054485659,
+                    "t": 0.2857264139663119,
+                    "proper_age": 0.3042409240808418,
+                    "D_A": 0.4143745193995836,
+                    "D_L": 2.5898407462473974,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27015673165519133,
+                  "minimum_R_r": 0.3842963871230769,
+                  "minimum_scaled_density_8piG": 0.8922881084390648,
+                  "minimum_dz_dv": 0.9977259791603729,
+                  "minimum_post_origin_D_A": 0.00012018153243882386
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.25,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009902312962563758,
+                    "x": 0.25994878129598337,
+                    "r": 0.25994878129598337,
+                    "t": 0.9541477568809567,
+                    "proper_age": 0.9560466437640305,
+                    "D_A": 0.009902238967782442,
+                    "D_L": 0.010101273971034868,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08919897084038711,
+                    "x": 0.3473647125859332,
+                    "r": 0.3473647125859332,
+                    "t": 0.8706152756593893,
+                    "proper_age": 0.8738453901094226,
+                    "D_A": 0.08913229400791543,
+                    "D_L": 0.1078500757495777,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.3021046222656757,
+                    "x": 0.6891125363361159,
+                    "r": 0.6891125363361159,
+                    "t": 0.5996484768153629,
+                    "proper_age": 0.6093077849772712,
+                    "D_A": 0.2967389425847009,
+                    "D_L": 0.667662620815577,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41731492241119805,
+                    "x": 1.0198836149977322,
+                    "r": 1.0198836149977322,
+                    "t": 0.4020923585620688,
+                    "proper_age": 0.4173876481755607,
+                    "D_A": 0.39144035429466595,
+                    "D_L": 1.5657614171786638,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.4697199456408037,
+                    "x": 1.2696422055533938,
+                    "r": 1.2696422055533938,
+                    "t": 0.28572641387456005,
+                    "proper_age": 0.3042409239902605,
+                    "D_A": 0.41437451926414437,
+                    "D_L": 2.5898407454009025,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.29066673925143843,
+                  "minimum_R_r": 0.40371059811804405,
+                  "minimum_scaled_density_8piG": 0.8922881084390648,
+                  "minimum_dz_dv": 0.9977259791603729,
+                  "minimum_post_origin_D_A": 0.0001201815324388239
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 497
+              }
+            },
+            "max_relative_change_on_refinement": 6.612665510444462e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.25,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.010000000000000002,
+                    "affine_v": 0.009900682540609381,
+                    "x": 0.24004923343325932,
+                    "r": 0.24004923343325932,
+                    "t": 0.9541493981689281,
+                    "proper_age": 0.9557839201083135,
+                    "D_A": 0.00990060853594241,
+                    "D_L": 0.010099610767514852,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.0890421460882574,
+                    "x": 0.15246427306571655,
+                    "r": 0.15246427306571655,
+                    "t": 0.8707824865301289,
+                    "proper_age": 0.8714640050278528,
+                    "D_A": 0.0889754216587497,
+                    "D_L": 0.10766026020708716,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.29958831194176955,
+                    "x": -0.19074851681482488,
+                    "r": 0.19074851681482488,
+                    "t": 0.6029252961583583,
+                    "proper_age": 0.6039785243539826,
+                    "D_A": 0.29424896770944864,
+                    "D_L": 0.6620601773462594,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.4127135365762142,
+                    "x": -0.521466606592236,
+                    "r": 0.521466606592236,
+                    "t": 0.4089226220145277,
+                    "proper_age": 0.4153363705617827,
+                    "D_A": 0.3871062131449857,
+                    "D_L": 1.548424852579943,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5000000000000002,
+                    "affine_v": 0.46473014459483947,
+                    "x": -0.7709290463384028,
+                    "r": 0.7709290463384028,
+                    "t": 0.2933887092127398,
+                    "proper_age": 0.30457204641579533,
+                    "D_A": 0.4098948481553169,
+                    "D_L": 2.5618428009707306,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.26687224298502144,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2679030552766071,
+                  "minimum_R_r": 0.3831431936682866,
+                  "minimum_scaled_density_8piG": 0.8922881084390648,
+                  "minimum_dz_dv": 0.9977259791603729,
+                  "minimum_post_origin_D_A": 0.00012018153243882386
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.25,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.00990068254060938,
+                    "x": 0.24004923343325935,
+                    "r": 0.24004923343325935,
+                    "t": 0.9541493981689281,
+                    "proper_age": 0.9557839201083135,
+                    "D_A": 0.009900608535942408,
+                    "D_L": 0.01009961076751485,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08904214565176709,
+                    "x": 0.15246427327266793,
+                    "r": 0.15246427327266793,
+                    "t": 0.8707824867799205,
+                    "proper_age": 0.8714640052794526,
+                    "D_A": 0.08897542106164495,
+                    "D_L": 0.1076602594845904,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.2995883119546314,
+                    "x": -0.19074851683058286,
+                    "r": 0.19074851683058286,
+                    "t": 0.6029252961192586,
+                    "proper_age": 0.6039785243150507,
+                    "D_A": 0.294248967724404,
+                    "D_L": 0.6620601773799091,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.41271353628522406,
+                    "x": -0.5214666062362465,
+                    "r": 0.5214666062362465,
+                    "t": 0.4089226221989166,
+                    "proper_age": 0.4153363707392868,
+                    "D_A": 0.3871062123912887,
+                    "D_L": 1.5484248495651547,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.46473014454314915,
+                    "x": -0.7709290464452915,
+                    "r": 0.7709290464452915,
+                    "t": 0.29338870912129356,
+                    "proper_age": 0.3045720463262942,
+                    "D_A": 0.4098948479960882,
+                    "D_L": 2.5618427999755515,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.26687224383839653,
+                "diagnostics": {
+                  "minimum_proper_age": 0.28951908315374714,
+                  "minimum_R_r": 0.40298104465764045,
+                  "minimum_scaled_density_8piG": 0.8922881084390648,
+                  "minimum_dz_dv": 0.9977259791603729,
+                  "minimum_post_origin_D_A": 0.0001201815324388239
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 485
+              }
+            },
+            "max_relative_change_on_refinement": 6.710895555382086e-09
+          }
+        }
+      },
+      "0.5": {
+        "observer_offset_c_over_H0": 0.5,
+        "directions": {
+          "outward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.5,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009948798450464612,
+                    "x": 0.5098914209710452,
+                    "r": 0.5098914209710452,
+                    "t": 0.9541010389504722,
+                    "proper_age": 0.9602913122136684,
+                    "D_A": 0.009948724817370204,
+                    "D_L": 0.010148694186199344,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.08965641426796714,
+                    "x": 0.5968424948123794,
+                    "r": 0.5968424948123794,
+                    "t": 0.8701351574471203,
+                    "proper_age": 0.8780148681986337,
+                    "D_A": 0.08958998942627923,
+                    "D_L": 0.10840388720579788,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.30377443008480337,
+                    "x": 0.9376967570517902,
+                    "r": 0.9376967570517902,
+                    "t": 0.5976313982681793,
+                    "proper_age": 0.6116677970514279,
+                    "D_A": 0.29840997388009144,
+                    "D_L": 0.6714224412302058,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 0.9999999999999999,
+                    "affine_v": 0.4192794341273282,
+                    "x": 1.2684274836173477,
+                    "r": 1.2684274836173477,
+                    "t": 0.39959307863945087,
+                    "proper_age": 0.4180940159026616,
+                    "D_A": 0.3933937634814994,
+                    "D_L": 1.5735750539259976,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999996,
+                    "affine_v": 0.47157802910246854,
+                    "x": 1.5180698535555353,
+                    "r": 1.5180698535555353,
+                    "t": 0.28347154674297753,
+                    "proper_age": 0.30439311658780993,
+                    "D_A": 0.4162562316159961,
+                    "D_L": 2.601601447599975,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.27139965604461425,
+                  "minimum_R_r": 0.38396303590703357,
+                  "minimum_scaled_density_8piG": 0.8755831748088593,
+                  "minimum_dz_dv": 0.9931213341342459,
+                  "minimum_post_origin_D_A": 0.00012125371336626157
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.5,
+                "direction": "outward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.01,
+                    "affine_v": 0.009948798450464612,
+                    "x": 0.5098914209710452,
+                    "r": 0.5098914209710452,
+                    "t": 0.9541010389504722,
+                    "proper_age": 0.9602913122136684,
+                    "D_A": 0.009948724817370204,
+                    "D_L": 0.010148694186199344,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999999,
+                    "affine_v": 0.0896564138310638,
+                    "x": 0.5968424946052553,
+                    "r": 0.5968424946052553,
+                    "t": 0.8701351576981787,
+                    "proper_age": 0.8780148684456595,
+                    "D_A": 0.08958998883155742,
+                    "D_L": 0.10840388648618449,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5000000000000001,
+                    "affine_v": 0.3037744300939955,
+                    "x": 0.937696757066055,
+                    "r": 0.937696757066055,
+                    "t": 0.5976313982286912,
+                    "proper_age": 0.611667797012167,
+                    "D_A": 0.29840997388784557,
+                    "D_L": 0.6714224412476525,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.4192794339965287,
+                    "x": 1.268427483561899,
+                    "r": 1.268427483561899,
+                    "t": 0.39959307863346505,
+                    "proper_age": 0.41809401589605577,
+                    "D_A": 0.3933937630806864,
+                    "D_L": 1.5735750523227456,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.4715780290534469,
+                    "x": 1.5180698536609813,
+                    "r": 1.5180698536609813,
+                    "t": 0.28347154665084784,
+                    "proper_age": 0.30439311649655976,
+                    "D_A": 0.4162562314915131,
+                    "D_L": 2.601601446821957,
+                    "crossed_center_by_target": false
+                  }
+                ],
+                "crossed_center_by_final_redshift": false,
+                "center_crossing_redshift": null,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2919419800971164,
+                  "minimum_R_r": 0.4034553592316252,
+                  "minimum_scaled_density_8piG": 0.8755831748088593,
+                  "minimum_dz_dv": 0.9931213341342459,
+                  "minimum_post_origin_D_A": 0.00012125371336626157
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 497
+              }
+            },
+            "max_relative_change_on_refinement": 6.6382619661969115e-09
+          },
+          "inward": {
+            "tolerance_runs": {
+              "standard": {
+                "observer_x": 0.5,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-08,
+                "atol": 1e-10,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009946969289420548,
+                    "x": 0.49010630490881646,
+                    "r": 0.49010630490881646,
+                    "t": 0.954102880302546,
+                    "proper_age": 0.9599133151977015,
+                    "D_A": 0.009946895638622912,
+                    "D_L": 0.010146828240959234,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999996,
+                    "affine_v": 0.08947881728269327,
+                    "x": 0.40295968187840037,
+                    "r": 0.40295968187840037,
+                    "t": 0.8703245371199773,
+                    "proper_age": 0.874515343743057,
+                    "D_A": 0.08941227968552731,
+                    "D_L": 0.10818885841948803,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.5,
+                    "affine_v": 0.30052868288564716,
+                    "x": 0.06021008030663925,
+                    "r": 0.06021008030663925,
+                    "t": 0.6018894446412336,
+                    "proper_age": 0.6019978094045827,
+                    "D_A": 0.29518574610172754,
+                    "D_L": 0.664167928728887,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0,
+                    "affine_v": 0.4123162958205259,
+                    "x": -0.2703081760464643,
+                    "r": 0.2703081760464643,
+                    "t": 0.41024919783164626,
+                    "proper_age": 0.4122919372896601,
+                    "D_A": 0.38683371347520634,
+                    "D_L": 1.5473348539008254,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.5,
+                    "affine_v": 0.4633847184646078,
+                    "x": -0.5189148486573382,
+                    "r": 0.5189148486573382,
+                    "t": 0.29681519601899337,
+                    "proper_age": 0.30317961172955393,
+                    "D_A": 0.4089972815003775,
+                    "D_L": 2.5562330093773595,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.5806824504967141,
+                "diagnostics": {
+                  "minimum_proper_age": 0.26657654074432346,
+                  "minimum_R_r": 0.3792920145516497,
+                  "minimum_scaled_density_8piG": 0.8755831748088593,
+                  "minimum_dz_dv": 0.9931213341342459,
+                  "minimum_post_origin_D_A": 0.00012125371336626157
+                },
+                "integration_steps": 11,
+                "rhs_evaluations": 248
+              },
+              "tight": {
+                "observer_x": 0.5,
+                "direction": "inward",
+                "omega_m": 0.3,
+                "nonuniform_bang_time": true,
+                "rtol": 1e-11,
+                "atol": 1e-13,
+                "distances": [
+                  {
+                    "z": 0.01,
+                    "actual_z": 0.009999999999999998,
+                    "affine_v": 0.009946969289420548,
+                    "x": 0.49010630490881646,
+                    "r": 0.49010630490881646,
+                    "t": 0.954102880302546,
+                    "proper_age": 0.9599133151977015,
+                    "D_A": 0.009946895638622912,
+                    "D_L": 0.010146828240959234,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.1,
+                    "actual_z": 0.09999999999999998,
+                    "affine_v": 0.0894788168230884,
+                    "x": 0.40295968209741634,
+                    "r": 0.40295968209741634,
+                    "t": 0.8703245373848043,
+                    "proper_age": 0.8745153440118032,
+                    "D_A": 0.08941227906254946,
+                    "D_L": 0.10818885766568487,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 0.5,
+                    "actual_z": 0.49999999999999994,
+                    "affine_v": 0.3005286829218276,
+                    "x": 0.06021008031146514,
+                    "r": 0.06021008031146514,
+                    "t": 0.6018894446187368,
+                    "proper_age": 0.6019978093821032,
+                    "D_A": 0.29518574620413124,
+                    "D_L": 0.6641679289592953,
+                    "crossed_center_by_target": false
+                  },
+                  {
+                    "z": 1.0,
+                    "actual_z": 1.0000000000000002,
+                    "affine_v": 0.41231629559758515,
+                    "x": -0.2703081758182168,
+                    "r": 0.2703081758182168,
+                    "t": 0.4102491979384158,
+                    "proper_age": 0.4122919373932148,
+                    "D_A": 0.3868337128747448,
+                    "D_L": 1.547334851498979,
+                    "crossed_center_by_target": true
+                  },
+                  {
+                    "z": 1.5,
+                    "actual_z": 1.4999999999999998,
+                    "affine_v": 0.4633847184091557,
+                    "x": -0.5189148487662587,
+                    "r": 0.5189148487662587,
+                    "t": 0.29681519593104533,
+                    "proper_age": 0.3031796116437109,
+                    "D_A": 0.4089972813355652,
+                    "D_L": 2.556233008347282,
+                    "crossed_center_by_target": true
+                  }
+                ],
+                "crossed_center_by_final_redshift": true,
+                "center_crossing_redshift": 0.5806824516542944,
+                "diagnostics": {
+                  "minimum_proper_age": 0.2872253500295033,
+                  "minimum_R_r": 0.3976323481907308,
+                  "minimum_scaled_density_8piG": 0.8755831748088593,
+                  "minimum_dz_dv": 0.9931213341342459,
+                  "minimum_post_origin_D_A": 0.00012125371336626157
+                },
+                "integration_steps": 22,
+                "rhs_evaluations": 473
+              }
+            },
+            "max_relative_change_on_refinement": 6.967474978902538e-09
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "A two-axis contrast is not a fitted dipole, observer-position estimate, or empirical result.",
+    "General angular predictions require rays away from the symmetry axis and their own optical calculation.",
+    "The nonuniform bang-time profile is a decaying-mode computational fixture, not a cosmological viability claim."
+  ]
+}
