@@ -1,0 +1,407 @@
+{
+  "schema": "asap-ltb-survey-sensitivity/1",
+  "scope": "metadata and STAT+SYS covariance only; synthetic unit-template expected signal, no observed distance outcomes",
+  "units": {
+    "template": "magnitude contrast 5*log10(D_L_fixture/D_L_homogeneous)",
+    "distance": "c=H0=1 archive units"
+  },
+  "sample": {
+    "rows": 953,
+    "distinct_CID_count": 953,
+    "repeat_rows_retained": true,
+    "redshift_range_inclusive": [
+      0.1,
+      1.5
+    ],
+    "redshift_bin_starts": [
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "survey_sky_cell_count": 21,
+    "excluded_source_rows": 748,
+    "covariance_positive_definite": true
+  },
+  "archive_interpolation": {
+    "redshift_knots": [
+      0.1,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "alpha_degrees_knots": [
+      0.0,
+      2.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      178.0,
+      180.0
+    ],
+    "angular_coordinate": "cos(alpha)",
+    "interpolated_quantity": "5*log10(D_L_nonuniform_fixture/D_L_homogeneous)",
+    "offaxis_angular_half_step_radians": 5E-05,
+    "axial_endpoints": "P-0018 tight outward at alpha=0 and inward at alpha=180 degrees",
+    "extrapolation": "blocked"
+  },
+  "nuisance_models": {
+    "primary": "one indicator per observed IDSURVEY x equatorial Cartesian octant cell plus one per occupied redshift bin",
+    "restrictive": "primary nuisance plus x/zHD, y/zHD, z/zHD fixed velocity-dipole columns",
+    "orthogonalization": "Cholesky whitening followed by SVD with max(matrix dimensions)*machine epsilon*largest singular value tolerance"
+  },
+  "power_definition": {
+    "test": "single fixed unit-amplitude template; chi-square with 1 degree of freedom",
+    "two_sided_tail_probability": 0.01,
+    "power_gate": 0.8,
+    "noncentrality": "projected squared whitened norm of unit fixture"
+  },
+  "directions": [
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "+X",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.007812897115946288,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 1.1369582755821817,
+        "projected_squared_norm": 0.09211078852654497,
+        "unit_fixture_noncentrality": 0.09211078852654497,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.01352586648717085
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 1.1369582755821817,
+        "projected_squared_norm": 0.08154774860268188,
+        "unit_fixture_noncentrality": 0.08154774860268188,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.013111925298968092
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "-X",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.006299203382789594,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.7436782730632394,
+        "projected_squared_norm": 0.07373105043281922,
+        "unit_fixture_noncentrality": 0.07373105043281922,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.012807200420625213
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.7436782730632394,
+        "projected_squared_norm": 0.06695924298169259,
+        "unit_fixture_noncentrality": 0.06695924298169259,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.012544307068501763
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "+Y",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.007358391501017113,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 1.0052866451454268,
+        "projected_squared_norm": 0.09517362631366989,
+        "unit_fixture_noncentrality": 0.09517362631366989,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.013646354232016477
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 1.0052866451454268,
+        "projected_squared_norm": 0.09030146309353662,
+        "unit_fixture_noncentrality": 0.09030146309353662,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.013454787728014082
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "-Y",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.0062654922305240566,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.684075244881328,
+        "projected_squared_norm": 0.07170603157016314,
+        "unit_fixture_noncentrality": 0.07170603157016314,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.012728478785690172
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.684075244881328,
+        "projected_squared_norm": 0.06857337492778895,
+        "unit_fixture_noncentrality": 0.06857337492778895,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.012606877893694166
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "+Z",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.006983083637313805,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.8582394598985216,
+        "projected_squared_norm": 0.08137211292875761,
+        "unit_fixture_noncentrality": 0.08137211292875761,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.013105063450115617
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.8582394598985216,
+        "projected_squared_norm": 0.08001812741201926,
+        "unit_fixture_noncentrality": 0.08001812741201926,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.01305218804117177
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.1,
+      "outward_axis": "-Z",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.0065604741256963285,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.7891141883021948,
+        "projected_squared_norm": 0.0887467823411471,
+        "unit_fixture_noncentrality": 0.0887467823411471,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.013393770512885298
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 0.7891141883021948,
+        "projected_squared_norm": 0.07542359172983047,
+        "unit_fixture_noncentrality": 0.07542359172983047,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.012873067069602749
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "+X",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.02029424508643624,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 8.584433090883065,
+        "projected_squared_norm": 0.3256516087506678,
+        "unit_fixture_noncentrality": 0.3256516087506678,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.023298637383626145
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 8.584433090883065,
+        "projected_squared_norm": 0.2713307743006945,
+        "unit_fixture_noncentrality": 0.2713307743006945,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.020920998413399304
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "-X",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.014551297779636482,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 4.842610847141325,
+        "projected_squared_norm": 0.26167456301395825,
+        "unit_fixture_noncentrality": 0.26167456301395825,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.020504889851726316
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 4.842610847141325,
+        "projected_squared_norm": 0.16188462642303225,
+        "unit_fixture_noncentrality": 0.16188462642303225,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.016321925826226512
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "+Y",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.016520489578172735,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 5.974656590396533,
+        "projected_squared_norm": 0.3596730990462444,
+        "unit_fixture_noncentrality": 0.3596730990462444,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.02481937141745055
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 5.974656590396533,
+        "projected_squared_norm": 0.3070602322485573,
+        "unit_fixture_noncentrality": 0.3070602322485573,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.022477873254726093
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "-Y",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.012842980320448937,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 3.412708603279175,
+        "projected_squared_norm": 0.19935620298461706,
+        "unit_fixture_noncentrality": 0.19935620298461706,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.01786744817371767
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 3.412708603279175,
+        "projected_squared_norm": 0.18493180495628614,
+        "unit_fixture_noncentrality": 0.18493180495628614,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.017268902849320318
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "+Z",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.014653888225558517,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 4.596604042412982,
+        "projected_squared_norm": 0.24292023984523908,
+        "unit_fixture_noncentrality": 0.24292023984523908,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.01970240553784058
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 4.596604042412982,
+        "projected_squared_norm": 0.20145886264520213,
+        "unit_fixture_noncentrality": 0.20145886264520213,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.017955074820301134
+      }
+    },
+    {
+      "observer_offset_c_over_H0": 0.5,
+      "outward_axis": "-Z",
+      "sample_rows": 953,
+      "distinct_CID_count": 953,
+      "template_rms_magnitude_contrast": 0.013176422068431063,
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "rank_with_template": 24,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 3.539040628156493,
+        "projected_squared_norm": 0.29319051655195055,
+        "unit_fixture_noncentrality": 0.29319051655195055,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.02187030480306076
+      },
+      "velocity_dipole_restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "rank_with_template": 27,
+        "template_rank_increment": 1,
+        "whitened_squared_norm_before_projection": 3.539040628156493,
+        "projected_squared_norm": 0.22129781911468321,
+        "unit_fixture_noncentrality": 0.22129781911468321,
+        "chi_square_1_critical_value_at_1pct": 6.6348966010212145,
+        "unit_fixture_power": 0.018786545174579852
+      }
+    }
+  ],
+  "detectability_criterion_at_offset_0p5": {
+    "criterion": "at least 80% pointwise power for at least one of six declared outward directions under primary nuisance",
+    "passing_directions": [],
+    "passed": false
+  },
+  "limits": [
+    "The nonuniform bang-time profile is a numerical fixture, not an empirically viable cosmology claim.",
+    "Power is conditional on the fixed template, selected sample, covariance and stated nuisance spans.",
+    "No measured residuals or observed outcomes enter this calculation."
+  ],
+  "input": {
+    "table_path": "Pantheon+SH0ES.dat",
+    "table_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "covariance_path": "Pantheon+SH0ES_STAT+SYS.cov",
+    "covariance_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "table_source_rows": 1701,
+    "covariance_source_rows": 1701,
+    "axial_archive": "results/axial-ltb.json",
+    "offaxis_archive": "results/offaxis-ltb.json"
+  }
+}

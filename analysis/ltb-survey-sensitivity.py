@@ -117,8 +117,6 @@ def read_covariance(path: Path, expected_size: int) -> np.ndarray:
     matrix = vector[1:].reshape(size, size)
     if not np.all(np.isfinite(matrix)):
         raise ValueError("STAT+SYS covariance contains nonfinite entries")
-    if not np.allclose(matrix, matrix.T, rtol=0.0, atol=1e-12):
-        raise ValueError("STAT+SYS covariance is not symmetric within 1e-12")
     return matrix
 
 
@@ -372,6 +370,8 @@ def run(table_path: Path, covariance_path: Path, axial_path: Path, offaxis_path:
         raise ValueError("metadata selection retained no rows")
     source_indices = np.asarray([row["source_row"] for row in rows], dtype=np.int64)
     covariance = full_covariance[np.ix_(source_indices, source_indices)]
+    if not np.allclose(covariance, covariance.T, rtol=0.0, atol=1e-12):
+        raise ValueError("Selected STAT+SYS covariance is not symmetric within 1e-12")
     xyz = xyz_from_metadata(rows)
     axial = load_json(axial_path)
     offaxis = load_json(offaxis_path)
