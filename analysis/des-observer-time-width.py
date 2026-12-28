@@ -34,7 +34,7 @@ def profile(times, baseline, amplitude, peak, rising, falling):
     return baseline + amplitude * np.exp(-0.5 * (offset / width)**2)
 
 
-def fit_width(times, flux, error):
+def fit_width(times, flux, error, *, components=False):
     if len(times) < 7 or np.max(flux / error, initial=0) < 10:
         return None, "low_observed_support"
     maximum = float(np.max(flux))
@@ -54,10 +54,12 @@ def fit_width(times, flux, error):
     relative = times - peak
     if np.count_nonzero(relative < 0) < 3 or np.count_nonzero(relative > 0) < 3 or min(abs(relative)) > 5:
         return None, "insufficient_peak_bracketing"
+    if components:
+        return (float(rising), float(falling)), None
     return float(np.sqrt(rising * falling)), None
 
 
-def prepare(head, photometry):
+def prepare(head, photometry, *, components=False):
     common = Counter(row["SNID"] for row in head)
     exclusions = Counter()
     events = []
@@ -85,11 +87,19 @@ def prepare(head, photometry):
                 continue
             band_labels = np.char.replace(np.char.strip(chart["BAND"].astype(str)), "DES-", "")
             selected = finite & (band_labels == band)
-            width, failure = fit_width(times[selected], chart["FLUXCAL"][selected], chart["FLUXCALERR"][selected])
+            width, failure = fit_width(
+                times[selected], chart["FLUXCAL"][selected], chart["FLUXCALERR"][selected],
+                components=components,
+            )
             if failure:
                 exclusions[f"band_{failure}"] += 1
             else:
-                widths.append((np.log(rest / 5000), np.log(width)))
+                log_wavelength = np.log(rest / 5000)
+                if components:
+                    rise, fall = width
+                    widths.append((log_wavelength, np.log(rise), np.log(fall)))
+                else:
+                    widths.append((log_wavelength, np.log(width)))
         if widths:
             events.append({"z": z, "field": next(iter(fields)), "widths": np.array(widths)})
         else:

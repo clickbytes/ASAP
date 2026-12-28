@@ -1,0 +1,9 @@
+{
+  "protocol": "P-0107",
+  "inputs": {
+    "analysis/des-observer-time-width.py": "fc4b57d11b8b94971d295ca8bcddc059807ebbd0d9349e49e53aafa25a8a2dd3",
+    "results/des-observer-time-width.json": "bf38287da7466fad35b127e8aaa14fe25a2caf54328d926a4dd596328e87e4b9",
+    ".git/asap-session-inputs/des-sn5yr-HEAD.fits.gz": "4396d427c1a1f064be4f9cb81669d0179bbbbaacca0b009391ab2e0aaccdbfb5",
+    ".git/asap-session-inputs/des-sn5yr-PHOT.fits.gz": "10248f0364e90f88626ef19cf5ecf052500bbcbfd27f14f8b94cf8ffbc7dd01c"
+  }
+}
