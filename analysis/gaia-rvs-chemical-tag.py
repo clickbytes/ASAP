@@ -1,6 +1,5 @@
 """P-0084 Gaia third-instrument fingerprint support and agreement."""
 import argparse
-from concurrent.futures import ThreadPoolExecutor
 import csv
 import hashlib
 import importlib.util
@@ -103,19 +102,24 @@ def validated_rows(payload, allowed_ids):
 def fetch_batch(item):
     ordinal, ids = item
     sql = f"SELECT {','.join(GAIA_COLUMNS)} FROM {ARCHIVE_TABLE} WHERE source_id IN ({','.join(map(str, ids))})"
+    path = DATA / f"gaia-rvs-chem-batch-{ordinal:03d}.csv"
+    if path.exists():
+        rows = validated_rows(path.read_bytes(), ids)
+        return {"file": path.name, "sha256": digest(path), "rows": len(rows),
+                "query_sha256": hashlib.sha256(sql.encode("ascii")).hexdigest()}
     payload = None
-    for attempt in range(3):
+    for attempt in range(4):
         response = requests.get(ENDPOINT, params={"sql": sql, "fmt": "csv", "async": "false", "out": ""},
                                 headers={"X-DL-AuthToken": "anonymous.0.0.anon_access", "Accept": "text/csv"},
                                 timeout=45)
         if response.ok:
             payload = response.content
             break
-        if response.status_code not in (429, 500, 502, 503, 504) or attempt == 2:
+        capacity_error = response.status_code == 400 and "too many clients already" in response.text
+        if (response.status_code not in (429, 500, 502, 503, 504) and not capacity_error) or attempt == 3:
             raise RuntimeError(f"Gaia query batch {ordinal} returned HTTP {response.status_code}")
-        time.sleep(2 * (attempt + 1))
+        time.sleep(5 * (attempt + 1))
     rows = validated_rows(payload, ids)
-    path = DATA / f"gaia-rvs-chem-batch-{ordinal:03d}.csv"
     path.write_bytes(payload)
     return {"file": path.name, "sha256": digest(path), "rows": len(rows),
             "query_sha256": hashlib.sha256(sql.encode("ascii")).hexdigest()}
@@ -123,13 +127,9 @@ def fetch_batch(item):
 
 def fetch_responses(roster, pin):
     batches = query_batches(roster)
-    # Verify the endpoint can return the first real batch before scheduling the rest.
-    indexed = list(enumerate(batches, start=1))
-    first = fetch_batch(indexed[0])
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        rest = list(pool.map(fetch_batch, indexed[1:]))
+    entries = [fetch_batch(item) for item in enumerate(batches, start=1)]
     manifest = {"protocol": "P-0084", "roster_sha256": pin["sha256"], "endpoint": ENDPOINT,
-                "archive_table": ARCHIVE_TABLE, "columns": GAIA_COLUMNS, "batches": [first, *rest]}
+                "archive_table": ARCHIVE_TABLE, "columns": GAIA_COLUMNS, "batches": entries}
     STAGED_RESPONSES.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"batches": len(batches), "returned_rows": sum(row["rows"] for row in manifest["batches"]),
                       "staged_manifest": STAGED_RESPONSES.name}))
