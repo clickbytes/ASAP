@@ -112,6 +112,7 @@ def report():
                 "prompt_echo_reaches": 2 * chi < reach_budget(OMEGA_M, future_dust),
                 "past_to_present_observable_fraction_supremum": 1 - gap / lookback,
                 "latest_emission_scale_factor_supremum": a_limit,
+                "latest_emission_supremum_unbounded": future_dust,
                 "last_emission_to_present_gyr": gap,
                 "closed_u_th_log10_ratio_change_dex": -log10(2) * (1 / 4.468 - 1 / 14.05) * gap,
             }

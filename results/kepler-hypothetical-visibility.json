@@ -1,0 +1,257 @@
+{
+  "protocol": "P-0048",
+  "scope": "analytic visibility for named hypothetical planets under an explicit simplified operator",
+  "input_sha256": {
+    "past2-kepler-table3.tsv": "c4a60ee1fb4931233f792f9f424ace2801f943c97c2d318b368c00db4b89f069",
+    "kepler-dr25-design-stellar.csv": "c6daacdac4f41380f85a81401daa222601085784c5e478b89c031bf3a05e1b18"
+  },
+  "source_metadata": {
+    "past_ii": {
+      "file": "past2-kepler-table3.tsv",
+      "source_url": "https://vizier.cfa.harvard.edu/cgi-bin/VizieR-3?-source=J%2FAJ%2F162%2F100%2Ftable3",
+      "permitted_columns": [
+        "KIC",
+        "Fe/H",
+        "a/Fe",
+        "TD/D"
+      ]
+    },
+    "kepler_dr25_stellar": {
+      "file": "kepler-dr25-design-stellar.csv",
+      "source_url": "https://exoplanetarchive.ipac.caltech.edu/cgi-bin/nstedAPI/nph-nstedAPI?table=q1_q17_dr25_stellar&format=csv&select=kepid,teff,mass,radius,dutycycle,dataspan,rrmscdpp01p5,rrmscdpp03p0,rrmscdpp06p0,rrmscdpp09p0,rrmscdpp12p0,rrmscdpp15p0",
+      "permitted_columns": [
+        "kepid",
+        "teff",
+        "mass",
+        "radius",
+        "dutycycle",
+        "dataspan",
+        "rrmscdpp01p5",
+        "rrmscdpp03p0",
+        "rrmscdpp06p0",
+        "rrmscdpp09p0",
+        "rrmscdpp12p0",
+        "rrmscdpp15p0"
+      ]
+    }
+  },
+  "selected_schema": {
+    "past_ii": {
+      "header_columns": 42,
+      "selected_fields": [
+        "KIC",
+        "Fe/H",
+        "a/Fe",
+        "TD/D"
+      ],
+      "selected_rows": 35837,
+      "Np_value_read": false,
+      "other_unselected_values_decoded": false
+    },
+    "kepler_dr25_stellar": {
+      "header_columns": 12,
+      "selected_fields": [
+        "kepid",
+        "teff",
+        "mass",
+        "radius",
+        "dutycycle",
+        "dataspan",
+        "rrmscdpp01p5",
+        "rrmscdpp03p0",
+        "rrmscdpp06p0",
+        "rrmscdpp09p0",
+        "rrmscdpp12p0",
+        "rrmscdpp15p0"
+      ],
+      "selected_rows": 200038,
+      "planet_fields_present_or_read": false
+    }
+  },
+  "sample_counts": {
+    "past": {
+      "source": "PAST-II",
+      "input_rows": 35837,
+      "invalid_kic_rows": 2,
+      "duplicate_kic_keys": 0,
+      "rows_removed_for_duplicate_kic": 0,
+      "unique_kic_rows": 35835
+    },
+    "kepler_stellar": {
+      "source": "Kepler DR25 Stellar",
+      "input_rows": 200038,
+      "invalid_kic_rows": 0,
+      "duplicate_kic_keys": 0,
+      "rows_removed_for_duplicate_kic": 0,
+      "unique_kic_rows": 200038
+    },
+    "unique_kic_overlap": 35835,
+    "eligible_joined_stars": 14483,
+    "solar_like_proxy_stars": 4295,
+    "remainder_stars": 10188,
+    "planet_outcome_or_count_values_read": false
+  },
+  "scenario_constants": {
+    "earth_equivalent_temperature_k": 5772.0,
+    "earth_radii_per_solar_radius": 0.0091577,
+    "sun_radii_per_au": 0.004650467260962157,
+    "impact_parameter_midpoint_nodes": 128,
+    "signal_to_noise_threshold": 7.1,
+    "CDPP_hours": [
+      1.5,
+      3.0,
+      6.0,
+      9.0,
+      12.0,
+      15.0
+    ],
+    "CDPP_unit": "ppm",
+    "unsupported_duration_rule": "lower assigns zero, upper assigns one conditional success"
+  },
+  "proxy_groups": {
+    "solar_like": {
+      "eligible_stars": 4295,
+      "equal_star_average_indices": {
+        "earth_equivalent_insolation_rp1": {
+          "geometric_probability": 0.004553437435301142,
+          "probability_at_least_three_observed_centers": 0.6896363517648121,
+          "count_limited_detection_index": 0.0032650704465789593,
+          "threshold_limited_detection_index_lower": 0.00012593683535477458,
+          "threshold_limited_detection_index_upper": 0.0007238070776877506,
+          "unsupported_short_duration_fraction": 0.007808862048894063,
+          "unsupported_long_duration_fraction": 0.13721442083818394,
+          "supported_impact_fraction": 0.854976717112922,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 19.557013784618405,
+            "count_limited_detection_index": 14.02347756805663,
+            "threshold_limited_detection_index_lower": 0.5408987078487568,
+            "threshold_limited_detection_index_upper": 3.108751398668889
+          }
+        },
+        "earth_equivalent_insolation_rp2": {
+          "geometric_probability": 0.004553437435301142,
+          "probability_at_least_three_observed_centers": 0.6896363517648121,
+          "count_limited_detection_index": 0.0032650704465789593,
+          "threshold_limited_detection_index_lower": 0.00220032784088075,
+          "threshold_limited_detection_index_upper": 0.002798198083213726,
+          "unsupported_short_duration_fraction": 0.007808862048894063,
+          "unsupported_long_duration_fraction": 0.13721442083818394,
+          "supported_impact_fraction": 0.854976717112922,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 19.557013784618405,
+            "count_limited_detection_index": 14.02347756805663,
+            "threshold_limited_detection_index_lower": 9.450408076582821,
+            "threshold_limited_detection_index_upper": 12.018260767402953
+          }
+        },
+        "period_30_days_rp1": {
+          "geometric_probability": 0.024679736868594725,
+          "probability_at_least_three_observed_centers": 0.995804140296569,
+          "count_limited_detection_index": 0.02456487023516549,
+          "threshold_limited_detection_index_lower": 0.00936382447534558,
+          "threshold_limited_detection_index_upper": 0.010261118324979283,
+          "unsupported_short_duration_fraction": 0.03750909487776484,
+          "unsupported_long_duration_fraction": 0.0,
+          "supported_impact_fraction": 0.9624909051222351,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 105.99946985061435,
+            "count_limited_detection_index": 105.50611766003578,
+            "threshold_limited_detection_index_lower": 40.21762612160927,
+            "threshold_limited_detection_index_upper": 44.071503205786016
+          }
+        },
+        "period_30_days_rp2": {
+          "geometric_probability": 0.024679736868594725,
+          "probability_at_least_three_observed_centers": 0.995804140296569,
+          "count_limited_detection_index": 0.02456487023516549,
+          "threshold_limited_detection_index_lower": 0.023109586633297145,
+          "threshold_limited_detection_index_upper": 0.024006880482930846,
+          "unsupported_short_duration_fraction": 0.03750909487776484,
+          "unsupported_long_duration_fraction": 0.0,
+          "supported_impact_fraction": 0.9624909051222351,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 105.99946985061435,
+            "count_limited_detection_index": 105.50611766003578,
+            "threshold_limited_detection_index_lower": 99.25567459001124,
+            "threshold_limited_detection_index_upper": 103.10955167418798
+          }
+        }
+      }
+    },
+    "remainder": {
+      "eligible_stars": 10188,
+      "equal_star_average_indices": {
+        "earth_equivalent_insolation_rp1": {
+          "geometric_probability": 0.004531772122866454,
+          "probability_at_least_three_observed_centers": 0.6896505071447155,
+          "count_limited_detection_index": 0.0032344568824259922,
+          "threshold_limited_detection_index_lower": 0.00014013890928525654,
+          "threshold_limited_detection_index_upper": 0.0007312529427854104,
+          "unsupported_short_duration_fraction": 0.007661433794660385,
+          "unsupported_long_duration_fraction": 0.13458541912053396,
+          "supported_impact_fraction": 0.8577531470848057,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 46.169694387763435,
+            "count_limited_detection_index": 32.95264671815601,
+            "threshold_limited_detection_index_lower": 1.4277352077981935,
+            "threshold_limited_detection_index_upper": 7.450004981097762
+          }
+        },
+        "earth_equivalent_insolation_rp2": {
+          "geometric_probability": 0.004531772122866454,
+          "probability_at_least_three_observed_centers": 0.6896505071447155,
+          "count_limited_detection_index": 0.0032344568824259922,
+          "threshold_limited_detection_index_lower": 0.0023660756628109667,
+          "threshold_limited_detection_index_upper": 0.002957189696311121,
+          "unsupported_short_duration_fraction": 0.007661433794660385,
+          "unsupported_long_duration_fraction": 0.13458541912053396,
+          "supported_impact_fraction": 0.8577531470848057,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 46.169694387763435,
+            "count_limited_detection_index": 32.95264671815601,
+            "threshold_limited_detection_index_lower": 24.10557885271813,
+            "threshold_limited_detection_index_upper": 30.127848626017702
+          }
+        },
+        "period_30_days_rp1": {
+          "geometric_probability": 0.02466063440905223,
+          "probability_at_least_three_observed_centers": 0.9959753786890505,
+          "count_limited_detection_index": 0.024549257607677902,
+          "threshold_limited_detection_index_lower": 0.009911774694169203,
+          "threshold_limited_detection_index_upper": 0.010811142584042996,
+          "unsupported_short_duration_fraction": 0.03766532930899097,
+          "unsupported_long_duration_fraction": 0.0,
+          "supported_impact_fraction": 0.962334670691009,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 251.24254335942413,
+            "count_limited_detection_index": 250.10783650702248,
+            "threshold_limited_detection_index_lower": 100.98116058419583,
+            "threshold_limited_detection_index_upper": 110.14392064623004
+          }
+        },
+        "period_30_days_rp2": {
+          "geometric_probability": 0.02466063440905223,
+          "probability_at_least_three_observed_centers": 0.9959753786890505,
+          "count_limited_detection_index": 0.024549257607677902,
+          "threshold_limited_detection_index_lower": 0.02291995541296493,
+          "threshold_limited_detection_index_upper": 0.02381932330283872,
+          "unsupported_short_duration_fraction": 0.03766532930899097,
+          "unsupported_long_duration_fraction": 0.0,
+          "supported_impact_fraction": 0.962334670691009,
+          "expected_detections_if_one_planet_per_star": {
+            "geometric_probability": 251.24254335942413,
+            "count_limited_detection_index": 250.10783650702248,
+            "threshold_limited_detection_index_lower": 233.50850574728668,
+            "threshold_limited_detection_index_upper": 242.6712658093209
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "This is an analytic index, not pipeline completeness or an occurrence estimate.",
+    "It assumes one planet per eligible star in each named hypothetical scenario.",
+    "The operator omits dilution, eccentricity, transit-search details, evolving gaps, and target-selection transport.",
+    "The proxy describes chemistry and kinematics, not age, birth location, or habitability."
+  ]
+}

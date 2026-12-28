@@ -1,0 +1,179 @@
+{
+  "protocol": "P-0049",
+  "scope": "covariance-only joint sensitivity of one central simultaneous-bang curvature fixture; observed BAO means and SN outcomes excluded",
+  "input": {
+    "bao_mean_sha256": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "bao_covariance_sha256": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+    "bao_retained_original_covariance_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pantheon_plus": {
+      "table_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+      "covariance_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+      "source_row_count": 1701,
+      "retained_rows": 953
+    },
+    "pantheon_covariance_model": "P-0022 pinned full STAT+SYS covariance, selected by original source row index"
+  },
+  "assumptions": {
+    "fixed_fixture": "P-0023 central simultaneous-bang curvature profile at Omega_m=0.3",
+    "bao_response_and_tangent": "P-0045 implementation, with both frozen ruler seeding slices",
+    "supernova_template": "5*log10(D_L fixture / D_L flat reference)",
+    "supernova_distance": "D_L=(1+z)^2 R on the central null ray",
+    "joint_noise": "block diagonal BAO and Pantheon+ covariance; cross-survey independence is a design assumption",
+    "independent_calibrations": "BAO normalization and SN absolute-magnitude intercepts vary independently",
+    "omega_m": 0.3,
+    "omega_m_derivative_half_steps": [
+      0.0001,
+      5e-05
+    ]
+  },
+  "supernova_checks": {
+    "homogeneous_max_fractional_error_against_independent_flat_quadrature": 7.679190616727283e-12,
+    "homogeneity_gate_below": 1e-08,
+    "omega_m_derivative_relative_half_step_disagreement": 5.001485384287689e-09,
+    "omega_m_derivative_gate_below": 1e-05,
+    "unique_redshift_count": 927,
+    "homogeneous_ray_diagnostics": {
+      "minimum_R_r": 0.3878758930108974,
+      "minimum_metric": 1.0,
+      "minimum_A_t": 0.8671833637203556
+    },
+    "curvature_ray_diagnostics": {
+      "minimum_R_r": 0.4139625329781284,
+      "minimum_metric": 1.0,
+      "minimum_A_t": 0.9001488661942544
+    }
+  },
+  "seeding_slices": [
+    {
+      "seeding_scale_factor": 0.01,
+      "bao_homogeneous_max_fractional_error": 8.94129215112116e-12,
+      "bao_omega_derivative_relative_half_step_disagreement": 2.1790909393041552e-08,
+      "minimal_supernova_intercept_span": {
+        "supernova_nuisance_span": "single_supernova_absolute_magnitude_intercept",
+        "after_bao_normalization_and_sn_intercept_only_joint_norm": 2.4968418928850626,
+        "shared_omega_m": {
+          "joint_residual_norm": 1.7813824778730614,
+          "omega_m_coefficient": 0.01966531487126362,
+          "omega_m_coefficient_identifiable": true,
+          "nuisance_rank": 2,
+          "rank_with_shared_omega_m": 3
+        },
+        "independent_omega_m": {
+          "bao_residual_norm": 1.6986355522691914,
+          "sn_residual_norm": 0.21623939205866555,
+          "joint_residual_norm": 1.712344070013606,
+          "joint_residual_squared_norm": 2.932122214110761,
+          "sum_of_individual_residual_squared_norms": 2.9321222141107617,
+          "squared_norm_identity_absolute_error": 8.881784197001252e-16,
+          "bao_omega_m_coefficient": 0.022517528968795275,
+          "bao_omega_m_coefficient_identifiable": true,
+          "sn_omega_m_coefficient": 0.008980898510087746,
+          "sn_omega_m_coefficient_identifiable": true
+        },
+        "shared_norm_not_below_independent_norm": true,
+        "algebra_checks_passed": true
+      },
+      "restrictive_supernova_intercept_span": {
+        "supernova_nuisance_span": "P-0022_survey_by_sky_octant_plus_redshift_bin_intercepts",
+        "after_bao_normalization_and_sn_intercept_only_joint_norm": 2.467667253449623,
+        "shared_omega_m": {
+          "joint_residual_norm": 1.7185748161167445,
+          "omega_m_coefficient": 0.02189265551826141,
+          "omega_m_coefficient_identifiable": true,
+          "nuisance_rank": 24,
+          "rank_with_shared_omega_m": 25
+        },
+        "independent_omega_m": {
+          "bao_residual_norm": 1.6986355522691914,
+          "sn_residual_norm": 0.11890483063171514,
+          "joint_residual_norm": 1.7027921476740542,
+          "joint_residual_squared_norm": 2.899501098180418,
+          "sum_of_individual_residual_squared_norms": 2.8995010981804175,
+          "squared_norm_identity_absolute_error": 4.440892098500626e-16,
+          "bao_omega_m_coefficient": 0.022517528968795275,
+          "bao_omega_m_coefficient_identifiable": true,
+          "sn_omega_m_coefficient": 0.008685017600985787,
+          "sn_omega_m_coefficient_identifiable": true
+        },
+        "shared_norm_not_below_independent_norm": true,
+        "algebra_checks_passed": true
+      }
+    },
+    {
+      "seeding_scale_factor": 0.02,
+      "bao_homogeneous_max_fractional_error": 8.934852857578335e-12,
+      "bao_omega_derivative_relative_half_step_disagreement": 2.1790909393041552e-08,
+      "minimal_supernova_intercept_span": {
+        "supernova_nuisance_span": "single_supernova_absolute_magnitude_intercept",
+        "after_bao_normalization_and_sn_intercept_only_joint_norm": 2.468832270260219,
+        "shared_omega_m": {
+          "joint_residual_norm": 1.7659728236656342,
+          "omega_m_coefficient": 0.019392222291939536,
+          "omega_m_coefficient_identifiable": true,
+          "nuisance_rank": 2,
+          "rank_with_shared_omega_m": 3
+        },
+        "independent_omega_m": {
+          "bao_residual_norm": 1.6860817903223069,
+          "sn_residual_norm": 0.21623939205866555,
+          "joint_residual_norm": 1.6998915489919872,
+          "joint_residual_squared_norm": 2.889631278334378,
+          "sum_of_individual_residual_squared_norms": 2.8896312783343765,
+          "squared_norm_identity_absolute_error": 1.3322676295501878e-15,
+          "bao_omega_m_coefficient": 0.022171534091549722,
+          "bao_omega_m_coefficient_identifiable": true,
+          "sn_omega_m_coefficient": 0.008980898510087746,
+          "sn_omega_m_coefficient_identifiable": true
+        },
+        "shared_norm_not_below_independent_norm": true,
+        "algebra_checks_passed": true
+      },
+      "restrictive_supernova_intercept_span": {
+        "supernova_nuisance_span": "P-0022_survey_by_sky_octant_plus_redshift_bin_intercepts",
+        "after_bao_normalization_and_sn_intercept_only_joint_norm": 2.439322654828584,
+        "shared_omega_m": {
+          "joint_residual_norm": 1.705385853876215,
+          "omega_m_coefficient": 0.021562290703197817,
+          "omega_m_coefficient_identifiable": true,
+          "nuisance_rank": 24,
+          "rank_with_shared_omega_m": 25
+        },
+        "independent_omega_m": {
+          "bao_residual_norm": 1.6860817903223069,
+          "sn_residual_norm": 0.11890483063171514,
+          "joint_residual_norm": 1.6902692573681966,
+          "joint_residual_squared_norm": 2.8570101624040345,
+          "sum_of_individual_residual_squared_norms": 2.8570101624040323,
+          "squared_norm_identity_absolute_error": 2.220446049250313e-15,
+          "bao_omega_m_coefficient": 0.022171534091549722,
+          "bao_omega_m_coefficient_identifiable": true,
+          "sn_omega_m_coefficient": 0.008685017600985787,
+          "sn_omega_m_coefficient_identifiable": true
+        },
+        "shared_norm_not_below_independent_norm": true,
+        "algebra_checks_passed": true
+      }
+    }
+  ],
+  "restrictive_shared_density_joint_norm_at_least_three_at_both_slices": false,
+  "observed_bao_means_read": false,
+  "observed_supernova_outcomes_read": false,
+  "limits": [
+    "The block-diagonal covariance is a declared design assumption and does not establish independent cross-survey systematics.",
+    "The minimal single-intercept supernova span is a calibration sensitivity; the P-0022 survey-by-sky and redshift span is restrictive.",
+    "The central profile is a fixed fixture and the passive BAO ruler excludes correlation-feature evolution.",
+    "No inference is made about the existence, direction, or distance of a real center."
+  ]
+}

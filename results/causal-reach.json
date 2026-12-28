@@ -1,0 +1,205 @@
+{
+  "protocol": "P-0051",
+  "hubble_km_s_mpc": 67.4,
+  "omega_m": 0.315,
+  "constant_lambda": {
+    "future_conformal_budget_hubble_units": 1.149661753792036,
+    "event_horizon_today_comoving_mpc": 5113.648709761205,
+    "present_signal_boundary_observed_z": 1.8688701879061278,
+    "prompt_echo_boundary_observed_z": 0.6906519307626886
+  },
+  "future_dust": {
+    "future_conformal_budget": "infinite"
+  },
+  "sources": [
+    {
+      "observed_redshift_today": 0.1,
+      "source_comoving_mpc": 434.11099463549533,
+      "lookback_gyr": 1.3500098685947106,
+      "constant_lambda": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 1.4886497163787884,
+        "arrival_measured_redshift": 0.10556944164439952,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": 12.379456495731187,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 1.4886330456692605,
+        "arrival_measured_redshift": 0.10550826604694241,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 0.5,
+      "source_comoving_mpc": 1951.3869861584087,
+      "lookback_gyr": 5.209965198191593,
+      "constant_lambda": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 8.206537981890087,
+        "arrival_measured_redshift": 0.6796840555509003,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": 2.7464822605819177,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 8.148340283431665,
+        "arrival_measured_redshift": 0.6274223162670449,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 1,
+      "source_comoving_mpc": 3401.2629173469,
+      "lookback_gyr": 7.9506126999637265,
+      "constant_lambda": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 18.901044362730406,
+        "arrival_measured_redshift": 2.1326093619283752,
+        "prompt_echo_reaches": false,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": 1.557185484941808,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 17.40588664308869,
+        "arrival_measured_redshift": 1.309225041133153,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 1.5,
+      "source_comoving_mpc": 4482.096985550195,
+      "lookback_gyr": 9.53206732828698,
+      "constant_lambda": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 36.374624859510284,
+        "arrival_measured_redshift": 7.5087562420732645,
+        "prompt_echo_reaches": false,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": 1.1596250248136928,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 26.56228286427785,
+        "arrival_measured_redshift": 1.8966684587156606,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 2,
+      "source_comoving_mpc": 5312.075392455685,
+      "lookback_gyr": 10.522877283872797,
+      "constant_lambda": {
+        "present_emission_reaches": false,
+        "future_arrival_delay_gyr": null,
+        "arrival_measured_redshift": null,
+        "prompt_echo_reaches": false,
+        "past_to_present_observable_fraction_supremum": 0.9398392657905948,
+        "latest_emission_scale_factor_supremum": 0.9568507170692595,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 0.6330640233932582,
+        "closed_u_th_log10_ratio_change_dex": -0.02908868466628973
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 35.066467159666956,
+        "arrival_measured_redshift": 2.392909606254074,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 3,
+      "source_comoving_mpc": 6506.062225231805,
+      "lookback_gyr": 11.654227987903607,
+      "constant_lambda": {
+        "present_emission_reaches": false,
+        "future_arrival_delay_gyr": null,
+        "arrival_measured_redshift": null,
+        "prompt_echo_reaches": false,
+        "past_to_present_observable_fraction_supremum": 0.6632678771206977,
+        "latest_emission_scale_factor_supremum": 0.7453509269411825,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 3.9243529308861613,
+        "closed_u_th_log10_ratio_change_dex": -0.18032025309842165
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 49.776966532350414,
+        "arrival_measured_redshift": 3.175573003458779,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    },
+    {
+      "observed_redshift_today": 6,
+      "source_comoving_mpc": 8424.083829111634,
+      "lookback_gyr": 12.86676492029998,
+      "constant_lambda": {
+        "present_emission_reaches": false,
+        "future_arrival_delay_gyr": null,
+        "arrival_measured_redshift": null,
+        "prompt_echo_reaches": false,
+        "past_to_present_observable_fraction_supremum": 0.3936990463376734,
+        "latest_emission_scale_factor_supremum": 0.5092084827771242,
+        "latest_emission_supremum_unbounded": false,
+        "last_emission_to_present_gyr": 7.801131841726848,
+        "closed_u_th_log10_ratio_change_dex": -0.35845452560677127
+      },
+      "future_dust": {
+        "present_emission_reaches": true,
+        "future_arrival_delay_gyr": 80.25312115336514,
+        "arrival_measured_redshift": 4.602735945072381,
+        "prompt_echo_reaches": true,
+        "past_to_present_observable_fraction_supremum": 1.0,
+        "latest_emission_scale_factor_supremum": null,
+        "latest_emission_supremum_unbounded": true,
+        "last_emission_to_present_gyr": 0.0,
+        "closed_u_th_log10_ratio_change_dex": -0.0
+      }
+    }
+  ]
+}
