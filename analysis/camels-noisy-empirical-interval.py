@@ -27,7 +27,7 @@ def residual_draws(items, state, phase, horizon):
         mask = labels.astype(bool)
         actual = oxygen[mask]
         box = item["box"]
-        standardized = noise.draw_standardized_noise(len(x), phase, box, horizon)
+        standardized, stream = noise.draw_standardized_noise(len(x), phase, box, horizon)
         errors = noise.measurement_error_draws(standardized, noise.MODERATE_SIGMAS_DEX)
         by_model = {name: [] for name in noise.MODEL_NAMES}
         for repetition in range(noise.REPETITIONS):
@@ -35,7 +35,7 @@ def residual_draws(items, state, phase, horizon):
             locations = noise.select_locations(item, xs, gas, sfr, state)
             for name in noise.MODEL_NAMES:
                 by_model[name].append(actual - locations[name][mask])
-        results.append({"box": box, "seed": noise.noise_seed(phase, box, horizon),
+        results.append({"box": box, "seed": stream["seed"],
                         "counts": counts, "residuals": {name: np.asarray(values) for name, values in by_model.items()}})
     return results
 
@@ -141,7 +141,21 @@ def self_test():
     assert score == {"width_dex": 1, "coverage_80": 0.5, "lower_exclusion_fraction": 0.25,
                      "upper_exclusion_fraction": 0.25, "interval_score_dex": 6.0}
     assert set(EVAL).isdisjoint(noise.CALIBRATION_BOXES + noise.EVALUATION_BOXES + noise.TNG_BOXES)
-    print("P-0079: eight synthetic assertions pass")
+    fixture = {
+        "training": [noise._synthetic_item(b, "IllustrisTNG", 10 + b, 0) for b in noise.TNG_BOXES],
+        "calibration": [noise._synthetic_item(b, "Astrid", 100 + b, 0) for b in noise.CALIBRATION_BOXES],
+        "evaluation": [noise._synthetic_item(b, "Astrid", 200 + b, 0.1) for b in EVAL],
+    }
+    initial = evaluate(fixture, 24)
+    fixture["evaluation"] = [noise._synthetic_item(b, "Astrid", 200 + b, 3) for b in EVAL]
+    changed = evaluate(fixture, 24)
+    for model in noise.MODEL_NAMES:
+        primary = initial["forecast_models"][model]
+        alternate = changed["forecast_models"][model]
+        assert primary["calibration_bounds_dex_relative_to_raw_prediction"] == alternate["calibration_bounds_dex_relative_to_raw_prediction"]
+        assert np.isfinite(primary["equal_box_empirical_crps_dex"])
+        assert primary["equal_box_empirical_crps_dex"] != alternate["equal_box_empirical_crps_dex"]
+    print("P-0079: weighted CRPS, interval endpoints, box split and full synthetic leakage controls pass")
 
 
 def main():
