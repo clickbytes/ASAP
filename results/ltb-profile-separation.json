@@ -1,0 +1,304 @@
+{
+  "schema": "asap-ltb-profile-separation/1",
+  "protocol": "P-0028",
+  "scope": "metadata and STAT+SYS covariance only; comparison of two fixed synthetic distance templates",
+  "template_definition": "for each model, 5*log10(D_L_fixture/D_L_homogeneous) at d=0.5 c/H0",
+  "interpolation": {
+    "redshift_knots": [
+      0.1,
+      0.5,
+      1.0,
+      1.5
+    ],
+    "alpha_degrees_knots": [
+      2.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0,
+      178.0
+    ],
+    "cos_alpha_support": [
+      -0.9993908270190958,
+      0.9993908270190958
+    ],
+    "method": "bilinear interpolation in zHD and cos(alpha); no extrapolation",
+    "angular_half_step_radians": 5e-05
+  },
+  "sample": {
+    "metadata_source_rows": 1701,
+    "metadata_eligible_rows_0p1_to_1p5": 953,
+    "excluded_by_metadata_filter": 748,
+    "repeat_rows_retained": true,
+    "source_covariance_rows": 1701,
+    "redshift_range_inclusive": [
+      0.1,
+      1.5
+    ]
+  },
+  "nuisance_models": {
+    "primary": "P-0022 survey x equatorial octant intercepts and occupied redshift-bin intercepts",
+    "restrictive": "P-0022 primary nuisance plus fixed x/zHD, y/zHD, z/zHD dipoles",
+    "projection": "reuse P-0022 Cholesky whitening and SVD nuisance bases"
+  },
+  "remaining_norm_interpretation": {
+    "p0020_remaining_norm_after_p0025_free_amplitude": "noise-unit mismatch if P-0020 is true at unit amplitude and P-0025 refits only one real amplitude",
+    "p0025_remaining_norm_after_p0020_free_amplitude": "noise-unit mismatch if P-0025 is true at unit amplitude and P-0020 refits only one real amplitude"
+  },
+  "directional_separation": [
+    {
+      "axis": "+X",
+      "retained_rows": 944,
+      "excluded_rows_outside_common_angular_support": 9,
+      "distinct_CID_count": 944,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.5680929706221857,
+        "p0025_projected_norm": 0.6444379694396312,
+        "signed_cosine_between_projected_templates": -0.555517524006929,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.7599939184085711,
+          0.40054857846184005
+        ],
+        "two_template_span_svd_tolerance": 1.5930240659438402e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.4723720483491985,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.5358532835299766
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.5164276969456286,
+        "p0025_projected_norm": 0.6215301350528505,
+        "signed_cosine_between_projected_templates": -0.5953210981171508,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.7257555451359711,
+          0.35535357554943814
+        ],
+        "two_template_span_svd_tolerance": 1.5212569750752285e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.4149434008006208,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.49939193707895096
+      },
+      "primary_separation_gate_passed": false
+    },
+    {
+      "axis": "-X",
+      "retained_rows": 944,
+      "excluded_rows_outside_common_angular_support": 9,
+      "distinct_CID_count": 944,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.5098068560206006,
+        "p0025_projected_norm": 0.6531956048396255,
+        "signed_cosine_between_projected_templates": -0.6780766982774373,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.7641915538319077,
+          0.32027924952982484
+        ],
+        "two_template_span_svd_tolerance": 1.6018227340482324e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.3747035276185103,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.48009298907589415
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.4016633369612881,
+        "p0025_projected_norm": 0.5815727878459821,
+        "signed_cosine_between_projected_templates": -0.5876814643195267,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.6427174674672737,
+          0.29406564034969973
+        ],
+        "two_template_span_svd_tolerance": 1.3472007715822493e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.3249827495105466,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.47054611721486755
+      },
+      "primary_separation_gate_passed": false
+    },
+    {
+      "axis": "+Y",
+      "retained_rows": 953,
+      "excluded_rows_outside_common_angular_support": 0,
+      "distinct_CID_count": 953,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.5997275206677148,
+        "p0025_projected_norm": 0.6447840366306873,
+        "signed_cosine_between_projected_templates": -0.6618818985324724,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.8032353498378565,
+          0.3608774386282192
+        ],
+        "two_template_span_svd_tolerance": 1.6997143434848754e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.4495606268105482,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.4833353576010602
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.5541301582196707,
+        "p0025_projected_norm": 0.5690898695640484,
+        "signed_cosine_between_projected_templates": -0.6105947220180565,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.7128786146789943,
+          0.3503249814420044
+        ],
+        "two_template_span_svd_tolerance": 1.5085118038917356e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.43883962940534044,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.4506868715830078
+      },
+      "primary_separation_gate_passed": false
+    },
+    {
+      "axis": "-Y",
+      "retained_rows": 953,
+      "excluded_rows_outside_common_angular_support": 0,
+      "distinct_CID_count": 953,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.44649322837487365,
+        "p0025_projected_norm": 0.5338579619651346,
+        "signed_cosine_between_projected_templates": -0.6592344857498347,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.6364344694672105,
+          0.281623316882986
+        ],
+        "two_template_span_svd_tolerance": 1.3467494883784327e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.3357349689236718,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.4014277818330865
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.4300369809170906,
+        "p0025_projected_norm": 0.5198212295411091,
+        "signed_cosine_between_projected_templates": -0.6396096057045355,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.613820693955067,
+          0.2799465508100368
+        ],
+        "two_template_span_svd_tolerance": 1.298896815303105e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.3305693887112682,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.39958653258630733
+      },
+      "primary_separation_gate_passed": false
+    },
+    {
+      "axis": "+Z",
+      "retained_rows": 953,
+      "excluded_rows_outside_common_angular_support": 0,
+      "distinct_CID_count": 953,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.49286939430770005,
+        "p0025_projected_norm": 0.5143074619128858,
+        "signed_cosine_between_projected_templates": -0.6042776005061641,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.6381789268977069,
+          0.3164807458412037
+        ],
+        "two_template_span_svd_tolerance": 1.3504409087284113e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.39270544901978405,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.4097867408635115
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.44884168995894547,
+        "p0025_projected_norm": 0.44103172732428964,
+        "signed_cosine_between_projected_templates": -0.5215003384902107,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.5488853895802613,
+          0.3077217513553004
+        ],
+        "two_template_span_svd_tolerance": 1.1614881862298288e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.38297465445332846,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.37631079543975443
+      },
+      "primary_separation_gate_passed": false
+    },
+    {
+      "axis": "-Z",
+      "retained_rows": 953,
+      "excluded_rows_outside_common_angular_support": 0,
+      "distinct_CID_count": 953,
+      "common_cos_alpha_support": [
+        -0.9993908270190958,
+        0.9993908270190958
+      ],
+      "primary_nuisance": {
+        "nuisance_rank": 23,
+        "p0020_projected_norm": 0.541470697777775,
+        "p0025_projected_norm": 0.5259171031102418,
+        "signed_cosine_between_projected_templates": -0.670000348627553,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.6898298867863834,
+          0.3064539821769409
+        ],
+        "two_template_span_svd_tolerance": 1.4597387345714438e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.4019666114300945,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.3904202327068798
+      },
+      "restrictive_nuisance": {
+        "nuisance_rank": 26,
+        "p0020_projected_norm": 0.47042302145482123,
+        "p0025_projected_norm": 0.48736724166242446,
+        "signed_cosine_between_projected_templates": -0.6044193378922251,
+        "two_template_span_rank_after_nuisance": 2,
+        "two_template_span_singular_values": [
+          0.606814781665862,
+          0.3009991164640445
+        ],
+        "two_template_span_svd_tolerance": 1.2840717088015518e-13,
+        "p0020_remaining_norm_after_p0025_free_amplitude": 0.37477018873020557,
+        "p0025_remaining_norm_after_p0020_free_amplitude": 0.3882690786983265
+      },
+      "primary_separation_gate_passed": false
+    }
+  ],
+  "criterion": {
+    "definition": "minimum of both remaining norms exceeds 3 in at least one of six axes under primary nuisance",
+    "threshold_noise_units_strictly_greater_than": 3.0,
+    "passing_axes": [],
+    "passed": false
+  },
+  "limits": [
+    "Both profiles are prescribed numerical fixtures, not fitted histories or viable cosmology claims.",
+    "The free-amplitude comparison is a template-separation diagnostic under the stated nuisance spaces.",
+    "No observed distance outcomes enter this calculation."
+  ],
+  "input": {
+    "table_file": "pantheon.dat",
+    "table_sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "covariance_file": "pantheon-stat-sys.cov",
+    "covariance_sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "p0020_archive": "offaxis-ltb.json",
+    "p0025_archive": "curvature-offaxis.json"
+  }
+}

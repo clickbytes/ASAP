@@ -1,0 +1,93 @@
+{
+  "protocol": "P-0030",
+  "scope": "Synthetic fixed-production control with an ideal stable reference",
+  "rate_ratio": 3.132691877377489,
+  "equal_per_ratio_errors_dex": [
+    0.03,
+    0.09
+  ],
+  "propagated_independent_errors_dex": [
+    0.09865283857410392,
+    0.29595851572231174
+  ],
+  "maximum_gap_dex": 0.14404733076605913,
+  "maximum_gap_endpoint_young_weight": 0.293419477313891,
+  "grid_maximum_gap_dex": 0.1440473304853898,
+  "mixtures": [
+    {
+      "ages_Gyr": [
+        0,
+        4
+      ],
+      "normalized_th": 0.910167678003819,
+      "normalized_u": 0.7688633806683576,
+      "gap_dex": 0.013909207731438014,
+      "gap_after_5_Gyr_dex": 0.013909207731438111,
+      "endpoint_bound_dex": 0.050229499648044657,
+      "gap_over_independent_error": [
+        0.1409914598756324,
+        0.04699715329187747
+      ]
+    },
+    {
+      "ages_Gyr": [
+        0,
+        8
+      ],
+      "normalized_th": 0.836475048158089,
+      "normalized_u": 0.6445750349288363,
+      "gap_dex": 0.05220436729454522,
+      "gap_after_5_Gyr_dex": 0.05220436729454514,
+      "endpoint_bound_dex": 0.08885703514917404,
+      "gap_over_independent_error": [
+        0.5291724804789217,
+        0.17639082682630725
+      ]
+    },
+    {
+      "ages_Gyr": [
+        0,
+        13
+      ],
+      "normalized_th": 0.7626891596633049,
+      "normalized_u": 0.5665725771103846,
+      "gap_dex": 0.12182435055956403,
+      "gap_after_5_Gyr_dex": 0.12182435055956387,
+      "endpoint_bound_dex": 0.12182435055956392,
+      "gap_over_independent_error": [
+        1.234879323498174,
+        0.41162644116605807
+      ]
+    },
+    {
+      "ages_Gyr": [
+        3,
+        10
+      ],
+      "normalized_th": 0.7357398241746077,
+      "normalized_u": 0.419988896765081,
+      "gap_dex": 0.04074962411177613,
+      "gap_after_5_Gyr_dex": 0.04074962411177607,
+      "endpoint_bound_dex": 0.13129793136660728,
+      "gap_over_independent_error": [
+        0.41306083738448846,
+        0.13768694579482949
+      ]
+    },
+    {
+      "ages_Gyr": [
+        6.5,
+        6.5
+      ],
+      "normalized_th": 0.7248298554327145,
+      "normalized_u": 0.36489060582696436,
+      "gap_dex": -5.551115123125783e-17,
+      "gap_after_5_Gyr_dex": -1.1102230246251565e-16,
+      "endpoint_bound_dex": 0.13456569489846554,
+      "gap_over_independent_error": [
+        -5.626918802702281e-16,
+        -1.8756396009007604e-16
+      ]
+    }
+  ]
+}
