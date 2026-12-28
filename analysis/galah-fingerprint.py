@@ -129,7 +129,7 @@ def _column(data, name: str, dtype: Any) -> np.ndarray:
         raise InputError(f"cannot read required GALAH column {name}: {exc}") from exc
 
 
-def prepare_catalogue(data: Any) -> tuple[dict[str, np.ndarray], dict[str, Any]]:
+def prepare_catalogue(data: Any, ignore_flag_fe_h: bool = False) -> tuple[dict[str, np.ndarray], dict[str, Any]]:
     """Apply P-0021 filters and construct only the features needed for scoring."""
     ids = _column(data, "gaiadr3_source_id", np.int64)
     ra = _column(data, "ra", float)
@@ -168,7 +168,9 @@ def prepare_catalogue(data: Any) -> tuple[dict[str, np.ndarray], dict[str, Any]]
     apply("invalid_icrs_position", valid_sky)
     apply("ccd3_snr_not_above_30", snr > 30.0)
     flags_zero = np.ones(count, dtype=bool)
-    for values in flags.values():
+    for name, values in flags.items():
+        if name == "flag_fe_h" and ignore_flag_fe_h:
+            continue
         flags_zero &= values == 0
     apply("nonzero_quality_flag", flags_zero)
     apply("teff_outside_5200_6500", np.isfinite(teff) & (teff >= 5200.0) & (teff < 6500.0))
@@ -178,6 +180,35 @@ def prepare_catalogue(data: Any) -> tuple[dict[str, np.ndarray], dict[str, Any]]
     shell_near = (distance >= 250.0) & (distance < 500.0)
     shell_far = (distance >= 750.0) & (distance < 1250.0)
     in_shell = shell_near | shell_far
+
+    # Counterfactual flag counts use all other gates, independent of whether
+    # the current branch applies flag_fe_h. The first count is before shell
+    # membership; the second is the number of otherwise eligible rows inside
+    # the frozen near/far distance domains that the flag would remove.
+    other_flag_names = tuple(name for name in flags if name != "flag_fe_h")
+    other_flags_zero = np.ones(count, dtype=bool)
+    for name in other_flag_names:
+        other_flags_zero &= flags[name] == 0
+    otherwise_eligible_before_shell = (
+        np.isfinite(distance) & (distance > 0.0) & globally_unique_id & valid_sky &
+        (snr > 30.0) & other_flags_zero & np.isfinite(teff) & (teff >= 5200.0) &
+        (teff < 6500.0) & np.isfinite(logg) & (logg >= 3.8) & (logg < 4.6) &
+        np.isfinite(age) & (age > 0.0) & (age <= 14.0) & np.isfinite(fe_h) & np.isfinite(mg_fe)
+    )
+    flag_fe_h_nonzero = flags["flag_fe_h"] != 0
+    flag_fe_h_counterfactual = {
+        "nonzero_rows_in_full_catalogue": int(np.count_nonzero(flag_fe_h_nonzero)),
+        "nonzero_rows_passing_other_filters_before_distance_shells": int(
+            np.count_nonzero(otherwise_eligible_before_shell & flag_fe_h_nonzero)
+        ),
+        "nonzero_rows_passing_other_filters_inside_defined_shells": int(
+            np.count_nonzero(otherwise_eligible_before_shell & in_shell & flag_fe_h_nonzero)
+        ),
+        "rows_excluded_by_flag_in_this_branch": 0 if ignore_flag_fe_h else int(
+            np.count_nonzero(otherwise_eligible_before_shell & in_shell & flag_fe_h_nonzero)
+        ),
+        "flag_applied": not ignore_flag_fe_h,
+    }
     apply("outside_defined_distance_shells", in_shell)
 
     selected = np.flatnonzero(mask)
@@ -200,6 +231,7 @@ def prepare_catalogue(data: Any) -> tuple[dict[str, np.ndarray], dict[str, Any]]
     exclusions["rows_with_duplicate_gaia_ids_in_full_catalogue"] = int(np.count_nonzero(np.isin(ids, duplicate_ids)))
     exclusions["near_shell_rows"] = int(np.count_nonzero(shell == SHELL_NEAR))
     exclusions["far_shell_rows"] = int(np.count_nonzero(shell == SHELL_FAR))
+    exclusions["flag_fe_h_counterfactual"] = flag_fe_h_counterfactual
     exclusions["filter_order"] = [
         "distance_not_finite_positive", "gaia_id_not_positive_unique", "invalid_icrs_position",
         "ccd3_snr_not_above_30", "nonzero_quality_flag", "teff_outside_5200_6500",
@@ -440,11 +472,11 @@ def mean_if_present(values: list[float]) -> float | None:
     return float(np.mean(values)) if values else None
 
 
-def run_analysis(path: Path) -> dict[str, Any]:
+def run_analysis(path: Path, ignore_flag_fe_h: bool = False) -> dict[str, Any]:
     schema = inspect_schema(path, require_pinned_hash=True)
     with fits.open(path, mode="readonly", memmap=True, lazy_load_hdus=True) as hdus:
         table_hdu = next(hdu for hdu in hdus if isinstance(hdu, fits.BinTableHDU))
-        rows, exclusions = prepare_catalogue(table_hdu.data)
+        rows, exclusions = prepare_catalogue(table_hdu.data, ignore_flag_fe_h=ignore_flag_fe_h)
 
     folds = [score_octant(rows, octant) for octant in range(8)]
     workable = [fold for fold in folds if fold["workable"]]
@@ -489,7 +521,12 @@ def run_analysis(path: Path) -> dict[str, Any]:
     return {
         "schema": "asap-galah-fingerprint/1",
         "protocol": "P-0021",
-        "status": "survey-conditional label-distribution pilot; not an underlying Galactic mass or formation-site inference",
+        "analysis_variant": "exploratory_ignore_flag_fe_h" if ignore_flag_fe_h else "frozen_protocol",
+        "status": (
+            "exploratory sensitivity variant; omit flag_fe_h only, do not replace the frozen P-0021 result"
+            if ignore_flag_fe_h else
+            "survey-conditional label-distribution pilot; not an underlying Galactic mass or formation-site inference"
+        ),
         "input": schema,
         "selection": {
             "distance_column": "r_med",
@@ -499,7 +536,10 @@ def run_analysis(path: Path) -> dict[str, Any]:
             "logg_range": [3.8, 4.6],
             "snr_column": "snr_px_ccd3",
             "snr_strictly_greater_than": 30.0,
-            "required_zero_flags": ["flag_sp", "flag_sp_fit", "flag_red", "flag_fe_h", "flag_mg_fe"],
+            "required_zero_flags": [
+                "flag_sp", "flag_sp_fit", "flag_red", "flag_mg_fe"
+            ] + ([] if ignore_flag_fe_h else ["flag_fe_h"]),
+            "flag_fe_h_filter": "ignored in explicitly exploratory variant" if ignore_flag_fe_h else "applied as frozen by P-0021",
             "age_column_and_range_gyr": {"column": "age", "range": "(0,14]"},
             "octants": "signs of unit direction transformed from ICRS to Galactic Cartesian coordinates; exact zero maps positive",
             "feature_bins": {
@@ -526,6 +566,11 @@ def run_analysis(path: Path) -> dict[str, Any]:
             "marginal_implied_pseudocounts_per_bin": MARGINAL_ALPHA,
             "marginal_pseudocount_total_per_feature": JOINT_ALPHA * JOINT_CELL_COUNT,
         },
+        "source_notes": [
+            "The GALAH DR4 best-practices page says flag_fe_h is not a meaningful reliability indicator because of a DR4 calculation error. The frozen default applies flag_fe_h==0 as P-0021 specifies; the optional ignore variant is exploratory and does not replace the frozen result.",
+            "The local FITS TUNIT fields are blank; shell distances are interpreted in parsecs as specified by P-0021.",
+            "The inspected release documentation gives public download and citation guidance but no explicit catalogue licence; the source archive remains local and is not included in output.",
+        ],
         "exclusions": exclusions,
         "pre_fold_shell_octant_support": shell_octant_support,
         "folds": folds,
@@ -588,6 +633,32 @@ def _synthetic_rows() -> dict[str, np.ndarray]:
     }
 
 
+def _synthetic_catalogue_columns() -> dict[str, np.ndarray]:
+    galactic_l = np.array([45, 135, 225, 315, 45, 135, 225, 315, 45, 135, 225], dtype=float)
+    galactic_b = np.array([30, 30, 30, 30, -30, -30, -30, -30, 30, -30, 30], dtype=float)
+    icrs = SkyCoord(l=galactic_l * u.deg, b=galactic_b * u.deg, frame="galactic").icrs
+    columns = {
+        "gaiadr3_source_id": np.array([1, 2, 99, 3, 3, 4, 5, 6, 7, 8, 9], dtype=np.int64),
+        "ra": icrs.ra.to_value(u.deg),
+        "dec": icrs.dec.to_value(u.deg),
+        "r_med": np.array([300, 800, 600, 300, 800, 300, 800, 300, 300, 250, 500], dtype=float),
+        "snr_px_ccd3": np.full(11, 40.0),
+        "teff": np.full(11, 5800.0),
+        "logg": np.full(11, 4.1),
+        "age": np.full(11, 5.0),
+        "fe_h": np.full(11, -0.3),
+        "mg_fe": np.full(11, 0.15),
+    }
+    columns["age"][6] = 14.0
+    columns["age"][7] = 0.0
+    columns["dec"][8] = 91.0
+    for name in ("flag_sp", "flag_sp_fit", "flag_red", "flag_fe_h", "flag_mg_fe"):
+        columns[name] = np.zeros(11, dtype=np.int16)
+    columns["flag_sp"][5] = 1
+    columns["flag_fe_h"][0] = 1
+    return columns
+
+
 def self_test() -> dict[str, Any]:
     checks = 0
 
@@ -611,6 +682,26 @@ def self_test() -> dict[str, Any]:
     icrs = SkyCoord(l=galactic_l * u.deg, b=galactic_b * u.deg, frame="galactic").icrs
     octants = assign_octants(icrs.ra.to_value(u.deg), icrs.dec.to_value(u.deg))
     check(set(octants.tolist()) == set(range(8)), "all eight Galactic direction octants")
+
+    synthetic_catalogue = _synthetic_catalogue_columns()
+    prepared, exclusions = prepare_catalogue(synthetic_catalogue)
+    ignored_flag_rows, ignored_flag_exclusions = prepare_catalogue(
+        synthetic_catalogue, ignore_flag_fe_h=True
+    )
+    check(prepared["shell"].size == 3, "frozen selection and all-duplicate-ID exclusion")
+    check(ignored_flag_rows["shell"].size == 4, "exploratory branch restores otherwise eligible flag_fe_h row")
+    check(exclusions["duplicate_gaia_ids_in_full_catalogue"] == 1 and
+          exclusions["rows_with_duplicate_gaia_ids_in_full_catalogue"] == 2,
+          "both rows for a duplicate Gaia ID are excluded")
+    check(exclusions["near_shell_rows"] == 1 and exclusions["far_shell_rows"] == 2,
+          "near and far shell boundary behavior")
+    check(3 in prepared["age"], "age top edge 14 Gyr is included")
+    check(exclusions["flag_fe_h_counterfactual"]["nonzero_rows_passing_other_filters_before_distance_shells"] == 1 and
+          exclusions["flag_fe_h_counterfactual"]["nonzero_rows_passing_other_filters_inside_defined_shells"] == 1,
+          "counterfactual flag count is recorded before final shell scoring")
+    check(exclusions["flag_fe_h_counterfactual"]["rows_excluded_by_flag_in_this_branch"] == 1 and
+          ignored_flag_exclusions["flag_fe_h_counterfactual"]["rows_excluded_by_flag_in_this_branch"] == 0,
+          "flag exclusion applies only in frozen branch")
 
     rows = _synthetic_rows()
     fold = score_octant(rows, 0)
@@ -650,13 +741,15 @@ def main() -> int:
     modes.add_argument("--self-test", action="store_true", help="run synthetic checks only; do not open the real FITS")
     modes.add_argument("--schema-check", action="store_true", help="inspect pinned source hash and FITS schema only")
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="local GALAH DR4 allstar FITS path")
+    parser.add_argument("--ignore-flag-fe-h", action="store_true",
+                        help="exploratory sensitivity variant; omit flag_fe_h==0 without changing frozen default")
     args = parser.parse_args()
     if args.self_test:
         output = self_test()
     elif args.schema_check:
         output = {"schema": "asap-galah-fingerprint-input/1", **inspect_schema(args.input)}
     else:
-        output = run_analysis(args.input)
+        output = run_analysis(args.input, ignore_flag_fe_h=args.ignore_flag_fe_h)
     print(json.dumps(output, indent=2, allow_nan=False))
     return 0
 
