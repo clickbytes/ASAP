@@ -1,0 +1,9 @@
+{
+  "comparison": "shared identity input; independent original rows versus sufficient-statistic fits",
+  "coefficient_max_absolute_difference": 2.0469737016526324e-16,
+  "covariance_max_absolute_difference": 1.5966571055743561e-19,
+  "closure_agrees": true,
+  "roster_counts_agree": true,
+  "paired_change_variance_agrees": true,
+  "independent_observational_replication": false
+}

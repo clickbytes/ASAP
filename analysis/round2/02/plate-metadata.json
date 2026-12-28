@@ -1,0 +1,18 @@
+{
+  "protocol": "P-0130",
+  "outcomes_accessed": false,
+  "synthetic": {
+    "plate_cancellation": true,
+    "explicit_dummy_equivalence": true,
+    "exact_alias_rejected": true
+  },
+  "rows": 79572,
+  "strata": 377,
+  "plates": 1886,
+  "blocks": 101,
+  "multiplicity_residual_information_fraction": 0.9648610452464226,
+  "metadata_iterations": 9,
+  "metadata_normalized_leakage": 4.3593069715996467e-13,
+  "resolved": true,
+  "runtime_seconds": 13.768047099991236
+}

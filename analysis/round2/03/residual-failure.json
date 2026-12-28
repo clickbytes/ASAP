@@ -1,0 +1,12 @@
+{
+  "protocol": "P-0129",
+  "attempt": 1,
+  "elapsed_seconds": 91.1893504,
+  "exit_code": 1,
+  "stage": "final JSON serialization",
+  "error": "NumPy bool not JSON serializable: designs.False.resolved",
+  "outcomes_accessed": true,
+  "numeric_aggregate_emitted": false,
+  "scientific_logic_changed": false,
+  "retry_executed": false
+}
