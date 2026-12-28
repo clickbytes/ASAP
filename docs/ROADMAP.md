@@ -2,6 +2,8 @@
 
 The [six-hour research session](SIX-HOUR-RESEARCH-FLOW.md) assigns experiment design, implementation, cross-review and publication for the geometry, clocks, forward forecast and population fingerprint questions.
 
+The [working session log](SESSION-2026-12-28.md) tracks changes from that plan. The conditional forecast now includes gas inventory and inflow controls. Radial optical limits are implemented, and general angular rays are the next geometry dependency. For fingerprints, the current priority is transferring the near-invisible redistribution mode across synthesis families and testing the value of joint features in spatially separated stellar catalogue samples.
+
 For budgeted observations of ionized gas, the [completed archival replay](../iterations/I-0010.md) establishes the r-image allocation rule as a comparator. The next operational test should use real field footprints, overheads and a new spectroscopic survey, with elapsed observing time to a fixed precision as its endpoint. The [RL tree](RL-RESEARCH-TREE.md) describes the alternatives and their evaluation gates.
 
 The end product is not a speculative animated periodic table. It is a versioned **conditional stability atlas** with a present-day reference, physical sensitivities, cosmic histories, observation operators and uncertainty. All changes must be falsifiable and compared to H0.

@@ -1,5 +1,9 @@
 # Negative results and scope of exclusions
 
+The [Pantheon+ directional residual screen](../iterations/I-0014.md) failed its fixed threshold (p = 0.550 with full covariance). This excludes a positive detection in the chosen three-template test. The analysis did not fit a displaced-observer metric.
+
+The [stellar synthesis redistribution test](../iterations/I-0015.md) found a pair of populations with identical age and metallicity marginals and a total variation difference of 0.253 in formed-mass allocation. Its whitened spectral separation was 0.0214 under the stated S/N 50 noise and continuum model. Recovery of one strong mode cannot establish recovery of the joint population history. Transfer across SSP families is a separate question.
+
 The [nebular observing experiments](../iterations/I-0010.md) found an unresolved advantage for spectral feedback in PHANGS, a failed cross-survey transfer of an Hα-assisted estimator, and higher held-out error for adaptive sampling relative to a simple Hα allocation. They constrain the tested algorithms at the registered virtual-field cost. Ordinary photometric allocation remains a strong baseline for future scheduling.
 
 The laboratory preserves failures and counterexamples rather than replacing them with a more flexible theory after each result. A negative computational result is conditional on the assumptions and data; a logical counterexample rejects an unconditional implication; neither is an observational exclusion of all alternatives.
