@@ -1,0 +1,32 @@
+{
+  "protocol": "P-0131",
+  "outcomes_accessed": false,
+  "synthetic": {
+    "opposite_sign_recovery": true,
+    "alias_rejected": true,
+    "role_assignment": true
+  },
+  "rows": 79572,
+  "role_order": [
+    "reference",
+    "other"
+  ],
+  "role_counts": [
+    2805,
+    8663
+  ],
+  "role_blocks": [
+    96,
+    99
+  ],
+  "strata_all_labels": 345,
+  "supported": true,
+  "projection_weights": [
+    0.23650562339680756,
+    0.7634943766031898
+  ],
+  "negative_weights": false,
+  "iterations": 9,
+  "leakage": 5.720209251884317e-13,
+  "runtime_seconds": 13.147553399991011
+}
