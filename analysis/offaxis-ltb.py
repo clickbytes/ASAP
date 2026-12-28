@@ -378,11 +378,11 @@ def run_protocol():
                     max_refinement_error = max(max_refinement_error, row["relative_refinement_change_D_A"])
                     if not nonuniform:
                         for item in by_step.values():
-                            max_homogeneous_error = max(
+                            max_homogeneous_error = float(max(
                                 max_homogeneous_error,
                                 abs(item["D_L"] - flat_reference[TARGET_REDSHIFTS.tolist().index(row["target_z"])]) /
                                 abs(flat_reference[TARGET_REDSHIFTS.tolist().index(row["target_z"])]),
-                            )
+                            ))
             model_results[f"{displacement:g}"] = offset_results
         runs[model_name] = model_results
 
