@@ -4,3 +4,7 @@ results/nebulae/holdout/legacy.json          text eol=crlf
 results/nebulae/holdout/legacy-fields.json   text eol=crlf
 results/nebulae/feedback/legacy.json         text eol=crlf
 results/nebulae/feedback/legacy-fields.json  text eol=crlf
+# P-0144 records SHA-256 of these three files as LF bytes.
+analysis/p0143/aperture/aperture.py          text eol=lf
+analysis/p0143/aperture/p0144.py             text eol=lf
+analysis/p0143/aperture/roster.json          text eol=lf
