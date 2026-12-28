@@ -1,0 +1,14 @@
+{
+  "protocol": "P-0133",
+  "outcomes_accessed": false,
+  "synthetic": {
+    "known_advantage": true,
+    "exact_null": true,
+    "unseen_stratum_rejection": true,
+    "held_target_invariance": true
+  },
+  "rows": 79572,
+  "blocks": 101,
+  "all_metadata_folds_supported": true,
+  "representation": "train totals minus held-block sufficient statistics per stratum"
+}
