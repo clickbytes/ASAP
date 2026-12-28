@@ -26,6 +26,8 @@ An observed stellar or isotopic age is elapsed proper time since its formation/r
 
 ## Size is a distinct inverse problem
 
+The [fixed-source drift control](../iterations/I-0035.md) and [drift plus radial expansion check](../iterations/I-0041.md) provide a geometry diagnostic independent of population abundance. For the prescribed radial dust models, the combination measures a line integral of the spatial derivative of longitudinal expansion on synchronous slices. The check is vulnerable to differential formation time if an age-based estimate is substituted for expansion. Meanwhile the [early-slice control](../iterations/I-0036.md) finds much larger departures from early dust homogeneity for the chosen decaying bang-time profile than for the simultaneous-bang curvature profile.
+
 Knowing D would not generally determine global radius or volume. Any boundary outside the sampled patch can be moved without changing the phenomenological field inside it. This is not a construction of two exact GR spacetimes; it exposes a missing assumption in the age-only inverse problem. A deliberately different flat nonexpanding front model with a causal constant front speed v, launch time t_B0 and formation delay zero gives T(r)=t-t_B0-r/v, R_front=v(t-t_B0)=D+v T(D). A physical front, its speed, onset and a global geometry would all have to be established independently. This is a conditional inference for a material front, not the standard expanding universe. In relativistic cosmology speed, proper distance and comoving radius must not be interchanged. A bound on topology, curvature or horizon is not a bound on D to a central explosion.
 
 ## Falsifiers and gates
