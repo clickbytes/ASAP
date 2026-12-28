@@ -21,10 +21,11 @@ STATES = ("main_available", "main_unavailable", "secondary", "unresolved")
 MASS_CUTS = (0.1, 10**-0.5, 1.0, np.inf)
 
 
-def forward(start, ids, first_progenitors, snapshots, descendant_ids, index):
+def forward(start, ids, first_progenitors, snapshots, descendant_ids, index,
+            target_snapshot=CAMELS.TARGET):
     row, secondary = start, False
     skipped = False
-    while snapshots[row] < CAMELS.TARGET:
+    while snapshots[row] < target_snapshot:
         descendant = int(descendant_ids[row])
         if descendant == -1:
             return None, "terminated", skipped
@@ -34,7 +35,7 @@ def forward(start, ids, first_progenitors, snapshots, descendant_ids, index):
         current_snapshot, next_snapshot = snapshots[row], snapshots[following]
         if next_snapshot <= current_snapshot:
             return None, "nonincreasing_snapshot", skipped
-        if next_snapshot > CAMELS.TARGET:
+        if next_snapshot > target_snapshot:
             return None, "overshot_target", skipped
         skipped |= bool(next_snapshot > current_snapshot + 1)
         secondary |= bool(first_progenitors[following] != ids[row])
@@ -42,7 +43,7 @@ def forward(start, ids, first_progenitors, snapshots, descendant_ids, index):
     return row, "secondary" if secondary else "main", skipped
 
 
-def prepare(arrays, descendant_ids, departure):
+def prepare(arrays, descendant_ids, departure, target_snapshot=CAMELS.TARGET):
     ids, progenitors, snapshots, masses, sfr, elements = arrays
     index = {int(identifier): row for row, identifier in enumerate(ids)}
     if len(index) != len(ids):
@@ -57,7 +58,9 @@ def prepare(arrays, descendant_ids, departure):
         if stellar < MASS_CUTS[0] or not CAMELS.finite_positive(gas, stellar, sfr[row], h, o):
             counts["ineligible_departures"] += 1
             continue
-        target, status, skipped = forward(row, ids, progenitors, snapshots, descendant_ids, index)
+        target, status, skipped = forward(
+            row, ids, progenitors, snapshots, descendant_ids, index, target_snapshot
+        )
         counts["with_intermediate_skip"] += int(skipped)
         if target is None:
             counts[status] += 1
@@ -81,7 +84,7 @@ def prepare(arrays, descendant_ids, departure):
         labels.append(state == "main_available")
 
     reverse = set()
-    for target in np.flatnonzero(snapshots == CAMELS.TARGET):
+    for target in np.flatnonzero(snapshots == target_snapshot):
         source, reason = CAMELS.main_progenitor(target, departure, index, progenitors, snapshots)
         if reason is None:
             gas, stellar = masses[source, [0, 4]]
