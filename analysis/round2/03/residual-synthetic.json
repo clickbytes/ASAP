@@ -1,0 +1,10 @@
+{
+  "protocol": "P-0129",
+  "outcomes_accessed": false,
+  "synthetic_controls": {
+    "suppression": true,
+    "sign": true,
+    "alias_rank_failure": true,
+    "two_term_reconstruction": true
+  }
+}
