@@ -14,7 +14,7 @@ from scipy.stats import t as student_t
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = ROOT / ".git/asap-session-inputs"
-BANDS = {"DES-g": 4730, "DES-r": 6420, "DES-i": 7840, "DES-z": 9260}
+BANDS = {"g": 4730, "r": 6420, "i": 7840, "z": 9260}
 
 
 def chart_slice(photometry, first, last):
@@ -83,7 +83,8 @@ def prepare(head, photometry):
             if not 3800 <= rest <= 5700:
                 exclusions["band_outside_rest_window"] += 1
                 continue
-            selected = finite & (np.char.strip(chart["BAND"].astype(str)) == band)
+            band_labels = np.char.replace(np.char.strip(chart["BAND"].astype(str)), "DES-", "")
+            selected = finite & (band_labels == band)
             width, failure = fit_width(times[selected], chart["FLUXCAL"][selected], chart["FLUXCALERR"][selected])
             if failure:
                 exclusions[f"band_{failure}"] += 1
