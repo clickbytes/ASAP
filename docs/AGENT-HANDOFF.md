@@ -1,5 +1,7 @@
 # Handoff to a subsequent research agent
 
+**2026-12-28 · After I-0131.** Read the [six-direction record](ROUND2.md), [archive](ROUND2-ARCHIVE.md) and [input guide](ROUND2-REPLAY.md). Keep the primary failed size and sky-sensitivity gates. The 32 directly integrated curvature sources are now development evidence. New grid validation needs fresh positions and a separately committed protocol.
+
 Read README, AGENTS, HYPOTHESIS, MASTER-RESEARCH, NEGATIVE-RESULTS, ROADMAP, OBSERVATION-PROTOCOL and claims/sources. Read the corresponding detailed formulation before implementing its branch. All current results are exploratory, mostly known mathematical mechanisms and synthetic controls. Do not relabel them as discoveries. The owner selected ASAP, not TIME WILL TELL. Keep all source evidence and Git history.
 
 ## Original nuclear-reference task

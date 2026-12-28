@@ -62,7 +62,7 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
-**[Six-direction follow-up](docs/ROUND2.md)** · [SDSS group comparison](iterations/I-0129.md) · [Isotope histories and prediction](iterations/I-0130.md) · [Sky interpolation and new light cones](iterations/I-0131.md).
+**[Six-direction follow-up](docs/ROUND2.md)** · [SDSS group comparison](iterations/I-0129.md) · [Isotope histories and prediction](iterations/I-0130.md) · [Sky interpolation and new light cones](iterations/I-0131.md) · [Full archive](docs/ROUND2-ARCHIVE.md) · [Replay guide](docs/ROUND2-REPLAY.md).
 
 The SDSS group contrast missed its size benchmark. Catalogue role reduced squared prediction error by 0.059% after excluding shared plates. A synthetic isotope ratio admits two disjoint histories. A dipole-preserving interpolation reduced directional errors on two sets of simulated rays. Neither sky design met the sensitivity criterion. Run `python -B tools/check-round2.py` for offline controls and saved-result verification.
 

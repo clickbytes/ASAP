@@ -7,6 +7,9 @@
   "latest_iteration": "I-0131",
   "round_two": {
     "record": "docs/ROUND2.md",
+    "archive": "docs/ROUND2-ARCHIVE.md",
+    "replay": "docs/ROUND2-REPLAY.md",
+    "original_tip": "4786060102486bf6458d2a2517057e502ec103ff",
     "start_utc": "2026-12-28T10:24:31Z",
     "target_end_utc": "2026-12-28T12:24:31Z",
     "status": "six direction analyses completed; exploratory, no empirical discovery",

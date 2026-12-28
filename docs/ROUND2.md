@@ -4,6 +4,8 @@
 
 ## Read the results
 
+[All 48 commits and 251 paths](ROUND2-ARCHIVE.md) · [What can be reproduced](ROUND2-REPLAY.md) · [Central claims](../claims/README.md) · [Sources](../sources/README.md)
+
 1. [I-0129 · SDSS](../iterations/I-0129.md). The multirow contrast fell below its registered threshold. Within multirow groups the catalogue role is also brightest-member status.
 2. [I-0130 · Population histories](../iterations/I-0130.md). A synthetic isotope clock can have two separated duration branches. The accompanying predictive audit finds a 0.059% MSE gain from SDSS catalogue role after excluding shared plates.
 3. [I-0131 · Geometry](../iterations/I-0131.md). A numerical acceleration artifact can be removed. New direct ray comparisons support improved directional interpolation in this model. Zero of six trial axes meets the design threshold at either offset.

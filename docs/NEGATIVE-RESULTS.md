@@ -1,5 +1,14 @@
 # Negative results and scope of exclusions
 
+## 2026-12-28 · Two-hour follow-up
+
+- [P-0128](../iterations/I-0129.md) missed the 0.005 dex SDSS size gate. Splitting catalogue roles changed the estimand. The [small predictive improvement](../iterations/I-0130.md) does not reverse the failure.
+- [P-0125–0127](round2/05.md) recover a shared formation twin as readily as the intended geometry. Including incomplete stencils does not identify a physical cause.
+- [P-0135](../iterations/I-0130.md) retains two branches even at exact normalized slow inventory 1.15. Better precision alone need not select a history.
+- [P-0136–0140](../iterations/I-0131.md) found an interpolation artifact and failed the sky design. Correcting the axial dipole did not make an axis pass. The raw velocity counterexample at z=0.3 excludes uniform numerical improvement.
+
+## Earlier exclusions
+
 The [Pantheon+ directional residual screen](../iterations/I-0014.md) failed its fixed threshold (p = 0.550 with full covariance). This excludes a positive detection in the chosen three-template test. The analysis did not fit a displaced-observer metric.
 
 The [stellar synthesis redistribution test](../iterations/I-0015.md) found a pair of populations with identical age and metallicity marginals and a total variation difference of 0.253 in formed-mass allocation. Its whitened spectral separation was 0.0214 under the stated S/N 50 noise and continuum model. Recovery of one strong mode cannot establish recovery of the joint population history. Transfer across SSP families is a separate question.
