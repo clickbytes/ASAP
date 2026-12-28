@@ -1,0 +1,191 @@
+{
+  "protocol": "P-0034",
+  "unit": "mean held-out log-loss gain in nats per injection row",
+  "sign": "C over B: mean logloss(B) minus mean logloss(C); positive favors the proxy",
+  "inputs": {
+    "past_table": "past2-kepler-table3.tsv",
+    "injection_table": "kepler-dr25-inj1-plti.txt",
+    "sha256": {
+      "past2-kepler-table3.tsv": "c4a60ee1fb4931233f792f9f424ace2801f943c97c2d318b368c00db4b89f069",
+      "kepler-dr25-inj1-plti.txt": "6b9f2d8b597902aa4037b4a05d4dfd255f281f8f25f6b970e5a88fc8f0652979"
+    },
+    "past_read": {
+      "header_columns": 42,
+      "rows_read": 35837
+    },
+    "injection_read": {
+      "header_columns": 25,
+      "rows_read": 146294
+    }
+  },
+  "selection_counts": {
+    "past": {
+      "input_rows": 35837,
+      "invalid_kic_rows": 2,
+      "duplicate_kic_keys": 0,
+      "rows_removed_for_duplicate_kic": 0,
+      "unique_kic_rows": 35835
+    },
+    "injection": {
+      "input_rows": 146294,
+      "invalid_kic_rows": 0,
+      "duplicate_kic_keys": 0,
+      "rows_removed_for_duplicate_kic": 0,
+      "unique_kic_rows": 146294
+    },
+    "shared_unique_kic": 26927,
+    "property_filter_rows": 15295,
+    "injection_filter_rows": 6406,
+    "usable_binary_recovery_rows": 6368,
+    "rows_missing_or_invalid_recovery": 38,
+    "retained_proxy_classes": {
+      "0": 4358,
+      "1": 2010
+    },
+    "retained_folds": {
+      "0": 1623,
+      "3": 1442,
+      "1": 1468,
+      "2": 1835
+    }
+  },
+  "score": {
+    "rows_by_proxy": {
+      "0": 4358,
+      "1": 2010
+    },
+    "recoveries_by_proxy": {
+      "0": 2461,
+      "1": 1096
+    },
+    "raw_recovery_rate_by_proxy": {
+      "0": 0.5647085819183112,
+      "1": 0.545273631840796
+    },
+    "raw_proxy_recovery_contrast_proxy1_minus_proxy0": -0.019434950077515167,
+    "folds": [
+      {
+        "fold": 0,
+        "test_rows": 1623,
+        "test_rows_by_proxy": {
+          "0": 1087,
+          "1": 536
+        },
+        "recovered_by_proxy": {
+          "0": 575,
+          "1": 301
+        },
+        "support_ok": true,
+        "heldout_mean_logloss_nats": {
+          "A": 0.6929211735011438,
+          "B": 0.3311768979617083,
+          "C": 0.33120065944393534
+        },
+        "conditional_gain_C_minus_B_nats": -2.3761482227047104e-05
+      },
+      {
+        "fold": 1,
+        "test_rows": 1468,
+        "test_rows_by_proxy": {
+          "0": 1041,
+          "1": 427
+        },
+        "recovered_by_proxy": {
+          "0": 621,
+          "1": 222
+        },
+        "support_ok": true,
+        "heldout_mean_logloss_nats": {
+          "A": 0.6827522145819327,
+          "B": 0.3082491629942404,
+          "C": 0.3083282469663494
+        },
+        "conditional_gain_C_minus_B_nats": -7.908397210903972e-05
+      },
+      {
+        "fold": 2,
+        "test_rows": 1835,
+        "test_rows_by_proxy": {
+          "0": 1244,
+          "1": 591
+        },
+        "recovered_by_proxy": {
+          "0": 726,
+          "1": 320
+        },
+        "support_ok": true,
+        "heldout_mean_logloss_nats": {
+          "A": 0.6835020064802305,
+          "B": 0.2963475879514202,
+          "C": 0.2966160184488281
+        },
+        "conditional_gain_C_minus_B_nats": -0.00026843049740793434
+      },
+      {
+        "fold": 3,
+        "test_rows": 1442,
+        "test_rows_by_proxy": {
+          "0": 986,
+          "1": 456
+        },
+        "recovered_by_proxy": {
+          "0": 539,
+          "1": 253
+        },
+        "support_ok": true,
+        "heldout_mean_logloss_nats": {
+          "A": 0.6891146699327255,
+          "B": 0.31704838698582866,
+          "C": 0.31724811754834903
+        },
+        "conditional_gain_C_minus_B_nats": -0.0001997305625203727
+      }
+    ],
+    "conditional_gain_equal_fold_mean_nats": -0.00014275162856609847,
+    "positive_gain_folds": 0,
+    "support_failure": null,
+    "frozen_gate_interpretation": "material residual selection gate not met"
+  },
+  "features": {
+    "A": [
+      "intercept",
+      "proxy"
+    ],
+    "B": [
+      "intercept",
+      "Expected_MES",
+      "MES_hinge_7",
+      "MES_hinge_9",
+      "MES_hinge_12",
+      "MES_hinge_16",
+      "MES_hinge_24",
+      "ln_period",
+      "ln_duration",
+      "ln_depth",
+      "ln_N_Transit",
+      "kmag",
+      "Teff",
+      "logg"
+    ],
+    "C": [
+      "intercept",
+      "Expected_MES",
+      "MES_hinge_7",
+      "MES_hinge_9",
+      "MES_hinge_12",
+      "MES_hinge_16",
+      "MES_hinge_24",
+      "ln_period",
+      "ln_duration",
+      "ln_depth",
+      "ln_N_Transit",
+      "kmag",
+      "Teff",
+      "logg",
+      "proxy"
+    ],
+    "recovery_target_only": true,
+    "measured_mes_or_recovered_fit_predictors": false,
+    "past_Np_read_or_used": false
+  }
+}

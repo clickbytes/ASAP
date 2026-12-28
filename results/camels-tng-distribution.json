@@ -1,0 +1,980 @@
+{
+  "protocol": "P-0031",
+  "scope": "distributional descendant O/H forecasts within the IllustrisTNG CAMELS CV family; conditional on available target labels",
+  "target_snapshot": 33,
+  "split": {
+    "training": [
+      0,
+      1,
+      2
+    ],
+    "calibration": [
+      3,
+      4,
+      5
+    ],
+    "final_test": [
+      9,
+      10,
+      11
+    ],
+    "CV_6_8_used": false
+  },
+  "input_sha256": {
+    "0": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+    "1": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+    "2": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+    "3": "3356c720e40f5e4a9fb395b79394913dccf5d1aa1186ead5b1637efbc4aa5282",
+    "4": "20fe124b9788d23d1da22fa8a8d482e747acc79a7ce3d5a4c6431f3ac7110d82",
+    "5": "515abb72c494e93028b61a78f4fbfe25a5a6f8cc5b005281b5dea57276be3321",
+    "9": "004171a5af222e2c01dd859d9f5885f08aa5a888ea30007a07e0151efacd53ed",
+    "10": "4ed4b80c8e343df1b0fc03718e02b94692ee77d8d2025c0054c6ccb0214f7851",
+    "11": "a630bd0d4b3f99926ecfc7edcac46bf2b72fc82f6987c8c4acbb12ff3859409d"
+  },
+  "verified_schema": [
+    {
+      "file": "camels-tng-cv0-tree.hdf5",
+      "rows": 129014,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "a9023ce3e8662ce926f28fc90238973bcc69511de80febfb8317dd862a3d6f71",
+      "cv": 0
+    },
+    {
+      "file": "camels-tng-cv1-tree.hdf5",
+      "rows": 135975,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "63547743ce5f659981303f66cca67800edc02f057aead12a0058bcad88d9861a",
+      "cv": 1
+    },
+    {
+      "file": "camels-tng-cv2-tree.hdf5",
+      "rows": 135940,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "7c1a0b4c8c9ca11f888ba526eb1bf3b360308c1c70f30c5d7dc234bf1d17e7e4",
+      "cv": 2
+    },
+    {
+      "file": "camels-tng-cv3-tree.hdf5",
+      "rows": 124272,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "3356c720e40f5e4a9fb395b79394913dccf5d1aa1186ead5b1637efbc4aa5282",
+      "cv": 3
+    },
+    {
+      "file": "camels-tng-cv4-tree.hdf5",
+      "rows": 134468,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "20fe124b9788d23d1da22fa8a8d482e747acc79a7ce3d5a4c6431f3ac7110d82",
+      "cv": 4
+    },
+    {
+      "file": "camels-tng-cv5-tree.hdf5",
+      "rows": 137245,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "515abb72c494e93028b61a78f4fbfe25a5a6f8cc5b005281b5dea57276be3321",
+      "cv": 5
+    },
+    {
+      "file": "camels-tng-cv9-tree.hdf5",
+      "rows": 137270,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "004171a5af222e2c01dd859d9f5885f08aa5a888ea30007a07e0151efacd53ed",
+      "cv": 9
+    },
+    {
+      "file": "camels-tng-cv10-tree.hdf5",
+      "rows": 128931,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "4ed4b80c8e343df1b0fc03718e02b94692ee77d8d2025c0054c6ccb0214f7851",
+      "cv": 10
+    },
+    {
+      "file": "camels-tng-cv11-tree.hdf5",
+      "rows": 135008,
+      "snapshot_count": 34,
+      "snapshot_range": [
+        0,
+        33
+      ],
+      "sfr_weighted_element_width": 10,
+      "sfr_weighted_element_order": [
+        "H",
+        "He",
+        "C",
+        "N",
+        "O",
+        "Ne",
+        "Mg",
+        "Si",
+        "Fe",
+        "other"
+      ],
+      "sha256": "a630bd0d4b3f99926ecfc7edcac46bf2b72fc82f6987c8c4acbb12ff3859409d",
+      "cv": 11
+    }
+  ],
+  "horizons": {
+    "24": {
+      "status": "scored",
+      "departure_snapshot": 24,
+      "training_box_ids": [
+        0,
+        1,
+        2
+      ],
+      "calibration_box_ids": [
+        3,
+        4,
+        5
+      ],
+      "test_box_ids": [
+        9,
+        10,
+        11
+      ],
+      "training_counts": {
+        "0": {
+          "target_rows": 2469,
+          "missing_link": 263,
+          "skipped_snapshot": 5,
+          "eligible_departures": 272,
+          "unavailable_target": 78,
+          "departure_selection": 1929,
+          "scored": 194,
+          "target_availability_fraction": 0.7132352941176471
+        },
+        "1": {
+          "target_rows": 2572,
+          "missing_link": 283,
+          "skipped_snapshot": 2,
+          "eligible_departures": 288,
+          "unavailable_target": 83,
+          "departure_selection": 1999,
+          "scored": 205,
+          "target_availability_fraction": 0.7118055555555556
+        },
+        "2": {
+          "target_rows": 2568,
+          "missing_link": 294,
+          "skipped_snapshot": 10,
+          "eligible_departures": 273,
+          "unavailable_target": 68,
+          "departure_selection": 1991,
+          "scored": 205,
+          "target_availability_fraction": 0.7509157509157509
+        }
+      },
+      "calibration_counts": {
+        "3": {
+          "target_rows": 2277,
+          "missing_link": 220,
+          "skipped_snapshot": 3,
+          "eligible_departures": 243,
+          "unavailable_target": 81,
+          "departure_selection": 1811,
+          "scored": 162,
+          "target_availability_fraction": 0.6666666666666666
+        },
+        "4": {
+          "target_rows": 2667,
+          "missing_link": 310,
+          "skipped_snapshot": 4,
+          "eligible_departures": 286,
+          "unavailable_target": 63,
+          "departure_selection": 2067,
+          "scored": 223,
+          "target_availability_fraction": 0.7797202797202797
+        },
+        "5": {
+          "target_rows": 2660,
+          "missing_link": 281,
+          "skipped_snapshot": 7,
+          "eligible_departures": 301,
+          "unavailable_target": 93,
+          "departure_selection": 2071,
+          "scored": 208,
+          "target_availability_fraction": 0.6910299003322259
+        }
+      },
+      "calibration_cases_by_predictor_and_box": {
+        "joint_ols": {
+          "3": 162,
+          "4": 223,
+          "5": 208
+        },
+        "training_median": {
+          "3": 162,
+          "4": 223,
+          "5": 208
+        },
+        "persistence": {
+          "3": 162,
+          "4": 223,
+          "5": 208
+        }
+      },
+      "training_joint_ols_rank": 4,
+      "training_median_dex": 8.847326433608838,
+      "heldout_boxes": [
+        {
+          "cv": 9,
+          "counts_and_availability": {
+            "target_rows": 2708,
+            "missing_link": 299,
+            "skipped_snapshot": 4,
+            "eligible_departures": 281,
+            "departure_selection": 2124,
+            "unavailable_target": 69,
+            "scored": 212,
+            "target_availability_fraction": 0.7544483985765125
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.16469138903249556,
+              "signed_error_dex": -0.0018912561469522726
+            },
+            "training_median": {
+              "mae_dex": 0.16941885518451047,
+              "signed_error_dex": 0.007758432689219815
+            },
+            "persistence": {
+              "mae_dex": 0.19041918762273155,
+              "signed_error_dex": -0.047673007051431605
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.1173095072935174,
+            "training_median": 0.12057921620726492,
+            "persistence": 0.13434145766165484
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.4528301886792453,
+                "mean_width_dex": 0.24458544671376534
+              },
+              "0.80": {
+                "coverage": 0.7830188679245284,
+                "mean_width_dex": 0.4925031835468196
+              },
+              "0.90": {
+                "coverage": 0.8679245283018868,
+                "mean_width_dex": 0.6328607682494845
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.4386792452830189,
+                "mean_width_dex": 0.2669937426360782
+              },
+              "0.80": {
+                "coverage": 0.7735849056603774,
+                "mean_width_dex": 0.5320938307981322
+              },
+              "0.90": {
+                "coverage": 0.8962264150943396,
+                "mean_width_dex": 0.6718148271618015
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.5141509433962265,
+                "mean_width_dex": 0.31790307717968064
+              },
+              "0.80": {
+                "coverage": 0.7783018867924528,
+                "mean_width_dex": 0.5633753020222548
+              },
+              "0.90": {
+                "coverage": 0.8915094339622641,
+                "mean_width_dex": 0.7249771717230686
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.0032697089137475183,
+          "crps_gain_vs_persistence_dex": 0.01703195036813744
+        },
+        {
+          "cv": 10,
+          "counts_and_availability": {
+            "target_rows": 2548,
+            "missing_link": 277,
+            "skipped_snapshot": 4,
+            "eligible_departures": 274,
+            "departure_selection": 1993,
+            "unavailable_target": 86,
+            "scored": 188,
+            "target_availability_fraction": 0.6861313868613139
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.14144766795613198,
+              "signed_error_dex": 0.013156038278503415
+            },
+            "training_median": {
+              "mae_dex": 0.15359607724490432,
+              "signed_error_dex": 0.022352258069238913
+            },
+            "persistence": {
+              "mae_dex": 0.17575438022272652,
+              "signed_error_dex": -0.0058989015591824215
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.10465724524136313,
+            "training_median": 0.11059053023272457,
+            "persistence": 0.12624802622603892
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.5319148936170213,
+                "mean_width_dex": 0.24458544671376534
+              },
+              "0.80": {
+                "coverage": 0.8297872340425532,
+                "mean_width_dex": 0.4925031835468196
+              },
+              "0.90": {
+                "coverage": 0.9202127659574468,
+                "mean_width_dex": 0.6328607682494845
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.5531914893617021,
+                "mean_width_dex": 0.2669937426360782
+              },
+              "0.80": {
+                "coverage": 0.8138297872340425,
+                "mean_width_dex": 0.5320938307981322
+              },
+              "0.90": {
+                "coverage": 0.9148936170212766,
+                "mean_width_dex": 0.6718148271618015
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.5425531914893617,
+                "mean_width_dex": 0.31790307717968064
+              },
+              "0.80": {
+                "coverage": 0.7925531914893617,
+                "mean_width_dex": 0.5633753020222548
+              },
+              "0.90": {
+                "coverage": 0.898936170212766,
+                "mean_width_dex": 0.7249771717230686
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.005933284991361434,
+          "crps_gain_vs_persistence_dex": 0.02159078098467579
+        },
+        {
+          "cv": 11,
+          "counts_and_availability": {
+            "target_rows": 2568,
+            "missing_link": 293,
+            "skipped_snapshot": 8,
+            "eligible_departures": 281,
+            "unavailable_target": 73,
+            "departure_selection": 1986,
+            "scored": 208,
+            "target_availability_fraction": 0.7402135231316725
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.1433694883826738,
+              "signed_error_dex": 0.011244395899883916
+            },
+            "training_median": {
+              "mae_dex": 0.1558291375667672,
+              "signed_error_dex": 0.018730567145978223
+            },
+            "persistence": {
+              "mae_dex": 0.16842702483848462,
+              "signed_error_dex": -0.026665915904698016
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.10396838777621945,
+            "training_median": 0.11168268772722192,
+            "persistence": 0.11845166394776771
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.5048076923076923,
+                "mean_width_dex": 0.24458544671376536
+              },
+              "0.80": {
+                "coverage": 0.8413461538461539,
+                "mean_width_dex": 0.49250318354681966
+              },
+              "0.90": {
+                "coverage": 0.9134615384615384,
+                "mean_width_dex": 0.6328607682494845
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.5144230769230769,
+                "mean_width_dex": 0.2669937426360782
+              },
+              "0.80": {
+                "coverage": 0.8365384615384616,
+                "mean_width_dex": 0.5320938307981322
+              },
+              "0.90": {
+                "coverage": 0.9182692307692307,
+                "mean_width_dex": 0.6718148271618016
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.5769230769230769,
+                "mean_width_dex": 0.3179030771796807
+              },
+              "0.80": {
+                "coverage": 0.8701923076923077,
+                "mean_width_dex": 0.5633753020222549
+              },
+              "0.90": {
+                "coverage": 0.9278846153846154,
+                "mean_width_dex": 0.7249771717230686
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.007714299951002479,
+          "crps_gain_vs_persistence_dex": 0.014483276171548265
+        }
+      ],
+      "equal_box_mean_crps_dex": {
+        "joint_ols": 0.10864504677036664,
+        "training_median": 0.11428414472240382,
+        "persistence": 0.12634704927848717
+      },
+      "joint_crps_gain_vs_training_median_dex": 0.005639097952037181,
+      "joint_crps_gain_vs_persistence_dex": 0.017702002508120526,
+      "joint_box_wins_vs_training_median": 3,
+      "joint_box_wins_vs_persistence": 3,
+      "support_met": true,
+      "gate_met": true,
+      "gate_definition": {
+        "minimum_scored_cases_each_test_box": 30,
+        "minimum_equal_box_CRPS_gain_vs_each_baseline_dex": 0.005,
+        "minimum_test_box_wins_vs_each_baseline": 2
+      }
+    },
+    "29": {
+      "status": "scored",
+      "departure_snapshot": 29,
+      "training_box_ids": [
+        0,
+        1,
+        2
+      ],
+      "calibration_box_ids": [
+        3,
+        4,
+        5
+      ],
+      "test_box_ids": [
+        9,
+        10,
+        11
+      ],
+      "training_counts": {
+        "0": {
+          "target_rows": 2469,
+          "missing_link": 160,
+          "skipped_snapshot": 6,
+          "eligible_departures": 283,
+          "unavailable_target": 47,
+          "departure_selection": 2020,
+          "scored": 236,
+          "target_availability_fraction": 0.833922261484099
+        },
+        "1": {
+          "target_rows": 2572,
+          "skipped_snapshot": 7,
+          "missing_link": 184,
+          "eligible_departures": 296,
+          "unavailable_target": 45,
+          "departure_selection": 2085,
+          "scored": 251,
+          "target_availability_fraction": 0.847972972972973
+        },
+        "2": {
+          "target_rows": 2568,
+          "skipped_snapshot": 12,
+          "missing_link": 172,
+          "departure_selection": 2105,
+          "eligible_departures": 279,
+          "unavailable_target": 33,
+          "scored": 246,
+          "target_availability_fraction": 0.8817204301075269
+        }
+      },
+      "calibration_counts": {
+        "3": {
+          "target_rows": 2277,
+          "missing_link": 116,
+          "skipped_snapshot": 11,
+          "eligible_departures": 234,
+          "unavailable_target": 41,
+          "departure_selection": 1916,
+          "scored": 193,
+          "target_availability_fraction": 0.8247863247863247
+        },
+        "4": {
+          "target_rows": 2667,
+          "missing_link": 169,
+          "skipped_snapshot": 8,
+          "eligible_departures": 320,
+          "departure_selection": 2170,
+          "unavailable_target": 40,
+          "scored": 280,
+          "target_availability_fraction": 0.875
+        },
+        "5": {
+          "target_rows": 2660,
+          "missing_link": 177,
+          "skipped_snapshot": 16,
+          "departure_selection": 2169,
+          "eligible_departures": 298,
+          "unavailable_target": 46,
+          "scored": 252,
+          "target_availability_fraction": 0.8456375838926175
+        }
+      },
+      "calibration_cases_by_predictor_and_box": {
+        "joint_ols": {
+          "3": 193,
+          "4": 280,
+          "5": 252
+        },
+        "training_median": {
+          "3": 193,
+          "4": 280,
+          "5": 252
+        },
+        "persistence": {
+          "3": 193,
+          "4": 280,
+          "5": 252
+        }
+      },
+      "training_joint_ols_rank": 4,
+      "training_median_dex": 8.82300735647644,
+      "heldout_boxes": [
+        {
+          "cv": 9,
+          "counts_and_availability": {
+            "target_rows": 2708,
+            "skipped_snapshot": 12,
+            "missing_link": 170,
+            "eligible_departures": 293,
+            "departure_selection": 2233,
+            "unavailable_target": 27,
+            "scored": 266,
+            "target_availability_fraction": 0.9078498293515358
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.12733116041348652,
+              "signed_error_dex": -0.004487221501047361
+            },
+            "training_median": {
+              "mae_dex": 0.16510635627819303,
+              "signed_error_dex": 0.001072173453075562
+            },
+            "persistence": {
+              "mae_dex": 0.1539254003336301,
+              "signed_error_dex": -0.004503860597218613
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.09200046987660576,
+            "training_median": 0.11758534565467597,
+            "persistence": 0.11194324669132268
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.48872180451127817,
+                "mean_width_dex": 0.19628957588587959
+              },
+              "0.80": {
+                "coverage": 0.7819548872180451,
+                "mean_width_dex": 0.3940303925480517
+              },
+              "0.90": {
+                "coverage": 0.8872180451127819,
+                "mean_width_dex": 0.5216281160277134
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.4473684210526316,
+                "mean_width_dex": 0.25710780002599165
+              },
+              "0.80": {
+                "coverage": 0.7857142857142857,
+                "mean_width_dex": 0.5253566999411579
+              },
+              "0.90": {
+                "coverage": 0.8984962406015038,
+                "mean_width_dex": 0.6621458271629166
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.5,
+                "mean_width_dex": 0.24461130949969068
+              },
+              "0.80": {
+                "coverage": 0.7894736842105263,
+                "mean_width_dex": 0.475769646824757
+              },
+              "0.90": {
+                "coverage": 0.9097744360902256,
+                "mean_width_dex": 0.6432102107698778
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.025584875778070212,
+          "crps_gain_vs_persistence_dex": 0.019942776814716914
+        },
+        {
+          "cv": 10,
+          "counts_and_availability": {
+            "target_rows": 2548,
+            "missing_link": 163,
+            "skipped_snapshot": 13,
+            "eligible_departures": 286,
+            "departure_selection": 2086,
+            "unavailable_target": 53,
+            "scored": 233,
+            "target_availability_fraction": 0.8146853146853147
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.1205382188409061,
+              "signed_error_dex": 0.00831331551835176
+            },
+            "training_median": {
+              "mae_dex": 0.15173828951752485,
+              "signed_error_dex": 0.02024754816628245
+            },
+            "persistence": {
+              "mae_dex": 0.148905011743808,
+              "signed_error_dex": 0.0063848326965849226
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.08700286189738546,
+            "training_median": 0.10834550996045957,
+            "persistence": 0.10713717961813606
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.5064377682403434,
+                "mean_width_dex": 0.19628957588587959
+              },
+              "0.80": {
+                "coverage": 0.8025751072961373,
+                "mean_width_dex": 0.3940303925480518
+              },
+              "0.90": {
+                "coverage": 0.9055793991416309,
+                "mean_width_dex": 0.5216281160277134
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.5150214592274678,
+                "mean_width_dex": 0.25710780002599165
+              },
+              "0.80": {
+                "coverage": 0.8283261802575107,
+                "mean_width_dex": 0.5253566999411579
+              },
+              "0.90": {
+                "coverage": 0.9184549356223176,
+                "mean_width_dex": 0.6621458271629167
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.5150214592274678,
+                "mean_width_dex": 0.24461130949969068
+              },
+              "0.80": {
+                "coverage": 0.7982832618025751,
+                "mean_width_dex": 0.475769646824757
+              },
+              "0.90": {
+                "coverage": 0.9012875536480687,
+                "mean_width_dex": 0.6432102107698778
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.021342648063074107,
+          "crps_gain_vs_persistence_dex": 0.020134317720750597
+        },
+        {
+          "cv": 11,
+          "counts_and_availability": {
+            "target_rows": 2568,
+            "missing_link": 179,
+            "skipped_snapshot": 11,
+            "eligible_departures": 298,
+            "unavailable_target": 39,
+            "departure_selection": 2080,
+            "scored": 259,
+            "target_availability_fraction": 0.8691275167785235
+          },
+          "point_metrics_dex": {
+            "joint_ols": {
+              "mae_dex": 0.12365614604341399,
+              "signed_error_dex": -0.006454995401014418
+            },
+            "training_median": {
+              "mae_dex": 0.15485520272831177,
+              "signed_error_dex": 0.010357144711829136
+            },
+            "persistence": {
+              "mae_dex": 0.14531582778903365,
+              "signed_error_dex": -0.019937021625187578
+            }
+          },
+          "mean_crps_dex": {
+            "joint_ols": 0.08930650733945815,
+            "training_median": 0.10988061333624217,
+            "persistence": 0.10699354153504338
+          },
+          "intervals": {
+            "joint_ols": {
+              "0.50": {
+                "coverage": 0.4826254826254826,
+                "mean_width_dex": 0.19628957588587959
+              },
+              "0.80": {
+                "coverage": 0.806949806949807,
+                "mean_width_dex": 0.3940303925480518
+              },
+              "0.90": {
+                "coverage": 0.918918918918919,
+                "mean_width_dex": 0.5216281160277134
+              }
+            },
+            "training_median": {
+              "0.50": {
+                "coverage": 0.4826254826254826,
+                "mean_width_dex": 0.25710780002599165
+              },
+              "0.80": {
+                "coverage": 0.8494208494208494,
+                "mean_width_dex": 0.5253566999411579
+              },
+              "0.90": {
+                "coverage": 0.918918918918919,
+                "mean_width_dex": 0.6621458271629166
+              }
+            },
+            "persistence": {
+              "0.50": {
+                "coverage": 0.528957528957529,
+                "mean_width_dex": 0.24461130949969068
+              },
+              "0.80": {
+                "coverage": 0.8146718146718147,
+                "mean_width_dex": 0.475769646824757
+              },
+              "0.90": {
+                "coverage": 0.9266409266409267,
+                "mean_width_dex": 0.6432102107698778
+              }
+            }
+          },
+          "crps_gain_vs_training_median_dex": 0.020574105996784026,
+          "crps_gain_vs_persistence_dex": 0.017687034195585233
+        }
+      ],
+      "equal_box_mean_crps_dex": {
+        "joint_ols": 0.08943661303781646,
+        "training_median": 0.1119371563171259,
+        "persistence": 0.10869132261483404
+      },
+      "joint_crps_gain_vs_training_median_dex": 0.02250054327930945,
+      "joint_crps_gain_vs_persistence_dex": 0.01925470957701758,
+      "joint_box_wins_vs_training_median": 3,
+      "joint_box_wins_vs_persistence": 3,
+      "support_met": true,
+      "gate_met": true,
+      "gate_definition": {
+        "minimum_scored_cases_each_test_box": 30,
+        "minimum_equal_box_CRPS_gain_vs_each_baseline_dex": 0.005,
+        "minimum_test_box_wins_vs_each_baseline": 2
+      }
+    }
+  },
+  "methods": {
+    "predictors": {
+      "joint_ols": "P-0026 mass/SFR/departure-OH OLS fit on CV_0-2 only",
+      "training_median": "constant median of CV_0-2 target O/H",
+      "persistence": "departure O/H feature"
+    },
+    "calibration": "per horizon and predictor; residual=observed-predicted on CV_3-5; each box total weight 1/3 and each available case within box equal weight",
+    "interval_quantiles": "left-inverse weighted empirical CDF; coverage includes both exact endpoints",
+    "crps": "weighted empirical E|X-y| - E|X-X'|/2 for independent forecast draws",
+    "aggregation": "score cases within each test box, then weight CV_9, CV_10, and CV_11 equally",
+    "uncertainty": "no row-IID significance or confidence interval"
+  },
+  "interpretation_limits": [
+    "The test concerns only observable descendant labels under the P-0026 target availability rule.",
+    "CV_9-11 are fresh initial-condition volumes in the same IllustrisTNG model family; independent phases are not independent model physics.",
+    "The SFR-weighted gas O/H is a simulation diagnostic, not an observational line-abundance measurement.",
+    "Subhalos within a box are dependent; report box-level values and equal-box aggregates."
+  ]
+}

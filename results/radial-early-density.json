@@ -1,0 +1,484 @@
+{
+  "protocol": "P-0035",
+  "scope": "Formal dust comparison on a prescribed common synchronous slice",
+  "first_slice_max_abs_density_contrast": {
+    "homogeneous": 3.3306690738754696e-16,
+    "bang_time": 0.9981426111165002,
+    "curvature": 0.0008822796493501706
+  },
+  "first_slice_one_percent_gate": {
+    "homogeneous": true,
+    "bang_time": false,
+    "curvature": true
+  },
+  "curvature_magnitude_monotonic_with_scale_by_radius": {
+    "0.1": true,
+    "0.5": true,
+    "1": true,
+    "2": true
+  },
+  "slices": [
+    {
+      "reference_scale_factor": 0.01,
+      "slice_time_H0_inverse": 0.0012171607655603843,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -3.3306690738754696e-16,
+            "curvature": -2.220446049250313e-16
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.4867584404138521,
+            "curvature": -3.9442262385835924e-05
+          },
+          "bang_fixture_proper_age_over_central": 1.244034897751197,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -3.944358537656686e-05,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.9849260932254168,
+            "curvature": -0.0007005125223925601
+          },
+          "bang_fixture_proper_age_over_central": 5.9295049345741795,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0007009207047642643,
+          "declared_leading_term_relative_error": 0.0005823517110132848
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.9965162024174715,
+            "curvature": -0.0008822796493501706
+          },
+          "bang_fixture_proper_age_over_central": 13.323762336435447,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0008829106588114616,
+          "declared_leading_term_relative_error": 0.0007146923134222494
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.9981426111165002,
+            "curvature": 0.00017587865252433055
+          },
+          "bang_fixture_proper_age_over_central": 20.718019738296718,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.00017583013333184806,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 0.02,
+      "slice_time_H0_inverse": 0.003442641152912985,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -3.3306690738754696e-16,
+            "curvature": 6.439293542825908e-15
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.2329720687986675,
+            "curvature": -7.888167816216818e-05
+          },
+          "bang_fixture_proper_age_over_central": 1.086279600393136,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -7.888717075313372e-05,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.9207796783734353,
+            "curvature": -0.0014002060129673088
+          },
+          "bang_fixture_proper_age_over_central": 2.742847927941346,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0014018414095285285,
+          "declared_leading_term_relative_error": 0.0011666059727609701
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.9774114495706127,
+            "curvature": -0.0017632944525065586
+          },
+          "bang_fixture_proper_age_over_central": 5.357119819853363,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0017658213176229233,
+          "declared_leading_term_relative_error": 0.0014309857351627597
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": -3.3306690738754696e-16,
+            "bang_time": -0.987244664478282,
+            "curvature": 0.0003518534918758309
+          },
+          "bang_fixture_proper_age_over_central": 7.971391711765381,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.0003516602666636961,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 0.05,
+      "slice_time_H0_inverse": 0.01360761492217038,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -8.881784197001252e-16,
+            "curvature": -3.3306690738754696e-16
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.06854187249955146,
+            "curvature": -0.00019717482087955318
+          },
+          "bang_fixture_proper_age_over_central": 1.0218281972755092,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.00019721792688283434,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.6369455882538348,
+            "curvature": -0.003494243893391702
+          },
+          "bang_fixture_proper_age_over_central": 1.4409295849652846,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0035046035238213216,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.8324221164908551,
+            "curvature": -0.004398596232210172
+          },
+          "bang_fixture_proper_age_over_central": 2.1023239624132115,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.004414553294057308,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.8882021944648497,
+            "curvature": 0.0008803198860214412
+          },
+          "bang_fixture_proper_age_over_central": 2.7637183398611387,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.0008791506666592404,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 0.1,
+      "slice_time_H0_inverse": 0.03847506530062584,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -8.881784197001252e-16,
+            "curvature": -3.6637359812630166e-15
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.025141926871780074,
+            "curvature": -0.00039413822218847816
+          },
+          "bang_fixture_proper_age_over_central": 1.0077200571499867,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0003944358537656687,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.3460162156753086,
+            "curvature": -0.0069656821235246635
+          },
+          "bang_fixture_proper_age_over_central": 1.1559451544297288,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.007009207047642643,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.5643003882893629,
+            "curvature": -0.008762724229463115
+          },
+          "bang_fixture_proper_age_over_central": 1.3898628860743223,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.008829106588114616,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": -8.881784197001252e-16,
+            "bang_time": -0.6564775834631618,
+            "curvature": 0.0017624215150584543
+          },
+          "bang_fixture_proper_age_over_central": 1.6237806177189156,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.0017583013333184808,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 0.25,
+      "slice_time_H0_inverse": 0.15123550799810365,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": 0.0,
+            "curvature": 0.0
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.0065650269650837645,
+            "curvature": -0.000978857543677214
+          },
+          "bang_fixture_proper_age_over_central": 1.0019640209293577,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0009860896344141715,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.11235650949815223,
+            "curvature": -0.01716042369444626
+          },
+          "bang_fixture_proper_age_over_central": 1.0396732227730225,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.017523017619106608,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.22187192316570925,
+            "curvature": -0.021545853782235946
+          },
+          "bang_fixture_proper_age_over_central": 1.0991830569325565,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.02207276647028654,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.2847508403542892,
+            "curvature": 0.004397243688766483
+          },
+          "bang_fixture_proper_age_over_central": 1.1586928910920902,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.004395753333296202,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 0.5,
+      "slice_time_H0_inverse": 0.4117595508678713,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": 0.0,
+            "curvature": 0.0
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.0025994934742714637,
+            "curvature": -0.001876859003397846
+          },
+          "bang_fixture_proper_age_over_central": 1.0007213668810941,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.001972179268828343,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.04692381714998051,
+            "curvature": -0.03250121175179843
+          },
+          "bang_fixture_proper_age_over_central": 1.0145716109981024,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.035046035238213216,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.09819332892108901,
+            "curvature": -0.04068796772855077
+          },
+          "bang_fixture_proper_age_over_central": 1.0364290274952561,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.04414553294057308,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.1304494141587914,
+            "curvature": 0.008491317089469375
+          },
+          "bang_fixture_proper_age_over_central": 1.0582864439924098,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.008791506666592404,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    },
+    {
+      "reference_scale_factor": 1,
+      "slice_time_H0_inverse": 0.964099381639469,
+      "shells": [
+        {
+          "r_c_over_H0": 0,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": 0.0,
+            "curvature": 2.220446049250313e-16
+          },
+          "bang_fixture_proper_age_over_central": 1.0,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.0,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.0014778626418830987,
+            "curvature": -0.0030646632333612978
+          },
+          "bang_fixture_proper_age_over_central": 1.0003080903365638,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.003944358537656686,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 0.5,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.027129805767934,
+            "curvature": -0.052222327314704886
+          },
+          "bang_fixture_proper_age_over_central": 1.0062234247985897,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.07009207047642643,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 1,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.05789772149803074,
+            "curvature": -0.06512923385120084
+          },
+          "bang_fixture_proper_age_over_central": 1.015558561996474,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": -0.08829106588114616,
+          "declared_leading_term_relative_error": null
+        },
+        {
+          "r_c_over_H0": 2,
+          "density_contrasts": {
+            "homogeneous": 0.0,
+            "bang_time": -0.07787588824796365,
+            "curvature": 0.013996307864683866
+          },
+          "bang_fixture_proper_age_over_central": 1.0248936991943585,
+          "simultaneous_fixture_proper_age_over_central": 1.0,
+          "leading_curvature_density_contrast": 0.017583013333184808,
+          "declared_leading_term_relative_error": null
+        }
+      ]
+    }
+  ]
+}

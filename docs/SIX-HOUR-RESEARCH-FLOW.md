@@ -22,7 +22,9 @@ flowchart TD
     X --> R
     R --> V[Lead · Replay from recorded inputs and reconcile discrepancies]
     V --> G[Publish reviewed records and verify remote SHA]
-    G --> H[Handoff with evidence, limits and next decision]
+    G --> Ck{Time and an informative test remain?}
+    Ck -->|Yes| P
+    Ck -->|No| H[Handoff with evidence, limits and next decision]
 ```
 
 ## Team and timing
@@ -54,6 +56,8 @@ The lead acts as holdout custodian. Before implementation, give developers devel
 | **C → F. Which fingerprints survive distance?** | Observe the same reference populations under two specified observing conditions. Apply aperture, PSF, noise and selection as appropriate. For unresolved light use a spectral forward model. Include distinct histories with similar integrated spectra. | Estimate false-match rate versus distance or signal-to-noise and the incremental value of one additional measurement. Validate stars and gas separately. [I-0010](../iterations/I-0010.md) supplies a gas benchmark with previously examined hosts. |
 
 ## Evidence and publication
+
+The [session log](SESSION-2026-12-28.md) records actual schedule changes. The first scoring and review cycles began as soon as the relevant protocols and inputs were ready. The filesystem is shared across workers in this run. Disjoint paths and lead-owned staging replaced the planned worktree isolation. Availability of local inputs is a process limitation on blind custody. Holdout access remains an assignment boundary, and reports state which outcomes the lead and reviewers accessed.
 
 Before the freeze, reviewers check the following branch-specific dependencies.
 
