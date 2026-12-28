@@ -1,0 +1,8 @@
+{
+  "protocol": "P-0123",
+  "inputs": {
+    "analysis/camels-butterfly-particle-overlap.py": "1463f562e608c4824df103093b15546ffcbf4a683a8be130b82ebe477cc49568",
+    "research/camels-butterfly-particle-input-hashes.json": "a53ca2f3dfcb74cfd321f124e5d3ed8c2e2349361570ba2aafcfd5e8652792a8",
+    "results/camels-butterfly-particle-overlap.json": "ca03f560795dad47b00468d791d82e588fd797b1746208acf9672a915ef67571"
+  }
+}
