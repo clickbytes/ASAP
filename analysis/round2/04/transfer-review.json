@@ -1,0 +1,23 @@
+{
+  "status": "saved arithmetic independently reproduced; no new integration",
+  "scalar_checks": 124,
+  "maximum_difference": 8.881784197001252e-16,
+  "cosine_lower_all_four": true,
+  "resolution_diagnostics": [
+    {
+      "z": 0.3,
+      "conservative_mu_step_difference_scale": 4.659195133871474e-09,
+      "conservative_centered_velocity_step_difference_scale": 5.320794722409737e-07,
+      "cosine_mu_RMS_over_step_scale": 188892.64067838097,
+      "cosine_centered_velocity_RMS_over_step_scale": 626.2066893512687
+    },
+    {
+      "z": 0.4,
+      "conservative_mu_step_difference_scale": 4.5968976541965745e-09,
+      "conservative_centered_velocity_step_difference_scale": 6.101474449213291e-07,
+      "cosine_mu_RMS_over_step_scale": 303332.6757609567,
+      "cosine_centered_velocity_RMS_over_step_scale": 1018.6243944453929
+    }
+  ],
+  "resolution_scope": "finite-step differences are diagnostics, not certified solver error bounds"
+}

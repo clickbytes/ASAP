@@ -1,0 +1,2108 @@
+{
+  "protocol": "P-0140",
+  "synthetic": true,
+  "integrated": true,
+  "flat": [
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.3303363712435209,
+        0.8946381022512924
+      ],
+      "base_affine": 0.2159635562339376,
+      "angular_rate_uas_per_year": -4.590340020056533e-11,
+      "redshift_drift_per_decade": 9.607039849137767e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 3.6066957300444186e-11,
+        "redshift_difference_per_decade": 4.039845111469981e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1780972450976968,
+            "affine": 0.21577124926415897,
+            "redshift": 0.2998659593193833,
+            "endpoint_max_abs": 1.1102230246251565e-16,
+            "null_max": 2.419473561137723e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.52433621281034e-12,
+            "affine_change": -0.00019230696977862172
+          },
+          "plus": {
+            "angle_rad": 1.1780972450976945,
+            "affine": 0.21615589023189113,
+            "redshift": 0.30013435037260683,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 2.4190272232697293e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.5221157667610896e-12,
+            "affine_change": 0.0001923339979535421
+          },
+          "angular_rate_uas_per_year": -1.6394071500201902e-11,
+          "redshift_drift_per_decade": 9.607037829239061e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780972450976974,
+            "affine": 0.21586739937763477,
+            "redshift": 0.2999329409355218,
+            "endpoint_max_abs": 5.551115123125783e-16,
+            "null_max": 2.418517684590832e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.525002346625115e-12,
+            "affine_change": -9.615685630282034e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780972450976968,
+            "affine": 0.21605971984917524,
+            "redshift": 0.3000671364847054,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 2.4182910188641786e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.52433621281034e-12,
+            "affine_change": 9.616361523764883e-05
+          },
+          "angular_rate_uas_per_year": -9.836442900121142e-12,
+          "redshift_drift_per_decade": 9.607039445153256e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.1780972450976965,
+            "affine": 0.21591547696263352,
+            "redshift": 0.29996646078744615,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 2.4195188552483547e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.5241141682054149e-12,
+            "affine_change": -4.807927130406897e-05
+          },
+          "plus": {
+            "angle_rad": 1.178097245097695,
+            "affine": 0.21601163719686303,
+            "redshift": 0.30003355856485947,
+            "endpoint_max_abs": 6.661338147750939e-16,
+            "null_max": 2.4194491408064074e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.5225598559709397e-12,
+            "affine_change": 4.808096292543973e-05
+          },
+          "angular_rate_uas_per_year": -4.590340020056533e-11,
+          "redshift_drift_per_decade": 9.607039849137767e-11
+        }
+      ],
+      "homogeneous_control": {
+        "analytic_drift_per_decade": 9.60703998380524e-11,
+        "drift_error_per_decade": 1.346674736332432e-18,
+        "passed": true
+      }
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.41106321240874877,
+        0.9514070447741491
+      ],
+      "base_affine": 0.26181588614153967,
+      "angular_rate_uas_per_year": -1.9672885800242283e-11,
+      "redshift_drift_per_decade": 1.1871036877352182e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.3115257200161521e-11,
+        "redshift_difference_per_decade": 6.2285846578248406e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1780972451003324,
+            "affine": 0.26158791143809373,
+            "redshift": 0.3998343888539444,
+            "endpoint_max_abs": 6.661338147750939e-16,
+            "null_max": 2.954150332576692e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.1600056732704616e-12,
+            "affine_change": -0.0002279747034459323
+          },
+          "plus": {
+            "angle_rad": 1.1780972451003304,
+            "affine": 0.262043871536769,
+            "redshift": 0.4001660289818356,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 2.9557896797528567e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.158007271826136e-12,
+            "affine_change": 0.00022798539522933536
+          },
+          "angular_rate_uas_per_year": -1.4754664350181712e-11,
+          "redshift_drift_per_decade": 1.1871033762408112e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.178097245100333,
+            "affine": 0.2617018974577174,
+            "redshift": 0.3999171421859029,
+            "endpoint_max_abs": 1.2212453270876722e-15,
+            "null_max": 2.9542262810211833e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.160671807085237e-12,
+            "affine_change": -0.00011398868382228589
+          },
+          "plus": {
+            "angle_rad": 1.1780972451003326,
+            "affine": 0.2619298774942273,
+            "redshift": 0.4000829622846591,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 2.955620648070516e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.1602277178753866e-12,
+            "affine_change": 0.00011399135268763683
+          },
+          "angular_rate_uas_per_year": -6.557628600080761e-12,
+          "redshift_drift_per_decade": 1.1871036254493716e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.178097245100332,
+            "affine": 0.26175889146477954,
+            "redshift": 0.39995855803777625,
+            "endpoint_max_abs": 1.6653345369377348e-16,
+            "null_max": 2.9551954848061143e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.1595615840606115e-12,
+            "affine_change": -5.699467676012482e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780972451003313,
+            "affine": 0.2618728814814311,
+            "redshift": 0.40004146809150454,
+            "endpoint_max_abs": 6.661338147750939e-16,
+            "null_max": 2.954757730169451e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.158895450245836e-12,
+            "affine_change": 5.6995339891452446e-05
+          },
+          "angular_rate_uas_per_year": -1.9672885800242283e-11,
+          "redshift_drift_per_decade": 1.1871036877352182e-10
+        }
+      ],
+      "homogeneous_control": {
+        "analytic_drift_per_decade": 1.1871037084969667e-10,
+        "drift_error_per_decade": 2.0761748440446885e-18,
+        "passed": true
+      }
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.6591676706604278,
+        0.401589408444506
+      ],
+      "base_affine": 0.21596355623615593,
+      "angular_rate_uas_per_year": -6.557628600080761e-12,
+      "redshift_drift_per_decade": 9.607039849137767e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 0.0,
+        "redshift_difference_per_decade": 4.039686150620703e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1780972450960152,
+            "affine": 0.21577124926493482,
+            "redshift": 0.2998659593221098,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 2.8404388821707545e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.5720758028692217e-13,
+            "affine_change": -0.00019230697122110674
+          },
+          "plus": {
+            "angle_rad": 1.1780972450960154,
+            "affine": 0.21615589023266815,
+            "redshift": 0.30013435037533354,
+            "endpoint_max_abs": 1.1102230246251565e-16,
+            "null_max": 2.838698995233827e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.5698553568199713e-13,
+            "affine_change": 0.00019233399651222283
+          },
+          "angular_rate_uas_per_year": 1.6394071500201903e-12,
+          "redshift_drift_per_decade": 9.60703782924701e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780972450960092,
+            "affine": 0.21586739937841037,
+            "redshift": 0.2999329409382476,
+            "endpoint_max_abs": 2.9976021664879227e-15,
+            "null_max": 2.8394983731928184e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.63202784619898e-13,
+            "affine_change": -9.615685774555516e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780972450960088,
+            "affine": 0.21605971984995148,
+            "redshift": 0.30006713648743144,
+            "endpoint_max_abs": 3.497202527569243e-15,
+            "null_max": 2.8395919983445874e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.6364687382974807e-13,
+            "affine_change": 9.616361379555238e-05
+          },
+          "angular_rate_uas_per_year": -6.557628600080761e-12,
+          "redshift_drift_per_decade": 9.607039445169152e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.178097245096015,
+            "affine": 0.21591547696341024,
+            "redshift": 0.2999664607901731,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 2.8403497719822185e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.574296248918472e-13,
+            "affine_change": -4.807927274569357e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780972450960148,
+            "affine": 0.2160116371976397,
+            "redshift": 0.3000335585675864,
+            "endpoint_max_abs": 1.6653345369377348e-16,
+            "null_max": 2.8389690892309233e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.5765166949677223e-13,
+            "affine_change": 4.808096148375962e-05
+          },
+          "angular_rate_uas_per_year": -6.557628600080761e-12,
+          "redshift_drift_per_decade": 9.607039849137767e-11
+        }
+      ],
+      "homogeneous_control": {
+        "analytic_drift_per_decade": 9.60703998380524e-11,
+        "drift_error_per_decade": 1.346674736332432e-18,
+        "passed": true
+      }
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.7210292763940035,
+        0.4827304137335634
+      ],
+      "base_affine": 0.2618158861373745,
+      "angular_rate_uas_per_year": 3.9345771600484567e-11,
+      "redshift_drift_per_decade": 1.1871036877352182e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 4.262458590052495e-11,
+        "redshift_difference_per_decade": 6.230969083488707e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1780972450966911,
+            "affine": 0.2615879114363263,
+            "redshift": 0.3998343888510314,
+            "endpoint_max_abs": 5.551115123125783e-16,
+            "null_max": 3.5996439738057956e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.186961971048731e-13,
+            "affine_change": -0.00022797470104818363
+          },
+          "plus": {
+            "angle_rad": 1.1780972450966916,
+            "affine": 0.2620438715349987,
+            "redshift": 0.40016602897891795,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 3.5973011868155023e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.191402863147232e-13,
+            "affine_change": 0.00022798539762419745
+          },
+          "angular_rate_uas_per_year": 3.2788143000403807e-12,
+          "redshift_drift_per_decade": 1.1871033762241203e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780972450966847,
+            "affine": 0.2617018974559479,
+            "redshift": 0.3999171421829846,
+            "endpoint_max_abs": 4.829470157119431e-15,
+            "null_max": 3.5988442756220706e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.122569035620472e-13,
+            "affine_change": -0.00011398868142659113
+          },
+          "plus": {
+            "angle_rad": 1.1780972450966845,
+            "affine": 0.2619298774924563,
+            "redshift": 0.40008296228173745,
+            "endpoint_max_abs": 5.495603971894525e-15,
+            "null_max": 3.5972680371055033e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.120348589571222e-13,
+            "affine_change": 0.00011399135508177727
+          },
+          "angular_rate_uas_per_year": -3.2788143000403807e-12,
+          "redshift_drift_per_decade": 1.1871036254255274e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.1780972450966902,
+            "affine": 0.2617588914630113,
+            "redshift": 0.3999585580348606,
+            "endpoint_max_abs": 9.43689570931383e-16,
+            "null_max": 3.5979224690915106e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.17808018685173e-13,
+            "affine_change": -5.699467436320882e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780972450966916,
+            "affine": 0.26187288147966187,
+            "redshift": 0.40004146808858887,
+            "endpoint_max_abs": 1.1102230246251565e-16,
+            "null_max": 3.5974661792773904e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.191402863147232e-13,
+            "affine_change": 5.6995342287369244e-05
+          },
+          "angular_rate_uas_per_year": 3.9345771600484567e-11,
+          "redshift_drift_per_decade": 1.1871036877352182e-10
+        }
+      ],
+      "homogeneous_control": {
+        "analytic_drift_per_decade": 1.1871037084969667e-10,
+        "drift_error_per_decade": 2.0761748440446885e-18,
+        "passed": true
+      }
+    }
+  ],
+  "flat_ok": true,
+  "rays": [
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 37.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.35978522581292016,
+        0.4853692155236975
+      ],
+      "base_affine": 0.21504798614259626,
+      "angular_rate_uas_per_year": -0.010732956424842727,
+      "redshift_drift_per_decade": 9.685184729225112e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.655839576037877e-10,
+        "redshift_difference_per_decade": 3.8842218971895776e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 0.6544991966831085,
+            "affine": 0.21485565787521113,
+            "redshift": 0.2998648663097212,
+            "endpoint_max_abs": 1.0547118733938987e-15,
+            "null_max": 1.9813811393910056e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 7.271852349166608e-07,
+            "affine_change": -0.00019232826738513342
+          },
+          "plus": {
+            "angle_rad": 0.6544977429897249,
+            "affine": 0.21524034217851296,
+            "redshift": 0.30013544049242147,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 1.9813624903102356e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -7.265081487517477e-07,
+            "affine_change": 0.00019235603591669093
+          },
+          "angular_rate_uas_per_year": -0.010732957587182396,
+          "redshift_drift_per_decade": 9.685182786820091e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 0.6544988330063587,
+            "affine": 0.21495181854407575,
+            "redshift": 0.29993239479369826,
+            "endpoint_max_abs": 3.885780586188048e-16,
+            "null_max": 1.981220094554234e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 3.635084850905912e-07,
+            "affine_change": -9.616759852051904e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544981061597276,
+            "affine": 0.21514416068363548,
+            "redshift": 0.30006768190675515,
+            "endpoint_max_abs": 3.885780586188048e-16,
+            "null_max": 1.9810084606522346e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.633381460144136e-07,
+            "affine_change": 9.617454103921785e-05
+          },
+          "angular_rate_uas_per_year": -0.010732956690426685,
+          "redshift_drift_per_decade": 9.685184340802923e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 0.6544986512313526,
+            "affine": 0.21499990147646836,
+            "redshift": 0.2999661878079034,
+            "endpoint_max_abs": 3.885780586188048e-16,
+            "null_max": 1.9822628517970904e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.8173347904326675e-07,
+            "affine_change": -4.808466612790663e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544982878080461,
+            "affine": 0.2150960725447365,
+            "redshift": 0.3000338313671447,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 1.9809217308567903e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.8168982751642915e-07,
+            "affine_change": 4.8086402140240514e-05
+          },
+          "angular_rate_uas_per_year": -0.010732956424842727,
+          "redshift_drift_per_decade": 9.685184729225112e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 37.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.4397538967633853,
+        0.5165744905929059
+      ],
+      "base_affine": 0.2603920445118303,
+      "angular_rate_uas_per_year": -0.011812063580092931,
+      "redshift_drift_per_decade": 1.203722774775792e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.2623818790590278e-10,
+        "redshift_difference_per_decade": 5.926399010597574e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 0.6544992697789112,
+            "affine": 0.2601640469998784,
+            "redshift": 0.39983206470249644,
+            "endpoint_max_abs": 2.7755575615628914e-16,
+            "null_max": 1.9895197461089465e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 8.002810375495883e-07,
+            "affine_change": -0.0002279975119519051
+          },
+          "plus": {
+            "angle_rad": 0.6544976699290874,
+            "affine": 0.2606200540467806,
+            "redshift": 0.4001683476958082,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 1.9918430190729503e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -7.995687861805933e-07,
+            "affine_change": 0.00022800953495033527
+          },
+          "angular_rate_uas_per_year": -0.011812064701447422,
+          "redshift_drift_per_decade": 1.2037224785528072e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 0.654498869551373,
+            "affine": 0.26027804425884943,
+            "redshift": 0.39991598078821977,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 1.9914741264043525e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.000534994386129e-07,
+            "affine_change": -0.00011400025298086147
+          },
+          "plus": {
+            "angle_rad": 0.6544980696265218,
+            "affine": 0.2605060477698626,
+            "redshift": 0.4000841223179752,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 1.9912775484523327e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.998713518083008e-07,
+            "affine_change": 0.00011400325803229139
+          },
+          "angular_rate_uas_per_year": -0.01181206380633112,
+          "redshift_drift_per_decade": 1.203722715511802e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 0.6544986695038935,
+            "affine": 0.2603350440101345,
+            "redshift": 0.3999579775070876,
+            "endpoint_max_abs": 1.6653345369377348e-16,
+            "null_max": 1.991403344672721e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.0000601985703526e-07,
+            "affine_change": -5.7000501695769756e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544982695414755,
+            "affine": 0.2604490457640863,
+            "redshift": 0.40004204827610446,
+            "endpoint_max_abs": 0.0,
+            "null_max": 1.9905149626055425e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.9995639810588273e-07,
+            "affine_change": 5.700125225599484e-05
+          },
+          "angular_rate_uas_per_year": -0.011812063580092931,
+          "redshift_drift_per_decade": 1.203722774775792e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.32762460419447936,
+        0.8935068412056291
+      ],
+      "base_affine": 0.21527428459009265,
+      "angular_rate_uas_per_year": -0.013570955841435717,
+      "redshift_drift_per_decade": 9.666727975882084e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.8853565890718524e-10,
+        "redshift_difference_per_decade": 3.921736761016754e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1780981645625601,
+            "affine": 0.21508195811560998,
+            "redshift": 0.29986512447524327,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 2.357275424099833e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 9.194663876943565e-07,
+            "affine_change": -0.00019232647448266804
+          },
+          "plus": {
+            "angle_rad": 1.178096326484785,
+            "affine": 0.21546663865426524,
+            "redshift": 0.30013518303256603,
+            "endpoint_max_abs": 5.551115123125783e-16,
+            "null_max": 2.3561598393821903e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -9.186113874015689e-07,
+            "affine_change": 0.0001923540641725896
+          },
+          "angular_rate_uas_per_year": -0.013570957275916971,
+          "redshift_drift_per_decade": 9.666726014703723e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.178097704723343,
+            "affine": 0.21517811791096358,
+            "redshift": 0.29993252378709023,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 2.3560688754297347e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.596271705459287e-07,
+            "affine_change": -9.616667912906718e-05
+          },
+          "plus": {
+            "angle_rad": 1.178096785684533,
+            "affine": 0.21537045816814335,
+            "redshift": 0.3000675530876682,
+            "endpoint_max_abs": 4.996003610813204e-16,
+            "null_max": 2.3568640292890284e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -4.5941163939744456e-07,
+            "affine_change": 9.61735780506956e-05
+          },
+          "angular_rate_uas_per_year": -0.013570956129971376,
+          "redshift_drift_per_decade": 9.666727583708408e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.178097474883701,
+            "affine": 0.21522620038967008,
+            "redshift": 0.2999662522817421,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 2.3560600331338463e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.29787528560621e-07,
+            "affine_change": -4.808420042257122e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780970153643058,
+            "affine": 0.21532237051674152,
+            "redshift": 0.30003376693477013,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 2.355347818164579e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.29731866641103e-07,
+            "affine_change": 4.808592664887201e-05
+          },
+          "angular_rate_uas_per_year": -0.013570955841435717,
+          "redshift_drift_per_decade": 9.666727975882084e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.4062153458257673,
+        0.9500585276041341
+      ],
+      "base_affine": 0.26068389218783716,
+      "angular_rate_uas_per_year": -0.015584038420742574,
+      "redshift_drift_per_decade": 1.2005401616508352e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.950932866119249e-10,
+        "redshift_difference_per_decade": 5.986486444269192e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.178098300932794,
+            "affine": 0.2604558921963983,
+            "redshift": 0.3998325098138005,
+            "endpoint_max_abs": 6.106226635438361e-16,
+            "null_max": 2.8813861012109907e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.0558366216883996e-06,
+            "affine_change": -0.0002279999914388542
+          },
+          "plus": {
+            "angle_rad": 1.1780961901990576,
+            "affine": 0.2609119039339378,
+            "redshift": 0.4001679036821615,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 2.882333060617515e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.0548971147716912e-06,
+            "affine_change": 0.00022801174610065367
+          },
+          "angular_rate_uas_per_year": -0.015584039884733161,
+          "redshift_drift_per_decade": 1.2005398623908927e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780977729002713,
+            "affine": 0.26056989072762277,
+            "redshift": 0.3999162032079018,
+            "endpoint_max_abs": 6.106226635438361e-16,
+            "null_max": 2.8835540783423276e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.278040988709876e-07,
+            "affine_change": -0.00011400146021439683
+          },
+          "plus": {
+            "angle_rad": 1.1780967175334822,
+            "affine": 0.26079789658387764,
+            "redshift": 0.4000839001755221,
+            "endpoint_max_abs": 6.106226635438361e-16,
+            "null_max": 2.882385485528708e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -5.275626902001562e-07,
+            "affine_change": 0.00011400439604047907
+          },
+          "angular_rate_uas_per_year": -0.01558403871583586,
+          "redshift_drift_per_decade": 1.2005401017859707e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.1780975089713062,
+            "affine": 0.26062689109011206,
+            "redshift": 0.3999580886836631,
+            "endpoint_max_abs": 1.1102230246251565e-16,
+            "null_max": 2.8835323925530324e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.638751337435963e-07,
+            "affine_change": -5.700109772510675e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780969812879216,
+            "affine": 0.2607408940166754,
+            "redshift": 0.40004193717165437,
+            "endpoint_max_abs": 4.996003610813204e-16,
+            "null_max": 2.883235472224223e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.638082507999684e-07,
+            "affine_change": 5.700182883822125e-05
+          },
+          "angular_rate_uas_per_year": -0.015584038420742574,
+          "redshift_drift_per_decade": 1.2005401616508352e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 112.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.25637770582894553,
+        1.5958649390243664
+      ],
+      "base_affine": 0.21561946457615544,
+      "angular_rate_uas_per_year": -0.008092552929020922,
+      "redshift_drift_per_decade": 9.637643047616655e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.6394071516989683e-10,
+        "redshift_difference_per_decade": 3.980711442894031e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.9634959567692303,
+            "affine": 0.21542714445807992,
+            "redshift": 0.29986553130309135,
+            "endpoint_max_abs": 8.881784197001252e-16,
+            "null_max": 1.1025185856072038e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.48275609579818e-07,
+            "affine_change": -0.0001923201180755174
+          },
+          "plus": {
+            "angle_rad": 1.9634948606974547,
+            "affine": 0.2158118119919173,
+            "redshift": 0.30013477731626903,
+            "endpoint_max_abs": 1.1102230246251565e-15,
+            "null_max": 1.1009290089997526e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -5.477961659838826e-07,
+            "affine_change": 0.000192347415761851
+          },
+          "angular_rate_uas_per_year": -0.00809255377495501,
+          "redshift_drift_per_decade": 9.63764105734041e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.9634956825607452,
+            "affine": 0.2155233011067257,
+            "redshift": 0.2999327270707015,
+            "endpoint_max_abs": 1.1102230246251565e-15,
+            "null_max": 1.102043253790351e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.7406712455047e-07,
+            "affine_change": -9.616346942972753e-05
+          },
+          "plus": {
+            "angle_rad": 1.9634951345249037,
+            "affine": 0.21571563486140827,
+            "redshift": 0.300067350099531,
+            "endpoint_max_abs": 1.9984014443252818e-15,
+            "null_max": 1.1019956695365883e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.739687170461025e-07,
+            "affine_change": 9.617028525282789e-05
+          },
+          "angular_rate_uas_per_year": -0.008092553092961637,
+          "redshift_drift_per_decade": 9.63764264954551e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.963495545504151,
+            "affine": 0.21557138198592626,
+            "redshift": 0.29996635389538695,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 1.1040392738740184e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.3701053025449994e-07,
+            "affine_change": -4.808259022917594e-05
+          },
+          "plus": {
+            "angle_rad": 1.9634952714862357,
+            "affine": 0.21566754886173814,
+            "redshift": 0.3000336654125819,
+            "endpoint_max_abs": 8.881784197001252e-16,
+            "null_max": 1.1027425248846504e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.3700738499267118e-07,
+            "affine_change": 4.808428558270017e-05
+          },
+          "angular_rate_uas_per_year": -0.008092552929020922,
+          "redshift_drift_per_decade": 9.637643047616655e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 112.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.33405697482757324,
+        1.6845075197631019
+      ],
+      "base_affine": 0.26115863547222373,
+      "angular_rate_uas_per_year": -0.010757109075929572,
+      "redshift_drift_per_decade": 1.1951700502841938e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.2295937145144773e-10,
+        "redshift_difference_per_decade": 6.085996271959321e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.963496137297628,
+            "affine": 0.26093063725775567,
+            "redshift": 0.3998332608273638,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 4.4994866769861995e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 7.288040073660795e-07,
+            "affine_change": -0.00022799821446806146
+          },
+          "plus": {
+            "angle_rad": 1.9634946803329782,
+            "affine": 0.2613866450087542,
+            "redshift": 0.40016715445057005,
+            "endpoint_max_abs": 1.6653345369377348e-16,
+            "null_max": 4.500269241147782e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -7.281606424491827e-07,
+            "affine_change": 0.0002280095365304602
+          },
+          "angular_rate_uas_per_year": -0.010757110108756076,
+          "redshift_drift_per_decade": 1.1951697459947125e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.9634957728156346,
+            "affine": 0.261044634956499,
+            "redshift": 0.3999165784861791,
+            "endpoint_max_abs": 8.326672684688674e-16,
+            "null_max": 4.4999061018662355e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 3.6432201389047236e-07,
+            "affine_change": -0.00011400051572474368
+          },
+          "plus": {
+            "angle_rad": 1.9634950443333645,
+            "affine": 0.2612726388193553,
+            "redshift": 0.4000835253317856,
+            "endpoint_max_abs": 8.881784197001252e-16,
+            "null_max": 4.498800347009479e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.641602561721413e-07,
+            "affine_change": 0.0001140033471315749
+          },
+          "angular_rate_uas_per_year": -0.010757109298888944,
+          "redshift_drift_per_decade": 1.195169989424231e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.963495590634862,
+            "affine": 0.2611016348616693,
+            "redshift": 0.39995827626297387,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 4.500563725294991e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.8214124120063957e-07,
+            "affine_change": -5.700061055441408e-05
+          },
+          "plus": {
+            "angle_rad": 1.9634952263937344,
+            "affine": 0.2612156367915175,
+            "redshift": 0.4000417496900277,
+            "endpoint_max_abs": 1.5543122344752192e-15,
+            "null_max": 4.4998612544325835e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.820998862811507e-07,
+            "affine_change": 5.700131929375907e-05
+          },
+          "angular_rate_uas_per_year": -0.010757109075929572,
+          "redshift_drift_per_decade": 1.1951700502841938e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 142.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.20781688025430967,
+        2.190301398239271
+      ],
+      "base_affine": 0.21575852827668313,
+      "angular_rate_uas_per_year": -0.0032375811773525066,
+      "redshift_drift_per_decade": 9.625343514510834e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.3115257144202808e-11,
+        "redshift_difference_per_decade": 4.002330221793411e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 2.487094403447607,
+            "affine": 0.21556621320224414,
+            "redshift": 0.29986570331898266,
+            "endpoint_max_abs": 1.3322676295501878e-14,
+            "null_max": 4.675468943994678e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.1935568739195332e-07,
+            "affine_change": -0.00019231507443898122
+          },
+          "plus": {
+            "angle_rad": 2.487093964943055,
+            "affine": 0.21595087054731982,
+            "redshift": 0.3001346057207497,
+            "endpoint_max_abs": 1.4210854715202004e-14,
+            "null_max": 4.678642048453972e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.1914886438878511e-07,
+            "affine_change": 0.00019234227063669174
+          },
+          "angular_rate_uas_per_year": -0.003237581465888165,
+          "redshift_drift_per_decade": 9.62534151239991e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 2.4870942937449154,
+            "affine": 0.21566236734655053,
+            "redshift": 0.29993281301755736,
+            "endpoint_max_abs": 1.7763568394002505e-15,
+            "null_max": 4.675144376955897e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.0965299601650713e-07,
+            "affine_change": -9.616093013259386e-05
+          },
+          "plus": {
+            "angle_rad": 2.487094074492658,
+            "affine": 0.2158546960068165,
+            "redshift": 0.30006726424081664,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 4.675574557081068e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.0959926122211527e-07,
+            "affine_change": 9.616773013337854e-05
+          },
+          "angular_rate_uas_per_year": -0.0032375811904677637,
+          "redshift_drift_per_decade": 9.625343114277812e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 2.487094238912713,
+            "affine": 0.215710446962858,
+            "redshift": 0.2999663968493147,
+            "endpoint_max_abs": 8.881784197001252e-16,
+            "null_max": 4.677109200150605e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 5.482079368235304e-08,
+            "affine_change": -4.808131382513792e-05
+          },
+          "plus": {
+            "angle_rad": 2.487094129286585,
+            "affine": 0.2158066112914567,
+            "redshift": 0.30003362246373966,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 4.677748752079633e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -5.480533449286895e-08,
+            "affine_change": 4.808301477357557e-05
+          },
+          "angular_rate_uas_per_year": -0.0032375811773525066,
+          "redshift_drift_per_decade": 9.625343514510834e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.1,
+      "angle_degrees": 142.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.28745696353242595,
+        2.274395143514449
+      ],
+      "base_affine": 0.2613701529001237,
+      "angular_rate_uas_per_year": -0.005202311692036129,
+      "redshift_drift_per_decade": 1.192661181935843e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.0492205715362246e-10,
+        "redshift_difference_per_decade": 6.1330488642913575e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 2.4870945365532733,
+            "affine": 0.26114215923421624,
+            "redshift": 0.3998336116868295,
+            "endpoint_max_abs": 2.531308496145357e-14,
+            "null_max": 4.674778449897289e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 3.5246135388078415e-07,
+            "affine_change": -0.00022799366590747772
+          },
+          "plus": {
+            "angle_rad": 2.487093831941639,
+            "affine": 0.2615981576867394,
+            "redshift": 0.40016680440883645,
+            "endpoint_max_abs": 2.2648549702353193e-14,
+            "null_max": 4.677055797078406e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.521502804915144e-07,
+            "affine_change": 0.00022800478661566537
+          },
+          "angular_rate_uas_per_year": -0.005202312174021831,
+          "redshift_drift_per_decade": 1.192660875354138e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 2.4870943602835345,
+            "affine": 0.261256154682688,
+            "redshift": 0.3999167538162176,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 4.675618560781136e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.7619161507553827e-07,
+            "affine_change": -0.00011399821743574012
+          },
+          "plus": {
+            "angle_rad": 2.487094007977743,
+            "affine": 0.26148415389624835,
+            "redshift": 0.4000833502114789,
+            "endpoint_max_abs": 2.220446049250313e-15,
+            "null_max": 4.676942589309907e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.7611417657548145e-07,
+            "affine_change": 0.00011400099612463022
+          },
+          "angular_rate_uas_per_year": -0.005202311796958186,
+          "redshift_drift_per_decade": 1.1926611206053543e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 2.4870942721778766,
+            "affine": 0.26131315344411815,
+            "redshift": 0.39995836390440953,
+            "endpoint_max_abs": 4.996003610813204e-16,
+            "null_max": 4.675283455440714e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 8.808595719500545e-08,
+            "affine_change": -5.699945600556866e-05
+          },
+          "plus": {
+            "angle_rad": 2.4870940960249843,
+            "affine": 0.2614271530493106,
+            "redshift": 0.40004166210632364,
+            "endpoint_max_abs": 7.216449660063518e-16,
+            "null_max": 4.6771216764613005e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -8.806693507779073e-08,
+            "affine_change": 5.7000149186858806e-05
+          },
+          "angular_rate_uas_per_year": -0.005202311692036129,
+          "redshift_drift_per_decade": 1.192661181935843e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 37.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.7307016043149653,
+        0.22640560159658504
+      ],
+      "base_affine": 0.21286713291923676,
+      "angular_rate_uas_per_year": -0.05993266363581378,
+      "redshift_drift_per_decade": 9.846946310732304e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.4262842226719918e-09,
+        "redshift_difference_per_decade": 3.5338709575347235e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 0.6545025301527788,
+            "affine": 0.21267484313551496,
+            "redshift": 0.29986260339910253,
+            "endpoint_max_abs": 5.551115123125783e-16,
+            "null_max": 1.7817303075734224e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.060654905213568e-06,
+            "affine_change": -0.00019228978372179406
+          },
+          "plus": {
+            "angle_rad": 0.6544944127511837,
+            "affine": 0.21305945214203878,
+            "redshift": 0.30013769670716406,
+            "endpoint_max_abs": 9.992007221626409e-16,
+            "null_max": 1.7843977561241519e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -4.056746689906632e-06,
+            "affine_change": 0.00019231922280202318
+          },
+          "angular_rate_uas_per_year": -0.05993267082133532,
+          "redshift_drift_per_decade": 9.846944543701452e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 0.6545004993411809,
+            "affine": 0.21277098435252464,
+            "redshift": 0.29993126417811333,
+            "endpoint_max_abs": 1.7208456881689926e-15,
+            "null_max": 1.783097738617641e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.0298433073273614e-06,
+            "affine_change": -9.614856671211203e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544964406407734,
+            "affine": 0.2129632888442228,
+            "redshift": 0.3000688108518905,
+            "endpoint_max_abs": 1.609823385706477e-15,
+            "null_max": 1.7841156569246025e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.0288571002113898e-06,
+            "affine_change": 9.615592498604664e-05
+          },
+          "angular_rate_uas_per_year": -0.059932665062098,
+          "redshift_drift_per_decade": 9.846945957345209e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 0.6544994843008096,
+            "affine": 0.2128190577160696,
+            "redshift": 0.2999656227107992,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 1.782615896781367e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.0148029360168564e-06,
+            "affine_change": -4.80752031671583e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544974549506541,
+            "affine": 0.21291520996047347,
+            "redshift": 0.3000343960501559,
+            "endpoint_max_abs": 4.163336342344337e-16,
+            "null_max": 1.7823228543780116e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.0145472194578176e-06,
+            "affine_change": 4.807704123671597e-05
+          },
+          "angular_rate_uas_per_year": -0.05993266363581378,
+          "redshift_drift_per_decade": 9.846946310732304e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 37.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.8044662824165598,
+        0.26765491543296654
+      ],
+      "base_affine": 0.25803358432475126,
+      "angular_rate_uas_per_year": -0.05603541479948462,
+      "redshift_drift_per_decade": 1.2263928455409461e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.1754549278375492e-09,
+        "redshift_difference_per_decade": 5.456191189921526e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 0.6545022659998525,
+            "affine": 0.2578056963108384,
+            "redshift": 0.3998288937510637,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 2.2124052401771175e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 3.796501978903244e-06,
+            "affine_change": -0.00022788801391288027
+          },
+          "plus": {
+            "angle_rad": 0.6544946764496505,
+            "affine": 0.25826148641619945,
+            "redshift": 0.4001715100705674,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 2.2128233385038828e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.7930482230663642e-06,
+            "affine_change": 0.0002279020914481844
+          },
+          "angular_rate_uas_per_year": -0.05603542076938576,
+          "redshift_drift_per_decade": 1.2263925726487265e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 0.654500367319564,
+            "affine": 0.2579196385632934,
+            "redshift": 0.39991439638421333,
+            "endpoint_max_abs": 3.497202527569243e-15,
+            "null_max": 2.2131263858781636e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.8978216903553502e-06,
+            "affine_change": -0.00011394576145784541
+          },
+          "plus": {
+            "angle_rad": 0.6544965725447877,
+            "affine": 0.25814753360412374,
+            "redshift": 0.4000857045744626,
+            "endpoint_max_abs": 2.886579864025407e-15,
+            "null_max": 2.2131795321490044e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.8969530859447303e-06,
+            "affine_change": 0.00011394927937247168
+          },
+          "angular_rate_uas_per_year": -0.05603541597493955,
+          "redshift_drift_per_decade": 1.2263927909790342e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 0.654499418302714,
+            "affine": 0.25797661100428815,
+            "redshift": 0.3999571855720141,
+            "endpoint_max_abs": 5.551115123125783e-17,
+            "null_max": 2.211829827442104e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 9.488048403616389e-07,
+            "affine_change": -5.6973320463116206e-05
+          },
+          "plus": {
+            "angle_rad": 0.6544975209153656,
+            "affine": 0.258090558523222,
+            "redshift": 0.40004283967094945,
+            "endpoint_max_abs": 4.440892098500626e-16,
+            "null_max": 2.211049432783552e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -9.485825079869059e-07,
+            "affine_change": 5.6974198470727266e-05
+          },
+          "angular_rate_uas_per_year": -0.05603541479948462,
+          "redshift_drift_per_decade": 1.2263928455409461e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.6526576916568269,
+        0.3943415517971677
+      ],
+      "base_affine": 0.21380084442323127,
+      "angular_rate_uas_per_year": -0.06409338984471946,
+      "redshift_drift_per_decade": 9.777730708751519e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.4230054079522603e-09,
+        "redshift_difference_per_decade": 3.6823409077482246e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.17810158762923,
+            "affine": 0.2136085419010382,
+            "redshift": 0.29986357166795585,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 2.5720427730026363e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.342533057588582e-06,
+            "affine_change": -0.00019230252219307187
+          },
+          "plus": {
+            "angle_rad": 1.1780929066904773,
+            "affine": 0.21399317567300322,
+            "redshift": 0.3001367313031422,
+            "endpoint_max_abs": 3.885780586188048e-16,
+            "null_max": 2.5542894966219916e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -4.338405695136771e-06,
+            "affine_change": 0.00019233124977194316
+          },
+          "angular_rate_uas_per_year": -0.06409339720237875,
+          "redshift_drift_per_decade": 9.777728866659091e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780994158465585,
+            "affine": 0.21370468957685734,
+            "redshift": 0.2999317479532406,
+            "endpoint_max_abs": 3.9968028886505635e-15,
+            "null_max": 2.5675631820421996e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.170750386110143e-06,
+            "affine_change": -9.615484637393035e-05
+          },
+          "plus": {
+            "angle_rad": 1.178095075377584,
+            "affine": 0.2138970064510505,
+            "redshift": 0.30006832779142134,
+            "endpoint_max_abs": 2.3869795029440866e-15,
+            "null_max": 2.5585805997909072e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.169718588351799e-06,
+            "affine_change": 9.616202781922989e-05
+          },
+          "angular_rate_uas_per_year": -0.06409339126772487,
+          "redshift_drift_per_decade": 9.777730340517428e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.1780983303423516,
+            "affine": 0.21375276610287544,
+            "redshift": 0.2999658645082057,
+            "endpoint_max_abs": 1.1102230246251565e-15,
+            "null_max": 2.564679509729156e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.0852461791444057e-06,
+            "affine_change": -4.807832035583215e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780961601079125,
+            "affine": 0.21384892453849774,
+            "redshift": 0.3000341544298679,
+            "endpoint_max_abs": 6.661338147750939e-16,
+            "null_max": 2.561254740952435e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.084988259902886e-06,
+            "affine_change": 4.808011526646894e-05
+          },
+          "angular_rate_uas_per_year": -0.06409338984471946,
+          "redshift_drift_per_decade": 9.777730708751519e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 67.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.7119037169857814,
+        0.47424782476958
+      ],
+      "base_affine": 0.2590556132791938,
+      "angular_rate_uas_per_year": -0.06508762865261312,
+      "redshift_drift_per_decade": 1.2165442202830542e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.363986742997092e-09,
+        "redshift_difference_per_decade": 5.658866983609269e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.1781016548839127,
+            "affine": 0.25882768334651973,
+            "redshift": 0.3998302713133337,
+            "endpoint_max_abs": 4.996003610813204e-16,
+            "null_max": 3.0879425881737747e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 4.40978774030043e-06,
+            "affine_change": -0.0002279299326740647
+          },
+          "plus": {
+            "angle_rad": 1.178092839283541,
+            "affine": 0.2592835564028811,
+            "redshift": 0.40017013622738973,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 3.0723554180753712e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -4.405812631391726e-06,
+            "affine_change": 0.00022794312368729086
+          },
+          "angular_rate_uas_per_year": -0.06508763536926422,
+          "redshift_drift_per_decade": 1.2165439372705566e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.1780994494929689,
+            "affine": 0.25894164666966324,
+            "redshift": 0.39991508470180737,
+            "endpoint_max_abs": 4.551914400963142e-15,
+            "null_max": 3.0825306685673534e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.2043967964346933e-06,
+            "affine_change": -0.00011396660953055804
+          },
+          "plus": {
+            "angle_rad": 1.1780950416931455,
+            "affine": 0.2591695831857381,
+            "redshift": 0.4000850171904633,
+            "endpoint_max_abs": 4.718447854656915e-15,
+            "null_max": 3.0753512499060166e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.203403026923567e-06,
+            "affine_change": 0.00011396990654427563
+          },
+          "angular_rate_uas_per_year": -0.06508763001659987,
+          "redshift_drift_per_decade": 1.2165441636943843e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.1780983471703312,
+            "affine": 0.2589986295626879,
+            "redshift": 0.39995752961595343,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 3.080445222486828e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.1020741588207983e-06,
+            "affine_change": -5.69837165059206e-05
+          },
+          "plus": {
+            "angle_rad": 1.1780961432704657,
+            "affine": 0.25911259781921175,
+            "redshift": 0.4000424958642337,
+            "endpoint_max_abs": 6.661338147750939e-16,
+            "null_max": 3.0775197024873784e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.1018257066730541e-06,
+            "affine_change": 5.698454001795694e-05
+          },
+          "angular_rate_uas_per_year": -0.06508762865261312,
+          "redshift_drift_per_decade": 1.2165442202830542e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 112.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.4698223782551619,
+        0.5697086079556312
+      ],
+      "base_affine": 0.21470070526903703,
+      "angular_rate_uas_per_year": 0.013863836558319168,
+      "redshift_drift_per_decade": 9.703010766068162e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 2.7542040176298244e-10,
+        "redshift_difference_per_decade": 3.832718401077758e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.9634944691875515,
+            "affine": 0.21450842106579604,
+            "redshift": 0.2998646168042911,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 2.998553039662776e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -9.393060691476052e-07,
+            "affine_change": -0.00019228420324099438
+          },
+          "plus": {
+            "angle_rad": 1.9634963469336817,
+            "affine": 0.2148930174841043,
+            "redshift": 0.3001356889922637,
+            "endpoint_max_abs": 1.1102230246251565e-16,
+            "null_max": 3.0365075598443424e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 9.384400609935284e-07,
+            "affine_change": 0.0001923122150672696
+          },
+          "angular_rate_uas_per_year": 0.013863838000997462,
+          "redshift_drift_per_decade": 9.70300884858034e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.963494938948844,
+            "affine": 0.21460455967199757,
+            "redshift": 0.29993227016683055,
+            "endpoint_max_abs": 1.9206858326015208e-14,
+            "null_max": 3.0080413657482394e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -4.695447766156491e-07,
+            "affine_change": -9.614559703946535e-05
+          },
+          "plus": {
+            "angle_rad": 1.96349587782183,
+            "affine": 0.21479685786913427,
+            "redshift": 0.3000678062822475,
+            "endpoint_max_abs": 1.7541523789077473e-14,
+            "null_max": 3.0188760407570075e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 4.6932820940703834e-07,
+            "affine_change": 9.615260009723792e-05
+          },
+          "angular_rate_uas_per_year": 0.01386383683373957,
+          "redshift_drift_per_decade": 9.703010382796322e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.9634951737483193,
+            "affine": 0.21465263159594,
+            "redshift": 0.2999661255259298,
+            "endpoint_max_abs": 1.1102230246251565e-15,
+            "null_max": 3.0046426783526694e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -2.3474530141953664e-07,
+            "affine_change": -4.8073673097032144e-05
+          },
+          "plus": {
+            "angle_rad": 1.963495643184803,
+            "affine": 0.21474878069300576,
+            "redshift": 0.30003389358631516,
+            "endpoint_max_abs": 2.4424906541753444e-15,
+            "null_max": 3.012508170866961e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 2.3469118226593366e-07,
+            "affine_change": 4.807542396872977e-05
+          },
+          "angular_rate_uas_per_year": 0.013863836558319168,
+          "redshift_drift_per_decade": 9.703010766068162e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 112.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.49079952223422424,
+        0.7348149688725619
+      ],
+      "base_affine": 0.2602960722898111,
+      "angular_rate_uas_per_year": 0.0035555250786115534,
+      "redshift_drift_per_decade": 1.2026896085797875e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 6.885510044074561e-11,
+        "redshift_difference_per_decade": 5.923219793612015e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 1.9634951676157892,
+            "affine": 0.260068149979896,
+            "redshift": 0.39983220892418014,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 3.000181265118086e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -2.408778314588744e-07,
+            "affine_change": -0.0002279223099150851
+          },
+          "plus": {
+            "angle_rad": 1.9634956491832978,
+            "affine": 0.2605240066625504,
+            "redshift": 0.4001682032827054,
+            "endpoint_max_abs": 7.771561172376096e-16,
+            "null_max": 3.033252966973308e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 2.406896770779099e-07,
+            "affine_change": 0.0002279343727392691
+          },
+          "angular_rate_uas_per_year": 0.00355552532780144,
+          "redshift_drift_per_decade": 1.2026893124768184e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 1.9634952880770138,
+            "affine": 0.2601821096335989,
+            "redshift": 0.3999160529194492,
+            "endpoint_max_abs": 3.674838211509268e-14,
+            "null_max": 3.006414553021239e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -1.204166069079804e-07,
+            "affine_change": -0.00011396265621221868
+          },
+          "plus": {
+            "angle_rad": 1.9634955288607558,
+            "affine": 0.2604100379624875,
+            "redshift": 0.40008405013179904,
+            "endpoint_max_abs": 3.8413716652030416e-14,
+            "null_max": 3.0253952264274793e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 1.203671351479585e-07,
+            "affine_change": 0.00011396567267640823
+          },
+          "angular_rate_uas_per_year": 0.003555525147466654,
+          "redshift_drift_per_decade": 1.2026895493475896e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 1.9634953482903326,
+            "affine": 0.26023909058581024,
+            "redshift": 0.3999580135760483,
+            "endpoint_max_abs": 1.6653345369377348e-15,
+            "null_max": 3.016051462643264e-13,
+            "root_reported_success": true,
+            "angle_change_rad": -6.020328813249876e-08,
+            "affine_change": -5.6981704000869104e-05
+          },
+          "plus": {
+            "angle_rad": 1.9634954686822013,
+            "affine": 0.2603530547486999,
+            "redshift": 0.40004201218636015,
+            "endpoint_max_abs": 1.5543122344752192e-15,
+            "null_max": 3.0190210695023405e-13,
+            "root_reported_success": true,
+            "angle_change_rad": 6.018858056400234e-08,
+            "affine_change": 5.698245888879905e-05
+          },
+          "angular_rate_uas_per_year": 0.0035555250786115534,
+          "redshift_drift_per_decade": 1.2026896085797875e-10
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 142.5,
+      "base_redshift": 0.3,
+      "fixed_emitter_comoving": [
+        0.3299256700984785,
+        0.5319407095125641
+      ],
+      "base_affine": 0.2143526064592099,
+      "angular_rate_uas_per_year": 0.050131142560541166,
+      "redshift_drift_per_decade": 9.724778237006554e-11,
+      "refinement": {
+        "angular_difference_uas_per_year": 1.0623358373540448e-09,
+        "redshift_difference_per_decade": 3.7828045005340216e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 2.4870907875718746,
+            "affine": 0.21416035015669452,
+            "redshift": 0.2998643122287239,
+            "endpoint_max_abs": 5.551115123125783e-16,
+            "null_max": 1.3953140134641862e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -3.3965200447738653e-06,
+            "affine_change": -0.00019225630251537562
+          },
+          "plus": {
+            "angle_rad": 2.4870975774354878,
+            "affine": 0.21454489102986174,
+            "redshift": 0.3001359925335292,
+            "endpoint_max_abs": 1.3322676295501878e-15,
+            "null_max": 1.3864264505452438e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 3.393343568358631e-06,
+            "affine_change": 0.00019228457065184612
+          },
+          "angular_rate_uas_per_year": 0.050131148013209344,
+          "redshift_drift_per_decade": 9.724776345469182e-11
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 2.4870924862295385,
+            "affine": 0.21425647478027215,
+            "redshift": 0.29993211800853126,
+            "endpoint_max_abs": 2.1649348980190553e-14,
+            "null_max": 1.3929013478257546e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.69786238091163e-06,
+            "affine_change": -9.613167893773866e-05
+          },
+          "plus": {
+            "angle_rad": 2.4870958811610477,
+            "affine": 0.2144487452049156,
+            "redshift": 0.30006795818207177,
+            "endpoint_max_abs": 2.275957200481571e-14,
+            "null_max": 1.3882429851419513e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.6970691283368922e-06,
+            "affine_change": 9.613874570571501e-05
+          },
+          "angular_rate_uas_per_year": 0.050131143622877,
+          "redshift_drift_per_decade": 9.724777858726103e-11
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 2.487093335260413,
+            "affine": 0.214304539737017,
+            "redshift": 0.2999660494791687,
+            "endpoint_max_abs": 1.4988010832439613e-15,
+            "null_max": 1.3919509054568782e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -8.488315064170138e-07,
+            "affine_change": -4.806672219290209e-05
+          },
+          "plus": {
+            "angle_rad": 2.4870950327261316,
+            "affine": 0.21440067494784631,
+            "redshift": 0.30003396956858097,
+            "endpoint_max_abs": 1.9984014443252818e-15,
+            "null_max": 1.3901325606380234e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 8.486342122360213e-07,
+            "affine_change": 4.8068488636421325e-05
+          },
+          "angular_rate_uas_per_year": 0.050131142560541166,
+          "redshift_drift_per_decade": 9.724778237006554e-11
+        }
+      ]
+    },
+    {
+      "displacement_c_over_H0": 0.5,
+      "angle_degrees": 142.5,
+      "base_redshift": 0.4,
+      "fixed_emitter_comoving": [
+        0.3087470803584079,
+        0.7827672931532109
+      ],
+      "base_affine": 0.2601141526923326,
+      "angular_rate_uas_per_year": 0.04301842597873821,
+      "redshift_drift_per_decade": 1.2032585278296923e-10,
+      "refinement": {
+        "angular_difference_uas_per_year": 7.934730580916316e-10,
+        "redshift_difference_per_decade": 5.896196371686579e-18,
+        "passed": true
+      },
+      "half_steps": [
+        {
+          "half_step": 0.001,
+          "minus": {
+            "angle_rad": 2.4870912695620215,
+            "affine": 0.25988628438964856,
+            "redshift": 0.39983212917704347,
+            "endpoint_max_abs": 3.219646771412954e-15,
+            "null_max": 1.3959124096228536e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -2.9145298978683343e-06,
+            "affine_change": -0.00022786830268406444
+          },
+          "plus": {
+            "angle_rad": 2.487097096064786,
+            "affine": 0.2603420331892584,
+            "redshift": 0.4001682824744388,
+            "endpoint_max_abs": 2.4424906541753444e-15,
+            "null_max": 1.3860005998911277e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 2.9119728663928868e-06,
+            "affine_change": 0.00022788049692579193
+          },
+          "angular_rate_uas_per_year": 0.043018429988728096,
+          "redshift_drift_per_decade": 1.2032582329825182e-10
+        },
+        {
+          "half_step": 0.0005,
+          "minus": {
+            "angle_rad": 2.487092727146592,
+            "affine": 0.2600002170228779,
+            "redshift": 0.39991601311561453,
+            "endpoint_max_abs": 2.220446049250313e-16,
+            "null_max": 1.394095493865703e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -1.4569453274937416e-06,
+            "affine_change": -0.00011393566945472333
+          },
+          "plus": {
+            "angle_rad": 2.487095640397756,
+            "affine": 0.26022809141027514,
+            "redshift": 0.40008408979726173,
+            "endpoint_max_abs": 3.3306690738754696e-16,
+            "null_max": 1.3879883106394774e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 1.4563058368111115e-06,
+            "affine_change": 0.00011393871794251886
+          },
+          "angular_rate_uas_per_year": 0.043018426772211266,
+          "redshift_drift_per_decade": 1.2032584688677286e-10
+        },
+        {
+          "half_step": 0.00025,
+          "minus": {
+            "angle_rad": 2.4870934556990787,
+            "affine": 0.26005718447727894,
+            "redshift": 0.39995799369164775,
+            "endpoint_max_abs": 1.4765966227514582e-14,
+            "null_max": 1.3923755699528392e-12,
+            "root_reported_success": true,
+            "angle_change_rad": -7.283928407098017e-07,
+            "affine_change": -5.6968215053687654e-05
+          },
+          "plus": {
+            "angle_rad": 2.487094912324634,
+            "affine": 0.26017112166942663,
+            "redshift": 0.4000420320365894,
+            "endpoint_max_abs": 1.509903313490213e-14,
+            "null_max": 1.3896225713463806e-12,
+            "root_reported_success": true,
+            "angle_change_rad": 7.282327145752276e-07,
+            "affine_change": 5.696897709400739e-05
+          },
+          "angular_rate_uas_per_year": 0.04301842597873821,
+          "redshift_drift_per_decade": 1.2032585278296923e-10
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "order": "offset 0.1 then 0.5, increasing angle 37.5,67.5,112.5,142.5",
+    "error": "interpolated minus direct",
+    "units": [
+      "microarcseconds/year",
+      "cm/s per decade"
+    ],
+    "by_redshift": [
+      {
+        "z": 0.3,
+        "linear": {
+          "mu": {
+            "rms": 0.0034127911100571315,
+            "max_abs": 0.007007123760766246,
+            "errors": [
+              0.0005665783765925747,
+              0.0005236855328606856,
+              7.920854008217418e-05,
+              -0.00020872208199741206,
+              0.004402362839572092,
+              0.004791733001237211,
+              -0.0010443953597698771,
+              -0.007007123760766246
+            ]
+          },
+          "velocity": {
+            "rms": 0.0006184896723394059,
+            "max_abs": 0.0014368289181900806,
+            "errors": [
+              -0.00017428686733378385,
+              -1.23440246717621e-05,
+              0.0001329727806615999,
+              0.0001618004427377251,
+              -0.0006603158102249651,
+              0.00032590892225181634,
+              0.0014368289181900806,
+              0.0006157397442128065
+            ]
+          },
+          "centered_velocity": {
+            "rms": 0.0005384343201109048,
+            "max_abs": 0.0010898562538323997,
+            "errors": [
+              -0.0002013224501822286,
+              -3.937960752020686e-05,
+              0.00010593719781315514,
+              0.00013476485988928033,
+              -0.0010898562538323997,
+              -0.00010363152135561826,
+              0.001007288474582646,
+              0.00018619930060537193
+            ]
+          }
+        },
+        "cosine": {
+          "mu": {
+            "rms": 0.0008800876722728455,
+            "max_abs": 0.0019134101172547224,
+            "errors": [
+              6.034515681901942e-06,
+              2.0511250006660306e-05,
+              2.2352740293843376e-05,
+              7.446596200023307e-06,
+              0.0003326223043955967,
+              0.0013551299015305968,
+              0.0019134101172547224,
+              0.0007663350046335018
+            ]
+          },
+          "velocity": {
+            "rms": 0.0006295191362173696,
+            "max_abs": 0.001351640207407634,
+            "errors": [
+              2.5294984007384613e-05,
+              6.051686896357822e-05,
+              7.138495119907162e-05,
+              3.7920991443396446e-05,
+              9.355686703882427e-05,
+              0.000571009759165797,
+              0.001351640207407634,
+              0.0009988906445164147
+            ]
+          },
+          "centered_velocity": {
+            "rms": 0.0003331917247837904,
+            "max_abs": 0.0006602175024933432,
+            "errors": [
+              -2.3484464895973112e-05,
+              1.1737420060220494e-05,
+              2.2605502295713897e-05,
+              -1.085845745996128e-05,
+              -0.0006602175024933432,
+              -0.00018276461036637048,
+              0.0005978658378754664,
+              0.00024511627498424726
+            ]
+          }
+        },
+        "max_refinement_mu": 1.4262842226719918e-09,
+        "max_refinement_velocity": 9.229757037839475e-08
+      },
+      {
+        "z": 0.4,
+        "linear": {
+          "mu": {
+            "rms": 0.0034314819508672054,
+            "max_abs": 0.006757978172383786,
+            "errors": [
+              0.0007746952784080333,
+              0.0008878970277989701,
+              0.0004902014402128063,
+              8.124715598847518e-05,
+              0.0040175220733760855,
+              0.005532357158331377,
+              0.00038393522695129214,
+              -0.006757978172383786
+            ]
+          },
+          "velocity": {
+            "rms": 0.06300511099410461,
+            "max_abs": 0.06540956165857859,
+            "errors": [
+              -0.062432817486362424,
+              -0.06220865216139648,
+              -0.062108422253980944,
+              -0.0621669271153249,
+              -0.06540956165857859,
+              -0.06346295427326965,
+              -0.06199772272251103,
+              -0.064167913336306
+            ]
+          },
+          "centered_velocity": {
+            "rms": 0.0008761885455311209,
+            "max_abs": 0.0017618152751552874,
+            "errors": [
+              -0.00020361273209623665,
+              2.055259286970479e-05,
+              0.00012078250028524362,
+              6.227763894128824e-05,
+              -0.0016500236609122698,
+              0.0002965837243966707,
+              0.0017618152751552874,
+              -0.0004083753386396882
+            ]
+          }
+        },
+        "cosine": {
+          "mu": {
+            "rms": 0.001394389265646712,
+            "max_abs": 0.002885937100445945,
+            "errors": [
+              0.00022543019256120178,
+              0.00035912880152241464,
+              0.0003541384152499199,
+              0.00021643704558479103,
+              0.0006975461278232731,
+              0.002404782269675859,
+              0.002885937100445945,
+              0.0007773923081874079
+            ]
+          },
+          "velocity": {
+            "rms": 0.06283672565679724,
+            "max_abs": 0.06449634981287966,
+            "errors": [
+              -0.06211662009726249,
+              -0.06208680714761128,
+              -0.062220137002413356,
+              -0.062414841204067706,
+              -0.06449634981287966,
+              -0.06310444683403915,
+              -0.062217064378322195,
+              -0.06398839985222882
+            ]
+          },
+          "centered_velocity": {
+            "rms": 0.0006215110716053926,
+            "max_abs": 0.0012345008410452607,
+            "errors": [
+              9.298126557621966e-05,
+              0.00012279421522742862,
+              -1.0535639574649203e-05,
+              -0.00020523984122899908,
+              -0.0010447845935122047,
+              0.0003471183853283044,
+              0.0012345008410452607,
+              -0.0005368346328613605
+            ]
+          }
+        },
+        "max_refinement_mu": 1.363986742997092e-09,
+        "max_refinement_velocity": 1.3133155671857246e-07
+      }
+    ],
+    "cosine_lower_all_four": true
+  },
+  "runtime_seconds": 93.4102142000047
+}

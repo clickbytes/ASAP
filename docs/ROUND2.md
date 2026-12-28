@@ -1,6 +1,26 @@
 # Two-hour research log
 
-2026-12-28 · 10:24:31–12:24:31 UTC planned. Starting point [I-0128](../iterations/I-0128.md), revision 467ba24. Six GPT-6.1 Sol specialists rotate through three slots. The coordinator reviews each result and assigns the next unresolved check. All reanalyses remain exploratory. Register new predictions before scoring. Preserve prior decisions.
+2026-12-28 · 10:24:31–12:24:31 UTC research window. Starting point [I-0128](../iterations/I-0128.md), revision 467ba24. Six GPT-6.1 Sol specialists rotated through three worker slots. The lead coordinated, integrated, tested and performed additional calculations. Reanalyses remain exploratory. A separate implementation is software verification. Shared data and model assumptions count once.
+
+## Read the results
+
+1. [I-0129 · SDSS](../iterations/I-0129.md). The multirow contrast fell below its registered threshold. Within multirow groups the catalogue role is also brightest-member status.
+2. [I-0130 · Population histories](../iterations/I-0130.md). A synthetic isotope clock can have two separated duration branches. The accompanying predictive audit finds a 0.059% MSE gain from SDSS catalogue role after excluding shared plates.
+3. [I-0131 · Geometry](../iterations/I-0131.md). A numerical acceleration artifact can be removed. New direct ray comparisons support improved directional interpolation in this model. Zero of six trial axes meets the design threshold at either offset.
+
+| Protocols | Type and decision | Evidence |
+|---|---|---|
+| [125](../protocols/P-0125.md), [126](../protocols/P-0126.md), [127](../protocols/P-0127.md) | Synthetic scale recovery improved from 82 to 400 guarded trials of 400 under the first matched quadratic model. Missing samples cut complete-case recovery. The available-point fit also recovers the shared formation twin. Identification remains blocked. | [Trials, controls, failed attempts](round2/05.md) |
+| [128](../protocols/P-0128.md), [129](../protocols/P-0129.md), [130](../protocols/P-0130.md) | SDSS size gate failed. Continuous adjustment and plate offsets reduce the difference. | [Selection](round2/03.md), [solver](round2/02.md), [alternative](round2/06.md) |
+| [131](../protocols/P-0131.md), [132](../protocols/P-0132.md) | Role contrast persists on narrower support. Reference versus singleton alone becomes uncertain. | [Full and restricted populations](../iterations/I-0129.md) |
+| [133](../protocols/P-0133.md), [134](../protocols/P-0134.md) | Small internal improvement, including plate-disjoint folds. External usefulness unresolved. | [Folds](../analysis/round2/05/fold-support.json), [summary](../iterations/I-0130.md) |
+| [135](../protocols/P-0135.md) | Conserved-inventory condition can exclude one age branch in a synthetic example. No measured reference supplied. | [High precision checks](../analysis/round2/01/high-precision-inventory-review.md) |
+| [136](../protocols/P-0136.md), [137](../protocols/P-0137.md), [138](../protocols/P-0138.md) | Linked acceleration does not yield sufficient sensitivity. Real coordinates, synthetic drift signals. | [Grid, sky mask, interpolation](../iterations/I-0131.md) |
+| [139](../protocols/P-0139.md), [140](../protocols/P-0140.md) | Both direct integration sets favor the dipole-preserving rule on both directional measures. Raw velocity error worsens at z=0.3. | [Ray review](round2/04.md) |
+
+### Reproduction levels
+
+Run `node tools/check.mjs` for the established programme and `python -B tools/check-round2.py` from the repository root for stored comparisons, offline controls, ray arithmetic and figure verification. Use Python with NumPy, pandas and SciPy and enable assertions. Add `--act` only with the pinned local ACT input. Some data-dependent analyses require separate staged catalogues and are documented in the six records below. The checker does not rerun observational scoring or integrate new rays. Original commands, inputs, runtime and limitations are recorded by stage. Keep the two survey cohorts and the simulated references separate.
 
 | Direction | First dependency | Follow-up decision |
 |---|---|---|
@@ -70,3 +90,4 @@ The [SDSS research record](../iterations/I-0129.md) separates the registered siz
 - 12:01 · Independent LP review reproduces seven inventory cases. python -B tools/check-round2.py --act passed in 17.793 s after the plate check and clock extension. P-0134 second implementation ran for 118.528 s. The separate GAMA review finds 7,856/70,002 grouped rows sensitive to centre choice. In SDSS all 416,156 self-rooted labels point to the strictly brightest entry. Centre semantics need to follow the parent catalogue. Additional work on yield uncertainty, angular calibration and linked drift nuisances.
 - 12:06 · Remote a1472f8 verified after 156 assertions and 2,672 links (node tools/check.mjs 6.236 s), extended checker 34.344 s. The first local Polish report update failed due to multiline quoting. Corrected serialization, added a generation failure guard and tested both viewports plus the live isotope calculation. P-0136 447f057 and verifier 670010c6. Reviewer 04 confirmed units. Coordinator set zero absolute tolerance for tiny derivative tests, repeated python -B analysis/round2/05/paired-drift.py (114 checks, 0.070 s internal) and python -B analysis/round2/02/verify-paired-drift.py (0.019 s) without fixture scoring.
 - 12:12 · P-0136 failed the (1,1) design benchmark. Primary wall 0.384 s, alternative 0.195 s. Mixed-unit eigensolver missed exploratory 1e-9 agreement in extreme covariance ratios. Analytical variance normalization plus QR (python -B analysis/round2/drift-precision.py, 0.047 s internal) agrees within 4.11e-14 relative across 216 joint norms. Verifier initially compared LF bytes to a Windows pin. Now checks both representations. P-0137 ca99fef scored in 27.675 s, checked in 33.414 s, both offsets zero of six axes. P-0138 f86048c addresses cosine interpolation while keeping these failed tests.
+- 12:21 · P-0138 d290165 ran in 83.599 s wall. Unit axial dipole residual falls below 8.1e-14 without meeting the sky benchmark. P-0139 8e89459/d5f5adc and P-0140 d060e04/702b3d5 fresh direct integrations ran in 123.163 and 93.410 s internally. All eight directional RMS comparisons improve, while raw velocity worsens at z=0.3. Separate scalar review passed 124 checks per set. python -B tools/check-round2.py --act passed in 27.183 s. The local interactive report passed 390 and 1200 px layout and numerical controls. No hypothesis status changed.

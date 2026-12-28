@@ -4,13 +4,15 @@
   "status": "exploratory research programme; no empirical discovery",
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
-  "latest_iteration": "I-0129",
+  "latest_iteration": "I-0131",
   "round_two": {
     "record": "docs/ROUND2.md",
     "start_utc": "2026-12-28T10:24:31Z",
     "target_end_utc": "2026-12-28T12:24:31Z",
     "status": "in progress",
     "sdss_audit": "iterations/I-0129.md",
+    "inventory_and_prediction": "iterations/I-0130.md",
+    "drift_and_interpolation": "iterations/I-0131.md",
     "check": "python -B tools/check-round2.py"
   },
   "direction_audit": {

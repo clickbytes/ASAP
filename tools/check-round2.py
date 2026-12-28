@@ -91,6 +91,17 @@ def verify_mask():
         report = next(x for x in record["benchmark"] if x["offset"] == float(d))
         assert all(report[k+"_axes_passing"] == count == 0 for k, count in passes.items())
     print("P-0137 coverage, angular replay, two solvers and 48 designs verified")
+    interpolation = saved("05/mask-interpolation")["cases"]
+    assert len(interpolation) == len({(c["offset"], c["axis"]) for c in interpolation}) == 12
+    for row in interpolation:
+        fit = a[row["offset"], row["axis"], 1, True]
+        for method in ("linked_norm", "split_norm"):
+            assert abs(fit[method] - row["original_"+method]) < 1e-9
+            assert row["alternative_"+method] < 3
+        assert abs(row["alternative_linked_norm"] - fit["linked_norm"]) <= row["linked_difference_norm"] + 1e-9
+        assert row["alternative_unit_acceleration_residual_norm"] < 1e-8
+        assert row["original_unit_acceleration_residual_norm"] > 0
+    print("P-0138 matched-mask contrasts and axial cancellation verified")
 
 
 def check_records():
@@ -217,11 +228,25 @@ if __name__ == "__main__":
     check_records()
     verify_drift()
     verify_mask()
+    assert check("offgrid.py", "--check")["replayed"]
+    assert check("04/review_offgrid.py")["scalar_checks"] == 124
+    assert check("transfer.py", "--check")["replayed"]
+    assert check("04/review_transfer.py")["scalar_checks"] == 124
+    for experiment in ("offgrid", "transfer"):
+        data = saved(experiment)
+        sides = [step[side] for ray in data["flat"] + data["rays"]
+                 for step in ray["half_steps"] for side in ("minus", "plus")]
+        assert len(sides) == 120 and all(x["root_reported_success"] for x in sides)
+        assert max(x["null_max"] for x in sides) < 1e-7
+        assert max(x["endpoint_max_abs"] for x in sides) < 1e-7
+        assert data["comparison"]["cosine_lower_all_four"]
     assert check("drift-precision.py")["maximum_relative_error_vs_primary"] < 1e-9
     assert check("02/verify-mask-drift.py")["paired_grid_scored"] is False
     assert check("05/paired-drift.py")["historical_rows_read"] is False
     assert check("02/verify-paired-drift.py")["historical_grid_scored"] is False
     check("05/paired-drift-span.py")
+    assert not check("05/mask-interpolation.py")["historical_mask_scored"]
+    assert not check("02/verify-interpolation.py")["mask_scored"]
     forward = check("01/now_population.py")
     inverse = check("04/production_inverse.py")
     for a, b in zip(forward["ratio_envelope_arbitrary_source_timing"], inverse["five_gyr_envelope"], strict=True):
@@ -237,6 +262,8 @@ if __name__ == "__main__":
             for a, b in zip(pair, other, strict=True):
                 assert a == b or abs(a-b) < 1e-8
     assert len(check("01/review_inventory.py")["cases"]) == 7
+    decimal = check("01/high_precision_inventory_review.py")
+    assert len(decimal["finite_endpoints"]) == 7 and len(decimal["D06_thresholds"]) == 3
     check("01/verify.py")
     check("01/isotope_rank.py")
     check("01/isotope_profile_identity.py")

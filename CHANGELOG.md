@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28 — Two-hour follow-up, I-0129 through I-0131
+
+- [Six-direction log](docs/ROUND2.md) and P-0125 through P-0140 separate existing evidence, predictions, negative results and numerical verification.
+- [Group labels](iterations/I-0129.md) describe opposite associations in a full-roster linear fit. [Prediction and inventory limits](iterations/I-0130.md) quantify the small predictive gain and a disconnected conditional time inverse.
+- [Drift design](iterations/I-0131.md) keeps failed sensitivity gates, identifies numerical dipole leakage and tests a correction on 32 new synthetic sources and eight homogeneous controls.
+- Added offline round checks, two reproducible figures and secondary numerical reviews. No empirical centre, detection of life or change in decay law is claimed.
+
 ## 2026-12-09 — I-0001
 - Initial research scope, prior-art audit, corrected physical definitions and falsification criteria.
 - Frozen P-0001 committed before the new quantitative screen.
