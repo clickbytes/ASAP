@@ -1,0 +1,476 @@
+{
+  "protocol": "P-0084",
+  "roster_sha256": "21c1234e164fd09d2f12ec4a8c58906663729cb505d5475550083bd6a584ba19",
+  "endpoint": "https://datalab.noirlab.edu/query/query",
+  "archive_table": "gaia_dr3.astrophysical_parameters",
+  "columns": [
+    "source_id",
+    "teff_gspspec",
+    "logg_gspspec",
+    "flags_gspspec",
+    "mh_gspspec",
+    "fem_gspspec",
+    "mgfe_gspspec",
+    "sife_gspspec",
+    "cafe_gspspec",
+    "nife_gspspec"
+  ],
+  "batches": [
+    {
+      "file": "gaia-rvs-chem-batch-001.csv",
+      "sha256": "a4e65201a90aaee5b9811d7e5fd558539f57d498010edabf97ade1885bf442db",
+      "rows": 250,
+      "query_sha256": "64e3e3a2114a7513d4224246974ba977cd30ec67b1d176342a3d926b046cb117"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-002.csv",
+      "sha256": "c537490e7725ff67c7f69e563502e046752b0bcfba6620a4afbb15490d08f5a0",
+      "rows": 250,
+      "query_sha256": "82243f4e646017c9e03d6c573270259d522386ac906087369d23ee99796aab73"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-003.csv",
+      "sha256": "852db375aebc35d0d3b13c8f4ca7c4d23ca2a4668bcc7d7c62121200a349946f",
+      "rows": 250,
+      "query_sha256": "e6c7561d11d98feb03af85e878403346ad6777698c7a6d9ed08c14d7c48e54d1"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-004.csv",
+      "sha256": "b13d63520c35138d83a6beb72e73e76805ea65562a84c1d7e7c7c7ba921adfe8",
+      "rows": 250,
+      "query_sha256": "c072becb99a5822d91cba0fa4bfb6cd43a0afdf70fef41e11b6bf3c14f54ee41"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-005.csv",
+      "sha256": "a29afb33bc0876b3bf9a7ffbe4ddca9af9325a5d8cb69532c81d97af9523caad",
+      "rows": 250,
+      "query_sha256": "2a4628cee393baae352e6f142d1d69d53e7a9ffcd8c023979e465aa263360fb6"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-006.csv",
+      "sha256": "891b08eea2fa2681912d0b05a7178a9d6877a320631e12eac470181dd29e60bd",
+      "rows": 250,
+      "query_sha256": "190a0c76bd7cfca806a2660ced9e7e154cfb5dc215b26d845d4a9a3ae4ae6d9a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-007.csv",
+      "sha256": "c7ed69e54e5f01a8edc22bd530642217dd639eb80df24367c1582e4b72da1296",
+      "rows": 250,
+      "query_sha256": "195a565cb06e320c5da3ef95db49535355d1b48ed87d228877f7bcb2de46bddb"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-008.csv",
+      "sha256": "8987f6224ca92e927e759a74d6f3f372db7b8ac8b656e0450cca0c1cf84b4402",
+      "rows": 250,
+      "query_sha256": "aaace2ff2df250d2f71dadd541e0957165c9c5fd2ea611d8f9e925c4fe736770"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-009.csv",
+      "sha256": "9b30d1770ebd23e5a925c23da4cc92fecf078a9509de22f883da92c372fd84ae",
+      "rows": 250,
+      "query_sha256": "c950c000584102cf7acfee9293b77a00fd4091f4462468d6184a2d39675c0705"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-010.csv",
+      "sha256": "2091fdde11dd2e79b68254017d0e667b2446c75e2f9e9908af9516ae2b2bbac1",
+      "rows": 250,
+      "query_sha256": "16c8285852e4ef678263c80cb5dc255722b21bf8aaca9195efd327f70abf3322"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-011.csv",
+      "sha256": "07711a8b3c0b93193705bfa584ed90b7bd2217561a7450d16bae0d4fb183b188",
+      "rows": 250,
+      "query_sha256": "f44b032360f0c33e82036c6a7951458a4db10cb79bdf0cf01162c3d5748c48e7"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-012.csv",
+      "sha256": "6219ca94aa9c83a18f20ab9e8bd460ee9784d7706cf49ed5eb61526730282238",
+      "rows": 250,
+      "query_sha256": "3f9a2f90bf9bbad633e1d66299bc79f9d992f344e1d13829b008bdc28def2597"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-013.csv",
+      "sha256": "bc91baf5ad132c6e1a87022d1e26834cc2d6dd53909bfd9dd3b5e443f7fa9a3b",
+      "rows": 250,
+      "query_sha256": "5429a9f9fbc7f0c24b278f2e5d60afb1be4eddea7b05a1a288d4155eabc554de"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-014.csv",
+      "sha256": "2fca7b653bf9706507ea4b4aa622ee35d582497aed96abe23ee8f57d387bc8a0",
+      "rows": 250,
+      "query_sha256": "b5b5f0d6a498ac40fb819790d67e8bd7cc9c157b5634c018efaf45130fefac18"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-015.csv",
+      "sha256": "ddc6b9d8ce715c7ecb7ca2c28c1057efe8628da049fd17f322a49cf488858d3b",
+      "rows": 250,
+      "query_sha256": "f4a5c4c7285f65765ef0757fc42a7232ac31ff45b8da052da313d38e67b377f3"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-016.csv",
+      "sha256": "f36577cb67cfd04d9e1b58b5a8110a0e1a51582ab5256eb6b6de8387439e43d5",
+      "rows": 250,
+      "query_sha256": "4baae2c1d51f69cb8f911f06f4a66d980cb31c3005bd990205ae470667af39c1"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-017.csv",
+      "sha256": "324f177c2681db8e37bf363439c83128967b40e1bb82e8477c1c0599b27ff045",
+      "rows": 250,
+      "query_sha256": "ee128153c4cf35d139dea2bf02fdb15779bfbdf80d5219cc89767b88c9411431"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-018.csv",
+      "sha256": "7404ac89b33f3e62f46b18d029d14d8c8c7c9a18ae14e991b1f5fbad6958c0d1",
+      "rows": 250,
+      "query_sha256": "ca5a97c95570e24a4d2b21fbdea05279ade03089da61ed5fcb67ad5013e8553a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-019.csv",
+      "sha256": "4091b6518b17b5e0131c7e3c97ba55d1ff312207bf481994ccc7270dde4deda7",
+      "rows": 250,
+      "query_sha256": "0a13474af594450311a60911e358a3ae4c4af928b640d74d8b676ccac915cbdd"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-020.csv",
+      "sha256": "3ce7d549bd13cb3668a6b53f97358a149631e6cc41bec3037a0148a93e4218e0",
+      "rows": 250,
+      "query_sha256": "56e7661f7c48b60ce00893564ff48a5cea5c0eb8b720898f296c576c09b2ad94"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-021.csv",
+      "sha256": "85da2a8bd620c539ca9f6112d299ae7159cc6b84eed46837f67e7ea664416eff",
+      "rows": 250,
+      "query_sha256": "5337c69c88d2505216f079969f1da7783827782d03296849e95fa7900c07a7a4"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-022.csv",
+      "sha256": "c7889a7d913e3abd7a4e0e50f0a0cf89e7df9fca09a13a3b66e411fdfa222656",
+      "rows": 250,
+      "query_sha256": "c2b5ccd48b8043a1a3c1d01f058b6ed355fdcc295b5fb9bb5364a16ab27f4207"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-023.csv",
+      "sha256": "2c2223ddea9f36f22f73f5a9c63babf0e9522c41ddc3a02c5ad99a4ac4ae2386",
+      "rows": 250,
+      "query_sha256": "0f4758812ff2d8439f37dad249310d4798452c7f686ad76de950b608a5438825"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-024.csv",
+      "sha256": "de4a6676e2c094fbddbc9ea64cc2a4b54174ac74d583a2451705c10274b0cdc5",
+      "rows": 250,
+      "query_sha256": "c9d9192c2d8b4d864e1f5f99f8f32bb981ec83b725a498350912501270428b8e"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-025.csv",
+      "sha256": "019926f2bec44965ad509305b3a777d6010f2edb1a2cc22c5099333088bd14c0",
+      "rows": 250,
+      "query_sha256": "3579ae1d960b0d8113f103170d0ca41f0a35ca29c1d20a83341dc4c001f993e9"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-026.csv",
+      "sha256": "7113bb4782a055c63625a75c8851b9173aa432fd7e49a35abe3f3a7bec7bf403",
+      "rows": 250,
+      "query_sha256": "9a197e208612ae8c246ee7ea843bfe970ff016d2085949a4dbcb3a5737437819"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-027.csv",
+      "sha256": "7e9b71113aeea3d9934c8e890ff0933aad2e9a6cbbba02779784b56c3022ba1d",
+      "rows": 250,
+      "query_sha256": "2b1d8f253e48f4b4fec939318734f76d73ba416c7e4df4b3e66ab4930723c684"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-028.csv",
+      "sha256": "0598cb3bed35f25badee79567adbfe34c918eeebbebf1496c38803643753705a",
+      "rows": 250,
+      "query_sha256": "325f47d27cc89d5df58f075a357b8761fddc2d6ed91fea114587cf2c251cad5f"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-029.csv",
+      "sha256": "91b90e5c6c35e78421781fd0810b3774f990b560b61523aca8172ce60ae6ecd8",
+      "rows": 250,
+      "query_sha256": "2ce18c4eef55e4cf49ef5dd3191f3e9af6d4fb5ea359ead5dcde8320e2b27c5a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-030.csv",
+      "sha256": "0a693b7deae52a97f2d829237f7ca678406f3ee7a48f379c56ee1fd51f483e35",
+      "rows": 250,
+      "query_sha256": "d34183b670ca3597f4d3c4994fe7c1aa3bcc1e2cbcea314a6d8f6ec06238a475"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-031.csv",
+      "sha256": "b1a5d8348585e9510c687de744b4859e68b90d7d20b169b3995070df21a86f87",
+      "rows": 250,
+      "query_sha256": "518176475afab396702d8aaaa957df82f0c4658753950535528916133e009618"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-032.csv",
+      "sha256": "018243f7f0f8015b9d39c1e48c61064f8ba571fa71c5b2070e57d29341a3103b",
+      "rows": 250,
+      "query_sha256": "50988b1d90b6a292af733e43ca9e9af22dbfe98a46cc6c80c9cb4d516b25165b"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-033.csv",
+      "sha256": "b963ac0eeb55fd21cae173c54955a18bb55cffb7bc7830b139a106969a6ac89b",
+      "rows": 250,
+      "query_sha256": "c3fb04b0bb332ee13532126876a7e60c6a86759c42f11dc97ee4f5e92ef45e50"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-034.csv",
+      "sha256": "4b5d78491d2bf3752807d2cc5d9606a10b23221aca04e1b734cd571be27f73f7",
+      "rows": 250,
+      "query_sha256": "dad12c4e467e30707bff75c7fe3e45eb5d36af9a48b3c480f68ee2237de902c5"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-035.csv",
+      "sha256": "fe76b2ffaf370d01d73b08fa947bf4a5435e900efb8129c0cb857fd0e67a235e",
+      "rows": 250,
+      "query_sha256": "f28b8d78deb577a57efe18a0ea100a85d4f3b975dd6ff47f96b112b96ba3bd2e"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-036.csv",
+      "sha256": "a7e5f0cc9ff6a631f275b00ec2f1824c8cf62a76b6e8f027aa7c3392608e7763",
+      "rows": 250,
+      "query_sha256": "ce9a7141bdbd625ce1dd376ed3ede4ee688efb36b8bf047ed881ead1b46dca3a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-037.csv",
+      "sha256": "d12879ab1450d5ecc358846f325e66216b073601ae4cef0bc1fa4af0d994982b",
+      "rows": 250,
+      "query_sha256": "44418417a224b9e9fcab9359b096bc0c15d7346704d6df209a0a0f48fd8fafbf"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-038.csv",
+      "sha256": "7acf37dc9d75aeefc7d43dcb37fde853adaaa3fe02b49539b6f6246883b8f94b",
+      "rows": 250,
+      "query_sha256": "a9fb70e2e29a7975822f108d80b417c81fc3c50d2dc0f1c0d9f1ee730f2ae2d5"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-039.csv",
+      "sha256": "3d38eecefd538f9ba0f4704db9cb2e4c0d0b12ee4bda4bc92986c35da15cc466",
+      "rows": 250,
+      "query_sha256": "db34e74a24e9d3b7f642df4a0d6964b6a255f3b349169bca3e82d8f1e8412a73"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-040.csv",
+      "sha256": "85135d4bb542b569f411275f4aa8ad43e0e941b5fc1dc741a1ede7cfa36b3b34",
+      "rows": 250,
+      "query_sha256": "eccc9063eb306ee2442d187e7b3deeb8ce927ba774cf882ed0d9e5d2c034a003"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-041.csv",
+      "sha256": "348b0b3ea91eb9720e30227e4b429b8e517a6ff140d276450044cb8049986f86",
+      "rows": 250,
+      "query_sha256": "81cdf696a0e43371f0aea6d7d251369ba1169ec6338575fceed4d6b123d86b3b"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-042.csv",
+      "sha256": "580f0b2a3d4a57b012837016071ed5b841d6020fa2ba2feac41d58a28cffecaf",
+      "rows": 250,
+      "query_sha256": "73e708d4bddb3e6ebac5486ff1697551838d85bdac6aa2da40098a4b3388fb66"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-043.csv",
+      "sha256": "2198c31d088378e8512cf7822c868d24a06f7d1ec894015b852e1f4c4a206a68",
+      "rows": 250,
+      "query_sha256": "07128f14c2d56d35624a1a7dfd08b16f23472188ae37eb88e9b18c2582723441"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-044.csv",
+      "sha256": "c3e967b0fa91e94baa03eb01bc7a4448001333abe0c47d9cf21670d522d59e60",
+      "rows": 250,
+      "query_sha256": "a6a73330e28e48b2735588e62f48ac11b84b4a526a41a05bfbd574e50b838b4e"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-045.csv",
+      "sha256": "af64158f06244c113cac54307e313426f425128e988f4fd9b6d4a24db2c9f460",
+      "rows": 250,
+      "query_sha256": "e6d80aca5ae8088d913c5582e57b95af1ffed5ed03aca2a9c5512df0206bce82"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-046.csv",
+      "sha256": "1335ad620da3092490ecee1d8bcb9044725b22d20da2e81b1a7bbeb622b3f20c",
+      "rows": 250,
+      "query_sha256": "709014e06c9eba9c6dc8217199129f5a768e2d9b4e92f8af0c1172c450c8010c"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-047.csv",
+      "sha256": "2c32d1bb30cabb11fcb5479e5b0daf76c0fae23ff3765ed9bd49788bf89f2a87",
+      "rows": 250,
+      "query_sha256": "bd1e3202aeb4ce634310852f0a03d3f90260b8179b64cf0d02f1bfea23f9e35c"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-048.csv",
+      "sha256": "b9505ac8b359ef9861dc997b8393a137ecb5553f80b5701f5ccab6ba4094d0db",
+      "rows": 250,
+      "query_sha256": "94a5799b8dd349778fb7c5dc3a65dc330b383f32394ddb60489513555e05f4c4"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-049.csv",
+      "sha256": "8edfd297079ef000db4713a16eb87c3ad6321e23b45f36cb0d5dd66beeaaf215",
+      "rows": 250,
+      "query_sha256": "ac9ba735dcd74f0a7bd91935bcb1e1371971d61da27270e9a6658a3af0370a59"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-050.csv",
+      "sha256": "c296ef10e3d4bda7c79fdb0ec483732607d2aed9b634f7163d56c7da1b621ffb",
+      "rows": 250,
+      "query_sha256": "8285150e7f22a492eb10d20c96d012b9e043ab1a0bd20de1726f7ef33d2fd1a6"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-051.csv",
+      "sha256": "8b9fc3d58d6cdd3c85fa42e3ff555f11fcb34a88aaf4e9bf0e35e0837102e3f5",
+      "rows": 250,
+      "query_sha256": "cf008e8b43d4ee4296fec1b1391e64500e09c19eed5d0c7f7f0a10ef15f0ed55"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-052.csv",
+      "sha256": "9990bad2b26e1fe0022da1e5e68d842bb2586931410f6ab1a7969602c0f88f90",
+      "rows": 250,
+      "query_sha256": "64b48df78fa2e6fd37bf2abc252878c0618a871ed9f55a0b91de8dd572280550"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-053.csv",
+      "sha256": "8b059adb4a6058213d075487911e0b19a385cb23439bb5098c2bdab12be7a0fc",
+      "rows": 250,
+      "query_sha256": "728b3949e3410be90dfb4cdb10332c7bf03bfd5f478dbdcc90abd0bd8efb7fd4"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-054.csv",
+      "sha256": "5f4410b88956d2824f1cfeae8d395f403318c11c2bd250b7c6f570b6a988ca00",
+      "rows": 250,
+      "query_sha256": "e9777479ddbfddd3ca101ab95ee3a2b7afa01d4c61a0e8daf6aa7b466199baf0"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-055.csv",
+      "sha256": "388578a425c0baf29aeea14ebd9eb2f531dfb6a3d31f2e4d8285817fe64d6d5a",
+      "rows": 250,
+      "query_sha256": "ccf370cf524f9e3511e1c724e150739520db963336722d57ecb515784dc0e171"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-056.csv",
+      "sha256": "ffed02a7f749bd756729816710c15c764db1f6b7ae785e7c4a218bb206e4cb26",
+      "rows": 250,
+      "query_sha256": "eea5722b058b73b15b7f97e3e7f16d049694576df385f56d3229db3080836778"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-057.csv",
+      "sha256": "ff33e70317cbab98c51f8ce085101f5cf08bc247de352e342c08d8d532796ab2",
+      "rows": 250,
+      "query_sha256": "de13400f2d0d837461c481b1a5502c6aa15935ab0b9127eabaae7e5f731a52e2"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-058.csv",
+      "sha256": "e5d3983ebffe28f59c43bdf1b845959ac4d62e1054d5eec0b21901ee07140e70",
+      "rows": 250,
+      "query_sha256": "b25f3c363e5b16ad42314f7823de5cc5d0f3d37c309d8ab05785a3b7fc79e41d"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-059.csv",
+      "sha256": "81130fbd241070ad5994893b25919a81dcbdd6cba1ef0cbc777fa651fe96d435",
+      "rows": 250,
+      "query_sha256": "a1cf9f320930283c43db1a47369c8a81c63709df8103858d2f7d73c139458db2"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-060.csv",
+      "sha256": "364d304c47c1079cc712595bc75ff1df6d36d0ab75ea30b2973e5db194ce879e",
+      "rows": 250,
+      "query_sha256": "d44233b219d3597c9fcf1d63f88033fee50099d761ab420232b5bd904515ad78"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-061.csv",
+      "sha256": "1eb5a447d87c7329d8126cb20894dfea6d8a6bc5db197d2d6de3347a0d85a809",
+      "rows": 250,
+      "query_sha256": "ffbb3a6075681cdcddc5676238bb99fccd29256f94aa6d0e9c260dfa9fbd6d86"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-062.csv",
+      "sha256": "11a0510a667853e1ee3815fea67a4d8f30c7d064b7e7e029049d02e432ce1c5b",
+      "rows": 250,
+      "query_sha256": "fcec6b7fb717c8c2a63dad386187c438e89d5978a4d94f7c26e89ff36ca6cc78"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-063.csv",
+      "sha256": "c0994963112b3feb03443eddb761bf5f442bdab5d3e1c5f461f1de5796560ed1",
+      "rows": 250,
+      "query_sha256": "1e207fd1b9d203b14f451969cc16f0b00a5f4b0cbbb4fcd039e16debf83023ca"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-064.csv",
+      "sha256": "9b6499583f9bd87fbc7c1ae6fbdf68046e7552d64fc99b1beaaa82cc5c0addc6",
+      "rows": 250,
+      "query_sha256": "70362a2e6837604c8f08e2f1c6120ad45f5f07ab91732826d25c9c219a7e77d0"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-065.csv",
+      "sha256": "71d70ed1b7ee17bfec6f2f6f8c38e7778fafaf5ee82abf0ad004c9d12552f29e",
+      "rows": 250,
+      "query_sha256": "cc6a49ea97661dc304b70ada8341f9a7989415cdd37ef4a12604fa4cc2ad91b7"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-066.csv",
+      "sha256": "42c8e22b89f8c207c29a70cf7bc6c6565a27b5bfa879c18f90fe7aced753a527",
+      "rows": 250,
+      "query_sha256": "af659f870d2b954dbb8aed1d9103ed0dc6149cc13208e3832736041400ed7579"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-067.csv",
+      "sha256": "40f1b8d432add0f0427048f45749506a06b7d1651b7dd096861014fe278681c2",
+      "rows": 250,
+      "query_sha256": "d9758566da0d9f5d79252975fa6e8e92d8c088a8a80a57a98a4101517094bba1"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-068.csv",
+      "sha256": "e9ed514c8bdacf07b2462965fbf59e0093bc7bebbb7c929e67a8840f7b32192f",
+      "rows": 250,
+      "query_sha256": "69c3298f743869c24e6e1648dbe9bb8fcdc90ec773097ddee5a2289fe4511ab8"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-069.csv",
+      "sha256": "f3b35a4337c3b2d9ddf230106cbc2e8205846e77720f9afa378213bbfa419d95",
+      "rows": 250,
+      "query_sha256": "54ec0fa6147afc4e13ecd24b6d183d7a89b19b162c9d254b4482d2a96359cb2a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-070.csv",
+      "sha256": "d9f2045a5c84e8f69ee7b8e07671bfcc246c20cd2bc2f7ffa183ab977c82abd9",
+      "rows": 250,
+      "query_sha256": "fe46bdb4457713c8b80cbf6f91e4495e6279ce43cf03338206775a75ac273a7a"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-071.csv",
+      "sha256": "81f3c7c8ea3ddcfc1a326c97ad274c45a8b3078a71613d60a32252e430b8f80a",
+      "rows": 250,
+      "query_sha256": "43f46de6199299ef0ae17ba2a8a8bc8bff7836090f9f430c7a15f511ce2b5527"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-072.csv",
+      "sha256": "6b3375eefc406e16f8e9cb2c80c39685babef22069d829121d8dadbcd1d0d734",
+      "rows": 250,
+      "query_sha256": "23df7797fa7107c59d65e023762ed7f906aef80516ec7b8fcd1e846f57faddfb"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-073.csv",
+      "sha256": "9149f580633e7c3c1d968e0c4bbb24e7dce3e63a569b0268de085d15d2bc0ff8",
+      "rows": 250,
+      "query_sha256": "c832be7cb642fa6e73a5919a3abc32a097ba072fb9b3f2d54c16cc81e73c3e36"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-074.csv",
+      "sha256": "f562652e53678456d94283736c59f8c538ba8f1fb717fcf7f2cfcab3ebc88511",
+      "rows": 250,
+      "query_sha256": "9819c2f91864326d5ae842d6b07781a39c078ac5a7952df39d453666adb5fbc2"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-075.csv",
+      "sha256": "0b4cfcd8fad5613163de58e03da31babb0a7ba3dd199a2e959623f468ad08b55",
+      "rows": 250,
+      "query_sha256": "7a74e0a7d1d754260df1af9704e48905726b6bf76a1b96adaa61ee1013a721c3"
+    },
+    {
+      "file": "gaia-rvs-chem-batch-076.csv",
+      "sha256": "97ada2212dc94b9d5c9567727a053eed53402cc2c8ec309bea64ae189a8c3d07",
+      "rows": 68,
+      "query_sha256": "92d323fc58165d0ab50d766a3d382b9260188540e5aee22a6f917c06abe028ef"
+    }
+  ]
+}
