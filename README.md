@@ -62,6 +62,8 @@ For the Python commands, first run `python -m pip install -r asap-b0-pilot/requi
 
 ## Research map
 
+[Six research flows](docs/DISTORTION-FLOWS.md) connect the next tests of clocks, sky patterns, chemical populations, gravity, structure across scales and measurement effects. Each diagram links prior evidence to controls, decision points and follow-up observations.
+
 ASAP began with a question about whether the stability of a nuclear state changes with cosmic epoch. Its primary observational question today concerns how *populations* of matter evolve. P0 states that question and B0 tests predictions against measured galaxy properties. H0–H6 label the physical hypotheses and their alternatives. [Master research document](docs/MASTER-RESEARCH.md) · [Hypotheses and falsification criteria](HYPOTHESIS.md)
 
 | Branch | Question and present evidence |

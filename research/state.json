@@ -5,6 +5,13 @@
   "name": "Age-dependent Stability of Atomic Populations",
   "working_name": true,
   "latest_iteration": "I-0127",
+  "distortion_research_plan": {
+    "document": "docs/DISTORTION-FLOWS.md",
+    "date": "2026-12-28",
+    "status": "proposed",
+    "evidence_through": "I-0127",
+    "flows": ["time and clocks", "spatial patterns", "chemical populations", "gravity and propagation", "structure across scales", "information and measurement"]
+  },
   "session_plan": {
     "document": "docs/SIX-HOUR-RESEARCH-FLOW.md",
     "status": "completed",

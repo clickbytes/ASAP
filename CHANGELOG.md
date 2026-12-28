@@ -76,3 +76,9 @@ Verification from the repository root on Windows took 25.8 s for `python -B anal
 The [research report](docs/SESSION-FINDINGS.md) covers galaxy forecasts, masked spectral lines, isotope exposure, supernova timing, Galactic analogues and observer geometry. It includes the conditional gains in two simulation suites, the different oxygen and sulfur outcomes in JADES, failed instrument transfer and the limits of the planet and geometry comparisons.
 
 The [experiment register](docs/SESSION-REGISTER.md) links 117 iteration records to 112 protocols, 123 analysis files and 123 results. The [archive](docs/SESSION-ARCHIVE.md) traces the original six-hour session through 57 input records and 280 commits, including repairs. The retrospective documents the existing experiment decisions through I-0127.
+
+## 2026-12-28 — Six proposed research flows
+
+The [decision diagrams](docs/DISTORTION-FLOWS.md) connect each branch to prior evidence, controls, a next test and a reporting decision. The plan leaves all existing results and registrations unchanged.
+
+Verification before publication used `node tools/check.mjs` (13.310 s, 156 assertions, saved results and figures matched, 16 gitlinks checked). A local documentation check with `node render.cjs` (2.248 s, Mermaid 11 and headless Chrome) rendered seven diagrams in English and Polish. The Polish offline companion was checked at 390 and 1360 pixels. A separate comparison found identical transitions in both languages, all 93 nodes reachable and both responses present at each decision across 98 edges. The local renderer and translated companion are outside the repository.
