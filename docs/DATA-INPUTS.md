@@ -19,7 +19,8 @@ python -B tools/verify-inputs.py .git/asap-session-inputs
 
 | Retrieval | Files | Meaning |
 | --- | ---: | --- |
-| `http`, `repository`, `zip-member` | 437 | automatic (about 28.7 GB) |
+| `http`, `repository`, `zip-member` | 434 | automatic (about 28.7 GB) |
+| `http`, query not byte-stable | 3 | listed, not fetched: the live query no longer returns the same bytes |
 | `script` | 76 | Gaia query batches: `analysis/gaia-rvs-chemical-tag.py --fetch` |
 | `extract` | 6 | particle-ID arrays extracted from CAMELS snapshots |
 | `local` | 47 | locally produced text, tables and records; not downloadable |
@@ -41,8 +42,10 @@ A reinstall is not byte-identical, so the verify script skips it unless `--all` 
 - `sha256-verified` (191): downloaded or range-read and identical.
 - `size-and-edge-bytes` (135): length equal; first and last 64 KiB identical. Includes all 40 CAMELS SIMBA files.
 - `verified-by-size` (5): length equal only.
-- `query-not-byte-stable` (3): a live catalogue query whose output no longer has the same bytes; the fetch script will report a mismatch.
+- `query-not-byte-stable` (3): a live catalogue query whose output no longer has the same bytes; the fetch script lists them and does not fetch them.
 - `live-not-verified` (1): a live archive query that reports no length.
+
+A real fetch of 41 sampled entries covering every source host verified 40; the exception was one of the three queries above, which the script then skipped by design after this test. The full set has not been fetched.
 
 The CAMELS SIMBA addresses follow the public CAMELS directory layout; earlier records held only relative paths. One recorded address (APOKASC-3 table4) returned HTTP 404.
 

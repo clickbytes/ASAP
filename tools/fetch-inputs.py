@@ -12,6 +12,7 @@ Exit code: 0 if every selected automatic file is present and verified, else 1.
 import argparse
 import collections
 import hashlib
+import http.client
 import json
 import os
 import sys
@@ -44,6 +45,8 @@ def inside(base, relative):
 
 def download(url, part, size, byte_range=None):
     """Download into part, resuming with a Range request when possible."""
+    if not url.lower().startswith(("https://", "http://")):
+        raise ValueError("unsupported URL scheme: " + url)
     for attempt in range(3):
         have = part.stat().st_size if part.exists() else 0
         if have == size:
@@ -69,14 +72,18 @@ def download(url, part, size, byte_range=None):
                     for block in iter(lambda: response.read(1 << 20), b""):
                         total += len(block)
                         if total > size:
+                            stream.close()
+                            part.unlink()  # not the recorded file: never resume from it
                             raise ValueError("server sent more bytes than the manifest records")
                         stream.write(block)
             if total == size or attempt == 2:
                 return
         except urllib.error.HTTPError as error:
+            if error.code == 416 and part.exists():
+                part.unlink()  # stale partial file: start again
             if error.code in (401, 403, 404, 410) or attempt == 2:
                 raise
-        except (OSError, urllib.error.URLError):
+        except (OSError, http.client.HTTPException):
             if attempt == 2:
                 raise
         time.sleep(2 ** attempt)
@@ -143,10 +150,11 @@ def main():
     if unknown:
         ap.error("unknown group: " + ", ".join(sorted(unknown)))
     selected = [e for e in files if not args.group or e["group"] in args.group]
-    automatic = [e for e in selected if e["retrieval"]["method"] in AUTOMATIC]
+    automatic = [e for e in selected if e["retrieval"]["method"] in AUTOMATIC
+                 and e["retrieval"].get("check") != "query-not-byte-stable"]
     # zip members need their archive, so they run last
     automatic.sort(key=lambda e: (e["retrieval"]["method"] == "zip-member", e["path"]))
-    manual = [e for e in selected if e["retrieval"]["method"] not in AUTOMATIC]
+    manual = [e for e in selected if e not in automatic]
     target = Path(args.target)
     for entry in manual:
         how = entry["retrieval"]
