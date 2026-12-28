@@ -41,6 +41,7 @@ CENTRAL_LIMIT_SEED = 0.01
 CENTRAL_LIMIT_REFERENCE_KM_S = 755.39  # I-0060 table value, rounded to 0.01 km/s.
 CENTRAL_LIMIT_TOLERANCE_KM_S = 5.0
 C_KM_S = 299_792.458
+MAX_REGULARIZED_ETA = 1e6
 
 
 def load_neighbor(module_name: str, file_name: str):
@@ -71,6 +72,200 @@ class GateFailure(RuntimeError):
 def require(condition: bool, gate: str, detail: str) -> None:
     if not condition:
         raise GateFailure(gate, detail)
+
+
+def integrate_nonradial_ray_regularized(
+    scatter_time: float,
+    scatter_radius: float,
+    initial_mu: float,
+    seed_time: float,
+    nonuniform: bool,
+    *,
+    rtol: float,
+    atol: float,
+) -> dict[str, Any]:
+    """P-0061 reparameterization of the frozen P-0053 nonradial equations.
+
+    With old lookback s=t_scatter-t, set ds/deta=r and evolve log(r).  The
+    geodesic and radiation equations are unchanged; the chart remains positive
+    through the close central turn that can make an RK trial stage of the old
+    direct-r integrator cross r=0.
+    """
+    if not math.isfinite(initial_mu) or not -1.0 < initial_mu < 1.0:
+        raise GateFailure("nonradial initial direction", f"invalid initial mu={initial_mu}")
+    if not (math.isfinite(scatter_time) and math.isfinite(scatter_radius)
+            and math.isfinite(seed_time) and 0.0 < seed_time < scatter_time
+            and scatter_radius > 0.0):
+        raise GateFailure("regularized ray domain", "scatterer or seed event is outside the positive-age domain")
+    try:
+        initial = P0053.local_state(scatter_time, scatter_radius, nonuniform,
+                                    "positive R_r, A, and age")
+    except GateFailure:
+        raise
+    except P0053.GateFailure as error:
+        raise GateFailure(error.gate, error.detail) from error
+    areal = float(initial["areal_radius"])
+    initial_angular_momentum = areal * math.sqrt(1.0 - initial_mu * initial_mu)
+    duration = scatter_time - seed_time
+    minimums = {
+        "R_r": float(initial["R_r"]),
+        "A": float(initial["A"]),
+        "age": float(initial["age"]),
+        "radius": float(scatter_radius),
+    }
+
+    def rhs(_eta: float, state):
+        log_radius, log_w, mu, lookback = map(float, state)
+        if not math.isfinite(log_radius) or log_radius < -700.0:
+            raise GateFailure("regularized positive radius", f"log(r)={log_radius}")
+        radius = math.exp(log_radius)
+        coordinate_time = scatter_time - lookback
+        if not math.isfinite(radius) or radius <= 0.0:
+            raise GateFailure("regularized positive radius", f"r={radius}")
+        if not math.isfinite(mu) or abs(mu) >= 1.0:
+            raise GateFailure("nonradial direction domain", f"mu={mu}")
+        try:
+            local = P0053.local_state(coordinate_time, radius, nonuniform,
+                                      "positive R_r, A, and age")
+        except P0053.GateFailure as error:
+            raise GateFailure(error.gate, error.detail) from error
+        areal_radius = float(local["areal_radius"])
+        radial_derivative = float(local["R_r"])
+        a_radial = float(local["A"])
+        h_parallel = float(local["H_parallel"])
+        h_perpendicular = float(local["R_t"] / areal_radius)
+        dlogr = mu / a_radial
+        dlogw = radius * (h_parallel * mu * mu + h_perpendicular * (1.0 - mu * mu))
+        dmu = (1.0 - mu * mu) * (
+            radius * (h_parallel - h_perpendicular) * mu
+            + radial_derivative * radius / (a_radial * areal_radius)
+        )
+        ds = radius
+        return (dlogr, dlogw, dmu, ds)
+
+    def reaches_seed_slice(_eta: float, state):
+        return float(state[3]) - duration
+
+    reaches_seed_slice.terminal = True
+    reaches_seed_slice.direction = 1.0
+    try:
+        solution = P0053.solve_ivp(
+            rhs,
+            (0.0, MAX_REGULARIZED_ETA),
+            (math.log(scatter_radius), 0.0, initial_mu, 0.0),
+            method="DOP853",
+            rtol=rtol,
+            atol=atol,
+            dense_output=True,
+            events=reaches_seed_slice,
+            max_step=math.inf,
+        )
+    except GateFailure:
+        raise
+    except Exception as error:
+        raise GateFailure("regularized nonradial integration", str(error)) from error
+    if not solution.success:
+        raise GateFailure("regularized nonradial integration", solution.message)
+    if solution.status != 1 or not solution.t_events or solution.t_events[0].size != 1:
+        raise GateFailure("fixed old-lookback endpoint", f"seed slice not reached by eta={MAX_REGULARIZED_ETA:g}")
+
+    max_conservation_error = 0.0
+    for eta, state in zip(solution.t, solution.y.T):
+        log_radius, log_w, mu, lookback = map(float, state)
+        if log_radius < -700.0:
+            raise GateFailure("regularized positive radius", f"accepted log(r)={log_radius}")
+        radius = math.exp(log_radius)
+        coordinate_time = scatter_time - lookback
+        local = P0053.local_state(coordinate_time, radius, nonuniform,
+                                  "positive R_r, A, and age")
+        require(abs(mu) < 1.0, "nonradial direction domain", f"accepted mesh has mu={mu}")
+        angular_momentum = float(local["areal_radius"]) * math.exp(log_w) * math.sqrt(1.0 - mu * mu)
+        max_conservation_error = max(
+            max_conservation_error,
+            abs(angular_momentum / initial_angular_momentum - 1.0),
+        )
+        minimums["R_r"] = min(minimums["R_r"], float(local["R_r"]))
+        minimums["A"] = min(minimums["A"], float(local["A"]))
+        minimums["age"] = min(minimums["age"], float(local["age"]))
+        minimums["radius"] = min(minimums["radius"], radius)
+
+    endpoint_eta = float(solution.t_events[0][0])
+    endpoint = solution.sol(endpoint_eta)
+    temperature_ratio = math.exp(-float(endpoint[1]))
+    require(math.isfinite(temperature_ratio) and temperature_ratio > 0.0,
+            "positive transported temperature", f"T/T_seed={temperature_ratio}")
+    require(max_conservation_error <= P0053.MAX_ANGULAR_MOMENTUM_RELATIVE_ERROR,
+            "angular-momentum conservation",
+            f"relative error {max_conservation_error} exceeds {P0053.MAX_ANGULAR_MOMENTUM_RELATIVE_ERROR}")
+    return {
+        "initial_mu": float(initial_mu),
+        "temperature_over_seed": float(temperature_ratio),
+        "endpoint_mu": float(endpoint[2]),
+        "angular_momentum_initial": float(initial_angular_momentum),
+        "max_angular_momentum_relative_error": float(max_conservation_error),
+        "minimums": {key: float(value) for key, value in minimums.items()},
+        "steps": int(solution.t.size),
+        "rhs_evaluations": int(solution.nfev),
+        "regularized_eta_endpoint": endpoint_eta,
+        "old_lookback_endpoint": float(endpoint[3]),
+    }
+
+
+def compute_angular_distribution_regularized(
+    scatter_time: float,
+    scatter_radius: float,
+    node_count: int,
+    seed_time: float,
+    nonuniform: bool,
+    *,
+    rtol: float,
+    atol: float,
+    expected_scatter_redshift: float | None = None,
+    seed_scale: float | None = None,
+) -> dict[str, Any]:
+    """P-0053 Gauss projection using only the P-0061 positive-radius solver."""
+    nodes, weights = np.polynomial.legendre.leggauss(node_count)
+    rays = [
+        integrate_nonradial_ray_regularized(
+            scatter_time, scatter_radius, float(mu), seed_time, nonuniform,
+            rtol=rtol, atol=atol,
+        )
+        for mu in nodes
+    ]
+    temperatures = np.asarray([ray["temperature_over_seed"] for ray in rays], dtype=float)
+    temperature_mean = 0.5 * float(weights @ temperatures)
+    require(temperature_mean > 0.0 and math.isfinite(temperature_mean),
+            "positive angular temperature mean", f"mean={temperature_mean}")
+    anisotropy = temperatures / temperature_mean - 1.0
+    p1 = nodes
+    p2 = 0.5 * (3.0 * nodes * nodes - 1.0)
+    dipole = 1.5 * float(weights @ (anisotropy * p1))
+    quadrupole = 2.5 * float(weights @ (anisotropy * p2))
+    redshift_error = None
+    if expected_scatter_redshift is not None and seed_scale is not None:
+        expected_w = 1.0 / ((1.0 + expected_scatter_redshift) * seed_scale)
+        observed_w = 1.0 / temperatures
+        redshift_error = float(np.max(np.abs(observed_w / expected_w - 1.0)))
+    return {
+        "node_count": int(node_count),
+        "rtol": float(rtol),
+        "atol": float(atol),
+        "angular_mean_temperature_over_seed": temperature_mean,
+        "dipole_coefficient": float(dipole),
+        "quadrupole_coefficient": float(quadrupole),
+        "c_times_dipole_km_s": float(C_KM_S * dipole),
+        "c_times_quadrupole_km_s": float(C_KM_S * quadrupole),
+        "max_angular_momentum_relative_error": float(max(
+            ray["max_angular_momentum_relative_error"] for ray in rays)),
+        "homogeneous_redshift_max_fractional_error": redshift_error,
+        "minimums": {name: float(min(ray["minimums"][name] for ray in rays))
+                     for name in ("R_r", "A", "age", "radius")},
+        "ray_steps_total": int(sum(ray["steps"] for ray in rays)),
+        "rhs_evaluations_total": int(sum(ray["rhs_evaluations"] for ray in rays)),
+        "regularized_eta_max": float(max(ray["regularized_eta_endpoint"] for ray in rays)),
+        "temperature_samples_over_seed": temperatures.tolist(),
+        "mu_nodes": nodes.tolist(),
+    }
 
 
 def trace_events(
@@ -146,7 +341,7 @@ def remote_distribution(
 ) -> dict[str, Any]:
     seed_time = CURVATURE.age_integral(float(seed_scale), 0.0)
     try:
-        output = P0053.compute_angular_distribution(
+        output = compute_angular_distribution_regularized(
             event["coordinate_time"],
             event["radius"],
             int(node_count),
@@ -157,6 +352,8 @@ def remote_distribution(
             expected_scatter_redshift=expected_scatter_redshift,
             seed_scale=seed_scale if expected_scatter_redshift is not None else None,
         )
+    except GateFailure:
+        raise
     except P0053.GateFailure as error:
         raise GateFailure(error.gate, error.detail) from error
     except Exception as error:
@@ -168,6 +365,7 @@ def remote_distribution(
             f"a1={output['dipole_coefficient']}")
     projected = C_KM_S * output["dipole_coefficient"] * event["mu"]
     return {
+        "angular_solver": "P-0061 positive log-radius with ds/deta=r",
         "node_count": int(node_count),
         "rtol": float(rtol),
         "atol": float(atol),
@@ -178,6 +376,10 @@ def remote_distribution(
         "quadrupole_coefficient": float(output["quadrupole_coefficient"]),
         "max_angular_momentum_relative_error": float(output["max_angular_momentum_relative_error"]),
         "homogeneous_redshift_max_fractional_error": output["homogeneous_redshift_max_fractional_error"],
+        "minimum_radius": float(output["minimums"]["radius"]),
+        "regularized_eta_max": float(output["regularized_eta_max"]),
+        "ray_steps_total": int(output["ray_steps_total"]),
+        "rhs_evaluations_total": int(output["rhs_evaluations_total"]),
     }
 
 
@@ -506,6 +708,32 @@ def self_test() -> dict[str, Any]:
     require(diagnostic_ray["max_normalized_null_constraint_residual"] <= MAX_NULL_RESIDUAL,
             "tiny nonuniform diagnostic null constraint",
             f"residual={diagnostic_ray['max_normalized_null_constraint_residual']}")
+    legacy_diagnostic = P0053.compute_angular_distribution(
+        diagnostic_events[0.2]["coordinate_time"],
+        diagnostic_events[0.2]["radius"],
+        8,
+        CURVATURE.age_integral(0.015, 0.0),
+        True,
+        **P0053.STANDARD_TOLERANCE,
+    )
+    legacy_a1_difference = abs(legacy_diagnostic["dipole_coefficient"] - diagnostic["a1"])
+    require(legacy_a1_difference <= max(1e-8, 1e-5 * abs(legacy_diagnostic["dipole_coefficient"])),
+            "regularized-equation equivalence",
+            f"legacy/new a1 difference={legacy_a1_difference}")
+
+    near_events, near_ray = trace_events(0.1, 178.0, (0.1,), nonuniform=True)
+    near_axis = project_event(
+        near_events[0.1], 0.01, nonuniform=True, node_count=24,
+        rtol=P0053.STRICT_TOLERANCE["rtol"], atol=P0053.STRICT_TOLERANCE["atol"],
+    )
+    require(near_axis["minimum_radius"] > 0.0,
+            "near-axis positive radius", f"minimum radius={near_axis['minimum_radius']}")
+    require(near_axis["max_angular_momentum_relative_error"] <= MAX_ANGULAR_MOMENTUM_ERROR,
+            "near-axis angular-momentum conservation",
+            f"error={near_axis['max_angular_momentum_relative_error']}")
+    require(near_ray["max_normalized_null_constraint_residual"] <= MAX_NULL_RESIDUAL,
+            "near-axis null normalization",
+            f"error={near_ray['max_normalized_null_constraint_residual']}")
 
     return {
         "protocol": "P-0061",
@@ -520,6 +748,16 @@ def self_test() -> dict[str, Any]:
             "seed_scale_factor": 0.015,
             **diagnostic,
             "trajectory_max_null_residual": diagnostic_ray["max_normalized_null_constraint_residual"],
+            "legacy_p0053_a1": legacy_diagnostic["dipole_coefficient"],
+            "regularized_a1_absolute_difference": legacy_a1_difference,
+        },
+        "near_axis_positive_radius_control": {
+            "observer_offset_c_over_H0": 0.1,
+            "observer_alpha_degrees": 178.0,
+            "scatterer_redshift": 0.1,
+            "seed_scale_factor": 0.01,
+            **near_axis,
+            "trajectory_max_null_residual": near_ray["max_normalized_null_constraint_residual"],
         },
         "frozen_nonuniform_grid_scored": False,
         "act_temperature_data_read": False,
