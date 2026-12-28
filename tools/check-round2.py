@@ -56,6 +56,43 @@ def verify_drift():
     print(f"P-0136 paired grid verified, max relative solver difference {maximum:.3g}")
 
 
+def verify_mask():
+    record = saved("05/mask-drift")
+    other = saved("02/mask-drift-verification")
+    original = json.loads((root / "results/quasar-astrometric-drift-design.json").read_text())
+    assert not record["outcomes_accessed"] and other["paired_grid_scored"]
+    assert original["inputs"]["metadata_sha256"] == other["input_manifest"]["metadata_file"]["sha256"]
+    def keyed(rows):
+        table = {(r["offset"], r["axis"], r["velocity_sd_cm_s_decade"], r["calibration"]): r for r in rows}
+        assert len(rows) == len(table) == 48
+        return table
+    a, b = keyed(record["cases"]), keyed(other["cases"])
+    for d, group in original["displacements"].items():
+        passes = {"linked": 0, "split": 0}
+        for axis, sigma, cal in product(group["axes"], (1, 10), (False, True)):
+            k = float(d), axis["axis"], sigma, cal
+            c, v = a[k], b[k]
+            assert c["support"] == v["support"] == axis["support"]
+            assert c["selected_sources"] == v["selected_sources"] == axis["selected_sources"]
+            model = "primary_cell_shared" if cal else "independent_only"
+            previous = axis["covariance"][model]["projected_signal_error_units"]
+            assert abs(c["angular_norm"] - previous) < 1e-10
+            assert math.isclose(c["split_norm"], math.hypot(c["angular_norm"], c["velocity_norm"]), rel_tol=1e-9)
+            assert c["linked_norm"] + 1e-10 >= c["split_norm"]
+            for name in ("linked_norm", "split_norm", "angular_norm", "velocity_norm"):
+                assert abs(c[name] - v[name]) < 1e-9
+                if cal:
+                    assert c[name] <= a[k[:-1]+(False,)][name]+1e-10
+            for method, rank in (("linked", 12), ("split", 15)):
+                for suffix, required in (("_nuisance_rank", rank), ("_total_rank", rank+1)):
+                    assert c[method+suffix] == v[method+suffix] == required
+                if cal and sigma == 1 and c[method+"_norm"] >= 3:
+                    passes[method] += 1
+        report = next(x for x in record["benchmark"] if x["offset"] == float(d))
+        assert all(report[k+"_axes_passing"] == count == 0 for k, count in passes.items())
+    print("P-0137 coverage, angular replay, two solvers and 48 designs verified")
+
+
 def check_records():
     # Check committed outcomes without rescoring an experiment or fetching catalogues.
     for name in ("pilot", "stress", "incomplete"):
@@ -179,6 +216,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     check_records()
     verify_drift()
+    verify_mask()
     assert check("drift-precision.py")["maximum_relative_error_vs_primary"] < 1e-9
     assert check("02/verify-mask-drift.py")["paired_grid_scored"] is False
     assert check("05/paired-drift.py")["historical_rows_read"] is False
@@ -232,6 +270,7 @@ if __name__ == "__main__":
     check("06/nominal_windows.py")
     check("06/aperture_identifiability.py")
     check("06/proxy_sensitivity.py")
+    check("06/drift_budget_units.py")
     assert check("06/conserved_ratio_budget.py")["synthetic"]
     assert check("06/gama_roles.py")["role_sensitive_rows"] == 7856
     subprocess.run(["node", "tools/round2-figure.mjs", "--check"], cwd=root, check=True)

@@ -1647,5 +1647,14 @@
       "split_axes_passing": 0
     }
   ],
-  "elapsed_seconds": 27.444599999987986
+  "elapsed_seconds": 27.444599999987986,
+  "execution": {
+    "command": "python -B analysis/round2/05/mask-drift.py --score",
+    "protocol_commit": "90243ef",
+    "implementation_commit": "ca99fef",
+    "score_invocations": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "wall_seconds": 27.6747593,
+    "exit_code": 0
+  }
 }

@@ -1,0 +1,1647 @@
+{
+  "protocol": "P-0137",
+  "paired_grid_scored": true,
+  "synthetic": {
+    "linked_acceleration_null": true,
+    "velocity_monopole_null": true,
+    "split_channel_identity": true,
+    "linked_dominance": true,
+    "dense_whitening": true,
+    "matrix_operator_equivalence": true,
+    "injected_nuisance_null": true
+  },
+  "solver": "within-cell mean square-root shrink and normalized SVD",
+  "cases": [
+    {
+      "offset": 0.1,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0020096969330804224,
+      "velocity_norm": 0.5598700160043124,
+      "linked_norm": 0.5601444231808529,
+      "split_norm": 0.559873622974353,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0019547942908536477,
+      "velocity_norm": 0.5570761145456405,
+      "linked_norm": 0.5573357838441537,
+      "split_norm": 0.5570795442465879,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0020096969330804224,
+      "velocity_norm": 0.055987001600430686,
+      "linked_norm": 0.05865721685706428,
+      "split_norm": 0.05602305980548964,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0019547942908536477,
+      "velocity_norm": 0.05598182859609992,
+      "linked_norm": 0.05849925877896712,
+      "split_norm": 0.056015947315766305,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.001779303303389662,
+      "velocity_norm": 0.546634697184003,
+      "linked_norm": 0.5469294651450199,
+      "split_norm": 0.5466375930044485,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0017215508830011547,
+      "velocity_norm": 0.5437323589643313,
+      "linked_norm": 0.5440092725657608,
+      "split_norm": 0.5437350843217312,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.001779303303389662,
+      "velocity_norm": 0.05466346971840091,
+      "linked_norm": 0.05752494229968119,
+      "split_norm": 0.054692420333168505,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0017215508830011547,
+      "velocity_norm": 0.05465818621040238,
+      "linked_norm": 0.057335211785255254,
+      "split_norm": 0.05468529105027907,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004178072451074254,
+      "velocity_norm": 0.8245842353873221,
+      "linked_norm": 0.8251356383848821,
+      "split_norm": 0.8245948202230592,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004108265408962569,
+      "velocity_norm": 0.8224666221827901,
+      "linked_norm": 0.8229662926817622,
+      "split_norm": 0.8224768826231155,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004178072451074254,
+      "velocity_norm": 0.08245842353873215,
+      "linked_norm": 0.08777034154029549,
+      "split_norm": 0.0825642047251675,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004108265408962569,
+      "velocity_norm": 0.08245318780576448,
+      "linked_norm": 0.08726572074433644,
+      "split_norm": 0.08255547240494232,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004247796623216452,
+      "velocity_norm": 0.8210523537074674,
+      "linked_norm": 0.8215810404188921,
+      "split_norm": 0.821063341834676,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004181176701036535,
+      "velocity_norm": 0.8190231522389169,
+      "linked_norm": 0.8195040428134378,
+      "split_norm": 0.81903382478502,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004247796623216452,
+      "velocity_norm": 0.08210523537074675,
+      "linked_norm": 0.08720306905917732,
+      "split_norm": 0.08221504394840345,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.004181176701036535,
+      "velocity_norm": 0.08210023937609816,
+      "linked_norm": 0.08673629221751843,
+      "split_norm": 0.08220663929524105,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.003081973068945365,
+      "velocity_norm": 0.44278188665211204,
+      "linked_norm": 0.4443764630086794,
+      "split_norm": 0.44279261252329133,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.003039990975658217,
+      "velocity_norm": 0.44084478189682613,
+      "linked_norm": 0.44228000705714965,
+      "split_norm": 0.44085526340375286,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.003081973068945365,
+      "velocity_norm": 0.044278188665211084,
+      "linked_norm": 0.05774552878129177,
+      "split_norm": 0.0443853190759033,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.003039990975658217,
+      "velocity_norm": 0.04427345470627282,
+      "linked_norm": 0.05651445505412219,
+      "split_norm": 0.044377700895387215,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.004008103225817879,
+      "velocity_norm": 0.5201393065173997,
+      "linked_norm": 0.5213863685826918,
+      "split_norm": 0.5201547491620832,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.0039625788417726945,
+      "velocity_norm": 0.5180100118611213,
+      "linked_norm": 0.5191346234336828,
+      "split_norm": 0.5180251677471244,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.004008103225817879,
+      "velocity_norm": 0.05201393065174003,
+      "linked_norm": 0.06298546644044223,
+      "split_norm": 0.05216813082057683,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.1,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.0039625788417726945,
+      "velocity_norm": 0.05200868725531367,
+      "linked_norm": 0.06197140293306102,
+      "split_norm": 0.0521594246622633,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0279931274718149,
+      "velocity_norm": 1.3668952585796066,
+      "linked_norm": 1.3675815168974976,
+      "split_norm": 1.3671818690697508,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.026689858080214405,
+      "velocity_norm": 1.3564609831461534,
+      "linked_norm": 1.357110413707536,
+      "split_norm": 1.3567235338572743,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.0279931274718149,
+      "velocity_norm": 0.13668952585796018,
+      "linked_norm": 0.14337444131039437,
+      "split_norm": 0.13952649090738042,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.026689858080214405,
+      "velocity_norm": 0.13666505043206212,
+      "linked_norm": 0.14295404248642854,
+      "split_norm": 0.13924684748295071,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.023580439664254063,
+      "velocity_norm": 1.2061493664747858,
+      "linked_norm": 1.2070222394988697,
+      "split_norm": 1.206379845397915,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.02282870264992863,
+      "velocity_norm": 1.1842775429770267,
+      "linked_norm": 1.1850941203398628,
+      "split_norm": 1.1844975510588382,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.023580439664254063,
+      "velocity_norm": 0.1206149366474792,
+      "linked_norm": 0.12902020046725268,
+      "split_norm": 0.1228983322801207,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-X",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 19345,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 1620,
+            "sky_cells": 141
+          },
+          "[0.3,0.6)": {
+            "sources": 7308,
+            "sky_cells": 171
+          },
+          "[0.6,1.0]": {
+            "sources": 10417,
+            "sky_cells": 183
+          }
+        },
+        "sky_cells_with_all_three_ranges": 138,
+        "sky_cells_total": 194
+      },
+      "angular_norm": 0.02282870264992863,
+      "velocity_norm": 0.1205627900902798,
+      "linked_norm": 0.12827396179839065,
+      "split_norm": 0.1227050773971132,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.035436601721099276,
+      "velocity_norm": 1.9042203660967598,
+      "linked_norm": 1.9059342891953988,
+      "split_norm": 1.9045500663934327,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.03369324631299171,
+      "velocity_norm": 1.8872917397823556,
+      "linked_norm": 1.8888310433315274,
+      "split_norm": 1.8875924734692668,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.035436601721099276,
+      "velocity_norm": 0.1904220366096759,
+      "linked_norm": 0.2067807157339105,
+      "split_norm": 0.19369126146555174,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.03369324631299171,
+      "velocity_norm": 0.19037840563566624,
+      "linked_norm": 0.20502557474296038,
+      "split_norm": 0.193336939511016,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.03626766228547139,
+      "velocity_norm": 1.856353390946171,
+      "linked_norm": 1.857751441899746,
+      "split_norm": 1.856707638645624,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.034464859469209796,
+      "velocity_norm": 1.8395354289311254,
+      "linked_norm": 1.840811592310014,
+      "split_norm": 1.8398582610709608,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.03626766228547139,
+      "velocity_norm": 0.18563533909461702,
+      "linked_norm": 0.19905759829814768,
+      "split_norm": 0.18914497732804464,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Y",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 25264,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2118,
+            "sky_cells": 182
+          },
+          "[0.3,0.6)": {
+            "sources": 9578,
+            "sky_cells": 210
+          },
+          "[0.6,1.0]": {
+            "sources": 13568,
+            "sky_cells": 222
+          }
+        },
+        "sky_cells_with_all_three_ranges": 179,
+        "sky_cells_total": 231
+      },
+      "angular_norm": 0.034464859469209796,
+      "velocity_norm": 0.1855922071049855,
+      "linked_norm": 0.1978102342210804,
+      "split_norm": 0.18876518184329466,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.016341773062112847,
+      "velocity_norm": 0.6362457346041693,
+      "linked_norm": 0.6430508165639858,
+      "split_norm": 0.6364555666728136,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.015656971005152332,
+      "velocity_norm": 0.6126065280674138,
+      "linked_norm": 0.6189364013541289,
+      "split_norm": 0.6128065754965963,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.016341773062112847,
+      "velocity_norm": 0.063624573460417,
+      "linked_norm": 0.11185286184150234,
+      "split_norm": 0.0656897244234861,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "+Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.015656971005152332,
+      "velocity_norm": 0.06356247345263238,
+      "linked_norm": 0.1077646540936836,
+      "split_norm": 0.06546242259856207,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.03374072871089085,
+      "velocity_norm": 1.7144377098510841,
+      "linked_norm": 1.7162908517064077,
+      "split_norm": 1.7147696923299551,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 1,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.03185515707302696,
+      "velocity_norm": 1.7005359790569703,
+      "linked_norm": 1.7022202717697925,
+      "split_norm": 1.700834315005256,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": false,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.03374072871089085,
+      "velocity_norm": 0.17144377098510857,
+      "linked_norm": 0.1886793457874162,
+      "split_norm": 0.17473237646050663,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    },
+    {
+      "offset": 0.5,
+      "axis": "-Z",
+      "velocity_sd_cm_s_decade": 10,
+      "calibration": true,
+      "selected_sources": 24535,
+      "support": {
+        "redshift_ranges": {
+          "[0.1,0.3)": {
+            "sources": 2053,
+            "sky_cells": 173
+          },
+          "[0.3,0.6)": {
+            "sources": 9302,
+            "sky_cells": 202
+          },
+          "[0.6,1.0]": {
+            "sources": 13180,
+            "sky_cells": 209
+          }
+        },
+        "sky_cells_with_all_three_ranges": 171,
+        "sky_cells_total": 219
+      },
+      "angular_norm": 0.03185515707302696,
+      "velocity_norm": 0.17140744229652355,
+      "linked_norm": 0.18702169751287123,
+      "split_norm": 0.17434237094517036,
+      "linked_nuisance_rank": 12,
+      "linked_total_rank": 13,
+      "split_nuisance_rank": 15,
+      "split_total_rank": 16
+    }
+  ],
+  "metadata_counts": {
+    "input_rows": 105783,
+    "nonempty_identity_rows": 105783,
+    "unique_nonempty_identities": 105783,
+    "duplicate_identity_values": 0,
+    "finite_numeric_rows": 105783,
+    "valid_coordinate_rows": 105783,
+    "z_in_0p1_to_1_rows": 27606,
+    "i_lt_20_rows": 25753,
+    "nonempty_unique_identity_rows_after_other_filters": 25753,
+    "base_selected_rows_after_abs_b_ge_10": 25753
+  },
+  "input_manifest": {
+    "protocol": "P-0083",
+    "source": {
+      "catalog": "VII/260/dr7qso",
+      "release": "SDSS DR7 quasar catalogue V",
+      "url": "https://portal.nersc.gov/cfs/cosmo/data/sdss/dr7/dr7qso.fit.gz",
+      "documentation_url": "https://classic.sdss.org/dr7/products/value_added/qsocat_dr7.php",
+      "source_sha256": "537e238f26b979601ed716b6ba32481a84ee16a9b22f2d778665352042b4eb8d",
+      "source_fields": [
+        "SDSSJ",
+        "RA",
+        "DEC",
+        "z",
+        "IMAG"
+      ],
+      "columns": [
+        "SDSS",
+        "RAdeg",
+        "DEdeg",
+        "z",
+        "imag"
+      ]
+    },
+    "metadata_file": {
+      "path": ".git/asap-session-inputs/sdss-dr7-quasar-astrometry.tsv",
+      "sha256": "b42568b76f49481dbd836ccef058f73782768ff477b321746259ca2756501ce8",
+      "size_bytes": 5634543,
+      "rows": 105783
+    },
+    "p0077_result": {
+      "path": "results/radial-fixed-worldline-drift.json",
+      "sha256": "0c2c734ca83758c01c27664e1db9a30320e2483fd331fb916039f7a16cff724d"
+    }
+  },
+  "runtime_seconds": 32.72022280000965
+}

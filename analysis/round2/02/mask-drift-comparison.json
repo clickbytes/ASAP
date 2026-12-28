@@ -1,0 +1,10 @@
+{
+  "cases": 48,
+  "max_absolute_solver_norm_difference": 5.329070518200751e-15,
+  "max_absolute_historical_angular_difference": 6.409803243734302e-16,
+  "wall_seconds": 33.4142577,
+  "primary_benchmark_axes_passing_by_offset": {
+    "0.1": 0,
+    "0.5": 0
+  }
+}

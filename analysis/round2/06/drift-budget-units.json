@@ -1,0 +1,20 @@
+{
+  "scope": "unit conversions; no instrument forecast or observed score",
+  "rows": [
+    {
+      "cm_per_second_per_decade": 1.0,
+      "metres_per_second_per_year": 0.001,
+      "fractional_wavelength_change_over_decade": 3.335640951981521e-11,
+      "shift_at_5000_angstrom_over_decade": 1.6678204759907605e-07,
+      "factor_below_examined_SB2_slope_uncertainty": 3560.0
+    },
+    {
+      "cm_per_second_per_decade": 10.0,
+      "metres_per_second_per_year": 0.01,
+      "fractional_wavelength_change_over_decade": 3.3356409519815207e-10,
+      "shift_at_5000_angstrom_over_decade": 1.6678204759907605e-06,
+      "factor_below_examined_SB2_slope_uncertainty": 356.0
+    }
+  ],
+  "synthetic_roundtrip_checks": 2
+}

@@ -1,0 +1,37 @@
+{
+  "protocol": "P-0138",
+  "mask_scored": false,
+  "synthetic_physical_axial_acceleration_q": 1,
+  "K_velocity_per_q": 1.4534348513185595,
+  "angles_degrees": [
+    29.999999999999996,
+    59.99999999999999,
+    90.0,
+    119.99999999999999,
+    150.0
+  ],
+  "midpoint_degrees": [
+    45.0,
+    74.99999999999999,
+    105.0,
+    135.0
+  ],
+  "original_angular_signed_midpoint_error": [
+    0.024094079294328184,
+    0.03291312439684894,
+    0.03291312439684894,
+    0.024094079294328264
+  ],
+  "original_velocity_signed_midpoint_error": [
+    0.03501917455680947,
+    0.012817907507353935,
+    -0.01281790750735392,
+    -0.03501917455680958
+  ],
+  "preserving_angular_max_error": 0.0,
+  "preserving_velocity_max_error": 2.220446049250313e-16,
+  "node_identity": true,
+  "cosine_coordinate_reversed": true,
+  "velocity_monopole_preserved": true,
+  "runtime_seconds": 0.011832999996840954
+}
