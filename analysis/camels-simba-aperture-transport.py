@@ -33,8 +33,14 @@ SIMBA_CAL_BOXES = (12, 13, 14)
 SIMBA_EVAL_BOXES = (15, 16, 17)
 SIMBA_BOXES = (*SIMBA_CAL_BOXES, *SIMBA_EVAL_BOXES)
 HORIZONS = (24, 29)
-SIMBA_DEPARTURES = {24: 72, 29: 82}
-SIMBA_TARGET = 90
+SIMBA_GROUP_SNAPSHOTS = {24: 72, 29: 82}
+SIMBA_TREE_TARGET = 33
+SIMBA_GROUP_TARGET = 90
+NATIVE_EPOCH_PAIRS = (
+    (24, SIMBA_GROUP_SNAPSHOTS[24]),
+    (29, SIMBA_GROUP_SNAPSHOTS[29]),
+    (SIMBA_TREE_TARGET, SIMBA_GROUP_TARGET),
+)
 SNAPSHOT_COUNT = 34
 SIMBA_ELEMENT_ORDER = ("H", "He", "C", "N", "O", "Ne", "Mg", "Si", "S", "Ca", "Fe")
 H_INDEX = SIMBA_ELEMENT_ORDER.index("H")
@@ -72,7 +78,7 @@ def expected_simba_names() -> tuple[str, ...]:
     return tuple(
         name
         for box in SIMBA_BOXES
-        for name in (tree_name(box), *(group_name(box, snap) for snap in (72, 82, 90)))
+        for name in (tree_name(box), *(group_name(box, snap) for _, snap in NATIVE_EPOCH_PAIRS))
     )
 
 
@@ -180,7 +186,7 @@ def preflight_inputs(data_dir: Path, tng_manifest_path: Path, simba_manifest_pat
             row = {"cv": int(box), "file": name, "status": "blocked", "reason": str(error)}
         simba_trees[box] = row
 
-        for departure, snap in ((24, 72), (29, 82), (33, 90)):
+        for departure, snap in NATIVE_EPOCH_PAIRS:
             catalog_name = group_name(box, snap)
             catalog_path = Path(data_dir) / catalog_name
             try:
@@ -223,7 +229,7 @@ def run_native_gates(data_dir: Path, preflight: dict[str, Any]) -> list[dict[str
         tree_meta = preflight["simba_trees"][box]
         epoch_reports = []
         if tree_meta.get("status") != "pinned_and_schema_valid":
-            for departure, snap in ((24, 72), (29, 82), (33, 90)):
+            for departure, snap in NATIVE_EPOCH_PAIRS:
                 epoch_reports.append({
                     "departure_snapshot": departure,
                     "group_snapshot": snap,
@@ -235,7 +241,7 @@ def run_native_gates(data_dir: Path, preflight: dict[str, Any]) -> list[dict[str
             try:
                 tree = load_native_gate_tree(Path(data_dir) / tree_name(box))
             except Exception as error:
-                for departure, snap in ((24, 72), (29, 82), (33, 90)):
+                for departure, snap in NATIVE_EPOCH_PAIRS:
                     epoch_reports.append({
                         "departure_snapshot": departure,
                         "group_snapshot": snap,
@@ -246,7 +252,7 @@ def run_native_gates(data_dir: Path, preflight: dict[str, Any]) -> list[dict[str
                 reports.append({"family": "SIMBA", "cv": int(box), "epochs": epoch_reports,
                                 "all_three_epochs_passed": False})
                 continue
-            for departure, snap in ((24, 72), (29, 82), (33, 90)):
+            for departure, snap in NATIVE_EPOCH_PAIRS:
                 group_meta = preflight["simba_groups"][(box, departure)]
                 if group_meta.get("status") != "pinned_and_schema_valid":
                     epoch_reports.append({
@@ -352,6 +358,25 @@ def load_simba_tree_arrays(
     return arrays, descendants, subfind_ids, native_ids
 
 
+def prepare_simba_source_case(
+    arrays: tuple[np.ndarray, ...],
+    descendants: np.ndarray,
+    tree_departure: int,
+    prepare_fn=None,
+) -> tuple:
+    """Use legacy tree snapshot labels, independently of native group epochs."""
+    if tree_departure not in HORIZONS:
+        raise ValueError(f"unsupported legacy SIMBA departure snapshot {tree_departure}")
+    prepare = AVAILABILITY.prepare if prepare_fn is None else prepare_fn
+    return prepare(
+        arrays,
+        descendants,
+        int(tree_departure),
+        target_snapshot=SIMBA_TREE_TARGET,
+        include_oxygen=True,
+    )
+
+
 def gather_native_apertures(
     tree_subfind_ids: np.ndarray,
     source_rows: np.ndarray,
@@ -383,18 +408,18 @@ def load_simba_case(
     box: int,
     horizon: int,
 ) -> dict[str, Any]:
-    departure = SIMBA_DEPARTURES[horizon]
     tree_path = Path(data_dir) / tree_name(box)
     arrays, descendants, subfind_ids, native_ids = load_simba_tree_arrays(tree_path)
     if subfind_ids.shape != arrays[0].shape:
         raise ValueError(f"SIMBA CV{box} SubfindID and ancestry rows are not aligned")
-    base_case = AVAILABILITY.prepare(
-        arrays, descendants, departure, target_snapshot=SIMBA_TARGET, include_oxygen=True
-    )
-    source_rows, _independent_features = APERTURE.independently_selected_departure_rows(arrays, departure)
+    # Ancestry and source features use the legacy tree epochs (24/29 -> 33).
+    # The current native catalogues use the corresponding snapshots 72/82.
+    tree_departure = horizon
+    base_case = prepare_simba_source_case(arrays, descendants, tree_departure)
+    source_rows, _independent_features = APERTURE.independently_selected_departure_rows(arrays, tree_departure)
     # Snapshot 72/82 correspond to departures 24/29. Use the fixed registry
     # to avoid deriving an epoch from a filename or model output.
-    group_snap = {24: 72, 29: 82}[horizon]
+    group_snap = SIMBA_GROUP_SNAPSHOTS[horizon]
     group_path = Path(data_dir) / group_name(box, group_snap)
     with CAMELS.h5py.File(group_path, "r") as source:
         subhalo = source["Subhalo"]
@@ -404,13 +429,15 @@ def load_simba_case(
         subfind_ids, source_rows, mass_all, sfr_all
     )
     aligned = APERTURE.align_native_apertures(
-        base_case, arrays, native_ids, source_rows, aperture_gas, aperture_sfr, departure
+        base_case, arrays, native_ids, source_rows, aperture_gas, aperture_sfr, tree_departure
     )
     aligned.update({
         "box": int(box),
         "family": "SIMBA",
         "source_sha256": preflight["simba_trees"][box]["sha256"],
         "native_group_snapshot": int(group_snap),
+        "legacy_tree_departure_snapshot": int(tree_departure),
+        "legacy_tree_target_snapshot": SIMBA_TREE_TARGET,
         "native_subfind_rows_selected_count": int(native_rows.size),
         "native_gate_passed_for_all_epochs": True,
     })
@@ -740,12 +767,27 @@ def self_test() -> dict[str, Any]:
     check(set(TNG_TRAIN_BOXES).isdisjoint(SIMBA_CAL_BOXES), "TNG and SIMBA calibration boxes overlap")
     check(set(TNG_TRAIN_BOXES).isdisjoint(SIMBA_EVAL_BOXES), "TNG and SIMBA evaluation boxes overlap")
     check(set(SIMBA_CAL_BOXES).isdisjoint(SIMBA_EVAL_BOXES), "SIMBA calibration and evaluation boxes overlap")
-    check(SIMBA_DEPARTURES == {24: 72, 29: 82}, "frozen tree/group departure mapping changed")
+    check(SIMBA_GROUP_SNAPSHOTS == {24: 72, 29: 82}
+          and SIMBA_TREE_TARGET == 33 and SIMBA_GROUP_TARGET == 90,
+          "legacy tree and native group epochs changed")
     check(SIMBA_ELEMENT_ORDER == PROVENANCE.ELEMENT_ORDER and (H_INDEX, O_INDEX) == (0, 4),
           "SIMBA H/O element order differs from P-0068")
     check(expected_simba_names()[0] == "camels-simba-cv12-tree.hdf5"
-          and expected_simba_names()[-1] == "camels-simba-cv17-groups-090.hdf5",
+          and expected_simba_names()[-1] == "camels-simba-cv17-groups-090.hdf5"
+          and len(expected_simba_names()) == 24,
           "SIMBA input basename contract changed")
+    supplied_epochs = []
+
+    def capture_prepare(_arrays, _descendants, departure, *, target_snapshot, include_oxygen):
+        supplied_epochs.append((int(departure), int(target_snapshot), bool(include_oxygen)))
+        return (int(departure), int(target_snapshot))
+
+    for departure in HORIZONS:
+        prepared_epochs = prepare_simba_source_case((), np.empty(0), departure, capture_prepare)
+        check(prepared_epochs == (departure, SIMBA_TREE_TARGET),
+              "synthetic source preparation used a native group snapshot")
+    check(supplied_epochs == [(24, 33, True), (29, 33, True)],
+          "legacy departure/target epochs were not the actual ancestry arguments")
     hdf5_fixture = synthetic_hdf5_preflight()
     check(hdf5_fixture["tree_rows"] == SNAPSHOT_COUNT and hdf5_fixture["group_rows"] == SNAPSHOT_COUNT,
           "synthetic HDF5 schema/header preflight failed")
@@ -821,7 +863,11 @@ def self_test() -> dict[str, Any]:
         "calibration_boxes": list(SIMBA_CAL_BOXES),
         "evaluation_boxes": list(SIMBA_EVAL_BOXES),
         "simba_element_order": list(SIMBA_ELEMENT_ORDER),
-        "horizon_map": {str(horizon): SIMBA_DEPARTURES[horizon] for horizon in HORIZONS},
+        "legacy_tree_target_snapshot": SIMBA_TREE_TARGET,
+        "native_group_target_snapshot": SIMBA_GROUP_TARGET,
+        "legacy_departure_to_native_group_snapshot": {
+            str(horizon): SIMBA_GROUP_SNAPSHOTS[horizon] for horizon in HORIZONS
+        },
     }
 
 
